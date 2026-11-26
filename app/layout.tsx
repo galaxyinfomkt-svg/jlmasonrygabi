@@ -81,6 +81,13 @@ export default function RootLayout({
           src="https://link.msgsndr.com/js/form_embed.js"
           strategy="lazyOnload"
         />
+              {/* GHL External Tracking (Settings > External Tracking) */}
+        <Script
+          id="ghl-external-tracking"
+          src="https://link.msgsndr.com/js/external-tracking.js"
+          data-tracking-id="tk_118946ec14cf40648051fc56aab88e70"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
