@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import Script from "next/script";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { site } from "@/lib/site";
 import StickyCallBar from "@/components/StickyCallBar";
 import "./globals.css";
@@ -88,6 +89,7 @@ export default function RootLayout({
           data-tracking-id="tk_118946ec14cf40648051fc56aab88e70"
           strategy="afterInteractive"
         />
+        <GoogleAnalytics />
       </body>
     </html>
   );
