@@ -1,0 +1,49 @@
+{
+ "meta": "Shirley, MA masonry under a 60 psf snow load: 136 frost nights, newer paver patios and block walls, oil chimneys, Shirley Center historic houses.",
+ "answer": "Yes. JL Masonry travels 26 miles west from Woburn to Shirley, where the state building code sets a ground snow load of 60 psf and the town centre averages 136 frost nights a year. Masonry in Shirley has to be built for long, deep cold, from the gravel under a patio to the crown on top of the chimney.",
+ "sections": [
+  {
+   "heading": "Snow that stays on the ground",
+   "paragraphs": [
+    "Shirley's 60 psf is the figure 780 CMR assigns for ground snow here, and NOAA normals back it up: 32 days a year never get above freezing, 5 nights fall to zero or below, and a cold year can bring 159 frost nights. Snow banked against a wall, a step or a patio edge melts a little each sunny afternoon and refreezes each night. Water that gets into a joint or a gravel base during the day expands there after dark.",
+    "That makes the base and the drainage the real work. For a [patio in Shirley](/shirley/patios), ask for the excavation depth, the gravel, how it will be compacted and the pitch of the finished surface. Choose a place to pile snow that does not drain back across the stone. Steps and freestanding piers need footings at the state frost depth of 48 inches so the ground cannot lift them."
+   ]
+  },
+  {
+   "heading": "A younger housing stock coming of age",
+   "paragraphs": [
+    "The typical Shirley home dates from 1984, and more than half of the 2,413 homes were built in 1980 or later: 17 percent in the 1980s, 13 percent in the 1990s and 18 percent in the 2000s. Houses of those decades were usually finished with concrete paver walks and patios, and many lots were terraced with segmental concrete block walls. Those installations are now twenty to forty years old, which is when an under-built base or a wall without drainage begins to show it.",
+    "A block wall that leans, bulges or has blocks sliding out of line is almost always pushed by water behind it. Rebuilding a [retaining wall in Shirley](/shirley/retaining-walls) properly means clean crushed stone behind the block, a perforated drain at the base with an outlet, and geogrid where the height calls for it. Walls taller than 4 feet need a permit and normally an engineer. Sunken or rippled pavers on a [walkway](/shirley/walkways) can usually be lifted, rebased and reset with the same pavers."
+   ]
+  },
+  {
+   "heading": "Oil, propane and the chimney",
+   "paragraphs": [
+    "Oil heats 49 percent of occupied homes, 1,122 households, and bottled gas another 12 percent. Both still vent through a flue, and on a cold-climate oil chimney the crown and the top courses take the most punishment. A [Shirley chimney](/shirley/chimneys) inspection should cover the crown, the flashing, the cap and the liner, judged against NFPA 211."
+   ]
+  },
+  {
+   "heading": "Shirley Center and the older houses",
+   "paragraphs": [
+    "The state inventory lists 411 Shirley properties, 39 of them dated before 1800 and the oldest to 1720. Greek Revival, Colonial Revival, Italianate and Federal are the most recorded styles. The Shirley Center Local Historic District is on the state list; exterior changes there that are visible from a public way go before the commission, so check with it before rebuilding steps, walls or a chimney top. Older houses also deserve a soft, lime-rich mortar matched to the original."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why is my paver patio sinking near the downspout?",
+   "a": "Roof water is washing out or saturating the base, and frost does the rest. The fix is to lift the pavers, rebuild that section of base with compacted gravel and send the downspout somewhere that does not drain under the patio."
+  },
+  {
+   "q": "My block retaining wall is leaning. Can it be straightened?",
+   "a": "Usually it has to be taken down to the leaning section and rebuilt with drainage stone and a pipe behind it. Ask how tall the wall is from the footing, since walls over 4 feet need a permit."
+  },
+  {
+   "q": "Do you work in Ayer and Groton too?",
+   "a": "Yes. [Ayer](/ayer) is 3 miles east and [Groton](/groton) 6 miles northeast. The full list is on the [locations page](/locations), and the number to call is (617) 913-9845."
+  }
+ ],
+ "sources": "780 CMR snow table; NOAA ACIS normals, 1991-2020; ACS 2020-24 (housing age, heating); MACRIS records via MassGIS.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

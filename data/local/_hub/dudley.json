@@ -1,0 +1,44 @@
+{
+ "meta": "Dudley, MA masonry for 2-4 family buildings, 1950s houses and hard winters: shared chimneys, stoops, walks and foundation repair.",
+ "answer": "Yes, JL Masonry takes work in Dudley, about 50 miles southwest of its Woburn base. One Dudley home in five, 21 percent, sits in a two-to-four-family building, and those houses carry masonry that several households lean on at once: a shared stack, a common front stoop, a walk to every door.",
+ "sections": [
+  {
+   "heading": "943 homes under a shared roof",
+   "paragraphs": [
+    "Census counts place 369 Dudley homes in two-family houses and 574 in three- and four-unit buildings, 943 in all, with another 284 in buildings of five or more. Owners occupy 73 percent of homes, so many of the multi-unit houses have a landlord living on one floor, so the person paying for a repair often walks over the same stoop every morning.",
+    "On a building like that, the chimney often vents more than one appliance. Oil remains the main fuel for 53 percent of occupied homes and electricity for 20 percent. When one unit converts to a heat pump and another keeps its oil boiler, the flue can end up serving an appliance it was never sized for, or sitting half-used and cold. A [Dudley chimney inspection](/dudley/chimneys) on a multi-family should list which appliance uses each flue, whether every flue is lined to NFPA 211, and how the crown and flashing look from the roof."
+   ]
+  },
+  {
+   "heading": "Six nights at zero and 141 frosts",
+   "paragraphs": [
+    "Dudley's centre stands at 591 feet. NOAA normals show 141 frost nights in an average year, up to 156 in the coldest, and about 6 nights a year at or below zero. The state code puts the ground snow load at 50 psf. In a winter like that, a concrete stoop or walk gets frozen, thawed, plowed and salted dozens of times.",
+    "Concrete poured without air entrainment, or finished while water was still bleeding to the surface, flakes in sheets once salt gets into it. When a [Dudley sidewalk or apron](/dudley/sidewalks) is replaced, ask about the base gravel and its depth, the joint spacing, the cross-slope and the cure. Steps deserve the same attention: footings for new steps go down 48 inches so frost cannot lift them. For a front walk that has to handle a household's traffic, granite or bluestone set on a drained base can outlast poured concrete; see the [walkway options for Dudley](/dudley/walkways)."
+   ]
+  },
+  {
+   "heading": "The 1950s and the older village houses",
+   "paragraphs": [
+    "Dudley added 14 percent of its housing in the 1950s and 12 percent in the 1960s, many of them on poured or concrete-block foundations with a brick chimney and a concrete front step. Seventy years on, those steps settle away from the house, the block shows step cracks at the corners, and the chimney crown, often a thin mortar wash, has broken up. Each is a repair rather than a rebuild if it is caught early.",
+    "Older still, 24 percent of homes predate 1940. The state inventory records 472 Dudley properties, the oldest dated 1726, with Greek Revival and Victorian Eclectic the styles most often noted. Dudley Hill and the Stevens Linen Works district are both on the National Register; neither is a local historic district. Fieldstone and brick foundations from that era are bedded in lime, and [residential masonry in Dudley](/dudley/residential-masonry) on them should use a matching soft mortar."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our two-family has one chimney for both boilers. Is that a problem?",
+   "a": "It can be fine if each appliance has its own properly sized, lined flue. Problems start when two appliances share one flue that was built for a single coal or oil unit. Ask for a written note of what vents where before any liner is quoted."
+  },
+  {
+   "q": "The concrete steps on our 1950s house are pulling away from the foundation. What causes that?",
+   "a": "Usually the steps were poured on a shallow base, and frost has lifted and dropped them unevenly every winter since. A lasting fix sets new steps on footings below the frost line and ties the landing to the house correctly."
+  },
+  {
+   "q": "Is Dudley close to other towns you serve?",
+   "a": "Webster is 3 miles east and [Charlton](/charlton) 7 miles north, and Oxford and Douglas are near as well. The full list is on the [locations page](/locations). Reach JL Masonry at (617) 913-9845."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (units, tenure, fuel); MHC inventory via MassGIS; NOAA PRISM 1991-2020; 780 CMR snow load.",
+ "derived": {"943": "369+574"},
+ "updated": "December 23, 2026"
+}

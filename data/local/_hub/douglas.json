@@ -1,0 +1,44 @@
+{
+ "meta": "Douglas, MA masonry where oil and propane heat 77% of homes: working chimneys, 1990s pavers and block walls, and stonework at 613 feet.",
+ "answer": "Yes. Douglas lies 42 miles southwest of the JL Masonry shop in Woburn, and almost nothing here runs on piped gas: the Census counts 22 occupied homes on utility gas, against 1,973 on heating oil and 588 on bottled propane. That makes the chimney an everyday working part of most Douglas houses, and it shapes what a mason should look at first.",
+ "sections": [
+  {
+   "heading": "A town that still burns fuel through masonry",
+   "paragraphs": [
+    "Oil heats 59 percent of occupied homes in Douglas and propane another 18 percent, so roughly three houses in four send combustion gases up a flue every winter day. Add 120 households that rely on wood. Utility gas reaches about 1 percent. In towns where gas took over, many chimneys went quiet; here most of them never stopped working.",
+    "A flue in constant use wears from the inside out. Oil exhaust leaves acidic soot that eats at clay tile and the mortar between it, and a crown that cracked years ago keeps letting rain into a warm stack. A useful [Douglas chimney](/douglas/chimneys) visit looks at the crown, the flashing, the top courses of brick and the condition of the liner, judged against NFPA 211. If you are switching from oil to a heat pump, ask what happens to the old flue: a stack left open and unheated decays quietly, and capping it properly costs far less than rebuilding it later."
+   ]
+  },
+  {
+   "heading": "The 1990s yard, now three decades old",
+   "paragraphs": [
+    "The 1990s were the busiest decade on record for Douglas housing, with 19 percent of today's homes, and the 1980s and 2000s added 14 percent each. Census data put the typical home's construction year at 1986. Many of those lots were finished with a concrete-paver patio, a precast step or a segmental block wall that has now been through thirty or more winters.",
+    "At 613 feet the town centre averages 132 frost nights a year, and in a hard year as many as 150. A paver patio on a thin base shows it first as rocking edges and low spots that hold puddles. Rather than relaying the top layer, a sound [patio repair in Douglas](/douglas/patios) pulls the pavers, digs out whatever has turned to silt and rebuilds the base in compacted lifts. On block walls, look for courses that lean outward or a wall face stained by water that has nowhere to drain; that points to missing gravel and pipe behind the wall, the core issue covered on the [retaining wall page for Douglas](/douglas/retaining-walls). Any wall over 4 feet from footing to top needs a building permit."
+   ]
+  },
+  {
+   "heading": "Greek Revival farmhouses and the two National Register districts",
+   "paragraphs": [
+    "The state inventory lists 434 Douglas properties, 28 of them dated before 1800 and the oldest to 1740. Greek Revival leads the styles recorded with 97 entries, ahead of Federal with 61. Houses of that age sit on fieldstone or split-granite foundations, often with a granite front step and a central chimney laid in lime mortar. Repointing them calls for a soft, lime-rich mix that lets the joint wear before the brick does.",
+    "Douglas has two districts on the National Register, Hayward Mill and Old Douglas Center, but no local historic district appears on the state list; check with the town anyway before altering a street-facing wall. Fieldstone boundary walls on the older properties are worth repairing in the same dry-laid manner they were built; [stone wall work in Douglas](/douglas/stone-walls) should reuse the fallen stone wherever it can."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We heat with oil. Does our chimney need a liner?",
+   "a": "Ask for the flue to be inspected first. An oil boiler needs a flue sized for it and lined to NFPA 211, and a clay liner that is cracked or scaled from years of acidic exhaust is a common finding. A stainless liner matched to the appliance is the usual fix."
+  },
+  {
+   "q": "Our 1990s paver patio has sunk in the middle. Can it be saved?",
+   "a": "Often the pavers themselves are fine and can be cleaned and reused. The failure is usually in the base below, so the work is to lift them, rebuild the gravel base, restore a slope away from the house and lock the edges."
+  },
+  {
+   "q": "Do you also go to Uxbridge, Webster and Northbridge?",
+   "a": "Yes. Uxbridge sits 6 miles east, Webster 7 miles west and [Northbridge](/northbridge) 8 miles northeast, all on the [areas served list](/locations). To book a visit at your property, call (617) 913-9845."
+  }
+ ],
+ "sources": "Heating fuel and house age: Census ACS 2020-24. Historic records: MACRIS (MassGIS). Frost nights: NOAA 1991-2020. Elevation: USGS.",
+ "derived": {"77": "59+18"},
+ "updated": "December 23, 2026"
+}

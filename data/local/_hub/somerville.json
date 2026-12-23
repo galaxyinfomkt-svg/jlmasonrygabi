@@ -1,0 +1,50 @@
+{
+ "meta": "Somerville masonry for two-families and Second Empire houses: brick stoops, foundations, gas-era chimneys, small-lot walks and local historic districts.",
+ "answer": "Yes. Somerville is 7 miles southeast of the JL Masonry shop in Woburn, and it is a city of two-family and three-family houses: 55 percent of its 37,756 homes sit in buildings of two to four units, and 59 percent were built before 1940. The masonry here is close-quarters work on old brick and stone, done on small lots between neighbours.",
+ "sections": [
+  {
+   "heading": "Two-families on narrow lots",
+   "paragraphs": [
+    "The Census counts 10,654 Somerville homes in two-unit buildings and 10,189 in buildings of three or four units, against only 3,959 detached single-family houses. Buildings of that age typically stand on brick or fieldstone foundations, with a brick chimney, a front stoop and a short walk to the sidewalk. One owner may hold the building while tenants use the steps, and only 34 percent of homes are owner-occupied.",
+    "On a lot that narrow, access decides how the job is done. Mortar is mixed in a driveway or on the sidewalk, materials come in by hand, and the neighbour's foundation may be a few feet away. Before [residential masonry in Somerville](/somerville/residential-masonry) begins, ask where staging will go, how the walk and entry stay usable for the other units, and how the work area will be protected."
+   ]
+  },
+  {
+   "heading": "Mansard roofs, brackets and soft brick",
+   "paragraphs": [
+    "The state inventory holds 1,152 Somerville records, 805 of them from the 1800s and the oldest from 1704. Queen Anne (168), Second Empire (155) and Italianate (150) lead the styles, with Colonial Revival close behind. These are the houses of the second half of the nineteenth century, and their foundations and chimneys were laid in lime mortar with soft brick.",
+    "Repointing them calls for a mortar softer than the brick, Type N or a lime mix, raked out and filled by hand to the original joint width. A hard repair mix makes the brick faces pop off in the next few winters. Where a foundation wall shows at grade along the side of a house, look for missing joints, damp patches and plants growing in the mortar; those are the places water enters."
+   ]
+  },
+  {
+   "heading": "Chimneys that changed fuel",
+   "paragraphs": [
+    "Gas heats 70 percent of occupied homes and electricity 19 percent; only 2,202 households still burn oil. Nearly every old Somerville chimney was built for coal or wood and has since been connected to something else, or to nothing. A gas appliance on a big unlined flue produces cool, acidic condensate that eats the tile and the mortar from inside, and a disused stack weathers unseen above the roof. A [chimney review in Somerville](/somerville/chimneys) should cover the liner, the crown and the flashing, with NFPA 211 as the reference, and on a shared stack it should account for every flue."
+   ]
+  },
+  {
+   "heading": "Stoops, walks and the districts",
+   "paragraphs": [
+    "At 104 feet and 8 miles from the coast, Somerville averages 99 frost nights a year. That is milder than inland towns, but salt from the streets lands on every front step and walk. A [walkway](/somerville/walkways) or [concrete sidewalk](/somerville/sidewalks) between house and street should have a drained base, joints in the right places and a pitch that sends water away from the foundation.",
+    "Somerville has a long list of local historic districts, among them Bow Street, Dane Street, East Somerville and Aldersey - Summit. In a local district, visible exterior changes are reviewed by the commission, so check with it before replacing a stoop, a walk or a chimney top."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our two-family shares one chimney. Who should check it?",
+   "a": "Have the whole stack looked at, not one flue. Ask which appliance vents into each flue, whether each is lined and sized for it, and what condition the crown and flashing are in."
+  },
+  {
+   "q": "Can the brick on our stoop be repointed, or does it need rebuilding?",
+   "a": "If the brick is sound and only the joints are open, repointing with a soft mortar is usually enough. If the stoop has settled or the brick is crumbling, rebuilding on a new base is the better repair."
+  },
+  {
+   "q": "Do you also work in Cambridge and Medford?",
+   "a": "Yes. [Cambridge](/cambridge) is about a mile south and Medford 2 miles north; both are on the [locations page](/locations). Call (617) 913-9845 to arrange a visit."
+  }
+ ],
+ "sources": "ACS 2020-24 housing and fuel; MACRIS inventory and district names via MassGIS; NOAA 1991-2020 normals for frost.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

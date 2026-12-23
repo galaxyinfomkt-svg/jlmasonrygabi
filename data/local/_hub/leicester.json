@@ -1,0 +1,44 @@
+{
+ "meta": "Leicester, MA masonry at 980 feet: 44 ice days a year, wood and oil chimneys, Greek Revival houses, frost-proof steps and drained walls.",
+ "answer": "JL Masonry serves Leicester, 42 miles west of Woburn, and the town's height shapes the advice: the centre stands at 980 feet, and NOAA normals count 44 days a year on which the temperature never climbs above freezing. Masonry in Leicester spends weeks at a time locked in ice, so the details that keep water out of it matter more than the stone chosen.",
+ "sections": [
+  {
+   "heading": "Fewer frost nights, longer freezes",
+   "paragraphs": [
+    "A quirk of the hilltop climate: Leicester averages 124 frost nights a year, fewer than the 131 recorded for neighbouring Holden, yet it has more days that stay below freezing, 44 against Holden's 42. Cold here tends to arrive and stay rather than come and go. For masonry, that means fewer daily freeze-thaw swings but long spells in which any water trapped in a joint, a crack or a soft base stays frozen and expanding.",
+    "Steps and walks carry the most risk. A [Leicester walkway](/leicester/walkways) should sit on a compacted gravel base thick enough to drain, with a pitch that clears meltwater before it refreezes, and joints that let water down rather than holding it at the surface. Concrete needs to be air-entrained and given a slow cure; the [Leicester sidewalk](/leicester/sidewalks) page covers those points. Step footings belong below the 48-inch frost depth the state code sets. On an existing walk, the warning signs are slabs or stones that rock underfoot in March and puddles that stand after a thaw."
+   ]
+  },
+  {
+   "heading": "Chimneys that heat with wood and oil",
+   "paragraphs": [
+    "Wood is the main heating fuel for 203 occupied Leicester homes, 5 percent, and oil for 59 percent. Piped gas reaches only 6 percent. A chimney attached to a woodstove or insert collects creosote and goes through sharp temperature swings from a cold stack to a hot fire. Oil exhaust, for its part, is acidic and wears at clay tile and mortar.",
+    "Ask a [Leicester chimney](/leicester/chimneys) inspection to cover the liner and whether it suits the appliance under NFPA 211, the smoke chamber, the crown and its overhang, and the flashing. With a ground snow load of 50 psf, snow banks against the uphill face of the stack for long periods, and the crown often fails before the brick below it."
+   ]
+  },
+  {
+   "heading": "Greek Revival houses and postwar foundations",
+   "paragraphs": [
+    "The state inventory lists 285 Leicester properties, the oldest dated 1719, with Greek Revival recorded 83 times and Federal 30. Washburn Square and Leicester Common are listed together on the National Register; there is no local historic district on the state list. Houses of those styles usually stand on fieldstone or split granite, with brick chimneys in lime mortar, and they need soft mortar when repointed.",
+    "About 26 percent of homes were built before 1940 and another 17 percent in the 1950s. The postwar houses typically have block foundations, which show step cracks and bowing when water builds up against them. Where a sloped lot from that era is held by a low block or stone wall, the wall is now as old as the house. If a [retaining wall in Leicester](/leicester/retaining-walls) is leaning or weeping, the repair begins with drainage behind it: gravel backfill, a pipe, and an outlet."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is granite or concrete better for front steps in Leicester?",
+   "a": "Both work if they sit on a footing below the frost line and shed water. Granite treads resist salt and long freezes well. Concrete steps need air entrainment, a proper cure and a slight forward slope so water does not pool and freeze."
+  },
+  {
+   "q": "How often should a chimney serving a woodstove be checked?",
+   "a": "Every heating season, using NFPA 211 as the reference. Daily wood burning builds creosote and stresses the liner, crown and top courses of brick."
+  },
+  {
+   "q": "Do you also work in Charlton, Holden and Worcester?",
+   "a": "Yes. [Charlton](/charlton) and [Holden](/holden) are each 8 miles away and Worcester is 6 miles east, along with Spencer, Paxton and Auburn close by. See the [locations page](/locations) or call (617) 913-9845."
+  }
+ ],
+ "sources": "Elevation from USGS; ice days and frost from NOAA RCC-ACIS normals; fuel and age from Census ACS 2020-24; inventory from MACRIS.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

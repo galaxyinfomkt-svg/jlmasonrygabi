@@ -1,0 +1,51 @@
+{
+ "meta": "Randolph, MA masonry for raised ranches and 1960s homes: entry stoops, block foundations, aging concrete walks, oil-era chimneys, salt near the coast.",
+ "answer": "Yes. Randolph is 23 miles south of the JL Masonry shop in Woburn, and its housing is mostly mid-century: the typical home dates from 1966, and seven in ten were finished before 1980. On those houses the masonry that needs attention is the front stoop of a raised ranch, a poured or block foundation, and concrete walks that are now on their first or second life.",
+ "sections": [
+  {
+   "heading": "An inventory led by split-levels and Contemporaries",
+   "paragraphs": [
+    "Most town surveys in the state historic inventory are dominated by nineteenth-century styles. Randolph's is not. Of the 754 properties recorded, the largest groups are Contemporary (253) and Split-Level or Raised Ranch (162), with 67 Ranches after them. Colonial Revival, Greek Revival and Victorian Eclectic houses are there too, and the oldest dated record goes back to 1713, but the survey mirrors what the Census shows: building peaked in the 1950s and 1960s, which together account for 36 percent of the 13,080 homes.",
+    "A raised ranch puts its front door halfway between two floors, so the entry is a short run of concrete or brick steps with a landing, often with iron rails set into the concrete. After sixty winters those steps tend to fail in a predictable order: the rail posts rust and split the concrete around them, the nosing crumbles, and the landing settles away from the house and pitches water toward the foundation. Rebuilding the stoop, or facing it with brick or granite on a sound base, is part of [residential masonry in Randolph](/randolph/residential-masonry)."
+   ]
+  },
+  {
+   "heading": "First-generation concrete",
+   "paragraphs": [
+    "Walks, patios and driveway aprons poured with these houses were rarely air-entrained and often sit on little or no gravel. Randolph averages 117 frost nights a year, swinging between 95 and 132, plus 24 days that stay below freezing all day. That is enough cycling to open every crack an old slab has.",
+    "When a [Randolph sidewalk](/randolph/sidewalks) or apron is replaced, the questions worth asking are about the base and the joints: how many inches of compacted gravel go under it, how far apart the control joints will be, which way the slab sheds water, and how the new concrete will be cured. For a front path where a softer look is wanted, a [walkway](/randolph/walkways) in pavers or bluestone on a drained base is the other route, and it can be lifted and reset later without breaking anything."
+   ]
+  },
+  {
+   "heading": "Nine miles from salt water",
+   "paragraphs": [
+    "The town centre sits at 217 feet and 9 miles from the coast. Salt reaches Randolph masonry from two directions: winter road salt tracked and plowed onto walks, and damp sea air that slows drying. Both are hard on weak concrete and on mortar that is already open. Sealing a new slab after it cures, and keeping de-icer off it in its first winter, does more for its life than a thicker pour."
+   ]
+  },
+  {
+   "heading": "Chimneys after the oil furnace",
+   "paragraphs": [
+    "Gas heats 55 percent of occupied homes, but 2,714 households still run oil and 2,414 heat with electricity. On a house that switched from oil to gas, the old masonry flue may now carry a much smaller, cooler exhaust it was never sized for, and acidic condensate attacks unlined clay tile from inside. On an all-electric house the chimney may serve nothing at all and simply weather. In both cases a [chimney inspection](/randolph/chimneys) should look at the crown, the flashing and the liner, with NFPA 211 as the reference for any relining."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The concrete steps on my raised ranch are pulling away from the house. Can they be fixed?",
+   "a": "Sometimes the old steps can be resurfaced, but if the landing has settled and tilts toward the foundation, rebuilding on a new base with footings below the frost line is usually the sounder repair. Ask how the new steps will be tied to the house and how the rails will be anchored."
+  },
+  {
+   "q": "Our furnace is gas now. Does the chimney still matter?",
+   "a": "Yes. A flue that carried oil exhaust is often too large for a modern gas appliance, and the cooler, wetter exhaust can damage unlined tile. Ask whether a liner sized for the new appliance is needed."
+  },
+  {
+   "q": "Do you also work in Braintree and Stoughton?",
+   "a": "Yes. [Braintree](/braintree) is 3 miles northeast and [Stoughton](/stoughton) 4 miles southwest; both are on the [locations page](/locations). For a visit in Randolph, call (617) 913-9845."
+  }
+ ],
+ "sources": "Census ACS 2020-24 housing and heating tables; MHC inventory (MACRIS) through MassGIS; NOAA PRISM normals 1991-2020; USGS.",
+ "derived": {
+  "36": "17+19"
+ },
+ "updated": "December 23, 2026"
+}

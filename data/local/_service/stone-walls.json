@@ -1,0 +1,51 @@
+{
+ "meta": "Freestanding stone walls in Massachusetts: dry-laid fieldstone versus mortared granite, foundations, through-stones, caps, and resetting old farm walls.",
+ "answer": "A freestanding stone wall marks a boundary, frames a garden or lines a drive without holding back soil. The choice that shapes everything else is dry-laid or mortared: a dry wall is a flexible pile of carefully placed stone that rides out frost, while a mortared wall is rigid and needs a footing deep enough that frost cannot move it.",
+ "sections": [
+  {
+   "heading": "Dry-laid and mortared are two different structures",
+   "paragraphs": [
+    "In a dry wall, gravity and friction do all the work. Each stone bears on two below it, the faces lean slightly inward toward the center line, and long through-stones tie the two faces together at intervals. When the ground heaves in winter the wall shifts a fraction and settles back, which is why so many New England farm walls still stand after generations of neglect. Its foundation is a shallow trench of compacted crushed stone that drains, set below the topsoil.",
+    "A mortared wall cannot flex, so any movement shows up as a crack running through joints and sometimes through stone. The state code puts footings at 48 inches, below the reach of frost, and that is where a mortared wall belongs: on a reinforced concrete footing at that depth, with the stone face built up from it. Some mortared walls are a block or concrete core with stone on both faces, which is fine if the veneer is properly tied to the core."
+   ]
+  },
+  {
+   "heading": "Fieldstone, split granite and quarried wall stone",
+   "paragraphs": [
+    "Fieldstone is the rounded, weathered stone pulled from old pastures. It looks right next to an antique house but is slow to lay tight because few pieces have flat beds. Split granite has square faces and flat tops, builds a crisp, formal wall, and suits mortar. Quarried wall stone sits between the two: irregular, but with usable bedding faces. Thin stone veneer glued to block gives a similar look at less depth, yet it is a cladding, and its joints and backing behave like a block wall.",
+    "The cap matters more than owners expect. Large flat capstones shed water and keep the top courses from being knocked loose. A mortared cap needs a slight crown and a drip so water does not run down the face and into the joints below."
+   ]
+  },
+  {
+   "heading": "How a sound wall goes up",
+   "paragraphs": [
+    "Layout starts with string lines and a batter frame so both faces lean in evenly. The largest stones go in the base course, long dimension running into the wall. Each course breaks the joints of the one below, one stone over two. Small stones called hearting pack the core tightly; a core of loose rubble lets the faces drift apart. Through-stones go in every few feet along each course band, and the cap goes on last.",
+    "For mortared work on granite, a Type S mix is common; softer fieldstone and older lime-laid walls call for a weaker, lime-rich mortar so the joint gives way before the stone. Joints are raked back from the face to keep shadow lines and let the stone read as stone."
+   ]
+  },
+  {
+   "heading": "Old walls, damage and historic towns",
+   "paragraphs": [
+    "Bulges, a run of stones lying in the grass, and gaps where a tree root has pried the faces apart are the usual signs. A careful reset takes the damaged length down to sound courses, sorts the stone, rebuilds with fresh hearting and through-stones, and reuses the original pieces so the repair blends in.",
+    "In towns where the state inventory records many eighteenth-century properties, such as [Concord](/concord/stone-walls), [Lancaster](/lancaster/stone-walls) and [Groton](/groton/stone-walls), old walls are part of the streetscape. Concord has several local historic districts, so ask the town whether rebuilding a wall that faces the street needs district review before work starts.",
+    "If the wall holds back a bank of soil, it is a [retaining wall](/services/retaining-walls) and needs drainage and a different design. Pillars, seat walls and gate piers built into a wall fall under [custom stonework](/services/custom-projects), and a wall often ends at [granite steps](/services/steps) that need their own footing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "My old fieldstone wall is leaning. Repair or rebuild?",
+   "a": "If the lean is limited to a section and the base stones are still in line, that section can be taken down and relaid with the same stone. If the whole length is out of line or the base has sunk, the wall needs rebuilding from a new crushed-stone foundation."
+  },
+  {
+   "q": "Can new stone be matched to my existing wall?",
+   "a": "Usually close, by sourcing stone of similar color and shape and placing weathered faces outward. Reusing stone from the collapsed section helps most. Freshly split stone will look brighter until it weathers."
+  },
+  {
+   "q": "Does a mortared wall need weep holes?",
+   "a": "A freestanding wall with soil on neither side rarely does. If one side has soil against it, even a little, it is acting as a retaining wall and water needs a way out at the base."
+  }
+ ],
+ "sources": "780 CMR (state residential code) footing depth; MACRIS inventory of the Massachusetts Historical Commission for town history and local districts.",
+ "updated": "December 23, 2026"
+}

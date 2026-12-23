@@ -1,0 +1,49 @@
+{
+ "meta": "Leominster, MA masonry for a city split three ways on heat: oil, gas and electric flues, 60 psf snow, Victorian houses and apartment frontage.",
+ "answer": "Yes. Leominster is 31 miles west of JL Masonry in Woburn, and no single fuel dominates its 18,483 occupied homes: oil heats 36 percent, gas 34 percent and electricity 24 percent. That three-way split means the chimneys on one Leominster street can be in three different conditions, so the first question about any flue is what it serves today.",
+ "sections": [
+  {
+   "heading": "One street, three kinds of chimney",
+   "paragraphs": [
+    "On an oil-heated house, 6,729 of them in Leominster, the chimney works hard all winter. Oil exhaust is acidic and wears at clay flue tile and the mortar around it, so the liner and the inside face of the crown are where to look. On a gas-heated house, 6,287 of them, the boiler or furnace may vent into a flue that was built for oil or coal, which is often too large: exhaust cools on the way up and condensation soaks the brick from inside. On the 4,494 homes that heat with electricity, the chimney may serve nothing at all, and an unheated, uncapped stack decays without anyone noticing until bricks drop at the top.",
+    "A [Leominster chimney](/leominster/chimneys) inspection should name which of the three you have, check the liner against NFPA 211 if a fuel appliance is connected, and look at the crown, cap and flashing. If the chimney is retired for good, ask about capping it properly or taking it down below the roofline."
+   ]
+  },
+  {
+   "heading": "Snow that stays on the ground",
+   "paragraphs": [
+    "The state building code gives Leominster a ground snow load of 60 psf, with 135 frost nights in an average year and 33 days below freezing. Snow lingers on walks and drifts against chimneys. For a [concrete sidewalk in Leominster](/leominster/sidewalks), the base gravel, the air content of the concrete, the joint spacing and the cure decide whether it scales in salt. On sloped lots, plowed snow piled behind a wall adds weight and meltwater; a [retaining wall in Leominster](/leominster/retaining-walls) needs a drained gravel zone and a pipe outlet, and walls taller than 4 feet need a building permit."
+   ]
+  },
+  {
+   "heading": "Victorian houses and Register listings",
+   "paragraphs": [
+    "The state inventory records 344 Leominster properties, the oldest dated 1720. Victorian Eclectic leads with 54 entries, then Queen Anne with 50, Federal with 31 and Second Empire with 23. About 23 percent of homes were built before 1940. Houses of those decades usually have brick chimneys with decorative tops and foundations of brick or stone, laid in soft mortar that needs a similar mix when repointed.",
+    "Leominster's National Register listings include the Monument Square district and several old company complexes, such as the F. A. Whitney Carriage Company district. There is no local historic district on the state list; ask the town before changing masonry visible from the street."
+   ]
+  },
+  {
+   "heading": "Multi-family and commercial frontage",
+   "paragraphs": [
+    "Only 47 percent of Leominster homes are detached single-family. Some 2,003 are in two-family houses, 1,934 in three- and four-unit buildings and 5,129 in buildings of five or more, and owners occupy 62 percent. On these properties, entry stairs, landings and walks serve many people and need to stay usable during repairs. [Commercial masonry](/leominster/commercial-masonry) covers brick facades, parapets and site walls on apartment and mixed-use buildings."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched from oil to gas. Does our chimney need work?",
+   "a": "Often it needs a liner. A modern gas appliance vented into a large old flue can produce condensation that damages the brick. Ask for a liner sized to the new appliance, under NFPA 211."
+  },
+  {
+   "q": "Our chimney is no longer used. Should we remove it?",
+   "a": "If it will never be used again, it can be capped and sealed, or taken down below the roofline and the roof patched. Leaving it open and unheated lets water into the brick over many winters."
+  },
+  {
+   "q": "Is Fitchburg in the same service area?",
+   "a": "Yes. [Fitchburg](/fitchburg) is 5 miles northwest and Lunenburg 5 miles north, and [Lancaster](/lancaster) is 7 miles southeast. The full list is on the [locations page](/locations); call (617) 913-9845."
+  }
+ ],
+ "sources": "Fuel, units and tenure: ACS 2020-24 tables. Inventory and Register listings: MHC via MassGIS. Snow load from 780 CMR; frost from NOAA.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

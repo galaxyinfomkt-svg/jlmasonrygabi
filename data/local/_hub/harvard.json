@@ -1,0 +1,44 @@
+{
+ "meta": "Harvard, MA masonry inside and around three local historic districts: fieldstone walls, oil-fired chimneys, granite steps and estate hardscape.",
+ "answer": "Yes. Harvard is 22 miles west of JL Masonry's Woburn shop, and three local historic districts sit inside its borders: Harvard Common, Harvard Shaker Village and Fort Devens. Before planning visible work on an older Harvard property, find out whether it falls in one of them, because that changes who signs off on brick, stone and steps.",
+ "sections": [
+  {
+   "heading": "Before you touch a wall on the Common",
+   "paragraphs": [
+    "Inside a local historic district, exterior changes that can be seen from a public way come before the town's historic district commission. That can include a new front walk, a rebuilt chimney top, resetting granite steps or replacing a stone wall along the road. Check with the commission early, ideally before a design is fixed, and bring photos of what exists now.",
+    "The inventory supports the caution. The Massachusetts Historical Commission lists 411 Harvard properties, 49 of them dated before 1800 and the oldest to 1668. Colonial Revival is recorded most often, with 87 entries, followed by Federal and Greek Revival at 39 each. On buildings of that age, repointing should match the original mortar in softness, color and joint shape, and new stone should be chosen to sit beside the old without looking patched."
+   ]
+  },
+  {
+   "heading": "Fieldstone boundaries and larger lots",
+   "paragraphs": [
+    "Harvard is overwhelmingly single-family, 86 percent of homes, with no two-family houses in the Census count and 89 percent owner-occupied. The median home value is 833,600 dollars by the Census estimate, and properties at that level often carry a good deal of stonework: boundary walls along the road, stone walls dividing old fields, terraces and long walks.",
+    "Dry-laid fieldstone walls fail slowly. Frost heaves a stone, a tree root pushes another, and a section slumps. Repair holds when the fallen stone is sorted and relaid in the original pattern, with a wider base and stones tied through the wall. [Stone wall repair in Harvard](/harvard/stone-walls) should begin with how the wall was first built: dry-laid or mortared, single or double faced. Larger projects that combine terraces, steps and paths belong in a single [hardscape plan for Harvard](/harvard/hardscape), so drainage is solved once for the whole slope. Anything built within 100 feet of a wetland comes under the Conservation Commission."
+   ]
+  },
+  {
+   "heading": "Oil, propane and active flues",
+   "paragraphs": [
+    "Oil heats 55 percent of Harvard's occupied homes and bottled propane another 10 percent; utility gas reaches 15 percent. Most of these houses still send exhaust through a masonry chimney every winter. At 405 feet, the town centre sees 133 frost nights a year and 31 days that stay below freezing, and the ground snow load is 50 psf. Snow banked against a stack and nightly refreezing work on the crown and the flashing first.",
+    "A [Harvard chimney](/harvard/chimneys) inspection should check the liner against NFPA 211 for the appliance now connected, the crown and its overhang, and the mortar in the top courses. On houses from the 1960s through the 1980s, which together make up 49 percent of the town's homes, the original fireplace chimney is often reaching its first major repair. Custom stone features, such as pillars or a seat wall at the entrance, fall under [custom projects in Harvard](/harvard/custom-projects)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our house is inside the Harvard Common district. Can we replace the brick walk?",
+   "a": "Check with the historic district commission before you commit to a design. Exterior work visible from a public way usually falls under its review. Bring photos and a description of the materials you have in mind."
+  },
+  {
+   "q": "Part of our old fieldstone wall along the road has collapsed. Can the same stone be used?",
+   "a": "Usually yes. Fallen stone is sorted by size and relaid with the larger stones low and tied through the wall. New stone is added only where pieces are missing, chosen to match color and shape."
+  },
+  {
+   "q": "Do you also work in Stow and Littleton?",
+   "a": "Yes. [Stow](/stow) and [Littleton](/littleton) are each about 6 miles from Harvard, and Boxborough is 3 miles east. See the [locations page](/locations) or call (617) 913-9845."
+  }
+ ],
+ "sources": "Local districts and inventory: MACRIS via MassGIS. Housing, value and fuel: Census ACS 2020-24. Climate: NOAA normals. Snow: 780 CMR.",
+ "derived": {"49": "15+18+16"},
+ "updated": "December 23, 2026"
+}

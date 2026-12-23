@@ -1,0 +1,46 @@
+{
+ "meta": "Ayer, MA masonry: two- to four-family houses, the Fort Devens local historic district, early 1900s homes. Chimney, step, walk and storefront advice.",
+ "answer": "Yes, JL Masonry works in Ayer, 23 miles west of Woburn. Ayer's housing is mixed: of 3,891 homes, 20 percent are in two- to four-family buildings and 675 in buildings of five units or more, so shared stairs, stacked porches and chimneys venting several units come up as often as single-family patios.",
+ "sections": [
+  {
+   "heading": "Shared buildings, shared masonry",
+   "paragraphs": [
+    "Census counts show 368 two-family homes and 409 in three- and four-unit buildings, 777 homes in all, and 69 percent of Ayer homes are owner-occupied. On a two- or three-unit house the masonry is common property: one foundation, one set of front steps, sometimes one chimney with a flue for each boiler. When something fails every unit feels it, and the repair has to be planned around people living in the building.",
+    "For those properties, [residential masonry in Ayer](/ayer/residential-masonry) usually means foundations, stoops and brick or stone steps that carry daily traffic. A granite or concrete step that has tipped is normally reset on a new compacted base rather than patched; the [steps service page](/services/steps) explains treads and risers. Buildings with storefronts or five or more units fall under [commercial masonry in Ayer](/ayer/commercial-masonry), where entries have to stay usable while work goes on."
+   ]
+  },
+  {
+   "heading": "A record weighted toward the early 1900s",
+   "paragraphs": [
+    "The state inventory records 345 Ayer properties, and more of them are dated to the first half of the twentieth century (184) than to the 1800s (114). Colonial Revival leads the styles with 62 records, followed by Victorian Eclectic, Italianate and Greek Revival, and 13 Craftsman houses appear as well. Across the whole town, 21 percent of homes predate 1940.",
+    "Brick from that period is harder than colonial brick, but its mortar was still lime-rich. Repointing should match it rather than overpower it: a Type N or lime mix, the same sand color, the same joint profile. Ayer has one local historic district, Fort Devens; if a property there has visible brick, steps or walls to change, check with the historic district commission first."
+   ]
+  },
+  {
+   "heading": "Chimneys after the switch to gas",
+   "paragraphs": [
+    "Gas heats 2,120 of the town's 3,654 occupied homes, 58 percent, and oil another 643. Many early twentieth-century houses moved from coal or oil to gas and kept the old masonry flue. A modern gas appliance produces cooler, wetter exhaust; in a flue sized for an old boiler it can condense, and that water slowly ruins tile and mortar. An [Ayer chimney](/ayer/chimneys) inspection should confirm that each flue is lined and sized for whatever is connected to it, following NFPA 211.",
+    "Ayer's centre is at 236 feet and averages 136 frost nights a year, with 31 days that stay below freezing. That cycling shows up first on crowns, on the noses of concrete steps and on walks that were poured without control joints. On a multi-unit lot, where tenants shovel and salt at different times, a front walk takes more abuse than the same slab at a single-family house, so a cross-slope and air-entrained concrete are worth asking for on any [Ayer sidewalk](/ayer/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We are selling our Ayer two-family. What should we know about the chimney?",
+   "a": "Ask for a written description of each flue: which appliance it serves, whether it is lined, and the condition of the crown and flashing. A buyer's inspector often stops at the roofline, so having the masonry described in detail helps both sides of the sale."
+  },
+  {
+   "q": "Can a crumbling concrete stoop be resurfaced?",
+   "a": "A thin topping over a stoop that is still sound can work. If the stoop has pulled away from the house or its core is breaking down, a topping will not survive the next frost season, and rebuilding on a proper footing is the lasting repair."
+  },
+  {
+   "q": "Which towns around Ayer are covered?",
+   "a": "[Groton](/groton) is 4 miles north and [Littleton](/littleton) 5 miles east, and both are served, along with the rest of the [locations list](/locations). The number for a visit is (617) 913-9845."
+  }
+ ],
+ "sources": "Building counts and fuel: US Census ACS 2020-24. Inventory, styles and Fort Devens district: MACRIS (MassGIS). Frost data: NOAA 1991-2020.",
+ "derived": {
+  "777": "368+409"
+ },
+ "updated": "December 23, 2026"
+}

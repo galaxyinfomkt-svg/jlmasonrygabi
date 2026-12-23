@@ -1,0 +1,49 @@
+{
+ "meta": "Carlisle, MA masonry for large single-family lots: 1980s homes, oil and wood heat, fieldstone walls, the Carlisle Historic District. Wall and chimney advice.",
+ "answer": "JL Masonry serves Carlisle, 11 miles west of Woburn. Carlisle is a town of owner-occupied houses on their own land: 93 percent single-family, 94 percent owner-occupied, and more homes built in the 1980s (24 percent) than in any other decade, which puts long fieldstone walls, wood-burning chimneys and big outdoor layouts at the centre of most jobs.",
+ "sections": [
+  {
+   "heading": "Lots with room for stone walls",
+   "paragraphs": [
+    "Larger properties here often carry long runs of fieldstone, some marking old fields, some built with the house. Dry-laid walls fail slowly: frost and roots push a stone out, the stones above lose support, and a section slumps. Repairing a [stone wall in Carlisle](/carlisle/stone-walls) is a matter of dismantling the damaged length back to sound stone, setting a broad base, battering both faces inward and placing through-stones that tie the two faces together.",
+    "For a new wall the choice is dry-laid or mortared. A mortared wall looks tighter but needs a concrete footing taken down to 48 inches, below the frost; a dry wall sits on a gravel trench and tolerates movement. On a wet lot, keep in mind that the local Conservation Commission has a say over work within 100 feet of a wetland."
+   ]
+  },
+  {
+   "heading": "Houses from the 1960s through the 1980s",
+   "paragraphs": [
+    "Census data put 58 percent of Carlisle homes before 1980, and the 1960s (19 percent), 1970s (17) and 1980s (24) built most of the town. Those houses commonly have a brick or stone fireplace chimney, a bluestone or brick walk, and a patio from the original landscaping. A [hardscape plan in Carlisle](/carlisle/hardscape) ties the patio, walks, steps and walls together so grades and drainage work as one system across a sloping lot.",
+    "For a [patio in Carlisle](/carlisle/patios), ask where the water will go. Across a large lawn it can be sent away by grade, but near the house the surface must pitch away from the foundation, and downspouts should be led past the paving rather than onto it."
+   ]
+  },
+  {
+   "heading": "Oil and wood in the flue",
+   "paragraphs": [
+    "Of 1,776 occupied homes, 772 heat with oil and 61 with wood, 43 and 3 percent; gas reaches 585. Daily wood burning builds creosote and puts the top of the chimney through repeated heating and cooling, which loosens brick and cracks the crown. A [Carlisle chimney](/carlisle/chimneys) serving a wood stove or an oil boiler deserves an inspection every season, with NFPA 211 as the standard for liners and clearances."
+   ]
+  },
+  {
+   "heading": "The Carlisle Historic District",
+   "paragraphs": [
+    "The state inventory lists 428 Carlisle properties, the oldest from 1685, and 60 predate 1800. Postwar Traditional houses lead the list (44), followed by Colonial Revival (35), Greek Revival and Cape. The town has one local historic district, the Carlisle Historic District; masonry changes there that can be seen from a public way should be checked with the commission first. The town centre lies at 200 feet and averages 137 frost nights a year. Where a district house has a stone foundation or a brick stack showing above the roof, a written note of the mortar color and joint shape before work begins makes the commission conversation, and the final match, much easier."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a fieldstone wall be matched with stone from our own property?",
+   "a": "Yes, if there is enough of it. Stone pulled from the site matches in color and weathering. When it runs short, ask to see samples of bought fieldstone set beside the existing wall before anything is ordered."
+  },
+  {
+   "q": "Our wood stove chimney has a white crust near the top. Should we worry?",
+   "a": "White crust is usually efflorescence, salts left behind as water evaporates from the brick. It means water is getting in, often through the crown. Have the crown and flashing checked, and the flue cleaned and inspected."
+  },
+  {
+   "q": "Which towns near Carlisle are served?",
+   "a": "[Concord](/concord) and [Chelmsford](/chelmsford) are each 5 miles away and on the [locations list](/locations), as is [Bedford](/bedford). Call (617) 913-9845 to arrange a visit."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (structures, tenure, fuel). MACRIS records through MassGIS. PRISM climate normals 1991-2020.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

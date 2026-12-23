@@ -1,0 +1,50 @@
+{
+ "meta": "Chimney masonry in Massachusetts: crowns, caps, flashing, spalled brick, clay or stainless liners, and top repair versus rebuild above the roofline.",
+ "answer": "Chimney masonry covers everything that sits in the weather above the roof: the crown, the cap, the flashing, the brick and mortar of the stack, and the flue liner inside it. The decision that matters most is whether the top can be repaired or the stack must be rebuilt from the roofline, and that depends on the state of the brick and the liner, not on the leak alone.",
+ "sections": [
+  {
+   "heading": "The parts that take the weather",
+   "paragraphs": [
+    "The crown is the concrete slab that closes the top of the stack around the flue. Many older chimneys have only a thin cement wash troweled on by hand, which cracks early and lets water straight into the brick. A proper crown is cast thick, slopes away from the flue, overhangs the brick with a drip edge, and has a bond break where it meets the flue tile so the two can expand separately.",
+    "The cap and screen keep rain, animals and leaves out of the flue. Flashing seals the joint between stack and roof: step flashing woven into the shingles, with counterflashing let into the mortar joints above it. A chimney wider than a few feet on the uphill side of the roof needs a cricket, a small peaked diversion that sends water and snow around the stack instead of letting it pile against it."
+   ]
+  },
+  {
+   "heading": "Symptoms inside and outside",
+   "paragraphs": [
+    "A stain on the ceiling or wall next to the chimney usually points to flashing or a cracked crown. White streaks down the brick are efflorescence, salts carried out by water moving through the masonry. Brick with the face popped off, called spalling, means water has been freezing inside it. Mortar grit on the roof or in the gutters, pieces of flue tile in the firebox, a damp smell in summer, or a stack that leans when sighted from the street all deserve a closer look before the next heating season."
+   ]
+  },
+  {
+   "heading": "Repair, partial rebuild or full rebuild",
+   "paragraphs": [
+    "When the brick is sound and only the joints are open, repointing the top courses, casting a new crown and reflashing solves most leaks. Counterflashing should be cut into a mortar joint and sealed there, never just glued to the brick face. A breathable water repellent can be applied once repairs are done; a film-forming coating traps moisture and speeds spalling.",
+    "When many bricks are spalled, loose or cracked through, the stack is taken down to solid brick, usually at or below the roofline, and relaid with new brick, mortar suited to it, a new crown and new flashing. A leaning stack almost always needs this.",
+    "The liner is the other half of the decision. Clay tile is durable and suits an open fireplace, but cracked tiles cannot be repaired in place. A stainless steel liner is the usual answer when a wood stove insert is added, when an oil or gas appliance is replaced, or when old tile has failed; it must be sized to the appliance. Liners and chimney construction in Massachusetts follow NFPA 211 and sections R1001 to R1003 of the residential code."
+   ]
+  },
+  {
+   "heading": "Wood heat and inspections",
+   "paragraphs": [
+    "Daily wood burning puts a chimney through far more heat, creosote and condensation than an occasional fire. In towns where wood is a main heating fuel for a noticeably larger share of households than in the inner suburbs, such as [Princeton](/princeton/chimneys), [Lunenburg](/lunenburg/chimneys) and [Sutton](/sutton/chimneys), the crown and top courses tend to wear first.",
+    "NFPA 211 describes three inspection levels; a Level 2 inspection, which includes a camera look at the flue, is called for when an appliance is changed, after a chimney fire, or when a house is sold. Ask for photos of the crown and flue with any estimate. Open joints lower down the stack are a [repointing](/services/brick-repointing) job, and a cracked chimney base inside the house ties into [residential masonry](/services/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will a new cap stop my chimney leak?",
+   "a": "Only if rain falling into the flue is the cause. Most leaks come through a cracked crown, failed flashing or porous brick, and a cap does nothing for those. Find the path of the water first."
+  },
+  {
+   "q": "My chimney now vents only a gas furnace. Does it need a liner?",
+   "a": "Often, yes. Modern gas appliances send out cooler exhaust that condenses in an oversized masonry flue, and the acidic water eats mortar and tile. A liner sized to the appliance fixes that; a furnace replaced by a sidewall-vented unit can leave the water heater alone in a flue too large for it."
+  },
+  {
+   "q": "Can only the part above the roof be rebuilt?",
+   "a": "Yes, and that is the most common rebuild, since the exposed stack takes the weather. The new work starts on sound brick, which is sometimes a few courses below the roofline, inside the attic."
+  }
+ ],
+ "sources": "NFPA 211 (chimneys, vents and inspection levels); 780 CMR residential code chimney sections R1001-R1003; Census ACS 2020-24 house heating fuel by town.",
+ "updated": "December 23, 2026"
+}
