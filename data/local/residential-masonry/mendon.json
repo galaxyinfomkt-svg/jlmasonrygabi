@@ -1,0 +1,43 @@
+{
+ "meta": "Mendon residential masonry: 92 percent single-family homes, a 1980s and 1990s building wave, and two local historic districts that review stonework.",
+ "answer": "Mendon is 92 percent single-family, has no homes in buildings of five or more units, and built 46 percent of its houses in the 1980s and 1990s. Residential masonry in Mendon is therefore one owner's foundation, front steps or stone veneer, decided at the kitchen table, except in the two local historic districts where the commission has a say.",
+ "sections": [
+  {
+   "heading": "Houses from the building wave",
+   "paragraphs": [
+    "The census puts 26 percent of Mendon's 2,240 homes in the 1980s and 20 percent in the 1990s, and the typical house dates to 1985. At that age the masonry questions are about the parts that were built quickly: precast or poured front steps that have settled, a garage slab edge that has spalled from road salt carried in on tires, and exposed concrete foundation walls owners would like covered.",
+    "A front entry rebuilt in brick or granite on a footing below the 48-inch frost depth will not tilt the way the original pad did. Covering a foundation with stone or brick veneer means anchoring it to the wall, flashing the bottom and leaving weep openings so the veneer can drain. Done that way it stays put through 137 frost nights a year; glued on without drainage, it tends to loosen at the bottom first."
+   ]
+  },
+  {
+   "heading": "Inside Mendon Center and Washington Street",
+   "paragraphs": [
+    "Mendon has two local historic districts, Mendon Center and Washington Street, and under M.G.L. c.40C their commission reviews exterior work visible from a public way. Rebuilding a front stoop, repointing a street-side foundation or adding a stone wall at the road there can need approval before work starts. A scope that names the stone, the mortar and the joint finish makes that review straightforward.",
+    "Then there is the older housing. The inventory dates the oldest recorded building to 1669 and lists Greek Revival (79) and Federal (38) as the styles recorded most, houses that typically sit on split granite or fieldstone. Repointing them calls for a lime-rich mortar softer than the stone; a hard cement joint traps moisture and the stone around it is what fails."
+   ]
+  },
+  {
+   "heading": "The rural edge",
+   "paragraphs": [
+    "The North Avenue Rural Historic District is on the National Register. On a rural lot, the stonework that needs attention is often away from the house, in barn foundations and field walls, and our stone and retaining wall pages cover those. For the house itself, the [residential masonry service page](/services/residential-masonry) explains how we assess a foundation and what each repair involves."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our 1980s foundation has a vertical crack. Should we worry?",
+   "a": "A thin vertical crack in a poured wall is usually shrinkage and gets sealed. Watch for one that widens, leaks heavily, or has one side offset from the other; those get investigated first."
+  },
+  {
+   "q": "Does the commission review work at the back of the house?",
+   "a": "Generally only work visible from a public way. A rear foundation repair is often outside review, but confirm with the commission before scheduling."
+  },
+  {
+   "q": "Do you also work in Hopedale and Milford?",
+   "a": "Yes, both are within a few miles. The [Mendon page](/mendon) lists our other services here, and [Milford residential masonry](/milford/residential-masonry) is 3 miles northeast. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "derived": {"46": "26+20"},
+ "sources": "Year built, structure type: US Census ACS 2020-2024 (B25034, B25024). Local and Register districts, styles: MACRIS. Frost nights: NOAA 1991-2020.",
+ "updated": "December 23, 2026"
+}

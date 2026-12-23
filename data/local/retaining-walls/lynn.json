@@ -1,0 +1,42 @@
+{
+ "meta": "Retaining walls in Lynn, MA: concrete and stone walls 2 miles from the sea, stepped rear yards on multi-family lots, and walls near Lynn Woods.",
+ "answer": "Lynn's centre is 2 miles from the coast and 36 feet above sea level, and its retaining walls take salt from the air and the street along with the soil they hold back. JL Masonry repairs and builds [retaining walls](/services/retaining-walls) in Lynn, many of them on the tight lots of two-families and three-deckers.",
+ "sections": [
+  {
+   "heading": "Salt and old concrete",
+   "paragraphs": [
+    "A poured concrete wall with steel inside lasts as long as the steel stays dry. Salt from road treatment and from the sea air works into cracks and porous concrete, reaches the bars and makes them rust. Rust takes up more room than steel, so it splits the concrete from inside; the result is the familiar pattern of spalled patches and orange stains along the face.",
+    "Repairs start with finding how deep the damage goes. Spalls on a sound wall can be cut back, the steel cleaned and the surface rebuilt with repair mortar. A wall with widespread spalling or a lean is replaced, and the new wall is built with a dense cap that sheds water, a drained backfill, and enough cover over any steel."
+   ]
+  },
+  {
+   "heading": "Stepped yards behind multi-family houses",
+   "paragraphs": [
+    "The Census counts 5873 Lynn homes in two-unit buildings and 6453 in three- or four-unit buildings, and only 48 percent of homes are owner-occupied. Many of those lots step up from the street, with a wall at the sidewalk and another at the back of the driveway. Where those walls carry parking, they are under a surcharge, which means a permit and an engineered design even below 4 feet. Shared walls on a property line should have both owners agree on scope before work starts."
+   ]
+  },
+  {
+   "heading": "Ninety-six frost nights and 48 inches of rain",
+   "paragraphs": [
+    "Lynn averages 96 frost nights, from 68 to 113, and 48 inches of precipitation. A wall here still freezes and thaws through the winter, and drainage remains the single most important part of the build: stone behind the wall, a drain with an outlet, and grading that keeps runoff off the backfill.",
+    "The National Register lists the Lynn Woods Historic District and the Lynn Common, Diamond and Central Square districts, and stone walls on older lots there are relaid rather than replaced where possible. The town overview is on the [Lynn page](/lynn), house work on [Lynn residential masonry](/lynn/residential-masonry), and walls 7 miles northwest on [Wakefield retaining walls](/wakefield/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Orange stains are coming through our concrete wall. What does that mean?",
+   "a": "Usually rusting steel inside the concrete. The wall should be inspected to see how much steel is affected before deciding between repair and replacement."
+  },
+  {
+   "q": "Our yard steps up behind the house. Can the walls be rebuilt one at a time?",
+   "a": "Yes, usually from the bottom up, so each new wall has a stable base below it. Each wall's drainage has to empty somewhere that does not load the wall below."
+  },
+  {
+   "q": "Is block a good choice so close to the sea?",
+   "a": "Dense segmental block resists salt well and has no steel to rust. Natural stone is another good option for a lower wall."
+  }
+ ],
+ "sources": "Coast distance, elevation, frost and precipitation: NOAA RCC-ACIS, PRISM 1991-2020. Building types and tenure: Census ACS 2020-2024. Register districts: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

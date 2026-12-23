@@ -1,0 +1,43 @@
+{
+ "meta": "Walkways in Blackstone, MA: walks built for 51 inches of precipitation, drainage under the base, two-family entries and granite at Greek Revival houses.",
+ "answer": "In [Blackstone](/blackstone) a walkway is first a drainage problem. NOAA normals put the town's yearly precipitation at 51 inches, and with 127 frost nights a year, a walk whose base holds water will heave and settle by spring.",
+ "sections": [
+  {
+   "heading": "Building the base for a wet town",
+   "paragraphs": [
+    "A walk that lasts here starts with what is under it. The topsoil and any clay come out, the trench is lined with filter fabric where the ground stays soft, and a crushed stone base goes in and is compacted in thin lifts. Clean angular stone, without fines that hold water, drains faster than common gravel in the wettest spots.",
+    "Surface water should leave the walk sideways within a short run. A pitch of about a quarter inch for each foot of width, toward a lawn or a stone-filled trench, is enough. Where a downspout empties near the walk, pipe it under the walk to daylight instead of letting it spill across the stone.",
+    "Frost nights here range from 103 to 144 a year, with about 3 nights at zero or below. In a wet base each of those freezes swells the trapped water, which is why a walk can look level in October and stepped by March. Base thickness and drainage are explained on the [walkway service page](/services/walkways)."
+   ]
+  },
+  {
+   "heading": "Two-family entries",
+   "paragraphs": [
+    "Blackstone counts 583 homes in two-unit buildings. Those houses often have two doors, one at the front and one at the side, and a single walk that splits to reach both. The split is where water sits and where the two paths pull apart, so it needs edge restraint on every side and a slight crown at the fork.",
+    "Owners live in 73 percent of the town's homes, and many two-families have the owner in one unit and a tenant in the other. A walk that drains is also a walk that does not ice over at a renter's door."
+   ]
+  },
+  {
+   "heading": "Granite at Greek Revival houses",
+   "paragraphs": [
+    "Greek Revival is by far the largest style in the town's historic inventory, with 172 records. Houses of that period often have granite steps and sills, and a walk in cut granite or bluestone with a granite edge sits well with them. Around the National Register districts, such as East Blackstone Village, the older stone already on site is the surest guide to color and finish."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our concrete walk from the 1960s has cracked in three places. Repair or replace?",
+   "a": "If the pieces have dropped or tilted, the base below has failed and patching will not last. Replace the walk with a rebuilt base, and choose the surface after the drainage is sorted."
+  },
+  {
+   "q": "Do pavers handle this much rain better than poured concrete?",
+   "a": "Pavers on a well-drained base let some water pass through the joints and can move slightly without cracking, and a single unit can be lifted to fix a low spot. A slab cannot."
+  },
+  {
+   "q": "Is a permit needed for a new front walk?",
+   "a": "A private walk usually does not need a building permit, but digging still requires a call to Dig Safe at 811 first. A walk that meets the street may also involve the town. Nearby [Uxbridge](/uxbridge/walkways) has its own page."
+  }
+ ],
+ "sources": "Precipitation and frost: NOAA RCC-ACIS normals 1991-2020. Two-unit count and tenure: ACS 2020-2024. Style count and districts: MACRIS. Dig Safe: M.G.L. c.82 s.40.",
+ "updated": "December 23, 2026"
+}

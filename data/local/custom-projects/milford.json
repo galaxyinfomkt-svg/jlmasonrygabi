@@ -1,0 +1,45 @@
+{
+ "meta": "Custom masonry in Milford: low pieces for 1960s and 1970s houses, gas-piped grill islands, columns and pergolas sized for a 120 mph design wind.",
+ "answer": "Nearly a third of Milford's homes, 29 percent, were built in the 1960s and 1970s, and utility gas heats 5,403 of them. Custom masonry in [Milford](/milford) is therefore often a grill island piped from the house or a set of low pillars and seat walls added to a ranch or split-level, built for a design wind of 120 mph and 4 nights a year at or below zero.",
+ "sections": [
+  {
+   "heading": "Low pieces for low houses",
+   "paragraphs": [
+    "Ranches and split-levels sit close to the ground with long, horizontal lines. Stonework beside them looks right when it follows that: seat walls kept low with deep caps, pillars broader than they are tall, a planter wall that steps with the grade instead of standing proud. A tall pair of entry pillars in front of a one-storey house makes the house look smaller.",
+    "Many of these houses still have their original brick planter or iron lamp post by the walk. Replacing them with a matched stone piece is a common first project, and it is a chance to run conduit and set a proper footing below 48 inches, which the original often lacked."
+   ]
+  },
+  {
+   "heading": "A grill line from the house",
+   "paragraphs": [
+    "Utility gas reaches 48 percent of Milford's occupied homes, so an outdoor kitchen here can often be fed from the house meter rather than a tank. That decides the layout. The island goes where a short, protected trench can reach it, the shutoff valve sits where it can be reached without opening the cabinet, and the masonry leaves vent openings low in the base. A gas fitter runs and tests the line; the mason leaves the sleeves and access doors in the right places. Where gas does not reach, 428 homes use bottled gas, and a tank pad or vented cylinder bay replaces the trench."
+   ]
+  },
+  {
+   "heading": "Wind on a roofed kitchen",
+   "paragraphs": [
+    "A pergola or roof on masonry columns works as a sail. With a 120 mph design wind and a ground snow load of 40 psf in the code, the columns need a reinforced core anchored into a real footing, and the roof needs to be tied down to them rather than resting on top. That is engineered work with a permit. An island with no roof avoids all of it.",
+    "Older houses get a different treatment. Milford's inventory records 60 Victorian Eclectic and 58 Italianate buildings, and brick pillars with corbelled caps suit those far better than the plain stone that works on a ranch. Prospect Heights is one of the town's National Register districts. The [custom projects service page](/services/custom-projects) explains how cores and veneers go together."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can our old brick planter by the front steps be rebuilt in stone?",
+   "a": "Yes. It is taken down, a footing set below frost, and the new planter built with drainage at the base so wet soil does not push it apart."
+  },
+  {
+   "q": "Does a grill island need a permit?",
+   "a": "The gas line does, and the gas fitter pulls it. A roof or pergola on columns needs a building permit too. A freestanding island with no roof usually needs only the gas permit."
+  },
+  {
+   "q": "Milford is 30 miles from Woburn. Do you still come?",
+   "a": "Yes. See the [Milford page](/milford) for the other work we take there, or [commercial masonry in Milford](/milford/commercial-masonry) for rental and storefront buildings. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Decade built and heating fuel: Census ACS 2020-2024 (B25034, B25040). Wind and snow: 780 CMR Table 301.2(2). Climate: NOAA RCC-ACIS 1991-2020. Inventory: MACRIS via MassGIS.",
+ "derived": {
+  "29": "13+16"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,41 @@
+{
+ "meta": "Charlton chimney repair at 885 feet: no gas utility, oil in 58 percent of homes, wood stoves in 226, and 38 days a year below freezing.",
+ "answer": "The state's utility map shows no gas provider in Charlton, so chimneys here still do the heavy lifting: oil heats 58 percent of occupied homes, bottled gas 11 percent and wood 5 percent. JL Masonry treats a Charlton chimney as a working flue that runs all winter at 885 feet, and plans repairs for that load.",
+ "sections": [
+  {
+   "heading": "Wood smoke in a 1980s chimney",
+   "paragraphs": [
+    "Wood is the main heat in 226 Charlton homes, and the census counts only the main fuel, so stoves kept for backup heat are not in that figure. The town's typical house dates from 1985; the 1980s and the 2000s added 22 and 19 percent of the stock. Plenty of those houses got a masonry chimney with a clay-tile flue built for an open fireplace, later fitted with an insert or a freestanding stove.",
+    "A stove burns cooler and slower than a fireplace and leaves creosote in a flue that is too big for it. Creosote that builds up and ignites can crack the tile liner, and after that the flue is no longer safe to use. A stove connected to a masonry chimney should have a stainless liner sized to its outlet, run full height and capped. NFPA 211 calls for a yearly inspection of any chimney in use; for a wood flue, an annual sweep is the practical way to meet it."
+   ]
+  },
+  {
+   "heading": "Oil, propane and two flues side by side",
+   "paragraphs": [
+    "Oil heats 2,926 homes and propane another 555. One setup to look for in Charlton has the boiler in one flue and a stove or a fireplace in a second flue of the same chimney. Two appliances must not share a single unlined flue, and a propane appliance that replaced an oil burner usually needs its own smaller liner because propane exhaust is wetter and cooler. Mortar dust at the cleanout and rust on the boiler's smoke pipe are early signs that condensation is working on the inside."
+   ]
+  },
+  {
+   "heading": "Cold that stays",
+   "paragraphs": [
+    "NOAA normals give the town 38 days a year that never rise above freezing and 135 frost nights. Meltwater that gets into a crown crack on a sunny afternoon freezes solid by night, and on a long cold spell it does not thaw again for days. A rebuilt crown is cast with a slope, a drip edge and a bond break around the tile so the liner can expand without cracking the slab. Charlton's older work is concentrated in the Northside districts and Charlton Center, where the 35 buildings dated before 1800 are lime-laid brick and need a soft mortar to match. More on repair types is on the [chimney service page](/services/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We added a wood stove to our fireplace. Do we need a liner?",
+   "a": "In most cases, yes. A fireplace flue is usually much larger than a stove outlet, which slows the smoke and builds creosote. A stainless liner sized to the stove keeps the draft strong and the flue cleaner."
+  },
+  {
+   "q": "The boiler and the stove share a chimney. Is that allowed?",
+   "a": "They can share the chimney if each one has its own flue. Two appliances venting into one flue is a problem to fix before the next heating season."
+  },
+  {
+   "q": "Do you work as far out as Charlton?",
+   "a": "Yes. Charlton is 48 miles southwest of the Woburn shop, and the on-site estimate is free. Call (617) 913-9845. The [Charlton page](/charlton) covers other work in town, and [chimneys in Webster](/webster/chimneys) covers a town 7 miles away."
+  }
+ ],
+ "sources": "ACS 2020-2024 (B25040 fuel, B25034 decade built); MassGIS utility layers; NOAA RCC-ACIS normals 1991-2020; MACRIS inventory; NFPA 211.",
+ "updated": "December 23, 2026"
+}

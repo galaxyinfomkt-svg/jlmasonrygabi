@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Walpole, MA: foundations and front steps on late-1970s houses, brick on townhouse rows, and lime work on pre-1800 stone.",
+ "answer": "The typical Walpole home dates from 1977 and 84 percent are lived in by their owners, so residential masonry in Walpole is mostly one family deciding what to do about brick and concrete that has reached middle age: a front step pulling away from the sill, a parge coat flaking off the foundation, veneer joints going soft. JL Masonry takes that work on from Woburn; the general scope is on the [residential masonry page](/services/residential-masonry).",
+ "sections": [
+  {
+   "heading": "A house from 1977, forty-odd winters later",
+   "paragraphs": [
+    "A late-1970s house in Walpole usually stands on poured concrete with a thin cement parge over the part above grade, and its entry is a set of poured or precast steps, sometimes faced in brick. With 129 frost nights in an average year, the parge eventually lets go in sheets and the steps settle away from the house. Neither is an emergency by itself. Loose parge is cosmetic until water reaches the concrete behind it; the gap at the step matters more, because it channels roof runoff and splash straight down along the foundation wall.",
+    "We start by asking why it moved. A step that has dropped since it was poured often sits on fill nobody compacted, and setting it back on that fill buys a few seasons at most. Parge is stripped where it is hollow, the concrete is cleaned and dampened, and the new coat goes on in two passes so it bonds to the wall instead of forming a skin."
+   ]
+  },
+  {
+   "heading": "Rows of attached homes",
+   "paragraphs": [
+    "The Census counts 817 attached homes in Walpole and 1304 in buildings of five or more units. On those properties the brick front, the entry steps and the foundation are often common elements, owned by an association. We need to know who owns the masonry and who approves the work before a single brick comes out. A patch that matches one unit and clashes with the next is a problem for the whole row, so replacement brick is matched for size, colour and surface, and new joints are tooled to the profile already on the building."
+   ]
+  },
+  {
+   "heading": "The 34 houses older than 1800",
+   "paragraphs": [
+    "The state inventory holds 389 Walpole buildings. The oldest is dated 1685, 34 predate 1800, and Colonial Revival (74 entries) and Victorian Eclectic (43) are the styles recorded most. Eighteenth-century houses tend to sit on fieldstone or split granite laid in lime, sometimes nearly dry. Repointing them calls for a soft, lime-rich mortar. A hard portland mix is stiffer than the stone around it, so the moisture that used to leave through the joints is pushed into the stone and up toward the sill.",
+    "Walpole adopted the stretch energy code in January 2021. If an addition will carry brick or stone, the veneer has to tie back to a wall built to that code, with an air space, flashing and weeps drawn before the footing is poured. Flues on the same houses are covered on [Walpole chimneys](/walpole/chimneys), the town as a whole on the [Walpole page](/walpole), and the town to the northwest on [Medfield residential masonry](/medfield/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The parge coat is peeling off our foundation. Is the wall failing?",
+   "a": "Rarely. Parge peels when water gets behind it, from a downspout, a grade sloping toward the house or a crack in the concrete. Deal with the water, take off the loose coat, and the new one has sound material to grip."
+  },
+  {
+   "q": "Can a sunken front step be lifted back up?",
+   "a": "A small precast unit can sometimes be reset on a new compacted base. Poured steps that have cracked through or tipped badly are usually rebuilt, on a footing taken to the 48-inch frost depth in the state code."
+  },
+  {
+   "q": "Our association wants one building's brick steps repaired. Does every unit need the same work?",
+   "a": "Not always, but the match should be settled once for the whole row. We look at brick, mortar colour and tread stone on every entry, and the board decides how far the repair goes."
+  }
+ ],
+ "sources": "Year built, tenure and building types: Census ACS 2020-2024. Historic records: MACRIS via MassGIS. Frost nights: NOAA RCC-ACIS 1991-2020. Energy code: Mass. DOER adoption list.",
+ "updated": "December 23, 2026"
+}

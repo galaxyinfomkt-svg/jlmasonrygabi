@@ -1,0 +1,51 @@
+{
+ "meta": "Custom stonework in Groton: pillars and grill islands for 1990s houses, roofed outdoor kitchens under a 60 psf snow load, pieces in the local districts.",
+ "answer": "The 1990s were Groton's biggest building decade, producing 27 percent of its homes, and the state code puts the town's ground snow load at 60 psf. Custom masonry in [Groton](/groton) is therefore most often a piece added to a 1990s house on a generous lot, a pair of driveway pillars, a seat wall or a grill island, and it has to stand up to heavy snow and 31 days a year that stay below freezing.",
+ "sections": [
+  {
+   "heading": "Scaled to a 1990s house",
+   "paragraphs": [
+    "Houses of the 1980s and 1990s, 44 percent of Groton's stock together, tend to have tall fronts, wide garage doors and long drives. Stonework beside them reads well when it is sized to that scale. Driveway pillars around two feet square look thin beside a three-car garage; a larger footprint with a substantial cap holds its own. A seat wall at a patio edge works at roughly seat height with a cap deep enough to sit on.",
+    "If the house already has stone veneer on its chimney or foundation, match that stone, or pick something clearly different, but avoid a near-match that looks like a mistake. Bring a sample to the house and look at it in daylight next to the existing veneer."
+   ]
+  },
+  {
+   "heading": "A roof over the grill under 60 psf",
+   "paragraphs": [
+    "Many owners want a roof over an outdoor kitchen so it can be used in rain. In Groton that roof has to be built for the 60 psf ground snow load the code assigns, and when masonry columns carry it, the columns and their footings become structural. That calls for drawings and a building permit, steel or reinforced cores inside the columns, and footings sized for the load and taken below the 48-inch frost line.",
+    "An island with no roof is far simpler: a block core on a footing or a slab, stone outside, and a countertop that sheds water. The [custom projects service page](/services/custom-projects) explains how the core is built."
+   ]
+  },
+  {
+   "heading": "Gas, propane or neither",
+   "paragraphs": [
+    "Utility gas heats 912 of Groton's occupied homes, about a quarter, and bottled gas another 386. Where a gas line already reaches the house, a grill or burner can be piped from it by a gas fitter. Elsewhere the choice is a propane tank on its own pad or a wood-fired feature with no fuel line at all. Decide the fuel before the island is drawn, because the sleeve for the pipe and the access door have to be planned in."
+   ]
+  },
+  {
+   "heading": "Inside the local districts",
+   "paragraphs": [
+    "The three numbered Groton Historic Districts and the Groton Inn are local districts on the state list, and new pillars or walls visible from the street there are reviewed before they are built. The inventory records 83 Federal and 81 Greek Revival buildings, and plain granite posts suit them better than stacked veneer."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can driveway pillars carry lights?",
+   "a": "Yes. Conduit is set in the footing and run up the core before the stone goes on, and an electrician connects it. Adding wire after the pillar is finished means cutting into it."
+  },
+  {
+   "q": "Do our snowbanks matter for where pillars go?",
+   "a": "Yes. Set pillars back from the plowed edge of the drive, or plow blades and piled snow will knock them out of plumb."
+  },
+  {
+   "q": "Do you take custom work in Groton?",
+   "a": "Yes. Groton is 23 miles northwest of Woburn. The [Groton page](/groton) has the rest of what we do in town, and [custom projects in Ayer](/ayer/custom-projects) covers the town 4 miles south. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Decade built and heating fuel: Census ACS 2020-2024 (B25034, B25040). Snow load: 780 CMR Table 301.2(2). Climate: NOAA RCC-ACIS 1991-2020. Districts and styles: MACRIS via MassGIS.",
+ "derived": {
+  "44": "17+27"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Northborough: split-face block and veneer from the 1980s, railing posts rusting in concrete, fronts near Meeting House Common.",
+ "answer": "Northborough grew fastest in the 1980s, when 18 percent of its present homes went up, and it now has 584 homes in buildings of five or more units and 489 attached ones. Commercial masonry in [Northborough](/northborough) is largely the upkeep of that generation, split-face block, brick veneer and poured entries, along with older fronts in the Meeting House Common Historic District.",
+ "sections": [
+  {
+   "heading": "Split-face block after forty winters",
+   "paragraphs": [
+    "Split-face concrete block was the favourite face for small offices and condominium buildings of the 1980s and 1990s, which together account for 31 percent of the town's homes. Its rough face looks like stone, but it is porous block. Water soaks in on the weather side, and if the block was laid as a single wythe with no flashing at its base, that water comes out on the inside as damp drywall or as white salts on the face.",
+    "Clear water repellents help only after the real paths are closed: cracked control joints, sills that slope back toward the wall, and cap blocks with open joints on top. Treating a wet wall with a coating before those are fixed traps moisture in the block and makes the next freeze worse."
+   ]
+  },
+  {
+   "heading": "Railings, steps and a hard winter",
+   "paragraphs": [
+    "Northborough averages 139 frost nights and 27 days that never get above freezing. At a public entrance that means many rounds of de-icing salt on concrete steps and ramps. The weak point is usually where a steel railing post is set into the concrete: water and salt reach the steel, it rusts and swells, and the concrete around it splits off in a wedge.",
+    "Patching around a rusting post only resets the clock. The lasting fix is to core out the old post, set a new galvanized or stainless one in non-shrink grout, and slope the grout so water runs away from the steel. Snow load matters overhead too: the code sets ground snow here at 50 psf, and canopies tied into masonry have to carry it. The [commercial masonry service page](/services/commercial-masonry) covers block walls at parking lots."
+   ]
+  },
+  {
+   "heading": "Meeting House Common and older fronts",
+   "paragraphs": [
+    "Meeting House Common is Northborough's local historic district; the Wachusett Aqueduct Linear District and Westborough State Hospital are on the National Register. The inventory dates 40 buildings before 1800, the oldest to 1711, and Greek Revival is the style recorded most often. Brick and stone of that age need a mortar softer than the masonry it joins, matched in colour and sand to the original."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The concrete around our entrance railing posts keeps cracking off. Can it be patched?",
+   "a": "Patches fail because the steel inside is still rusting. Replace the posts in fresh grout with a sloped top, then repair the concrete around them."
+  },
+  {
+   "q": "Our split-face block office shows damp spots inside after storms. Does it need a sealer?",
+   "a": "Not first. Find and close the water paths, which are usually control joints, sills and the top course, and add flashing where the wall has none. A repellent can follow once the wall has dried."
+  },
+  {
+   "q": "Do you come out as far as Northborough?",
+   "a": "Yes, it is 27 miles southwest of Woburn. The [Northborough page](/northborough) lists our other work there, and [commercial masonry in Shrewsbury](/shrewsbury/commercial-masonry) covers the town 4 miles away. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Units in structure and decade built: Census ACS 2020-2024 (B25024, B25034). Climate: NOAA RCC-ACIS 1991-2020. Snow load: 780 CMR Table 301.2(2). Districts and inventory: MACRIS via MassGIS.",
+ "derived": {
+  "31": "18+13"
+ },
+ "updated": "December 23, 2026"
+}

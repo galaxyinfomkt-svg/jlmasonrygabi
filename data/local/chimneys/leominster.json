@@ -1,0 +1,41 @@
+{
+ "meta": "Leominster chimneys under a 60 psf snow load: oil, gas and electric heat in similar shares, multi-family stacks and Second Empire and Queen Anne brick.",
+ "answer": "Leominster heats in three main ways: oil in 36 percent of occupied homes, gas in 34 percent and electricity in 24 percent. That split means a Leominster chimney can be a busy oil flue, a gas flue prone to condensation or a cold stack serving nothing. The state code also gives the city a 60 psf ground snow load, and JL Masonry plans the roof end of every chimney repair around it.",
+ "sections": [
+  {
+   "heading": "Snow against the stack",
+   "paragraphs": [
+    "Sixty psf is the design ground snow load for Leominster under the residential code, and a chimney that comes through the roof below the ridge gets a drift on its uphill face every winter. The drift melts against the warm brick and refreezes at the base, which is where leaks into the attic start. A cricket, a small peaked frame on the uphill side, splits the snow and sends meltwater around the chimney. On a wide stack it is often the repair that ends a leak no amount of sealant fixed.",
+    "Flashing comes next. Step flashing under the shingles and counterflashing let into a mortar joint above it should overlap, with no caulk doing the job of metal."
+   ]
+  },
+  {
+   "heading": "Oil, gas and the cold chimney",
+   "paragraphs": [
+    "Oil is the main fuel in 6,729 homes and gas in 6,287. An oil flue needs soot and scale cleared and its tile checked for cracks; a gas flue usually needs a liner sized to the newer, cooler appliance to stop condensation. The 4,494 electrically heated homes are a different case. Their chimneys may carry nothing, so they never dry out from inside, and the crown and top courses decay unnoticed. The choice there is to repair and cap the stack, or to remove it below the roof."
+   ]
+  },
+  {
+   "heading": "Multi-family buildings and Victorian brick",
+   "paragraphs": [
+    "About a fifth of Leominster housing, 20 percent, is in two- to four-family buildings, and 5,129 homes are in buildings of five or more units. In those buildings one chimney may vent several households, so every flue is identified by unit before work starts. Older housing is widespread, 23 percent built before 1940, and the inventory lists Victorian Eclectic (54), Queen Anne (50) and Second Empire (23) among its most recorded styles; Monument Square is one of the National Register districts. Brick of that era takes a soft lime-based mortar. Repair types are explained on the [chimney service page](/services/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our attic leaks only after big snowstorms. Is it the chimney?",
+   "a": "Very often. Snow dams up behind the chimney, melts against the brick and runs under the flashing. A cricket on the uphill side and properly let-in counterflashing usually solve it."
+  },
+  {
+   "q": "We heat with electric baseboard. Do we still need to maintain the chimney?",
+   "a": "Yes, if it is still standing. An unused chimney stays wet and its top deteriorates faster. Cap it and keep the crown sound, or have it taken down below the roofline."
+  },
+  {
+   "q": "Do you work in Leominster?",
+   "a": "Yes. Leominster is 31 miles west of the Woburn shop, and the on-site estimate is free. Call (617) 913-9845. The [Leominster page](/leominster) covers the city, and [Fitchburg chimneys](/fitchburg/chimneys) covers the city 5 miles northwest."
+  }
+ ],
+ "sources": "Snow load: 780 CMR 10th ed., Table 301.2(2). Fuel and units in structure: Census ACS 2020-2024 (B25040, B25024). Styles and districts: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

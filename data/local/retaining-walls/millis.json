@@ -1,0 +1,45 @@
+{
+ "meta": "Retaining walls in Millis: walls on newly graded lots, the 4-foot permit line, postwar yards and frost nights that range from 120 to 158 a year.",
+ "answer": "Six percent of the homes in Millis were built in the 2020s, more than the town added in either the 2000s or the 2010s, so some of the retaining walls here hold soil that was moved by a builder only a few years ago. JL Masonry builds and repairs [retaining walls](/services/retaining-walls) in [Millis](/millis), on those fresh lots and on the far larger stock of yards graded between the 1950s and the 1980s.",
+ "sections": [
+  {
+   "heading": "A new house and a wall on fill",
+   "paragraphs": [
+    "On a new lot the wall often stands at the edge of soil that was pushed in to make a flat yard. Fill that was not compacted in thin layers keeps settling for years, and a block wall built on it or against it follows the settlement. The first warning is usually small: a cap that no longer lines up, a gap between courses at one end, or a low spot in the lawn just behind the wall.",
+    "If the wall is still young, ask the builder or the previous owner for the plan. A segmental block wall over a few courses depends on layers of geogrid running back into the yard, and on clean stone behind the block. We can open a small test pit at the top to see whether either is there. That one look tells you whether the wall needs adjustment or a rebuild."
+   ]
+  },
+  {
+   "heading": "When a permit enters the picture",
+   "paragraphs": [
+    "Under the Massachusetts building code, 780 CMR, a retaining wall more than 4 feet tall measured from the bottom of the footing, or one that holds up a driveway, a slope or another load above it, needs a building permit and usually an engineered design. Many owners plan two shorter walls with a planted step between them for that reason. Each wall carries less soil, and each stays under the line where the extra paperwork begins."
+   ]
+  },
+  {
+   "heading": "Postwar yards and the cold",
+   "paragraphs": [
+    "The 1950s, 1960s, 1970s and 1980s together built 62 percent of the town's homes. Walls from those years are typically poured concrete, concrete block or timber, and timber in particular has reached the end of its life. The town centre sits at 176 feet, and frost nights average 137 a year, ranging from 120 to 158. Every one of those nights freezes water in soil that has nowhere to drain, so a replacement wall gets a footing of compacted crushed stone, a drain pipe at its base and an outlet that daylights downhill.",
+    "Millis also has an older layer: the state inventory lists 35 properties dated before 1800 and 20 Georgian houses. Dry stone along those older yards can usually be relaid with its own stone."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our timber wall is rotting. Should it be replaced with block or stone?",
+   "a": "Either works when the base and drainage are right. Block gives a uniform look and fixed dimensions; fieldstone suits an older house. The choice is mostly about appearance and height."
+  },
+  {
+   "q": "How tall can a single block wall be without grid?",
+   "a": "That depends on the block system, the soil and what sits above. Short garden walls often need none; anything taller should follow the manufacturer's tables or an engineer's design."
+  },
+  {
+   "q": "Do you work in the towns around Millis?",
+   "a": "Yes. For a wall a few miles southwest, see [Medway retaining walls](/medway/retaining-walls)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 B25034 (year built); MACRIS via MassGIS; NOAA RCC-ACIS frost normals 1991-2020; 780 CMR 10th ed.",
+ "updated": "December 23, 2026",
+ "derived": {
+  "62": "16+13+16+17"
+ }
+}

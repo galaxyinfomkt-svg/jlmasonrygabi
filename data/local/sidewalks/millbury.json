@@ -1,0 +1,45 @@
+{
+ "meta": "Concrete walks and aprons in Millbury, MA: built for a 162-frost-night winter, side walks at two-family houses and older frontage near the canal.",
+ "answer": "Frost nights in [Millbury](/millbury) average 140 a year, but the count has run from 119 to as many as 162, and concrete has to be built for the hard winter, not the average one. The town also has 1,017 homes in two-family and three- or four-family buildings, where a single sidewalk often runs down the side of the house to entries at the back.",
+ "sections": [
+  {
+   "heading": "Building for the worst winter on record",
+   "paragraphs": [
+    "A walk that comes through an average winter can still fail in the one that brings 162 frost nights, 30 days that stay below freezing and several nights at or below zero. Millbury sits at 418 feet with a ground snow load of 50 psf, so that winter also arrives with plenty of snow to shovel, plow and melt.",
+    "Planning for it is mostly about the base and the mix. The subgrade is dug to firm soil and replaced with compacted crushed stone, deep enough that a wet season does not leave water trapped under the slab. The concrete is ordered air-entrained for exterior exposure, and the delivery ticket is checked against the order before it goes into the forms."
+   ]
+  },
+  {
+   "heading": "The side walk at a two-family house",
+   "paragraphs": [
+    "Many of Millbury's older houses, 26 percent of all homes predate 1940, were built close to the lot line, with a narrow walk squeezed between the house and the driveway or the neighbor. Roof water drops straight onto it, the strip of soil beside it never dries, and the panel nearest the back stairs heaves every winter.",
+    "When that walk is rebuilt, the gutter outlet is moved or piped away, the walk is pitched away from the foundation, and an expansion joint goes where it meets the house, the steps and the main front walk. If the back stairs themselves are failing, that is a separate masonry repair, worth planning at the same visit."
+   ]
+  },
+  {
+   "heading": "Along the old canal",
+   "paragraphs": [
+    "The National Register lists a historic district along the old canal in Millbury, and the state inventory shows no local historic district in town, so a private walk there does not usually face design review. For an older house, a stone or brick walk near the door is still worth considering, and granite steps at the entry often outlast the concrete around them. Those choices are on the [walkway page for Millbury](/millbury/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can one cracked panel be replaced without redoing the whole walk?",
+   "a": "Yes, if the rest is sound. The panel is cut out at its joints, the base beneath it is checked and recompacted, and new concrete is placed to match the level of its neighbors."
+  },
+  {
+   "q": "Is a broom finish enough for traction on a sloped walk?",
+   "a": "A broom finish drawn across the slope works well on most walks. On a steeper run, a step or a landing often does more for safety than any finish. The [sidewalk service page](/services/sidewalks) explains finishing and curing."
+  },
+  {
+   "q": "Do you also work in Grafton and Sutton?",
+   "a": "Yes. Both border Millbury, and [Grafton](/grafton/sidewalks) has its own sidewalk page."
+  }
+ ],
+ "sources": "Frost range, ice days: NOAA RCC-ACIS 1991-2020. Snow load: 780 CMR Table 301.2(2). Building types, homes before 1940: ACS 2020-2024. Register district: MACRIS.",
+ "derived": {
+  "1017": "601+416"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,46 @@
+{
+ "meta": "Custom stonework in West Boylston: covered grill islands built for 50 psf ground snow, propane bays where there is no gas main, and wired lamp pillars.",
+ "answer": "The state building code sets West Boylston's ground snow load at 50 psf, and the town centre averages 136 frost nights, up to 159 in a hard winter. That weighs most on the custom pieces with a roof or a water line in them: a grill island under a pavilion, an outdoor sink, a fireplace whose hearth must shed meltwater.",
+ "sections": [
+  {
+   "heading": "Putting a roof over the grill",
+   "paragraphs": [
+    "Plenty of owners here want the grill covered so it can be used well into the fall. Once a roof goes on, the masonry columns that hold it are structure, not trim. They are sized for the snow the roof will carry and for wind, and the framing usually comes from a designer or the lumber yard's engineer so the building department can review it. We build the columns on footings below frost and cast anchors into the tops where the beams will land. A freestanding island with no roof is simpler and usually needs far less paperwork. The [custom projects page](/services/custom-projects) shows how an island's block core is laid up."
+   ]
+  },
+  {
+   "heading": "Gas main, propane or wood",
+   "paragraphs": [
+    "Utility gas from Eversource (NSTAR Gas) heats 42 percent of occupied homes, and oil heats 36 percent, so a good number of streets have no gas main to tap. Where there is none, the island is designed around a propane cylinder: a bay at ground level with a vented door, since propane is heavier than air and must not pool inside a closed cabinet. Wood heats 2 percent of homes, and some owners prefer a wood-burning outdoor fireplace instead. That means a firebox lined with firebrick, a smoke shelf and a flue tall enough to draw, more chimney than grill."
+   ]
+  },
+  {
+   "heading": "Light on the pillars",
+   "paragraphs": [
+    "Power in town comes from the West Boylston Municipal Lighting Plant. For lamp pillars at the end of a drive, an electrician runs the circuit and picks the conduit route; we set the conduit in the core as the pillar rises and leave the top ready for the fixture. Before anyone digs the footing, 811 is called so the buried service to the house is marked."
+   ]
+  },
+  {
+   "heading": "Older houses and their stone",
+   "paragraphs": [
+    "The state inventory lists 216 properties here, 41 dated before 1800 and the oldest to 1730. Greek Revival leads (44), then Victorian Eclectic (19), Colonial Revival (16) and Federal (14). Pieces beside a Greek Revival front look right plain and squared, in granite or a quiet red brick with a thin cap. The Bigelow Tavern and Oakdale Village historic districts are on the National Register; ask the town whether anything facing the street there needs review."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can an outdoor kitchen have running water up here?",
+   "a": "Yes, if the supply can be emptied before the first hard freeze. We leave room in the island for a drain fitting at the low point and the plumber puts a shutoff inside the house. A line left full through 136 frost nights will split."
+  },
+  {
+   "q": "Will a stone fire feature crack in this cold?",
+   "a": "The usual failure is water in the cap and the firebox joints that then freezes. A sloped, overhanging cap, firebrick set in refractory mortar and a cover in the off season keep most of that water out."
+  },
+  {
+   "q": "Do you come out to West Boylston?",
+   "a": "Yes. It is 33 miles west of our Woburn shop. The [West Boylston page](/west-boylston) lists our other work in town, and [Holden custom projects](/holden/custom-projects) covers the town 4 miles west. Free estimates on site: (617) 913-9845."
+  }
+ ],
+ "sources": "Snow load: 780 CMR 10th ed. Heating fuel: ACS 2020-2024 (B25040). Electric and gas utilities: MassGIS. Inventory and districts: MACRIS. Frost nights: NOAA RCC-ACIS 1991-2020.",
+ "updated": "December 23, 2026"
+}

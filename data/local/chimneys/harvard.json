@@ -1,0 +1,42 @@
+{
+ "meta": "Harvard, MA chimney repair: oil in 55 percent of homes, center chimneys on Georgian and Federal houses, and the Shaker Village and Common districts.",
+ "answer": "Harvard housing is 86 percent single-family and 89 percent owner-occupied, and oil heats 55 percent of occupied homes. Most Harvard chimneys are working oil flues on a family's own house, and some are very old: 49 buildings in the state inventory date before 1800. JL Masonry repairs them with both facts in view.",
+ "sections": [
+  {
+   "heading": "Oil, propane and the second flue",
+   "paragraphs": [
+    "Oil is the main heat in 1,132 Harvard homes, bottled gas in 207, utility gas in 321 and wood in 46. In an oil house the boiler flue runs warm and sooty all winter, and the chimney usually holds a second flue for a fireplace or a stove. When a household replaces its oil boiler with propane, the new appliance runs cooler and wetter, and the old flue is usually too large for it. Sizing a new liner to the propane boiler, rather than reusing the oil flue as it is, prevents condensation damage inside the brick.",
+    "An oil flue should be cleaned of soot scale before anyone judges its tile. Heavy scale hides cracks, and a burner that produces a lot of it is worth a service call before the chimney is relined."
+   ]
+  },
+  {
+   "heading": "Center chimneys on early houses",
+   "paragraphs": [
+    "The inventory lists 411 Harvard properties, the oldest dated 1668, with Colonial Revival (87), Federal (39), Greek Revival (39) and Georgian (13) recorded most. Georgian and early Federal houses were often built around one large central chimney feeding several fireplaces, with the brick laid in lime mortar. These stacks move slightly with the seasons, and they tolerate it because the mortar is softer than the brick. A cement-rich repointing mix stops that movement at the joint and cracks the brick instead.",
+    "Repair work on a central chimney starts in the attic as much as on the roof: we look at where the stack passes the rafters, whether the brick there is wet, and how the flues are laid out inside. Relining a big old flue for a modern appliance usually means a stainless liner dropped through one flue while the others are capped."
+   ]
+  },
+  {
+   "heading": "Shaker Village, the Common and the snow",
+   "paragraphs": [
+    "Harvard Common, Harvard Shaker Village and Fort Devens are local historic districts, where changes visible from a public way go before the town for review. The ground snow load in the state code is 50 psf, and snow piles behind a wide central stack. A cricket on the uphill side steers that snow and meltwater around the chimney. The [chimney service page](/services/chimneys) explains crowns, caps and flashing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our 1700s house has one big chimney with four fireplaces. Can we use them again?",
+   "a": "Possibly, one flue at a time. Each is inspected with a camera and lined for the fire it will carry. Flues you do not plan to use are capped and their dampers sealed."
+  },
+  {
+   "q": "We are switching from oil to propane. Does the chimney need work?",
+   "a": "Usually a new liner sized to the propane boiler. Some high-efficiency propane boilers vent through the wall instead, which leaves the chimney for a fireplace or nothing at all."
+  },
+  {
+   "q": "Do you work in Harvard?",
+   "a": "Yes. Harvard is 22 miles west of the Woburn shop, and the estimate on site is free. Call (617) 913-9845. The [Harvard page](/harvard) covers the town, and [Bolton chimneys](/bolton/chimneys) covers the town 5 miles away."
+  }
+ ],
+ "sources": "Fuel and units in structure: ACS 2020-2024 (B25040, B25024). Inventory and districts: MACRIS via MassGIS. Snow load: 780 CMR 10th ed. Table 301.2(2).",
+ "updated": "December 23, 2026"
+}

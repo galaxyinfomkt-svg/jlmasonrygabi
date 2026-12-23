@@ -1,0 +1,42 @@
+{
+ "meta": "Acton chimney work: gas-converted flues on 1960s and 1970s houses, idle stacks after a heat pump, and changes inside three local historic districts.",
+ "answer": "In Acton, 52 percent of occupied homes heat with utility gas, 24 percent still burn oil and 19 percent run on electricity, so a chimney here is often serving a different appliance than the one it was built for. JL Masonry looks at Acton chimneys with that history in mind: which flue still carries exhaust, what it carries now, and whether the brick above the roof is ready for it.",
+ "sections": [
+  {
+   "heading": "The flue that outlived its boiler",
+   "paragraphs": [
+    "Thirty-seven percent of Acton's housing went up in the 1960s and 1970s (18 and 19 percent of the stock), the years when a center-hall colonial or a raised ranch got a brick chimney with an oil burner in the basement. Many of those burners have since been swapped for gas, which is now the fuel in 4,896 homes. A modern gas furnace often vents out the side wall through plastic pipe, leaving the water heater alone in a flue sized for an oil boiler.",
+    "That leftover heater sends small amounts of cool, wet exhaust into a big cold flue. The vapor condenses on the tile, soaks the mortar joints and, after enough heating seasons, shows up as white salt on the outside brick or crumbling mortar at the cleanout door. The usual fix is a stainless liner sized for the heater, run from the top down, with the crown resealed around it."
+   ]
+  },
+  {
+   "heading": "When nothing vents into it anymore",
+   "paragraphs": [
+    "Acton adopted the state's specialized energy code on January 1, 2024, and 1,816 homes already heat with electricity. When a household moves the last appliance off the chimney, the stack stops drying out from the inside. A dead chimney gets wet and stays wet, so the crown and the top courses go first. The choice is to cap it, rebuild the top and keep it for a future stove, or take it down below the roofline and patch the roof deck. Leaving it open is the one option that costs more every year."
+   ]
+  },
+  {
+   "heading": "Work inside the three local districts",
+   "paragraphs": [
+    "Acton Centre, South Acton Village and West Acton Village are each listed as a local historic district, and the state inventory holds 822 Acton records going back to 1650, with Colonial Revival (112), Greek Revival (105) and Italianate (100) recorded most. Under the state historic district law, exterior changes visible from a public way inside a local district go before the town's district commission, and a chimney top is about as visible as a house gets. Matching the brick size, the joint color and the corbel pattern makes that review simpler, and on lime-laid brick it also keeps the repair from cracking the old units around it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our furnace now vents out the side of the house. Does the chimney still matter?",
+   "a": "If a water heater or a fireplace still uses it, yes. A small heater in an oversized flue is a common cause of damp, flaking mortar inside the chimney. A camera look down the flue shows whether it needs a liner sized to what is left."
+  },
+  {
+   "q": "Can we remove a chimney on a house in West Acton Village?",
+   "a": "Removal of a visible chimney in a local historic district needs the district commission's approval first. A rebuild that matches the original is often the easier path. Photos and a short description of the work help that conversation."
+  },
+  {
+   "q": "How far are you from Acton?",
+   "a": "The Woburn shop is 14 miles east, and the estimate on site is free. Call (617) 913-9845. The [Acton page](/acton) covers the rest of the town, and [chimneys in Concord](/concord/chimneys) covers the next town over. Repair options in general are on the [chimney service page](/services/chimneys)."
+  }
+ ],
+ "sources": "Heating fuel and decade built: Census ACS 2020-2024 (B25040, B25034). Inventory and districts: MACRIS via MassGIS. Energy code adoption: Mass. DOER list.",
+ "derived": {"37": "18+19"},
+ "updated": "December 23, 2026"
+}

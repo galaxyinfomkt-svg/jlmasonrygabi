@@ -1,0 +1,42 @@
+{
+ "meta": "Medway residential masonry: 1980s and 1990s colonials with brick stoops and veneer, and Greek Revival village houses on granite foundations.",
+ "answer": "Medway built 36 percent of its homes in the 1980s and 1990s, so most residential masonry calls in Medway concern the brick front steps, veneer and poured foundations of houses that are now a generation old or more. The older layer is Greek Revival and Italianate, which together make up 160 of the 405 buildings in the town's state inventory.",
+ "sections": [
+  {
+   "heading": "Colonials from the 1980s and 1990s",
+   "paragraphs": [
+    "A Medway colonial from those decades typically has a poured concrete foundation, a brick or concrete front stoop and sometimes a brick veneer band across the front. At this age the failures are predictable. The stoop has settled away from the house because it was built on a shallow pad rather than a footing; the mortar in the brick treads has cracked where water sits; and a veneer with blocked weeps shows staining and loose brick at the bottom course.",
+    "Each has a direct repair. The stoop is rebuilt on footings that reach the 48-inch frost depth Massachusetts requires, with treads sloped so water leaves. Veneer gets its bottom courses cut out, flashing and weeps restored and the brick relaid. Railings set into the old brick are re-anchored in the new work. Hairline shrinkage cracks in a poured foundation are common and usually sealed; a crack that widens or offsets gets measured and investigated first."
+   ]
+  },
+  {
+   "heading": "The village houses",
+   "paragraphs": [
+    "The inventory dates 318 Medway buildings to the 1800s, and Medway Village and Rabbit Hill are on the National Register as historic districts. Greek Revival (85) and Italianate (75) houses from that century usually stand on split granite or fieldstone with lime mortar. Pointing those walls with a hard cement mix is a frequent cause of damage on older foundations: the cement outlasts the stone around it and pushes the failure into the stone itself. A lime-rich mortar, softer than the stone, keeps the joint the part that wears."
+   ]
+  },
+  {
+   "heading": "Water first",
+   "paragraphs": [
+    "Medway averages about 50 inches of precipitation a year and 137 frost nights. Almost every foundation or stoop problem is made worse by water: downspouts that empty at the wall, mulch beds built up above the sill, a driveway pitched toward the garage. Correcting those is part of the masonry job, not an extra. More on how we assess a foundation is on the [residential masonry service page](/services/residential-masonry); the [Medway page](/medway) covers our other work in town."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The brick on our front steps keeps popping loose. Why?",
+   "a": "Usually water in the joints freezing, or steps built on a base that moves. Re-gluing brick does not last; the treads need to be reset on a stable base with proper pitch."
+  },
+  {
+   "q": "Can a brick veneer be added to the front of our colonial?",
+   "a": "Often, if the foundation has a ledge or a footing can be added to carry it. Thin brick or stone veneer is another option where there is no ledge."
+  },
+  {
+   "q": "Do you work in Franklin as well?",
+   "a": "Yes, [Franklin residential masonry](/franklin/residential-masonry) is 4 miles south of Medway. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "derived": {"36": "20+16", "160": "85+75"},
+ "sources": "Decade built: Census ACS 2020-2024. Climate: NOAA PRISM normals, 1991-2020. Inventory, styles, Register districts: MACRIS (Massachusetts Historical Commission).",
+ "updated": "December 23, 2026"
+}

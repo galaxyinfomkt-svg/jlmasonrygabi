@@ -1,0 +1,45 @@
+{
+ "meta": "Residential masonry in Westborough, MA: granite and brick on 1800s houses, shared stoops on two- to four-unit homes, veneer under the 2027 code.",
+ "answer": "Westborough's state inventory dates 496 buildings to the 1800s, and the Census puts 856 homes in two- to four-unit buildings. Residential masonry in Westborough therefore splits two ways: nineteenth-century foundations and brick that must be matched with care, and the shared stoops, steps and foundation walls of houses where several households live under one roof.",
+ "sections": [
+  {
+   "heading": "Federal, Queen Anne, Second Empire",
+   "paragraphs": [
+    "After the Italianate and Greek Revival houses, the inventory's most recorded Westborough styles are Federal (63 entries), Queen Anne (51) and Second Empire (40). Houses from those decades usually rest on cut granite or rubble stone above grade, laid in lime mortar, and many have brick interior chimneys and brick or granite entry steps. The common failure is not the stone but the joint. Lime mortar wears back slowly, water then sits in the recess, and frost on 136 nights of an average year finishes the job.",
+    "Repointing those foundations means raking out to sound mortar and refilling with a mix that stays softer than the stone. Where a granite step has rotated, we lift it, rebuild the bed under it and set it back with a slight pitch away from the door. Owners inside the Vintonville or West Main Street National Register districts often want any new work to read as original, so we match joint width and colour before we start."
+   ]
+  },
+  {
+   "heading": "Two- and three-unit houses",
+   "paragraphs": [
+    "There are 423 Westborough homes in two-unit buildings and 433 in three- or four-unit buildings, and with 62 percent of homes owner-occupied, many of those buildings have a landlord making the masonry decisions. On a multi-unit house the front stoop, the rear stairs and the foundation serve every tenant, so the questions are practical: is every step the same height, is the railing anchored into sound masonry, is water draining away from the foundation instead of into a basement shared by everyone.",
+    "We look at all the entries on the building at once. Fixing the worst stoop and ignoring the other two usually means a second visit the next spring."
+   ]
+  },
+  {
+   "heading": "Additions and the 2027 energy code",
+   "paragraphs": [
+    "Westborough has used the stretch energy code since July 2018 and has adopted the specialized code effective January 2027. A brick or stone veneer on a new addition must work with a wall that meets that standard, so ties, air space, flashing and weep openings belong in the drawings, not in a field decision. Bring a mason in while the plans are still being drawn. The general approach is on the [residential masonry service page](/services/residential-masonry), the town overview on the [Westborough page](/westborough), and flue work on [Westborough chimneys](/westborough/chimneys). For a neighbouring example, see [Marlborough residential masonry](/marlborough/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our granite foundation has open joints. Is the house at risk?",
+   "a": "Open joints let water and cold in, but a stone foundation tolerates a lot. Repoint before the stones start to shift; once a stone moves, that section is reset rather than just filled."
+  },
+  {
+   "q": "Can modern brick be used on an 1800s house?",
+   "a": "Only if it matches in size, colour and hardness. A modern brick harder than the old one can crack its neighbours as the wall moves, so salvaged or specially chosen brick is often the better choice."
+  },
+  {
+   "q": "As a landlord, what masonry should we check every spring?",
+   "a": "Stoop and stair treads for rocking, railing posts for looseness, and the foundation at each downspout. Those three account for most of the problems on multi-unit houses."
+  }
+ ],
+ "sources": "Building types and tenure: Census ACS 2020-2024. Styles, dates and Register districts: MACRIS via MassGIS. Frost nights: NOAA RCC-ACIS 1991-2020. Energy code dates: Mass. DOER list.",
+ "derived": {
+  "856": "423+433"
+ },
+ "updated": "December 23, 2026"
+}

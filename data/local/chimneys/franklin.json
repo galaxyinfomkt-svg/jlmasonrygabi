@@ -1,0 +1,42 @@
+{
+ "meta": "Franklin chimneys on 1980s and 1990s colonials: fireplace-only stacks, gas inserts, crowns and flashing, plus Victorian brick near Franklin Common.",
+ "answer": "Franklin built 37 percent of its housing in the 1980s and 1990s, and gas heats 60 percent of occupied homes. Many Franklin chimneys from those decades serve only a fireplace, so they get little heat and a lot of weather. JL Masonry looks at them for what usually fails first on a stack of that age: the crown, the flashing and the top few courses.",
+ "sections": [
+  {
+   "heading": "A fireplace chimney on a 1990s colonial",
+   "paragraphs": [
+    "The 1990s alone added 20 percent of Franklin's housing and the 1980s another 17 percent; the typical home dates from 1985. On many of those houses the furnace vents elsewhere and the brick chimney exists for a living-room fireplace that burns a few times a winter. A chimney that rarely carries heat stays damp. Rain that gets past the crown soaks the brick from the top down, and on the inside face of the flue it shows as staining or flaking tile.",
+    "Builder crowns of that period were often a thin layer of mortar troweled over the top course. Those crack within a few freeze cycles and then funnel water straight into the brick. Replacing them with a cast crown, sloped and overhanging, is one of the most useful repairs for a chimney of this age."
+   ]
+  },
+  {
+   "heading": "Gas logs, inserts and the flue",
+   "paragraphs": [
+    "With 7,435 homes on gas, converting an old wood fireplace to gas comes up often. A vented gas log set can use the existing masonry flue if the flue is sound and the damper is fixed open as the manufacturer requires. A gas insert is different: it needs its own liner from the insert to the top of the chimney, sized to the unit. Either way, the flue should be swept and inspected before the gas appliance goes in, because old creosote and a cracked tile do not go away with a change of fuel."
+   ]
+  },
+  {
+   "heading": "Flashing, rain and the older town",
+   "paragraphs": [
+    "NOAA normals put Franklin's precipitation at 50 inches a year. Flashing on many newer houses is stuck to the brick with sealant rather than let into a mortar joint, and the sealant fails before the shingles do. Proper counterflashing is cut into the joint and repointed in. Closer to Franklin Common, on the National Register with the Dean Junior College district, the inventory lists Victorian Eclectic (74) and Italianate (62) as the main styles, and that softer brick takes a lime-based mortar. The town has no local historic district on the state list. The [chimney service page](/services/chimneys) covers the parts of a chimney in more detail."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water drips into our fireplace after heavy rain. What is the likely cause?",
+   "a": "On a newer chimney, the usual suspects are a cracked mortar crown, a missing cap, or flashing that has pulled away from the brick. A look at the top usually shows which one."
+  },
+  {
+   "q": "Can we put a gas insert in our wood fireplace?",
+   "a": "Usually, yes, with a liner sized to the insert running the full height of the chimney. The firebox and flue are inspected first, and any cracked tile or loose brick is repaired."
+  },
+  {
+   "q": "How far are you from Franklin?",
+   "a": "Franklin is 30 miles southwest of the Woburn shop. The on-site estimate is free. Call (617) 913-9845. The [Franklin page](/franklin) covers the town, and [Wrentham chimneys](/wrentham/chimneys) covers the town 4 miles away."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25035, B25040); NOAA RCC-ACIS normals; MACRIS inventory and districts via MassGIS.",
+ "derived": {"37": "17+20"},
+ "updated": "December 23, 2026"
+}

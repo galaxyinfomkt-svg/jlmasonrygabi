@@ -1,0 +1,42 @@
+{
+ "meta": "Walkways in Quincy, MA: walks 4 miles from open water, salt scaling more than frost heave, Four-square and Colonial Revival entries, multi-unit paths.",
+ "answer": "In [Quincy](/quincy) a walkway wears out more from salt and rain than from deep frost. The city centre sits 4 miles from open water at 36 feet, sees about 97 frost nights a year with only around 1 night at zero, and gets 51 inches of precipitation, so walks here stay wet, salted and slightly above freezing for much of the winter.",
+ "sections": [
+  {
+   "heading": "Salt scaling, the Quincy failure",
+   "paragraphs": [
+    "Concrete in a salty, wet climate fails at the top, not the bottom. Brine soaks the surface, freezes a little on cold nights, and lifts off thin flakes until the walk looks pitted. Air-entrained concrete with a broom finish, cured properly and sealed once it has dried out, resists that far better than an old mix. Granite and dense bluestone hardly react to salt; concrete pavers fall between the two.",
+    "Frost nights in Quincy run from 71 in a mild winter to 111 in a cold one, but the water is constant. Pitch every walk across its width, keep downspouts off it, and choose a base of clean crushed stone that drains quickly. The [walkway service page](/services/walkways) explains the layers in more detail."
+   ]
+  },
+  {
+   "heading": "Entries of the early 1900s",
+   "paragraphs": [
+    "The state inventory dates 826 Quincy properties to the first half of the 1900s and records 501 Colonial Revival buildings and 79 Four-squares. Those houses typically have a straight walk on the line of the front door and a run of steps up to a porch. A new walk in brick or cut bluestone with a granite edge suits them, and it should meet the bottom step at the same height, with no lip.",
+    "Inside the Quincy Center or Adams Birthplace local historic districts, a walk seen from the street may need commission review before the material changes."
+   ]
+  },
+  {
+   "heading": "Paths for buildings with many doors",
+   "paragraphs": [
+    "Quincy has 5,170 homes in two-unit buildings and 19,464 in buildings of five or more. Their walks see heavy traffic, rolling bins and deliveries, and the owner is often not the person who uses the walk each day: 45 percent of homes are owner-occupied. For those walks, durable and easy to repair matters most. Pavers on a compacted base can be lifted and reset one area at a time, which suits a building where the walk cannot be closed for long."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should we seal a new concrete walk?",
+   "a": "A penetrating sealer applied after the concrete has cured and dried slows the uptake of salt water. It has to be reapplied every few years. Avoid film-forming sealers on a walk, since they turn slippery when wet."
+  },
+  {
+   "q": "Which de-icer is gentlest on a walk?",
+   "a": "Sand for traction does no harm. Among melting salts, plain rock salt is milder on stone than calcium or magnesium chloride is on concrete, but none should be used on concrete in its first winter."
+  },
+  {
+   "q": "Our walk floods where it meets the city sidewalk. What fixes it?",
+   "a": "The private walk needs to be raised and pitched so water leaves to the side before reaching the property line. The public panel is a separate job, covered on the [Quincy sidewalks](/quincy/sidewalks) page. [Milton](/milton/walkways) has a nearby page."
+  }
+ ],
+ "sources": "Coast, elevation and climate: NOAA 1991-2020 normals at the city centre. Unit counts and tenure: ACS 2020-2024. Styles, dates and districts: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

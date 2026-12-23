@@ -1,0 +1,44 @@
+{
+ "meta": "Wayland retaining walls: postwar yards of the 1950s and 1960s, the Bow Road and Wayland Center districts, aqueduct lines and Dig Safe before digging.",
+ "answer": "The 1950s and 1960s built 35 percent of Wayland's homes, and the walls those builders left, short concrete or block walls along driveways and terraces, are reaching the end of their working life. JL Masonry rebuilds and repairs [retaining walls](/services/retaining-walls) in [Wayland](/wayland), on those postwar lots and on stone at the town's older houses.",
+ "sections": [
+  {
+   "heading": "Terraces from the postwar years",
+   "paragraphs": [
+    "Many postwar houses were built on gently sloped lots that were leveled into two terraces: a lawn by the house and a lower yard below a short wall. Those walls rarely had drainage. After decades of freezing, with about 132 frost nights a year in town, the typical failure is a slow lean of the top course and a wet, mossy face at the bottom.",
+    "Where the wall is short and the lawn above is only a lawn, a gravity wall of heavy block or stone on a compacted base, with clean stone and a drain behind it, is usually enough. Where a driveway or patio sits on top, the wall needs grid or a heavier section, and possibly an engineer. A patio poured or laid right to the edge of an old wall also pours its runoff over the face, so we pitch the new surface away from the wall or add a channel drain along it."
+   ]
+  },
+  {
+   "heading": "Older stone and the local districts",
+   "paragraphs": [
+    "The state inventory reaches back to 1645 in Wayland and lists 26 properties dated before 1800. The Bow Road Historic District and the Wayland Center Historic District are local historic districts, so a street-facing wall there may need the commission's review before its material or height changes. Dry fieldstone at those houses is rebuilt with its own stones.",
+    "The National Register also lists two aqueduct linear districts in town. They are the Cochituate and Weston aqueduct lines. If your lot runs along one, check with the town before you dig near the line, because the land over an aqueduct is not always part of the house lot."
+   ]
+  },
+  {
+   "heading": "Utilities under the yard",
+   "paragraphs": [
+    "Sixty-three percent of Wayland homes heat with gas, so a gas service often runs across the yard near the wall that needs work. Massachusetts law requires a Dig Safe request, by calling 811, at least 72 hours before excavation, not counting weekends and holidays, and we make it before any machine shows up. Private lines such as lighting or irrigation are not marked by Dig Safe, so we ask you to show us those.",
+    "For the brick or stone patio above a rebuilt wall, see [patios in Wayland](/wayland/patios)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can our old concrete wall be faced with stone?",
+   "a": "Only if the concrete is sound and plumb. A stone veneer on a leaning wall adds weight and hides the movement."
+  },
+  {
+   "q": "Should we replace a short wall with a slope instead?",
+   "a": "If there is room, a planted slope can replace a short wall. On most postwar lots there is not enough space, which is why the wall was built."
+  },
+  {
+   "q": "Do you work in towns near Wayland?",
+   "a": "Yes. Five miles northeast, see [Lincoln retaining walls](/lincoln/retaining-walls)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (year built B25034, heating fuel B25040); MACRIS via MassGIS; NOAA RCC-ACIS normals; M.G.L. c.82 s.40.",
+ "updated": "December 23, 2026",
+ "derived": {"35": "20+15"}
+}

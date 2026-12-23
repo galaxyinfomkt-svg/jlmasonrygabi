@@ -1,0 +1,42 @@
+{
+ "meta": "Paxton chimney repair at 1,129 feet: oil in 68 percent of homes, coal in 15, no gas utility, and 1950s and 1960s stacks built for oil burners.",
+ "answer": "Paxton has no gas utility on the state's provider map, and oil heats 68 percent of its occupied homes, 1,173 of them. The census also counts 15 Paxton homes that still burn coal. A chimney in Paxton is almost always a working flue for a fuel that leaves soot and acid behind, and JL Masonry inspects and repairs it on that basis.",
+ "sections": [
+  {
+   "heading": "Coal and oil are hard on a flue",
+   "paragraphs": [
+    "Coal smoke carries sulfur, and so does heating oil in smaller amounts. When those gases cool in the flue, the sulfur combines with condensed water into a weak acid that eats the lime out of mortar joints and softens clay tile. In a chimney that burns coal or oil every day of a long winter, damage builds from the inside long before it shows on the outside.",
+    "What we look for: tile joints that have opened, a flue whose walls flake when touched, mortar that has turned to sand behind the cleanout door, and on coal chimneys, a crust of ash that has to be cleared before anything can be judged. A flue that has lost its tile gets a stainless liner rated for the fuel; for coal, the liner grade matters because ordinary stainless corrodes fast."
+   ]
+  },
+  {
+   "heading": "The 1950s and 1960s oil house",
+   "paragraphs": [
+    "Paxton built 18 percent of its housing in the 1950s and 21 percent in the 1960s, the years when an oil boiler and a brick chimney were standard. Those chimneys are now on their second or third boiler. Each newer boiler burns more efficiently and sends cooler exhaust up the flue, which means more condensation in a flue sized for the original burner. Sizing a liner to the current boiler is the usual fix, often paired with a new crown, because the original was a thin mortar cap.",
+    "Bottled gas heats 200 homes and electricity 204. When an oil boiler is replaced by a propane unit that vents through the wall, the chimney may be left with nothing in it, and an idle chimney needs a cap and a sound crown or removal below the roof."
+   ]
+  },
+  {
+   "heading": "Old houses in the historic district",
+   "paragraphs": [
+    "The inventory lists 123 Paxton properties, 36 of them dated before 1800, with Greek Revival (32) and Federal (12) recorded most, and the Paxton Historic District is a local district. Lime-laid brick there gets a lime mortar, and changes visible from the street are reviewed by the town first. The [chimney service page](/services/chimneys) explains crowns, liners and flashing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We burn coal in a stove. Can the chimney be lined?",
+   "a": "Yes, with a liner made for coal. Standard liners sold for gas or wood do not hold up well to coal exhaust, so the grade is chosen for the fuel. The flue is cleaned and inspected first."
+  },
+  {
+   "q": "Our oil boiler was replaced last year. Is the chimney still sized right?",
+   "a": "Possibly not. A newer, more efficient boiler often needs a smaller flue than the original. A camera inspection and the boiler's venting requirements answer the question."
+  },
+  {
+   "q": "Do you come out to Paxton?",
+   "a": "Yes. Paxton is 41 miles west of the Woburn shop, and the on-site estimate is free. Call (617) 913-9845. The [Paxton page](/paxton) covers the town, and [Leicester chimneys](/leicester/chimneys) covers the town 5 miles south."
+  }
+ ],
+ "sources": "Heating fuel and decade built: ACS 2020-2024 (B25040, B25034). Gas provider: MassGIS utility layers. Inventory and districts: MACRIS.",
+ "updated": "December 23, 2026"
+}

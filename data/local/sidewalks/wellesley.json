@@ -1,0 +1,43 @@
+{
+ "meta": "Concrete walks in Wellesley, MA: the town's own light plant under the frontage, prewar houses with postwar concrete, and the Cottage Street local district.",
+ "answer": "Electric service in [Wellesley](/wellesley) comes from the Wellesley Municipal Light Plant, not a private utility, and its lines share the ground under the front of many lots with gas, water and communications. Before any sidewalk or apron in Wellesley is cut out, those lines have to be marked. The other thread through the work is age: 34 percent of homes were built before 1940, and many carry concrete that was poured decades after the house.",
+ "sections": [
+  {
+   "heading": "Mark the lines before the saw",
+   "paragraphs": [
+    "Massachusetts law requires notifying Dig Safe at 811 at least 72 hours before excavating, not counting weekends and holidays. That applies to replacing a walk or apron, because removal and base work go below the old slab. The marks show where electric, gas and other lines run, and the base is dug by hand near them.",
+    "Gas service here is from National Grid. Where the gas line enters a house close to the front walk, the meter and the riser are protected during the work and the new slab is kept clear of them."
+   ]
+  },
+  {
+   "heading": "Prewar houses, later concrete",
+   "paragraphs": [
+    "A house from the 1920s or 1930s was often given a concrete walk in the 1950s or later, replacing whatever was there first. Those walks are now failing at the joints and edges, with panels tipped by tree roots and a surface worn by salt. Replacement is a chance to widen a narrow walk, add a landing at the front step and set panels that match the proportions of the house.",
+    "The town averages 131 frost nights a year, between 107 and 152, with 25 days that stay below freezing, so new concrete is air-entrained, moist-cured and kept unsalted through its first winter."
+   ]
+  },
+  {
+   "heading": "Inside the Cottage Street district",
+   "paragraphs": [
+    "Wellesley has one local historic district on the state list, the Cottage Street Local Historic District. There, a change visible from the street may need the commission's approval, and a new walk is worth raising with the commission early. The National Register also lists Fuller Brook Park and the Hunnewell Estates Historic District, among others, though Register listing alone does not usually require review of a private walk. For brick or stone entries, see [walkways in Wellesley](/wellesley/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does the light plant have to be contacted separately?",
+   "a": "The Dig Safe notice reaches the utilities that are members of the system. If a line is not marked and should be, call the light plant before digging near it."
+  },
+  {
+   "q": "Can tree roots under the walk be cut?",
+   "a": "Small roots can, but large ones near a mature tree should be checked first, because cutting them can harm the tree. Sometimes the walk is rerouted or bridged instead. The [sidewalk service page](/services/sidewalks) covers base and jointing."
+  },
+  {
+   "q": "Do you also work in Natick and Needham?",
+   "a": "Yes. Both are 3 miles away, and [Needham](/needham/sidewalks) has its own sidewalk page."
+  }
+ ],
+ "sources": "Utilities: MassGIS provider layers. Homes before 1940: ACS 2020-2024. Frost, ice days: NOAA RCC-ACIS 1991-2020. Local and Register districts: MACRIS via MassGIS.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,43 @@
+{
+ "meta": "Walkways in Shirley, MA: subdivision walks from the 1980s to 2000s due for a reset, frost up to 159 nights a year, and paths in Shirley Center.",
+ "answer": "Most of the walks in [Shirley](/shirley) are younger than the town's old center suggests. The typical home was built in 1984, and 48 percent of Shirley houses date from the 1980s, 1990s or 2000s, so the common job here is resetting or replacing the walk that came with a subdivision house.",
+ "sections": [
+  {
+   "heading": "The first rebuild of a subdivision walk",
+   "paragraphs": [
+    "Walks put in by home builders were often laid quickly on whatever fill was left after grading. After two or three decades of Shirley winters, they show it: concrete panels tipped toward the lawn, pavers sunk along the driveway edge, a step that has pulled away from the walk. The problem is almost always below the surface. Fill settles, water collects in the low spot, and frost lifts it.",
+    "A good rebuild digs past that fill, places a crushed stone base compacted in layers, and adds an edge restraint that is staked down. Where the pavers are still sound they can be cleaned and relaid. If the walk was poured concrete, this is also the time to rethink its line: a builder walk often runs from the driveway in a sharp L, and a gentler curve or a straight path from the street may suit the way the house is actually used. The [walkway service page](/services/walkways) explains the layers in more depth."
+   ]
+  },
+  {
+   "heading": "Cold that tests every joint",
+   "paragraphs": [
+    "Shirley averages 136 frost nights a year, as many as 159 in a hard winter, with about 32 days that never warm past freezing and around 5 nights at zero or colder. That much cold rewards a walk with tight joints and a firm edge, and punishes wide flagstone joints that fill with ice.",
+    "Snow piles are part of the design. The state code sets the ground snow load here at 60 psf, and every storm cleared from the walk ends up beside it. Leave room for snow on the side where meltwater will drain away from the walk."
+   ]
+  },
+  {
+   "heading": "Older paths in Shirley Center",
+   "paragraphs": [
+    "Shirley Center is a local historic district, and the Shirley Village and Shaker Village areas are on the National Register. Inside the local district, a walk seen from the street may need review before a change of material. Greek Revival is the most recorded style in town, with 57 records, and granite or bluestone with a simple edge sits well with houses of that period."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should we replace our cracked concrete walk with pavers?",
+   "a": "Pavers on a good base handle frost by moving slightly and can be reset in sections, while a slab cracks once and keeps moving. Either one lasts if the base under it is built properly."
+  },
+  {
+   "q": "Can a walk to a manufactured home be built the same way?",
+   "a": "Yes. Shirley has 49 mobile homes. The walk should end at its own level pad near the steps rather than butt against the skirting, so each can move independently."
+  },
+  {
+   "q": "Do we need a permit for a new front walk?",
+   "a": "Usually not for a private walk, but call Dig Safe at 811 before digging. Nearby [Groton](/groton/walkways) has its own walkway page."
+  }
+ ],
+ "sources": "Year built and decades: Census ACS 2020-2024. Climate: NOAA RCC-ACIS, 1991-2020 normals. Snow load: 780 CMR Table 301.2(2). Districts and styles: MACRIS.",
+ "derived": {"48": "17+13+18"},
+ "updated": "December 23, 2026"
+}

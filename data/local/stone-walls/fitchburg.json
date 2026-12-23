@@ -1,0 +1,44 @@
+{
+ "meta": "Stone walls in Fitchburg, MA: short front walls on city lots, heavy snow banks, Queen Anne streets, Monument Park, and walls that hold up a raised yard.",
+ "answer": "[Fitchburg](/fitchburg) is a city of rented and multi-unit housing, with 42 percent of its homes single-family and 54 percent owner-occupied, so its stone walls are mostly short front walls between a yard and the sidewalk. Those walls spend the winter buried: the code's design figure for snow on the ground here is 60 psf, and the centre averages 35 days that never rise above freezing.",
+ "sections": [
+  {
+   "heading": "Walls at the sidewalk line",
+   "paragraphs": [
+    "A front wall on a city lot takes punishment a field wall never sees: plow blades, sidewalk tractors, trash barrels, car doors and snow piled against it until spring. Fitchburg's 46 inches of precipitation and 140 frost nights a year add water and ice to every joint. The stones that loosen first are on top, so the cap decides how long a front wall stays tidy. Wide, flat caps bedded in mortar, pitched slightly toward the street, shed meltwater and resist a plow's nudge; small round stones on top end up in the gutter.",
+    "With 46 percent of homes rented, many owners are landlords of a two- or three-family house, and the work is planned around tenants. The walk stays open, stone is staged on the lot rather than at the curb, and the open ends of the wall are left safe at the close of each work day."
+   ]
+  },
+  {
+   "heading": "When the wall holds up the yard",
+   "paragraphs": [
+    "Where a front yard sits above the sidewalk, the wall in front of it is holding soil, and that makes it a retaining wall whatever it looks like. Such walls fail by leaning out at the top, often with a wet stain at the base where water has nowhere to go. A reset has to deal with that water: crushed stone behind the face, an outlet at the bottom, and a base dug to firm ground. Under 780 CMR, a retaining wall more than 4 feet tall from the bottom of its footing needs a building permit; see [retaining walls in Fitchburg](/fitchburg/retaining-walls) for that work."
+   ]
+  },
+  {
+   "heading": "Queen Anne and Greek Revival frontage",
+   "paragraphs": [
+    "The city's inventory runs to 836 properties, 493 from the 1800s and 234 from 1900 through the 1940s, with Queen Anne (113) and Greek Revival (109) the most recorded styles. Front walls of those years were often mortared, and repointing them with a cement harder than the stone makes the face flake. A softer mortar matched in color keeps the joint as the part that wears. Monument Park is Fitchburg's local historic district; inside it, check with the commission before a street-facing wall changes. Materials are compared on the [stone wall service page](/services/stone-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "A plow knocked the end of our front wall into the street. What is the repair?",
+   "a": "Usually the end stones are reset and the last few feet are rebuilt with long stones laid across the wall in alternating directions, so the corner locks. If the plow pushed the base out of line, that length is relaid from the bottom."
+  },
+  {
+   "q": "We own a three-family. Who needs to know before the wall work starts?",
+   "a": "The tenants who use the front walk, and the city if any part of the work sits on the public sidewalk. Inside the Monument Park district, the local historic district commission as well."
+  },
+  {
+   "q": "Is Fitchburg in the JL Masonry service area?",
+   "a": "Yes. Fitchburg is 34 miles west of the Woburn shop, and [Leominster](/leominster/stone-walls) is 5 miles southeast. Estimates are free and on site: (617) 913-9845."
+  }
+ ],
+ "sources": "MACRIS (836 records, Monument Park district). ACS 2020-2024 tenure and units in structure. NOAA 1991-2020 normals. 780 CMR Table 301.2(2) and the retaining wall exemption.",
+ "derived": {
+  "46": "100-54"
+ },
+ "updated": "December 23, 2026"
+}

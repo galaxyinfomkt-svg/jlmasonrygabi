@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Quincy: apartment buildings in wind-driven rain, idle chimneys on electrically heated blocks, fronts in the Quincy Center district.",
+ "answer": "More of Quincy's homes sit in large buildings than in any other kind: 19,464 of its 48,072 homes are in buildings of five or more units, and 55 percent of households rent. Commercial masonry in [Quincy](/quincy) is mostly apartment and mixed-use upkeep under 51 inches of precipitation a year and a 121 mph design wind, which push water sideways into brick.",
+ "sections": [
+  {
+   "heading": "Rain that arrives sideways",
+   "paragraphs": [
+    "On a tall brick building the elevation facing the storms does most of the leaking. Driving rain is forced into hairline cracks between mortar and brick, runs down inside the wall and appears far below where it entered, often at a window head two floors down. Owners chase those stains with sealant at the windows for years before anyone looks at the joints above.",
+    "A useful survey walks each elevation separately and records joints by condition: sound, hairline, open. The weather side usually needs repointing well before the sheltered sides, and splitting the work by elevation lets an owner fix the side that leaks this year and leave the rest for later, with the scope already written."
+   ]
+  },
+  {
+   "heading": "Chimneys on buildings heated by electricity",
+   "paragraphs": [
+    "Electricity is the main heat in 13,409 occupied Quincy homes, 30 percent of the total. Many of the buildings behind that number still carry brick chimneys that vent nothing. An idle chimney above the roof still takes weather: its crown cracks, its top courses lose mortar, and water goes straight down the cold flue into the building.",
+    "There are three honest options. Rebuild the top and cap it if the flue may be used again; cap and repoint it if it stays as an architectural feature; or take it down below the roofline and let the roofer close the deck. The choice should be written into the scope before the roofer and the mason each assume the other will handle it."
+   ]
+  },
+  {
+   "heading": "Quincy Center and the Adams districts",
+   "paragraphs": [
+    "Quincy Center, Adams Birthplace and the Adams National Historic Site Complex are local historic districts on the state list. A storefront inside one of them needs the commission's approval for exterior changes that can be seen from the street, so brick, mortar colour and the treatment of granite trim are settled on paper first. The inventory records 501 Quincy buildings as Colonial Revival and 79 as Four-square. The [commercial masonry service page](/services/commercial-masonry) covers storefront lintels."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water stains show up below the windows on one side of our building. Is it the windows?",
+   "a": "Sometimes, but on the storm side it is often open joints higher up. Test the masonry above the stain before replacing windows or adding more sealant."
+  },
+  {
+   "q": "Can only one elevation of an apartment building be repointed?",
+   "a": "Yes. Most owners start with the side that takes the weather. The mortar is mixed to match, so the sides done later blend with it."
+  },
+  {
+   "q": "How far is Quincy from your shop?",
+   "a": "Quincy is 17 miles southeast of Woburn. The [Quincy page](/quincy) lists the other work we do in the city, and [commercial masonry in Dedham](/dedham/commercial-masonry) covers a neighbour 8 miles inland. For a free estimate, call (617) 913-9845."
+  }
+ ],
+ "sources": "Units in structure, tenure and heating fuel: Census ACS 2020-2024 (B25024, B25003, B25040). Climate: NOAA RCC-ACIS 1991-2020. Wind: 780 CMR Table 301.2(2). Districts: MACRIS via MassGIS.",
+ "derived": {
+  "55": "100-45"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,42 @@
+{
+ "meta": "Retaining walls in Leominster, MA: designing around a 60 psf snow load, replacing 1980s timber and block, and mortared stone on older lots.",
+ "answer": "The state building code gives Leominster a ground snow load of 60 psf, and anyone who has cleared a Leominster driveway knows where that snow ends up: shoved against, or on top of, the nearest wall. JL Masonry builds and rebuilds [retaining walls](/services/retaining-walls) in Leominster, and the first site question we ask is where the winter's plowing will go.",
+ "sections": [
+  {
+   "heading": "Plan the snowbank with the wall",
+   "paragraphs": [
+    "Compacted plow snow is heavy, wet and slow to leave. Banked on the soil just behind a wall's cap, it presses down like a parked load, and in March it drains straight into the backfill. Leominster runs 135 frost nights in a typical year, up to 161 in a cold one, so that meltwater often refreezes before it gets out. The face ratchets forward a little each season.",
+    "There are two honest answers. Either the wall is designed to take the bank, with longer geogrid, a wider column of drainage stone and the snow kept a set distance back from the face, or the bank goes somewhere else. On many lots a marked storage corner beside the driveway is the simpler fix."
+   ]
+  },
+  {
+   "heading": "Timber and block from the 1980s",
+   "paragraphs": [
+    "Sixteen percent of Leominster homes date from the 1980s. Their yard walls were commonly pressure-treated ties pinned with rebar, or a first generation of dry-stacked block with thin gravel under it. By now the ties are soft at the core and the pins have rusted; the block walls show heaved caps and a rolling face. Neither is worth patching once it moves. The old material and the organic soil behind it come out, a compacted stone pad goes down, the first course is set below grade, and the new wall gets a drain and drainage stone from the start."
+   ]
+  },
+  {
+   "heading": "Mortared stone on older lots",
+   "paragraphs": [
+    "The state inventory dates Leominster buildings back to 1720 and lists the Monument Square Historic District on the National Register. Older properties often have stone walls laid in mortar with no weep holes. With 46 inches of precipitation a year trapped behind them, they crack horizontally near the base and tip. Coring weeps through the lower courses can relieve a wall that is still plumb; one that has already tipped is rebuilt, and its stone goes back into the new face.",
+    "The town overview is on the [Leominster page](/leominster), and the city next door on [Fitchburg retaining walls](/fitchburg/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a fence go on top of our wall to keep the plow off it?",
+   "a": "Posts set near the face loosen the cap and add wind load. Set the fence well back, or put bollards at the driveway edge."
+  },
+  {
+   "q": "Our 1980s tie wall has rusty pins sticking out. Is it dangerous?",
+   "a": "It is failing. Rusted pins mean the ties are no longer held together, and a section can fold without much warning. Keep children and cars clear of the low side until it is replaced."
+  },
+  {
+   "q": "Do we need a permit to rebuild a 3-foot wall?",
+   "a": "Walls of 4 feet or less from the bottom of the footing are exempt unless they hold up a surcharge such as a driveway or a building."
+  }
+ ],
+ "sources": "Snow load: 780 CMR Table 301.2(2). Frost and precipitation: NOAA RCC-ACIS 1991-2020. Decades: Census ACS 2020-2024. Historic dates and Register listing: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

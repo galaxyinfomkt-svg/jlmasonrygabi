@@ -1,0 +1,45 @@
+{
+ "meta": "Concrete walks and aprons in Lunenburg, MA: sub-zero nights at 570 feet, 1950s slabs at their end, and young subdivision concrete flaking in its first winters.",
+ "answer": "A concrete walk in [Lunenburg](/lunenburg) has to get through about 6 nights a year at or below zero and 34 days that never climb above freezing, at 570 feet above sea level. Most of the town's walks and aprons fall into two groups: slabs poured in the 1950s, when 18 percent of today's homes were built, and concrete from the 2000s and 2010s, which together account for 25 percent.",
+ "sections": [
+  {
+   "heading": "What a hard freeze does underneath",
+   "paragraphs": [
+    "Deep cold pushes frost well down into the ground, and any water held in the soil under a slab swells as it freezes. The panel rises unevenly, then settles back in spring in a slightly different place. The step at the front door shows it first, with a gap that opens and closes from season to season.",
+    "The answer is under the concrete, not in a thicker slab. The soil is dug out to firm ground, a layer of crushed stone is compacted in lifts, and the walk is pitched so rain and meltwater run off one side. Downspouts that empty onto or beside the walk are moved or piped away, because they keep the base wet right before the coldest nights."
+   ]
+  },
+  {
+   "heading": "A walk from the 1950s",
+   "paragraphs": [
+    "Postwar walks in Lunenburg were often 3 or 4 inches of concrete placed on bare soil. Many have now settled toward the house, so water runs back to the foundation, and the surface has worn down to exposed stone. Patching a slab like that buys a season at most. Replacement means removing it, rebuilding the base and pouring air-entrained concrete with joints placed so each panel is close to square."
+   ]
+  },
+  {
+   "heading": "Newer concrete that is already flaking",
+   "paragraphs": [
+    "Aprons and walks from the 2000s and 2010s are young, yet some already show thin flakes coming off the surface. The usual causes are salt on the concrete during its first winter, water added at the truck to make placing easier, or finishing while bleed water was still on top. Once scaling starts, a sealer will slow it but not undo it.",
+    "Where the damage is limited to the road edge or a few panels, those sections are saw-cut out and replaced. Where the whole surface is going, a full replacement is the better use of the work. Either way, the new concrete gets sand, not salt, through its first winter at this elevation."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should a walk be poured thicker because Lunenburg is so cold?",
+   "a": "A thicker slab does little against frost. Drainage and a compacted stone base do the real work. The exception is the driveway apron, which is poured thicker and reinforced because it carries vehicles."
+  },
+  {
+   "q": "Our apron is barely ten years old and the top is coming off. Why so soon?",
+   "a": "Young concrete is the most vulnerable to salt and to finishing mistakes. The [sidewalk service page](/services/sidewalks) explains scaling, popouts and crazing, and how a new slab should be cured and protected."
+  },
+  {
+   "q": "Do you work in Leominster as well?",
+   "a": "Yes. [Leominster](/leominster/sidewalks) is 5 miles away and has its own sidewalk page."
+  }
+ ],
+ "sources": "Zero-degree nights, ice days: NOAA RCC-ACIS, PRISM grid, 1991-2020. Elevation: town centre. Homes by decade: US Census ACS 2020-2024 (B25034).",
+ "derived": {
+  "25": "11+14"
+ },
+ "updated": "December 23, 2026"
+}

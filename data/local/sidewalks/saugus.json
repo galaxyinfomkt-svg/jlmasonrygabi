@@ -1,0 +1,45 @@
+{
+ "meta": "Concrete walks in Saugus, MA: a mild winter where road salt does more harm than frost, entries at 2,050 apartment and condo homes, and postwar ranch walks.",
+ "answer": "In [Saugus](/saugus), road salt does more damage to concrete than cold does. The town averages 99 frost nights a year and about 1 night at or below zero, a soft winter by Massachusetts measure, but it sits 5 miles from the coast and its plowed streets are brined all season. A Saugus sidewalk is specified first for salt, and second for the large buildings and postwar houses it serves.",
+ "sections": [
+  {
+   "heading": "Why salt is the real test",
+   "paragraphs": [
+    "Chloride does two things to concrete. At the surface it raises the number of freeze and thaw cycles the paste goes through, because salty water freezes and melts at a lower temperature and stays wet longer. Deeper down it reaches any steel in the slab and starts it rusting, which swells and cracks the concrete from inside. Aprons at the street take the most, from plow spray and from the salt tracked in by every car.",
+    "A walk or apron here gets air-entrained concrete with a low water content, a moist cure, a penetrating silane or siloxane sealer once it has dried, and steel kept well inside the slab rather than near its surface. Owners can help by switching to sand on new concrete for the first winter and using salt sparingly after that."
+   ]
+  },
+  {
+   "heading": "Entries at the larger buildings",
+   "paragraphs": [
+    "Saugus has 2,050 homes in buildings of five or more units. Their walks carry steady traffic, carts and the snow contractor's equipment, and they often meet the building at a stoop or a ramp. Panels there need a firm broom texture across the line of travel, tooled edges and joints sealed against water. Storefront and association work of that kind is under [commercial masonry in Saugus](/saugus/commercial-masonry)."
+   ]
+  },
+  {
+   "heading": "The ranch-house walk",
+   "paragraphs": [
+    "Saugus built 26 percent of its present homes in the 1950s and 1960s, and many of those single-story houses still have their first walk: a narrow slab from the driveway to a low front step. Typical problems are a panel sunk next to the step, a walk that drains toward the foundation and a pitted surface from decades of salt.",
+    "Replacing it is a chance to widen the walk, move the joint lines so panels are close to square, and set the new grade so water runs to the lawn. The town centre is only 21 feet above sea level, so the gravel base matters as much as the concrete above it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a colored or stamped finish a bad idea near the coast?",
+   "a": "It can work, but the textured surface holds more salty water, and a stamped slab relies on its sealer. Plan on resealing it regularly. A plain broom finish is the lower-maintenance choice."
+  },
+  {
+   "q": "Does the apron need steel?",
+   "a": "Yes, where vehicles cross it, and the steel must sit in the middle of the slab with enough concrete cover to keep salt away. The [sidewalk service page](/services/sidewalks) explains reinforcement and joints."
+  },
+  {
+   "q": "Do you work in Lynn and Melrose?",
+   "a": "Yes. Both border Saugus, and [Lynn](/lynn/sidewalks) has its own sidewalk page."
+  }
+ ],
+ "sources": "Frost nights, zero-degree nights: NOAA RCC-ACIS 1991-2020. Coast distance and elevation: town centre data. Building types, homes by decade: Census ACS 2020-2024.",
+ "derived": {
+  "26": "12+14"
+ },
+ "updated": "December 23, 2026"
+}

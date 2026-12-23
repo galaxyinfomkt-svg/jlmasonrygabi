@@ -1,0 +1,41 @@
+{
+ "meta": "Medford retaining walls from the early 1900s: unreinforced concrete, mortared rubble, Craftsman-era yards and walls inside the city's local historic districts.",
+ "answer": "Medford's state inventory has more records dated in the first half of the 1900s (975) than from the whole nineteenth century (876), and a good share of the city's retaining walls date from those same decades. JL Masonry repairs and rebuilds [retaining walls](/services/retaining-walls) in [Medford](/medford), most often poured concrete and mortared stone from that era that has finally begun to move.",
+ "sections": [
+  {
+   "heading": "Concrete poured before anyone drained it",
+   "paragraphs": [
+    "Early twentieth-century walls were often poured in place as a plain slab of concrete with little or no steel, set on a shallow footing, with nothing behind them but the original soil. They are heavy, and that weight held the yard for a long time. The weak point is the back face. With no gravel and no weep holes, water saturates the soil behind the wall every spring, and the pressure works on the same horizontal crack year after year until the top section tips forward.",
+    "A tipped section of unreinforced concrete cannot be pushed back. The usual repair is to remove the failed length, excavate behind it, and rebuild with a proper footing, a drainage layer and an outlet. Where the lower part is still plumb and sound, it can sometimes stay and serve as the base for a new top course."
+   ]
+  },
+  {
+   "heading": "Mortared stone in Craftsman and Colonial Revival yards",
+   "paragraphs": [
+    "Colonial Revival houses lead the inventory with 323 records, Queen Anne follows with 289, and 122 are Craftsman. Yards of those houses often have walls of rough stone bedded in mortar, with a cap of flat stone or concrete. Mortared rubble fails at the joints first: the mortar washes out, stones loosen, and the face opens in pockets. Repointing works on a wall that is still in line. Once a run bellies outward, the stones are taken down, numbered by course if the owner wants the same look, and relaid on a drained base."
+   ]
+  },
+  {
+   "heading": "Walls inside the local districts",
+   "paragraphs": [
+    "Medford has three local historic designations: the Hillside Avenue Historic District, the Marm Simonds Hill Historic District and the Jonathan Fletcher House. A wall visible from the street in one of them may need review by the local historic district commission before its material or height changes. Rebuilding in the same stone to the same line is usually the easier path to approval, and we plan the job around that review rather than starting before it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There is a long horizontal crack in my concrete wall. Is it about to fall?",
+   "a": "Not necessarily. Measure the gap and check whether the top is moving out from the bottom. A crack that is opening or a top edge that leans past the base is the sign that the section needs rebuilding."
+  },
+  {
+   "q": "Can a new layer of concrete be poured onto the face of an old wall?",
+   "a": "A skin of new concrete adds no strength against soil pressure and traps water behind it. It hides the problem for a few seasons at most."
+  },
+  {
+   "q": "Does the city's position near the coast matter for walls?",
+   "a": "Medford sits 9 miles from the coast at 13 feet of elevation with about 48 inches of precipitation, so water management matters more than salt. For walls a short drive east, see [Malden](/malden/retaining-walls)."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (dated records, styles, local districts); elevation and coast distance at the town centre; NOAA normals 1991-2020.",
+ "updated": "December 23, 2026"
+}

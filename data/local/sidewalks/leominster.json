@@ -1,0 +1,46 @@
+{
+ "meta": "Concrete walks in Leominster, MA: one front walk shared by several households, 60 psf snow loads, piled snowbanks and Register-listed frontage downtown.",
+ "answer": "[Leominster](/leominster) has 3,937 homes in two-family and three- or four-family buildings, and at most of them one concrete walk serves every front door. Add a 60 psf ground snow load and 33 days a year that stay below freezing, and a Leominster walk spends much of the winter under packed snow, plow spoil and meltwater that refreezes overnight.",
+ "sections": [
+  {
+   "heading": "One walk, several entrances",
+   "paragraphs": [
+    "At a two-family or a four-unit house, the walk from the street carries tenants, guests, mail carriers and bins on collection day. It usually splits near the porch, with one branch to the front stairs and another down the side to a rear entry. Those branches are where trouble collects: narrow strips poured later than the main walk, joined with no expansion joint, and often pitched toward the foundation.",
+    "Leominster homes are 62 percent owner-occupied, which leaves 38 percent rented. On rental property the owner arranges the work and chooses the layout, and a little more width pays for itself here. A walk wide enough for two people and a rolling bin is easier to shovel and harder to step off into the snow."
+   ]
+  },
+  {
+   "heading": "Where the snow gets stacked",
+   "paragraphs": [
+    "With that much snow, every driveway clearing ends in a pile, and the pile usually sits on the lawn strip right next to the walk. When it melts during the day, water runs across the concrete and freezes again after dark. Over several winters that cycle scales the edge closest to the pile.",
+    "New panels are pitched away from the side where snow is stored, and the lawn beside them is graded a little lower than the slab so meltwater has somewhere to go. Keep de-icing salt off new concrete for its whole first winter and use sand instead. After that, a penetrating sealer reapplied every few years keeps brine out of the surface."
+   ]
+  },
+  {
+   "heading": "Downtown and the mill buildings",
+   "paragraphs": [
+    "The National Register lists the Monument Square Historic District and several mill and factory complexes in the city, among them the Wachusett Shirt Company and the F. A. Whitney Carriage Company. The state inventory shows no local historic district in Leominster, so Register listing alone does not usually add a design review for a private walk. Frontage at mixed-use and storefront buildings is covered under [commercial masonry in Leominster](/leominster/commercial-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We rent out a two-family. Who should decide on the new walk?",
+   "a": "The owner, since the walk belongs to the property. Ask tenants where they actually walk and where bins go, because worn lawn and cracked side strips show the real path better than the original layout does."
+  },
+  {
+   "q": "Is it worth replacing only the side branch of the walk?",
+   "a": "Often yes, if the main walk is sound. The branch is saw-cut free at a joint, the base under it is rebuilt, and an expansion joint goes where new meets old. The [sidewalk service page](/services/sidewalks) covers the mix and curing."
+  },
+  {
+   "q": "Do you also work in Fitchburg and Lunenburg?",
+   "a": "Yes. Both are next to Leominster, and [Fitchburg](/fitchburg/sidewalks) has its own sidewalk page."
+  }
+ ],
+ "sources": "Building types and tenure: Census ACS 2020-2024. Snow load: 780 CMR Table 301.2(2). Ice days: NOAA RCC-ACIS 1991-2020. Register districts: MACRIS via MassGIS.",
+ "derived": {
+  "3937": "2003+1934",
+  "38": "100-62"
+ },
+ "updated": "December 23, 2026"
+}

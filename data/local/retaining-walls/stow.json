@@ -1,0 +1,43 @@
+{
+ "meta": "Stow retaining walls: segmental block at homes built since 2000, older stone at Federal houses, frost at 240 feet and the 4-foot permit line.",
+ "answer": "A quarter of Stow's homes were built in the 2000s and 2010s, and many of those lots were graded with a segmental block wall that is now old enough to show how well it was built. JL Masonry inspects, repairs and builds [retaining walls](/services/retaining-walls) in [Stow](/stow), from those newer block walls to stone at the town's Federal and Greek Revival houses.",
+ "sections": [
+  {
+   "heading": "What a newer block wall shows you",
+   "paragraphs": [
+    "A segmental block wall tells you what is behind it. Gaps opening between blocks near one end mean the base settled there. A face that bows outward in the middle of a tall run usually means the geogrid was too short or missing. Block that has turned dark and grows moss along the bottom courses points to water that cannot drain. Caps sliding off mean the adhesive failed, which is a small fix.",
+    "Each of those has a different repair. Settlement at the base needs that section taken down and the base rebuilt. A bow needs grid, which means excavating behind the wall. Wet block needs a drain and clean stone. We look first, probe behind the cap at a couple of points, and tell you which one you have before anything is priced."
+   ]
+  },
+  {
+   "heading": "When the code requires a permit",
+   "paragraphs": [
+    "The Massachusetts building code, 780 CMR, calls for a building permit on a retaining wall over 4 feet tall measured from the bottom of the footing, and on a shorter wall when it holds up a surcharge like a driveway or a slope above. Taller walls also need an engineered design. On a sloped lot in Stow, two terraced walls with a planting bed between them often avoid that threshold and look better."
+   ]
+  },
+  {
+   "heading": "Older stone and the frost",
+   "paragraphs": [
+    "The state inventory lists 30 Stow properties dated before 1800, the oldest from 1669, with 47 Federal and 50 Greek Revival houses. Walls at those properties are mostly fieldstone, dry or set in lime mortar, and they are repaired with the same stone and the same method. A slumped dry run is taken down and relaid with a lean into the bank; a mortared one is repointed in a soft mortar that matches the old joints, never a hard cement that cracks the stone around it.",
+    "The town centre sits at 240 feet, with about 136 frost nights a year and 29 days that never get above freezing. Behind any wall, new or old, water and frost are the main enemy. Clean stone behind the face and a pipe that drains to daylight keep the soil dry enough that freezing does not push it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a wall built in the 2000s still covered by the builder?",
+   "a": "That depends on the purchase contract. If you still have the plans or the wall design, keep them, because they show whether grid and drainage were specified."
+  },
+  {
+   "q": "Can we add a fence on top of our block wall?",
+   "a": "Only if the wall was designed for it. A fence catches wind and adds load to the top course. Posts are usually set in sleeves behind the block, not in the block itself."
+  },
+  {
+   "q": "Do you work in towns near Stow?",
+   "a": "Yes. Three miles east, see [Maynard retaining walls](/maynard/retaining-walls)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 B25034; MACRIS via MassGIS (dated records, styles); NOAA RCC-ACIS normals; 780 CMR 10th ed.",
+ "updated": "December 23, 2026",
+ "derived": {"25": "13+12"}
+}

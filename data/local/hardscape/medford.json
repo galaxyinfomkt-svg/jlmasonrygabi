@@ -1,0 +1,47 @@
+{
+ "meta": "Medford hardscape for low, small city yards: where the water goes at 13 feet, permeable paving tested first, and one back yard split for two units.",
+ "answer": "Medford's centre sits 13 feet above sea level, 9 miles from the coast, and only 34 percent of its homes are single-family. Hardscape in Medford is usually the layout of a compact yard behind an older two- or three-unit house, on low ground where rainwater has little room to soak in and the paving must send it somewhere.",
+ "sections": [
+  {
+   "heading": "Low ground, small lot",
+   "paragraphs": [
+    "On a small city lot most of the surface is already roof, driveway and walk, and each new patio adds to it. With 48 inches of precipitation a year at that elevation, the water needs a plan: a patio pitched toward a planting bed instead of the fence line, a drywell where the soil takes water, or permeable pavers over an open-graded stone bed that holds a storm and lets it seep away slowly. Permeable paving only works over soil that drains, so a test hole comes before the recommendation. The [hardscape service page](/services/hardscape) covers grading the whole yard as one system."
+   ]
+  },
+  {
+   "heading": "One back yard, two or three households",
+   "paragraphs": [
+    "Medford has 8,761 homes in buildings of two to four units. Behind those houses the yard serves everyone: a back stair from each unit, the bins, bicycles, often a parking pad. A workable layout gives each back door its own route to the bins and the driveway, sets a small patio where it does not block another unit's stair, and agrees in advance whose downspouts feed which drain. In a condominium, the association or the co-owners approve the plan before any digging."
+   ]
+  },
+  {
+   "heading": "Freezing, though less often",
+   "paragraphs": [
+    "Medford averages 110 frost nights, up to 127, and 26 days below freezing. That is still enough freeze-thaw to loosen joints, so the joint is chosen for the job: mortar under granite treads and a landing, sand between pavers that must flex. Deicer is used heavily on city walks; dense granite and well-fired brick handle it better than soft or porous stone."
+   ]
+  },
+  {
+   "heading": "Hillside Avenue and older fronts",
+   "paragraphs": [
+    "Craftsman (122) and Italianate (152) houses are common in an inventory led by Colonial Revival (323) and Queen Anne (289). Inside a local historic district such as Hillside Avenue or Marm Simonds Hill, a new front walk or steps visible from the street goes to the commission first."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Are permeable pavers worth it on a small lot?",
+   "a": "Where the soil drains, they can take the patio out of the runoff problem entirely. Where it does not, the stone bed fills and stays wet, and a standard patio pitched to a drywell is the better choice."
+  },
+  {
+   "q": "Our two units share the yard. How do we split a patio?",
+   "a": "Either one patio in common, or two smaller ones divided by a planting strip or a low wall. Decide who maintains what and whose water goes where before the drawing is finished."
+  },
+  {
+   "q": "How far is Medford?",
+   "a": "5 miles southeast of our Woburn shop. The [Medford page](/medford) lists other services, and [Somerville hardscape](/somerville/hardscape) covers the city 2 miles south. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Units in structure: ACS 2020-2024 (B25024). Elevation, coast distance and frost: PRISM grid, NOAA normals 1991-2020. Styles and districts: Massachusetts Historical Commission (MACRIS).",
+ "derived": {"8761": "6929+1832"},
+ "updated": "December 23, 2026"
+}

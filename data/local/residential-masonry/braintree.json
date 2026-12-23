@@ -1,0 +1,42 @@
+{
+ "meta": "Braintree residential masonry: block foundations and brick steps on postwar capes, Craftsman porch bases, 51 inches of rain and the Town Center district.",
+ "answer": "In Braintree, 28 percent of homes were built in the 1940s and 1950s, so residential masonry here is very often the concrete block foundation, brick front steps and chimney base of a postwar cape or ranch. The town also gets about 51 inches of precipitation a year, and most foundation trouble we see starts with water.",
+ "sections": [
+  {
+   "heading": "The postwar cape and its block foundation",
+   "paragraphs": [
+    "Concrete block was the standard foundation for the 1940s and 1950s houses that make up so much of Braintree's 15,163 homes. Block is hollow, and with steady rain against a wall that has poor grading or a clogged gutter above it, the cores fill with water. The signs come in a predictable order: white efflorescence on the inside face, then a horizontal crack a few courses below grade, then a wall that bows inward along that crack. The first stage is a drainage repair. The last is structural and means excavating, straightening or rebuilding the affected run and filling the cores with grout and steel.",
+    "Before quoting any of it we check the downspouts, the slope of the soil and whether a driveway or patio was poured tipping toward the house. Fixing those first is often what keeps the repair from coming back."
+   ]
+  },
+  {
+   "heading": "Front steps that pull away",
+   "paragraphs": [
+    "A brick or concrete stoop from that era is often a separate block of masonry set against the house on its own shallow footing. When that footing moves, the steps tilt away from the door and open a gap at the threshold. Sometimes the cure is a new landing over a footing that reaches frost depth, which the state code sets at 48 inches; sometimes it is resetting the brick cap and treads on a sound base. Railings anchored in the brick are reset at the same time."
+   ]
+  },
+  {
+   "heading": "Older houses and the town center",
+   "paragraphs": [
+    "Colonial Revival is the style the state inventory records most in Braintree, 162 times, followed by Queen Anne and Craftsman at 71 and 47. Craftsman houses often carry brick or stone porch columns and knee walls, and those need the same care as a foundation: matching mortar, flashing at the cap, and no hard cement pointing over soft brick. The Braintree Town Center Historic District is a local district, so visible exterior masonry there goes to the commission first. The [residential masonry service page](/services/residential-masonry) explains how we read a wall before recommending work."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a bowing block wall be braced instead of rebuilt?",
+   "a": "If the bow is modest and has stopped moving, bracing or wall anchors can hold it. If the blocks have sheared or the wall keeps moving, rebuilding that run is the lasting repair."
+  },
+  {
+   "q": "Is waterproofing the inside of the basement enough?",
+   "a": "Interior coatings and drains manage water that has already come in. They do not take pressure off the wall. Grading and gutters outside do that, so we look there first."
+  },
+  {
+   "q": "Do you work in the towns next to Braintree?",
+   "a": "Yes, including [Randolph](/randolph/residential-masonry), 3 miles southwest. The [Braintree page](/braintree) lists our other services in town, and a free on-site estimate is a call to (617) 913-9845."
+  }
+ ],
+ "derived": {"28": "10+18"},
+ "sources": "Year built by decade: Census ACS 2020-2024 5-year. Precipitation: NOAA PRISM 1991-2020 normals. Styles and local district: Massachusetts Historical Commission (MACRIS).",
+ "updated": "December 23, 2026"
+}

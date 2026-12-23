@@ -1,0 +1,46 @@
+{
+ "meta": "Hudson hardscape that starts underground: marking town power lines, replacing 1960s concrete as one layout, and conduit for lighting before the base.",
+ "answer": "Hudson's electricity comes from the Hudson Light and Power Department, a town-owned utility, and 22 percent of occupied homes heat with electric power. Buried service lines run under many yards, so a hardscape plan in Hudson starts by finding what is underground, then decides where the patio, walls, steps and lights go.",
+ "sections": [
+  {
+   "heading": "Mark first, then design",
+   "paragraphs": [
+    "Massachusetts requires a call to 811 (Dig Safe) before excavation, which brings out marks for the utility lines, including Hudson Light and Power's service and the Eversource gas main. Private lines are not marked: the wire to a garage or a lamp post, an irrigation pipe, a footing drain an earlier owner laid. We ask about those on the first visit, because a patio base dug to full depth can cut one."
+   ]
+  },
+  {
+   "heading": "The 1960s yard",
+   "paragraphs": [
+    "The 1960s built 19 percent of Hudson's 8,858 homes, the largest single decade, and many of those houses still have their first poured walk, stoop and patio. Concrete of that age is often broken at the control joints and sunk where the backfill ran beside the foundation. Replacing one piece at a time leaves steps that no longer match the walk, so the layout treats the front walk, the stoop and the back patio as one design. The [hardscape service page](/services/hardscape) explains the order of work."
+   ]
+  },
+  {
+   "heading": "Lighting belongs in the base",
+   "paragraphs": [
+    "Conduit laid before the crushed stone goes in lets path lights, step lights and a lamp post be added later without sawing the paving. Low-voltage fixtures are usually enough along walks and steps. A line-voltage circuit to a post is electrician's work under a permit, and its trench is planned with the rest of the layout."
+   ]
+  },
+  {
+   "heading": "Cold winters and the older core",
+   "paragraphs": [
+    "Hudson averages 137 frost nights, up to 156, and 5 nights at or below zero, so anything tied to the house, such as a landing or a stair, sits on footings below the 48-inch frost line. In the older core, the inventory of 386 properties is led by Queen Anne (48) and Victorian Eclectic (33), and the Silas Felton Historic District is the local district. Brick walks and granite steps suit those houses, and a street-facing change inside the district goes to the commission."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who marks the lines on our property?",
+   "a": "811 covers the utilities' lines up to the meter or the service point. Lines you own past that, such as a wire to a shed, are yours to locate; a private locating company can trace them if no one knows the route."
+  },
+  {
+   "q": "Can lighting be added to a patio that is already built?",
+   "a": "Usually along the edges, by lifting the border course and setting conduit beneath it. Lights in the middle of a patio are far easier to plan before it is laid."
+  },
+  {
+   "q": "Do you come to Hudson?",
+   "a": "Yes, 22 miles west of Woburn. The [Hudson page](/hudson) lists our other work there, and [Berlin hardscape](/berlin/hardscape) covers the town 4 miles west. Free on-site estimates at (617) 913-9845."
+  }
+ ],
+ "sources": "Electric and gas utilities: MassGIS. Heating fuel and decade built: ACS 2020-2024 (B25040, B25034). Frost: PRISM grid, NOAA normals 1991-2020. Inventory, district: MACRIS.",
+ "updated": "December 23, 2026"
+}

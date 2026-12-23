@@ -1,0 +1,45 @@
+{
+ "meta": "Concrete walks and aprons in Rutland, MA: 45 days a year below freezing at 1,122 feet, frost heave at the front step and concrete on houses built since 1990.",
+ "answer": "[Rutland](/rutland) gets about 45 days a year that never rise above freezing and 7 nights at or below zero, at 1,122 feet. Its houses are young by Massachusetts standards, with a typical build year of 1990, so most sidewalk work here concerns concrete poured with houses from the 1990s on, now meeting its second or third decade of hill-town winters.",
+ "sections": [
+  {
+   "heading": "The gap at the front step",
+   "paragraphs": [
+    "The first sign of trouble on a Rutland walk is usually at the step. Frost works deep into the ground during a long cold spell, the walk rises a little more than the step does, and by spring there is a lip that catches a toe or a shovel. Over several winters the panel next to the step tips toward the house and sends water against the foundation.",
+    "That is a base problem. The panel is removed, the soil beneath it dug down to firm ground and replaced with compacted crushed stone that drains, and the new concrete is separated from the step by an expansion joint so the two can move on their own. If the step itself has settled, it is reset first."
+   ]
+  },
+  {
+   "heading": "Concrete from the last thirty years",
+   "paragraphs": [
+    "Houses from the 1990s, 2000s and 2010s make up 48 percent of the town, and many were finished with a builder's apron and walk poured late in construction, sometimes in cold weather. Some of that concrete has held up well. Some shows a flaking surface, shallow popouts or cracks across long panels with too few joints.",
+    "Sections that are sound are cleaned and sealed. Damaged ones are saw-cut out to the nearest good joint and replaced. On aprons, the road edge gets a thickened, reinforced lip, because Rutland's ground snow load of 50 psf means a lot of plowing, and a blade that catches a thin edge breaks it. Where the apron meets the garage slab, a full-depth joint keeps the two from pushing against each other."
+   ]
+  },
+  {
+   "heading": "Ice without salt",
+   "paragraphs": [
+    "Rutland averages 143 frost nights a year, as many as 162. On new concrete, use sand or a grit for traction through the first winter, since rock salt is hardest on young paste. A walk with a steady pitch and no low spots sheds meltwater before it can refreeze into a sheet."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "When does the pour season end at this elevation?",
+   "a": "When the ground starts to freeze and nights fall well below freezing. Concrete must not go onto frozen subgrade or freeze before it gains strength, so late pours need insulated blankets, and some jobs are better held for spring."
+  },
+  {
+   "q": "Our builder's walk has hairline cracks in a web pattern. Is it failing?",
+   "a": "Usually not. That pattern is crazing, a shallow surface effect of fast drying. It looks worse than it is. The [sidewalk service page](/services/sidewalks) explains the different kinds of surface damage."
+  },
+  {
+   "q": "Do you also pour in Paxton and Holden?",
+   "a": "Yes. [Paxton](/paxton/sidewalks) is next door and has its own sidewalk page."
+  }
+ ],
+ "sources": "Ice days, zero-degree nights, frost range: NOAA RCC-ACIS 1991-2020. Typical year built, homes by decade: ACS 2020-2024. Snow load: 780 CMR Table 301.2(2).",
+ "derived": {
+  "48": "18+17+13"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,43 @@
+{
+ "meta": "Concrete sidewalks in Burlington: postwar walks from the 1950s and 1960s, new homes of the 2010s, 2,331 homes in large buildings and 50 psf snow.",
+ "answer": "Burlington's housing has two sidewalk ages: the 1950s and 1960s built 40 percent of the town's homes, and the 2010s added another 14 percent, so a walk here is either about seventy years old or new enough that it is still settling over fresh backfill. JL Masonry pours and repairs [concrete sidewalks](/services/sidewalks) in [Burlington](/burlington), 3 miles from our shop, for both.",
+ "sections": [
+  {
+   "heading": "A new walk that cracked early",
+   "paragraphs": [
+    "On a recently built house, the soil beside the foundation was dug out for the basement and then pushed back in. That backfill settles for several years. A walk poured across it, especially near the front steps, often cracks or drops within the first few winters even though the concrete itself is fine.",
+    "If the walk is otherwise sound, the settled section can be removed, the base compacted in layers and the panel repoured to match. If it keeps moving, the steps above may be sinking too, and those should be checked before the walk is poured again. A walk that runs from the driveway along the garage has the same issue, since that strip was also backfilled when the house went up. Where we expect more settling, a short reinforced section or a joint placed right at the foundation line keeps the crack where it can be sealed."
+   ]
+  },
+  {
+   "heading": "The postwar walk",
+   "paragraphs": [
+    "The original concrete on a 1950s or 1960s house was often poured directly on soil, without entrained air and without control joints. After all those winters, with 130 frost nights in an average year and 28 days that stay below freezing, the surface has scaled, the slabs have cracked across and some have heaved at the joints. Patching an old walk like that rarely holds. Replacing it on a gravel base, with air-entrained concrete, tooled joints and a slope away from the house, gives a walk built for the same winters."
+   ]
+  },
+  {
+   "heading": "Snow and larger buildings",
+   "paragraphs": [
+    "Under the state code, Burlington's ground snow load is 50 pounds on each square foot. That snow is pushed off walks by shovels and snowblowers, piled at the corners and cleared at larger properties by a small plow. Burlington has 2,331 homes in buildings of five or more units, and their walks carry the plow, carts and steady foot traffic. Panels there should be thicker, the edges rounded and the joints sealed.",
+    "Whatever the building, a new walk needs a moist cure and no salt the first winter. Sand is safer while the concrete is young. For the front steps the walk leads to, see [residential masonry in Burlington](/burlington/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our new house has a crack across the walk near the steps. Is the concrete bad?",
+   "a": "Usually not. The soil beside a new foundation settles, and the walk follows it. Fix the base and the slab can be repoured."
+  },
+  {
+   "q": "Can a front walk be widened when it is replaced?",
+   "a": "Yes. Replacement is the right moment to widen it, add a landing at the steps or change its curve."
+  },
+  {
+   "q": "Do you pour walks in towns near Burlington?",
+   "a": "Yes. Four miles west, see [sidewalks in Bedford](/bedford/sidewalks)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (year built, building types); NOAA RCC-ACIS 1991-2020 normals; 780 CMR Table 301.2(2).",
+ "updated": "December 23, 2026",
+ "derived": {"40": "23+17"}
+}

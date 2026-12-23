@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Newton: rented two-families, brick walk-ups built before 1940 and village fronts inside the six local historic districts.",
+ "answer": "In [Newton](/newton) the commercial masonry most owners face is housing that earns rent. The census counts 5,783 homes in buildings of five or more units and another 6,980 in two-to-four-unit buildings, so a stair, facade or foundation repair here usually happens with tenants living on the other side of the wall.",
+ "sections": [
+  {
+   "heading": "The two-family as an income property",
+   "paragraphs": [
+    "Newton has 5,277 homes in two-unit buildings. Many are owner-occupied downstairs and rented upstairs, which puts their masonry halfway between a house and a business: one front stair used by two households, porch piers that carry two decks, a foundation under both units and a chimney that may vent two boilers, one, or none.",
+    "When people who did not hire the contractor use the steps every day, the order of work changes. Loose treads, a leaning stringer wall or a railing post rusting out of its concrete come first, because they are the items a tenant can trip on. Foundation cracks and chimney tops follow, and cosmetic repointing waits for last."
+   ]
+  },
+  {
+   "heading": "Brick walk-ups and what keeps them wet",
+   "paragraphs": [
+    "Almost half the city's homes, 49 percent, predate 1940, and the larger rental buildings of that era are generally solid brick with no drainage cavity behind the face. Such a wall dries only by breathing water out through brick and joints. Earlier patches done in hard cement mortar slow that drying, so the brick beside them takes the damage, which is why spalled faces so often sit next to joints that look newer than the rest.",
+    "The repair is to cut out those hard joints, repoint with a lime-based mix weaker than the brick, and then stop whatever keeps feeding water in: a sill with no drip, a cracked coping, a gutter that spills at the same corner in every storm. Rusting steel over the window heads should be checked during the same visit; the [commercial masonry service page](/services/commercial-masonry) shows how that rust lifts brick."
+   ]
+  },
+  {
+   "heading": "Work inside a local district",
+   "paragraphs": [
+    "Six local historic districts are on the state list for Newton, among them Auburndale, Newtonville, Newton Upper Falls and the Lasell Neighborhood. Under M.G.L. c. 40C, exterior changes visible from a public way in a local district go to the district commission before work starts. What a mason needs settled there is mortar colour, joint profile, the brick used for any replacement and whether a worn stone step is reset or swapped. A small sample panel and close photos of the existing joints settle those questions faster than any written description."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We rent out both floors of a two-family. Should the front steps be rebuilt or patched?",
+   "a": "If treads rock or the side walls lean, rebuild on a footing below frost, 48 inches in Massachusetts. If only the surface has flaked and the steps are solid underneath, resetting or resurfacing the treads can carry them several more winters. Keep one safe way in and out for the tenants while the work is underway."
+  },
+  {
+   "q": "Can an apartment building stay fully occupied during repointing?",
+   "a": "Yes. Work moves one elevation at a time from staging, with covered and open entrances. Tenants on the working side should know which windows will be blocked and keep them shut while joints are cut, because grinding dust travels."
+  },
+  {
+   "q": "Is Newton close enough for a site visit?",
+   "a": "Newton is 10 miles south of Woburn. The [Newton page](/newton) covers the rest of our work in the city, and [commercial masonry in Needham](/needham/commercial-masonry) covers the town next door to the south. Call (617) 913-9845 to book a free estimate."
+  }
+ ],
+ "sources": "Units in structure, decade built: Census ACS 2020-2024 (B25024, B25034). Local districts: MACRIS via MassGIS. District review: M.G.L. c. 40C.",
+ "derived": {
+  "6980": "5277+1703"
+ },
+ "updated": "December 23, 2026"
+}
