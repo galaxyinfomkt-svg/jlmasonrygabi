@@ -1,0 +1,282 @@
+{
+ "town": "Somerville",
+ "state": "MA",
+ "slug": "somerville",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 7,
+  "direction": "southeast",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Cambridge",
+   "slug": "cambridge",
+   "miles": 1,
+   "direction": "south"
+  },
+  {
+   "town": "Medford",
+   "slug": "medford",
+   "miles": 2,
+   "direction": "north"
+  },
+  {
+   "town": "Malden",
+   "slug": "malden",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Arlington",
+   "slug": "arlington",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Brookline",
+   "slug": "brookline",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Belmont",
+   "slug": "belmont",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Watertown",
+   "slug": "watertown",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Winchester",
+   "slug": "winchester",
+   "miles": 5,
+   "direction": "northwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 104,
+  "milesFromCoast": 8,
+  "housing": {
+   "homes": 37756,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 59,
+   "pctBuiltBefore1960": 69,
+   "pctBuiltBefore1980": 80,
+   "pctOwnerOccupied": 34,
+   "pctSingleFamily": 10,
+   "pctIn2to4FamilyBuildings": 55,
+   "pctByDecade": {
+    "pre1940": 59,
+    "1940s": 4,
+    "1950s": 5,
+    "1960s": 5,
+    "1970s": 6,
+    "1980s": 4,
+    "1990s": 3,
+    "2000s": 3,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3959,
+   "attached": 1608,
+   "two": 10654,
+   "threeFour": 10189,
+   "fivePlus": 11294,
+   "mobile": 50,
+   "total": 37756
+  },
+  "heating": {
+   "occupiedHomes": 35715,
+   "homes": {
+    "gas": 24824,
+    "bottled": 1108,
+    "electric": 6905,
+    "oil": 2202,
+    "coal": 12,
+    "wood": 51,
+    "solar": 79,
+    "other": 180,
+    "none": 354
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 3,
+    "electric": 19,
+    "oil": 6,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 911300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas), National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2023-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1152,
+   "datedBefore1800": 8,
+   "dated1800s": 805,
+   "dated1900to1949": 297,
+   "oldestDatedYear": 1704,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     168
+    ],
+    [
+     "Second Empire",
+     155
+    ],
+    [
+     "Italianate",
+     150
+    ],
+    [
+     "Colonial Revival",
+     137
+    ],
+    [
+     "Greek Revival",
+     64
+    ],
+    [
+     "Victorian Eclectic",
+     58
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Aldersey - Summit Historic District",
+    "Bow Street Historic District",
+    "Campbell Park - Meacham Road Historic District",
+    "Central - Atherton - Spring - Summer Streets",
+    "Chester Street Historic District",
+    "Columbus Avenue - Warren Avenue Historic District",
+    "Dane Street Local Historic District",
+    "East Somerville Local Historic District",
+    "Everett Street Local Historic District",
+    "Flint Street Local Historic District",
+    "Florence - Myrtle Streets Local Historic District",
+    "Harvard Hill Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Alewife Brook Parkway",
+    "Bow Street Historic District",
+    "Central - Atherton - Spring - Summer Streets",
+    "Middlesex Canal Historic and Archaeological District",
+    "Mount Vernon Street Historic District",
+    "Mystic Valley Parkway",
+    "Spring Hill Historic District",
+    "Westwood Road Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 99,
+   "frostNightsRange": [
+    71,
+    118
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "19",
+  "24",
+  "30",
+  "34",
+  "40",
+  "49",
+  "50",
+  "51",
+  "55",
+  "58",
+  "59",
+  "64",
+  "69",
+  "70",
+  "71",
+  "79",
+  "80",
+  "99",
+  "104",
+  "118",
+  "119",
+  "137",
+  "150",
+  "155",
+  "168",
+  "180",
+  "297",
+  "354",
+  "780",
+  "805",
+  "1108",
+  "1152",
+  "1608",
+  "1704",
+  "1938",
+  "1991",
+  "2012",
+  "2020",
+  "2023",
+  "2024",
+  "2026",
+  "2202",
+  "3959",
+  "6905",
+  "10189",
+  "10654",
+  "11294",
+  "24824",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "35715",
+  "37756",
+  "911300"
+ ]
+}

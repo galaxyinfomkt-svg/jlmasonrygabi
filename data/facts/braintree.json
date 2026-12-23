@@ -1,0 +1,258 @@
+{
+ "town": "Braintree",
+ "state": "MA",
+ "slug": "braintree",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 21,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Quincy",
+   "slug": "quincy",
+   "miles": 3,
+   "direction": "north"
+  },
+  {
+   "town": "Weymouth",
+   "slug": "weymouth",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Randolph",
+   "slug": "randolph",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Milton",
+   "slug": "milton",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Stoughton",
+   "slug": "stoughton",
+   "miles": 7,
+   "direction": "southwest"
+  },
+  {
+   "town": "Canton",
+   "slug": "canton",
+   "miles": 8,
+   "direction": "southwest"
+  },
+  {
+   "town": "Dedham",
+   "slug": "dedham",
+   "miles": 9,
+   "direction": "west"
+  },
+  {
+   "town": "Norwood",
+   "slug": "norwood",
+   "miles": 10,
+   "direction": "west"
+  }
+ ],
+ "measured": {
+  "elevationFt": 79,
+  "milesFromCoast": 5,
+  "housing": {
+   "homes": 15163,
+   "typicalYearBuilt": 1957,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 75,
+   "pctOwnerOccupied": 78,
+   "pctSingleFamily": 65,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 10,
+    "1950s": 18,
+    "1960s": 10,
+    "1970s": 10,
+    "1980s": 6,
+    "1990s": 5,
+    "2000s": 7,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9876,
+   "attached": 566,
+   "two": 794,
+   "threeFour": 588,
+   "fivePlus": 3339,
+   "mobile": 0,
+   "total": 15163
+  },
+  "heating": {
+   "occupiedHomes": 14432,
+   "homes": {
+    "gas": 7393,
+    "bottled": 432,
+    "electric": 1893,
+    "oil": 4532,
+    "wood": 15,
+    "other": 47,
+    "none": 120
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 3,
+    "electric": 13,
+    "oil": 31,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 656800,
+  "utilities": {
+   "electric": "Braintree Electric Light Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2021-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 35,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 744,
+   "datedBefore1800": 26,
+   "dated1800s": 313,
+   "dated1900to1949": 326,
+   "oldestDatedYear": 1663,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     162
+    ],
+    [
+     "Queen Anne",
+     71
+    ],
+    [
+     "Federal",
+     47
+    ],
+    [
+     "Craftsman",
+     47
+    ],
+    [
+     "Victorian Eclectic",
+     45
+    ],
+    [
+     "Greek Revival",
+     42
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Braintree Town Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Blue Hills Reservation Parkways"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 105,
+   "frostNightsRange": [
+    77,
+    124
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "13",
+  "15",
+  "18",
+  "21",
+  "24",
+  "26",
+  "28",
+  "30",
+  "31",
+  "35",
+  "42",
+  "45",
+  "47",
+  "51",
+  "55",
+  "65",
+  "71",
+  "75",
+  "77",
+  "78",
+  "79",
+  "105",
+  "120",
+  "122",
+  "124",
+  "162",
+  "313",
+  "326",
+  "432",
+  "566",
+  "588",
+  "744",
+  "780",
+  "794",
+  "1663",
+  "1893",
+  "1957",
+  "1991",
+  "2020",
+  "2021",
+  "2024",
+  "2026",
+  "3339",
+  "4532",
+  "7393",
+  "9876",
+  "14432",
+  "15163",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "656800"
+ ]
+}

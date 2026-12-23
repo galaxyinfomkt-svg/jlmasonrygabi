@@ -1,0 +1,256 @@
+{
+ "town": "Randolph",
+ "state": "MA",
+ "slug": "randolph",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 23,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Braintree",
+   "slug": "braintree",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Stoughton",
+   "slug": "stoughton",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Canton",
+   "slug": "canton",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Milton",
+   "slug": "milton",
+   "miles": 6,
+   "direction": "north"
+  },
+  {
+   "town": "Quincy",
+   "slug": "quincy",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Weymouth",
+   "slug": "weymouth",
+   "miles": 7,
+   "direction": "northeast"
+  },
+  {
+   "town": "Sharon",
+   "slug": "sharon",
+   "miles": 8,
+   "direction": "west"
+  },
+  {
+   "town": "Norwood",
+   "slug": "norwood",
+   "miles": 8,
+   "direction": "west"
+  }
+ ],
+ "measured": {
+  "elevationFt": 217,
+  "milesFromCoast": 9,
+  "housing": {
+   "homes": 13080,
+   "typicalYearBuilt": 1966,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 38,
+   "pctBuiltBefore1980": 70,
+   "pctOwnerOccupied": 71,
+   "pctSingleFamily": 63,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 6,
+    "1950s": 17,
+    "1960s": 19,
+    "1970s": 13,
+    "1980s": 15,
+    "1990s": 3,
+    "2000s": 3,
+    "2010s": 9,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8233,
+   "attached": 1272,
+   "two": 801,
+   "threeFour": 251,
+   "fivePlus": 2481,
+   "mobile": 42,
+   "total": 13080
+  },
+  "heating": {
+   "occupiedHomes": 12747,
+   "homes": {
+    "gas": 7037,
+    "bottled": 487,
+    "electric": 2414,
+    "oil": 2714,
+    "wood": 48,
+    "other": 47
+   },
+   "pct": {
+    "gas": 55,
+    "bottled": 4,
+    "electric": 19,
+    "oil": 21
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 496400,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2026-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 35,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 754,
+   "datedBefore1800": 12,
+   "dated1800s": 326,
+   "dated1900to1949": 129,
+   "oldestDatedYear": 1713,
+   "stylesMostRecorded": [
+    [
+     "Contemporary",
+     253
+    ],
+    [
+     "Split-Level - Raised Ranch",
+     162
+    ],
+    [
+     "Ranch",
+     67
+    ],
+    [
+     "Colonial Revival",
+     58
+    ],
+    [
+     "Greek Revival",
+     54
+    ],
+    [
+     "Victorian Eclectic",
+     52
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 117,
+   "frostNightsRange": [
+    95,
+    132
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "21",
+  "23",
+  "24",
+  "30",
+  "35",
+  "38",
+  "42",
+  "47",
+  "48",
+  "51",
+  "52",
+  "54",
+  "55",
+  "58",
+  "63",
+  "67",
+  "70",
+  "71",
+  "95",
+  "117",
+  "122",
+  "129",
+  "132",
+  "162",
+  "217",
+  "251",
+  "253",
+  "326",
+  "487",
+  "754",
+  "780",
+  "801",
+  "1272",
+  "1713",
+  "1966",
+  "1991",
+  "2020",
+  "2024",
+  "2026",
+  "2414",
+  "2481",
+  "2714",
+  "7037",
+  "8233",
+  "12747",
+  "13080",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "496400"
+ ]
+}

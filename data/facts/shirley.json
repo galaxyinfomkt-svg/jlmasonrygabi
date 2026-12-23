@@ -1,0 +1,264 @@
+{
+ "town": "Shirley",
+ "state": "MA",
+ "slug": "shirley",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 26,
+  "direction": "west",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Ayer",
+   "slug": "ayer",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Harvard",
+   "slug": "harvard",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Lunenburg",
+   "slug": "lunenburg",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Leominster",
+   "slug": "leominster",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Groton",
+   "slug": "groton",
+   "miles": 6,
+   "direction": "northeast"
+  },
+  {
+   "town": "Lancaster",
+   "slug": "lancaster",
+   "miles": 6,
+   "direction": "south"
+  },
+  {
+   "town": "Boxborough",
+   "slug": "boxborough",
+   "miles": 7,
+   "direction": "southeast"
+  },
+  {
+   "town": "Bolton",
+   "slug": "bolton",
+   "miles": 8,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 253,
+  "milesFromCoast": 38,
+  "housing": {
+   "homes": 2413,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 20,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 44,
+   "pctOwnerOccupied": 77,
+   "pctSingleFamily": 68,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 20,
+    "1940s": 0,
+    "1950s": 7,
+    "1960s": 8,
+    "1970s": 9,
+    "1980s": 17,
+    "1990s": 13,
+    "2000s": 18,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1651,
+   "attached": 266,
+   "two": 76,
+   "threeFour": 15,
+   "fivePlus": 356,
+   "mobile": 49,
+   "total": 2413
+  },
+  "heating": {
+   "occupiedHomes": 2277,
+   "homes": {
+    "gas": 487,
+    "bottled": 277,
+    "electric": 318,
+    "oil": 1122,
+    "wood": 33,
+    "other": 40
+   },
+   "pct": {
+    "gas": 21,
+    "bottled": 12,
+    "electric": 14,
+    "oil": 49,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 427600,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 60,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 411,
+   "datedBefore1800": 39,
+   "dated1800s": 223,
+   "dated1900to1949": 101,
+   "oldestDatedYear": 1720,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     57
+    ],
+    [
+     "Colonial Revival",
+     49
+    ],
+    [
+     "Italianate",
+     44
+    ],
+    [
+     "Federal",
+     44
+    ],
+    [
+     "Craftsman",
+     22
+    ],
+    [
+     "Georgian",
+     14
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Shirley Center Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Shirley Center Historic District",
+    "Shirley Shaker Village",
+    "Shirley Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    114,
+    159
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "26",
+  "27",
+  "32",
+  "33",
+  "35",
+  "38",
+  "39",
+  "40",
+  "44",
+  "47",
+  "49",
+  "57",
+  "60",
+  "68",
+  "76",
+  "77",
+  "101",
+  "114",
+  "116",
+  "136",
+  "159",
+  "223",
+  "253",
+  "266",
+  "277",
+  "318",
+  "356",
+  "411",
+  "487",
+  "780",
+  "1122",
+  "1651",
+  "1720",
+  "1984",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "2277",
+  "2413",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "427600"
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "town": "Marlborough",
+ "state": "MA",
+ "slug": "marlborough",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 22,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Southborough",
+   "slug": "southborough",
+   "miles": 3,
+   "direction": "southeast"
+  },
+  {
+   "town": "Hudson",
+   "slug": "hudson",
+   "miles": 3,
+   "direction": "north"
+  },
+  {
+   "town": "Northborough",
+   "slug": "northborough",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Berlin",
+   "slug": "berlin",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Westborough",
+   "slug": "westborough",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Bolton",
+   "slug": "bolton",
+   "miles": 7,
+   "direction": "northwest"
+  },
+  {
+   "town": "Stow",
+   "slug": "stow",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Ashland",
+   "slug": "ashland",
+   "miles": 7,
+   "direction": "southeast"
+  }
+ ],
+ "measured": {
+  "elevationFt": 391,
+  "milesFromCoast": 30,
+  "housing": {
+   "homes": 17247,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 30,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 56,
+   "pctSingleFamily": 44,
+   "pctIn2to4FamilyBuildings": 17,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 2,
+    "1950s": 7,
+    "1960s": 15,
+    "1970s": 11,
+    "1980s": 16,
+    "1990s": 11,
+    "2000s": 7,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7513,
+   "attached": 1271,
+   "two": 1620,
+   "threeFour": 1350,
+   "fivePlus": 4941,
+   "mobile": 552,
+   "total": 17247
+  },
+  "heating": {
+   "occupiedHomes": 16665,
+   "homes": {
+    "gas": 10174,
+    "bottled": 559,
+    "electric": 3682,
+    "oil": 1860,
+    "wood": 31,
+    "solar": 11,
+    "other": 174,
+    "none": 174
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 3,
+    "electric": 22,
+    "oil": 11,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 513100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1217,
+   "datedBefore1800": 55,
+   "dated1800s": 817,
+   "dated1900to1949": 292,
+   "oldestDatedYear": 1657,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     179
+    ],
+    [
+     "Italianate",
+     126
+    ],
+    [
+     "Colonial Revival",
+     121
+    ],
+    [
+     "Victorian Eclectic",
+     89
+    ],
+    [
+     "Greek Revival",
+     84
+    ],
+    [
+     "Bungalow",
+     53
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Monument Square Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Marlborough Center Historic District",
+    "Pleasant Street Historic District",
+    "Wachusett Aqueduct Linear District",
+    "West Main Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    115,
+    155
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "5",
+  "6",
+  "7",
+  "01",
+  "03",
+  "10",
+  "11",
+  "15",
+  "16",
+  "17",
+  "21",
+  "22",
+  "29",
+  "30",
+  "31",
+  "35",
+  "44",
+  "48",
+  "50",
+  "53",
+  "55",
+  "56",
+  "57",
+  "61",
+  "84",
+  "89",
+  "115",
+  "118",
+  "121",
+  "126",
+  "136",
+  "155",
+  "174",
+  "179",
+  "292",
+  "391",
+  "552",
+  "559",
+  "780",
+  "817",
+  "1217",
+  "1271",
+  "1350",
+  "1620",
+  "1657",
+  "1860",
+  "1974",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "3682",
+  "4941",
+  "7513",
+  "10174",
+  "16665",
+  "17247",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "513100"
+ ]
+}

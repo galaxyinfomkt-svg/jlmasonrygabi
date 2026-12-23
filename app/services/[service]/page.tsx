@@ -8,7 +8,6 @@ import {
   Camera,
   CheckCircle2,
   Clock,
-  DollarSign,
   MapPin,
   Phone,
   ShieldCheck,
@@ -26,6 +25,8 @@ import Footer from "@/components/Footer";
 import PageBreadcrumb from "@/components/PageBreadcrumb";
 import LeadConnectorForm from "@/components/LeadConnectorForm";
 import QuoteModal from "@/components/QuoteModal";
+import LocalBody, { plainFaqs } from "@/components/LocalBody";
+import { servicePage } from "@/lib/local-pages";
 
 export function generateStaticParams() {
   return serviceMeta.map((s) => ({ service: s.slug }));
@@ -46,8 +47,10 @@ export async function generateMetadata({
   const label = TITLE_LABEL[svc.slug] ?? svc.shortLabel;
   const title = `${label} in Woburn, MA | JL Masonry`;
   const longDesc = `Expert ${svc.searchPhrase} serving 109+ cities across Eastern Massachusetts. ${svc.longLabel} built to last. Free estimates: ${site.phone}.`;
-  const description =
-    longDesc.length <= 155
+  const lpMeta = servicePage(svc.slug)?.meta;
+  const description = lpMeta
+    ? lpMeta
+    : longDesc.length <= 155
       ? longDesc
       : `${svc.longLabel} across Eastern Massachusetts, built to last. Free estimates: ${site.phone}.`;
 
@@ -86,14 +89,17 @@ export default async function ServicePage({
 
   const baseService = servicesData.find((s) => s.slug === svc.slug);
   const photos = getServicePhotos(svc.slug);
+  // Authored text for this service (data/local/_service/<service>.json), if written yet.
+  const lp = servicePage(svc.slug);
+  const pageFaqs = lp ? plainFaqs(lp) : svc.faqs;
 
   const topCities = cities.slice(0, 12);
   const hasCityPages = svc.cityPages !== false;
 
-  const faqSchema = svc.faqs.length > 0 && {
+  const faqSchema = pageFaqs.length > 0 && {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: svc.faqs.map((f) => ({
+    mainEntity: pageFaqs.map((f) => ({
       "@type": "Question",
       name: f.q,
       acceptedAnswer: { "@type": "Answer", text: f.a },
@@ -208,7 +214,9 @@ export default async function ServicePage({
               </h1>
 
               <p className="mt-6 text-base lg:text-lg text-brand-light/80 leading-relaxed text-pretty max-w-xl">
-                {baseService?.description || svc.whyNow}
+                {lp
+                  ? `${svc.longLabel} for homes and properties in Woburn and across Eastern Massachusetts.`
+                  : baseService?.description || svc.whyNow}
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -332,7 +340,13 @@ export default async function ServicePage({
       {/* DETAIL */}
       <section className="bg-brand-dark py-16 lg:py-24">
         <div className="container-edge grid lg:grid-cols-[1.5fr_1fr] gap-10 lg:gap-14">
+          {lp ? (
+            <main id="main">
+              <LocalBody page={lp} faqTitle={`${svc.shortLabel} questions, answered`} />
+            </main>
+          ) : (
           <div className="space-y-12">
+            <main id="main" className="space-y-12">
             <div>
               <h2 className="font-display text-brand-light text-2xl lg:text-3xl">
                 Common {svc.shortLabel.toLowerCase()} problems we solve
@@ -404,6 +418,8 @@ export default async function ServicePage({
               </div>
             </div>
 
+            </main>
+
             {svc.faqs.length > 0 && (
               <div>
                 <h2 className="font-display text-brand-light text-2xl lg:text-3xl">
@@ -420,19 +436,21 @@ export default async function ServicePage({
               </div>
             )}
           </div>
+          )}
 
           <aside className="space-y-6">
+            {!lp && (
             <div className="p-6 bg-brand-stone border border-white/10 rounded-sm">
               <h3 className="font-display text-xl text-brand-light mb-4">
                 {svc.shortLabel} at a glance
               </h3>
               <dl className="space-y-3 text-sm">
                 <Row icon={Clock} label="Duration" value={svc.durationTypical} />
-                <Row icon={DollarSign} label="Cost range" value={svc.costRange} />
                 <Row icon={BadgeCheck} label="Best season" value={svc.bestSeason} />
                 <Row icon={ShieldCheck} label="Lifespan" value={svc.lifespan} />
               </dl>
             </div>
+            )}
 
             {/* Sidebar image */}
             {photos.gallery.length > 2 && (

@@ -1,0 +1,277 @@
+{
+ "town": "Newton",
+ "state": "MA",
+ "slug": "newton",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 10,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Watertown",
+   "slug": "watertown",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Waltham",
+   "slug": "waltham",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Needham",
+   "slug": "needham",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Belmont",
+   "slug": "belmont",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Brookline",
+   "slug": "brookline",
+   "miles": 5,
+   "direction": "east"
+  },
+  {
+   "town": "Wellesley",
+   "slug": "wellesley",
+   "miles": 5,
+   "direction": "southwest"
+  },
+  {
+   "town": "Weston",
+   "slug": "weston",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Cambridge",
+   "slug": "cambridge",
+   "miles": 6,
+   "direction": "northeast"
+  }
+ ],
+ "measured": {
+  "elevationFt": 99,
+  "milesFromCoast": 13,
+  "housing": {
+   "homes": 33959,
+   "typicalYearBuilt": 1942,
+   "pctBuiltBefore1940": 49,
+   "pctBuiltBefore1960": 67,
+   "pctBuiltBefore1980": 80,
+   "pctOwnerOccupied": 70,
+   "pctSingleFamily": 55,
+   "pctIn2to4FamilyBuildings": 21,
+   "pctByDecade": {
+    "pre1940": 49,
+    "1940s": 6,
+    "1950s": 12,
+    "1960s": 7,
+    "1970s": 6,
+    "1980s": 5,
+    "1990s": 3,
+    "2000s": 6,
+    "2010s": 5,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 18620,
+   "attached": 2576,
+   "two": 5277,
+   "threeFour": 1703,
+   "fivePlus": 5783,
+   "mobile": 0,
+   "total": 33959
+  },
+  "heating": {
+   "occupiedHomes": 32194,
+   "homes": {
+    "gas": 22758,
+    "bottled": 732,
+    "electric": 4311,
+    "oil": 4082,
+    "wood": 39,
+    "solar": 41,
+    "other": 93,
+    "none": 138
+   },
+   "pct": {
+    "gas": 71,
+    "bottled": 2,
+    "electric": 13,
+    "oil": 13
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1264900,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2010-07-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 7333,
+   "datedBefore1800": 34,
+   "dated1800s": 3433,
+   "dated1900to1949": 2819,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     1906
+    ],
+    [
+     "Queen Anne",
+     798
+    ],
+    [
+     "Postwar Traditional",
+     704
+    ],
+    [
+     "Ranch",
+     522
+    ],
+    [
+     "Italianate",
+     388
+    ],
+    [
+     "Shingle Style",
+     367
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Auburndale Local Historic District",
+    "Chestnut Hill Historic District",
+    "Dupee Estate",
+    "Lasell Neighborhood Historic District",
+    "Newton Upper Falls Historic District",
+    "Newtonville Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Brae Burn Road Historic District",
+    "Charles River Reservation Parkways",
+    "Chestnut Hill Historic District",
+    "Cochituate Aqueduct Linear District",
+    "Commonwealth Avenue Historic District",
+    "Crystal Lake and Pleasant Street Historic District",
+    "Day Estate Historic District",
+    "Farlow Hill Historic District",
+    "Farlow and Kenrick Parks Historic District",
+    "Gray Cliff Historic District",
+    "Hammond Pond Parkway",
+    "Hyde Avenue Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    102,
+    144
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "21",
+  "26",
+  "30",
+  "34",
+  "39",
+  "40",
+  "41",
+  "48",
+  "49",
+  "55",
+  "67",
+  "70",
+  "71",
+  "80",
+  "93",
+  "99",
+  "102",
+  "119",
+  "127",
+  "138",
+  "144",
+  "367",
+  "388",
+  "522",
+  "704",
+  "732",
+  "780",
+  "798",
+  "1650",
+  "1703",
+  "1906",
+  "1942",
+  "1991",
+  "2010",
+  "2020",
+  "2024",
+  "2026",
+  "2576",
+  "2819",
+  "3433",
+  "4082",
+  "4311",
+  "5277",
+  "5783",
+  "7333",
+  "18620",
+  "22758",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "32194",
+  "33959",
+  "1264900"
+ ]
+}

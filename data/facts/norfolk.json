@@ -1,0 +1,257 @@
+{
+ "town": "Norfolk",
+ "state": "MA",
+ "slug": "norfolk",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 26,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Wrentham",
+   "slug": "wrentham",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Millis",
+   "slug": "millis",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Medway",
+   "slug": "medway",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Walpole",
+   "slug": "walpole",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Franklin",
+   "slug": "franklin",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Medfield",
+   "slug": "medfield",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Foxborough",
+   "slug": "foxborough",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Sharon",
+   "slug": "sharon",
+   "miles": 8,
+   "direction": "east"
+  }
+ ],
+ "measured": {
+  "elevationFt": 211,
+  "milesFromCoast": 23,
+  "housing": {
+   "homes": 3557,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 8,
+   "pctBuiltBefore1960": 17,
+   "pctBuiltBefore1980": 41,
+   "pctOwnerOccupied": 95,
+   "pctSingleFamily": 91,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 8,
+    "1940s": 4,
+    "1950s": 6,
+    "1960s": 7,
+    "1970s": 17,
+    "1980s": 23,
+    "1990s": 12,
+    "2000s": 6,
+    "2010s": 16,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3231,
+   "attached": 198,
+   "two": 62,
+   "threeFour": 32,
+   "fivePlus": 34,
+   "mobile": 0,
+   "total": 3557
+  },
+  "heating": {
+   "occupiedHomes": 3453,
+   "homes": {
+    "gas": 648,
+    "bottled": 368,
+    "electric": 177,
+    "oil": 2177,
+    "wood": 22,
+    "solar": 11,
+    "other": 50
+   },
+   "pct": {
+    "gas": 19,
+    "bottled": 11,
+    "electric": 5,
+    "oil": 63,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 725200,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 319,
+   "datedBefore1800": 65,
+   "dated1800s": 136,
+   "dated1900to1949": 71,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     26
+    ],
+    [
+     "Colonial Revival",
+     24
+    ],
+    [
+     "Greek Revival",
+     20
+    ],
+    [
+     "Federal",
+     11
+    ],
+    [
+     "Colonial",
+     9
+    ],
+    [
+     "Four-square",
+     5
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Rockwood Road Historic District",
+    "Sullivan's Corner Historic District",
+    "Wrentham State School"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 134,
+   "frostNightsRange": [
+    118,
+    155
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "16",
+  "17",
+  "19",
+  "20",
+  "22",
+  "23",
+  "24",
+  "26",
+  "32",
+  "34",
+  "35",
+  "40",
+  "41",
+  "49",
+  "50",
+  "62",
+  "63",
+  "65",
+  "71",
+  "91",
+  "95",
+  "118",
+  "121",
+  "134",
+  "136",
+  "155",
+  "177",
+  "198",
+  "211",
+  "319",
+  "368",
+  "648",
+  "780",
+  "1680",
+  "1984",
+  "1991",
+  "2018",
+  "2020",
+  "2024",
+  "2026",
+  "2177",
+  "3231",
+  "3453",
+  "3557",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "725200"
+ ]
+}

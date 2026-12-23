@@ -1,0 +1,261 @@
+{
+ "town": "Sharon",
+ "state": "MA",
+ "slug": "sharon",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 25,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Canton",
+   "slug": "canton",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Walpole",
+   "slug": "walpole",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Stoughton",
+   "slug": "stoughton",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Norwood",
+   "slug": "norwood",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Foxborough",
+   "slug": "foxborough",
+   "miles": 5,
+   "direction": "southwest"
+  },
+  {
+   "town": "Norfolk",
+   "slug": "norfolk",
+   "miles": 8,
+   "direction": "west"
+  },
+  {
+   "town": "Randolph",
+   "slug": "randolph",
+   "miles": 8,
+   "direction": "east"
+  },
+  {
+   "town": "Medfield",
+   "slug": "medfield",
+   "miles": 8,
+   "direction": "northwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 299,
+  "milesFromCoast": 16,
+  "housing": {
+   "homes": 6612,
+   "typicalYearBuilt": 1970,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 39,
+   "pctBuiltBefore1980": 63,
+   "pctOwnerOccupied": 88,
+   "pctSingleFamily": 83,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 3,
+    "1950s": 21,
+    "1960s": 11,
+    "1970s": 13,
+    "1980s": 15,
+    "1990s": 14,
+    "2000s": 5,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5468,
+   "attached": 194,
+   "two": 168,
+   "threeFour": 160,
+   "fivePlus": 622,
+   "mobile": 0,
+   "total": 6612
+  },
+  "heating": {
+   "occupiedHomes": 6393,
+   "homes": {
+    "gas": 4308,
+    "bottled": 92,
+    "electric": 560,
+    "oil": 1332,
+    "wood": 50,
+    "solar": 51
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 1,
+    "electric": 9,
+    "oil": 21,
+    "wood": 1,
+    "solar": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 737100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-07-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 35,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 484,
+   "datedBefore1800": 24,
+   "dated1800s": 147,
+   "dated1900to1949": 218,
+   "oldestDatedYear": 1717,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     110
+    ],
+    [
+     "Queen Anne",
+     48
+    ],
+    [
+     "Bungalow",
+     47
+    ],
+    [
+     "Craftsman",
+     32
+    ],
+    [
+     "Victorian Eclectic",
+     28
+    ],
+    [
+     "Greek Revival",
+     17
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Historic District III",
+    "Sharon Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Borderland Historic District",
+    "Sharon Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 124,
+   "frostNightsRange": [
+    104,
+    144
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "21",
+  "24",
+  "25",
+  "28",
+  "32",
+  "35",
+  "39",
+  "47",
+  "48",
+  "50",
+  "51",
+  "63",
+  "67",
+  "83",
+  "88",
+  "92",
+  "104",
+  "110",
+  "122",
+  "124",
+  "144",
+  "147",
+  "160",
+  "168",
+  "194",
+  "218",
+  "299",
+  "484",
+  "560",
+  "622",
+  "780",
+  "1332",
+  "1717",
+  "1970",
+  "1991",
+  "2017",
+  "2020",
+  "2024",
+  "2025",
+  "2026",
+  "4308",
+  "5468",
+  "6393",
+  "6612",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "737100"
+ ]
+}

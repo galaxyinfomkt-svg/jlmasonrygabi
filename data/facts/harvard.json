@@ -1,0 +1,268 @@
+{
+ "town": "Harvard",
+ "state": "MA",
+ "slug": "harvard",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 22,
+  "direction": "west",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Boxborough",
+   "slug": "boxborough",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Ayer",
+   "slug": "ayer",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Shirley",
+   "slug": "shirley",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Bolton",
+   "slug": "bolton",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Lancaster",
+   "slug": "lancaster",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Littleton",
+   "slug": "littleton",
+   "miles": 6,
+   "direction": "northeast"
+  },
+  {
+   "town": "Stow",
+   "slug": "stow",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Hudson",
+   "slug": "hudson",
+   "miles": 8,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 405,
+  "milesFromCoast": 34,
+  "housing": {
+   "homes": 2256,
+   "typicalYearBuilt": 1975,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 26,
+   "pctBuiltBefore1980": 59,
+   "pctOwnerOccupied": 89,
+   "pctSingleFamily": 86,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 4,
+    "1950s": 7,
+    "1960s": 15,
+    "1970s": 18,
+    "1980s": 16,
+    "1990s": 8,
+    "2000s": 5,
+    "2010s": 10,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1931,
+   "attached": 96,
+   "two": 0,
+   "threeFour": 61,
+   "fivePlus": 168,
+   "mobile": 0,
+   "total": 2256
+  },
+  "heating": {
+   "occupiedHomes": 2073,
+   "homes": {
+    "gas": 321,
+    "bottled": 207,
+    "electric": 234,
+    "oil": 1132,
+    "wood": 46,
+    "solar": 17,
+    "other": 86,
+    "none": 30
+   },
+   "pct": {
+    "gas": 15,
+    "bottled": 10,
+    "electric": 11,
+    "oil": 55,
+    "wood": 2,
+    "solar": 1,
+    "other": 4,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 833600,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 411,
+   "datedBefore1800": 49,
+   "dated1800s": 134,
+   "dated1900to1949": 146,
+   "oldestDatedYear": 1668,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     87
+    ],
+    [
+     "Federal",
+     39
+    ],
+    [
+     "Greek Revival",
+     39
+    ],
+    [
+     "Colonial",
+     15
+    ],
+    [
+     "Victorian Eclectic",
+     14
+    ],
+    [
+     "Georgian",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Fort Devens Historic District",
+    "Harvard Common Historic District",
+    "Harvard Shaker Village Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Fort Devens Historic District",
+    "Fruitlands Museum Historic District",
+    "Harvard Center Historic District",
+    "Harvard Shaker Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 133,
+   "frostNightsRange": [
+    110,
+    156
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "22",
+  "26",
+  "30",
+  "31",
+  "34",
+  "35",
+  "39",
+  "46",
+  "47",
+  "49",
+  "50",
+  "55",
+  "59",
+  "61",
+  "86",
+  "87",
+  "89",
+  "96",
+  "110",
+  "116",
+  "133",
+  "134",
+  "146",
+  "156",
+  "168",
+  "207",
+  "234",
+  "321",
+  "405",
+  "411",
+  "780",
+  "1132",
+  "1668",
+  "1931",
+  "1975",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2025",
+  "2026",
+  "2073",
+  "2256",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "833600"
+ ]
+}

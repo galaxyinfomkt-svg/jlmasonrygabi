@@ -1,0 +1,259 @@
+{
+ "town": "Clinton",
+ "state": "MA",
+ "slug": "clinton",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 27,
+  "direction": "west",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Boylston",
+   "slug": "boylston",
+   "miles": 2,
+   "direction": "southwest"
+  },
+  {
+   "town": "Lancaster",
+   "slug": "lancaster",
+   "miles": 3,
+   "direction": "north"
+  },
+  {
+   "town": "Berlin",
+   "slug": "berlin",
+   "miles": 3,
+   "direction": "southeast"
+  },
+  {
+   "town": "Bolton",
+   "slug": "bolton",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Sterling",
+   "slug": "sterling",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Hudson",
+   "slug": "hudson",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "West Boylston",
+   "slug": "west-boylston",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Northborough",
+   "slug": "northborough",
+   "miles": 7,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 364,
+  "milesFromCoast": 37,
+  "housing": {
+   "homes": 6977,
+   "typicalYearBuilt": 1956,
+   "pctBuiltBefore1940": 37,
+   "pctBuiltBefore1960": 54,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 55,
+   "pctSingleFamily": 40,
+   "pctIn2to4FamilyBuildings": 24,
+   "pctByDecade": {
+    "pre1940": 37,
+    "1940s": 5,
+    "1950s": 12,
+    "1960s": 7,
+    "1970s": 11,
+    "1980s": 13,
+    "1990s": 4,
+    "2000s": 7,
+    "2010s": 4,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2821,
+   "attached": 773,
+   "two": 602,
+   "threeFour": 1067,
+   "fivePlus": 1639,
+   "mobile": 75,
+   "total": 6977
+  },
+  "heating": {
+   "occupiedHomes": 6758,
+   "homes": {
+    "gas": 2803,
+    "bottled": 472,
+    "electric": 1510,
+    "oil": 1923,
+    "solar": 13,
+    "other": 37
+   },
+   "pct": {
+    "gas": 41,
+    "bottled": 7,
+    "electric": 22,
+    "oil": 28,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 387300,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 349,
+   "datedBefore1800": 8,
+   "dated1800s": 211,
+   "dated1900to1949": 100,
+   "oldestDatedYear": 1730,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     57
+    ],
+    [
+     "Victorian Eclectic",
+     25
+    ],
+    [
+     "Colonial Revival",
+     24
+    ],
+    [
+     "Second Empire",
+     22
+    ],
+    [
+     "Queen Anne",
+     19
+    ],
+    [
+     "Greek Revival",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Bigelow Carpet Company Woolen Mills",
+    "Bigelow Carpet Mill",
+    "Clinton Central Business District",
+    "Clinton Wire Cloth Company Historic District",
+    "Lancaster Mills",
+    "Wachusett Aqueduct Linear District",
+    "Wachusett Dam Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    114,
+    157
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "19",
+  "22",
+  "24",
+  "25",
+  "27",
+  "28",
+  "30",
+  "35",
+  "37",
+  "40",
+  "41",
+  "47",
+  "50",
+  "54",
+  "55",
+  "57",
+  "72",
+  "75",
+  "100",
+  "114",
+  "117",
+  "136",
+  "157",
+  "211",
+  "349",
+  "364",
+  "472",
+  "602",
+  "773",
+  "780",
+  "1067",
+  "1510",
+  "1639",
+  "1730",
+  "1923",
+  "1956",
+  "1991",
+  "2020",
+  "2024",
+  "2026",
+  "2803",
+  "2821",
+  "6758",
+  "6977",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "387300"
+ ]
+}

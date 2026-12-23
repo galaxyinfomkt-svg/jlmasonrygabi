@@ -1,0 +1,257 @@
+{
+ "town": "Webster",
+ "state": "MA",
+ "slug": "webster",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 48,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Dudley",
+   "slug": "dudley",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Oxford",
+   "slug": "oxford",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Douglas",
+   "slug": "douglas",
+   "miles": 7,
+   "direction": "east"
+  },
+  {
+   "town": "Charlton",
+   "slug": "charlton",
+   "miles": 7,
+   "direction": "northwest"
+  },
+  {
+   "town": "Sutton",
+   "slug": "sutton",
+   "miles": 9,
+   "direction": "northeast"
+  },
+  {
+   "town": "Auburn",
+   "slug": "auburn",
+   "miles": 10,
+   "direction": "north"
+  },
+  {
+   "town": "Millbury",
+   "slug": "millbury",
+   "miles": 12,
+   "direction": "northeast"
+  },
+  {
+   "town": "Uxbridge",
+   "slug": "uxbridge",
+   "miles": 13,
+   "direction": "east"
+  }
+ ],
+ "measured": {
+  "elevationFt": 457,
+  "milesFromCoast": 51,
+  "housing": {
+   "homes": 8229,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 30,
+   "pctBuiltBefore1960": 48,
+   "pctBuiltBefore1980": 66,
+   "pctOwnerOccupied": 60,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 31,
+   "pctByDecade": {
+    "pre1940": 30,
+    "1940s": 7,
+    "1950s": 11,
+    "1960s": 12,
+    "1970s": 7,
+    "1980s": 13,
+    "1990s": 11,
+    "2000s": 8,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4329,
+   "attached": 265,
+   "two": 1068,
+   "threeFour": 1461,
+   "fivePlus": 1087,
+   "mobile": 19,
+   "total": 8229
+  },
+  "heating": {
+   "occupiedHomes": 7677,
+   "homes": {
+    "gas": 2197,
+    "bottled": 279,
+    "electric": 2163,
+    "oil": 2758,
+    "wood": 122,
+    "other": 158
+   },
+   "pct": {
+    "gas": 29,
+    "bottled": 4,
+    "electric": 28,
+    "oil": 36,
+    "wood": 2,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 361500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 370,
+   "datedBefore1800": 6,
+   "dated1800s": 237,
+   "dated1900to1949": 101,
+   "oldestDatedYear": 1718,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     90
+    ],
+    [
+     "Colonial Revival",
+     37
+    ],
+    [
+     "Italianate",
+     22
+    ],
+    [
+     "Victorian Eclectic",
+     22
+    ],
+    [
+     "Federal",
+     20
+    ],
+    [
+     "Queen Anne",
+     20
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Main Street Historic District",
+    "Webster Municipal Building",
+    "Webster Municipal Buildings Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 143,
+   "frostNightsRange": [
+    119,
+    160
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "19",
+  "20",
+  "22",
+  "28",
+  "29",
+  "30",
+  "31",
+  "35",
+  "36",
+  "37",
+  "48",
+  "50",
+  "51",
+  "53",
+  "60",
+  "66",
+  "90",
+  "101",
+  "119",
+  "122",
+  "143",
+  "158",
+  "160",
+  "237",
+  "265",
+  "279",
+  "370",
+  "457",
+  "780",
+  "1068",
+  "1087",
+  "1461",
+  "1718",
+  "1962",
+  "1991",
+  "2018",
+  "2020",
+  "2024",
+  "2026",
+  "2163",
+  "2197",
+  "2758",
+  "4329",
+  "7677",
+  "8229",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "361500"
+ ]
+}

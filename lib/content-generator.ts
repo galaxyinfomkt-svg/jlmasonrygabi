@@ -80,7 +80,7 @@ export function generateCityService(
   // Headline variants — picked deterministically per combo
   const headlineVariants = [
     `${svc.longLabel} in ${city.name}, ${city.state}`,
-    `${city.name}'s Trusted ${svc.shortLabel} Specialists`,
+    `${svc.shortLabel} Specialists for ${city.name} Homes`,
     `Expert ${svc.shortLabel} Work for ${city.name} Homeowners`,
     `${svc.shortLabel} Construction & Repair in ${city.name}, MA`,
     `Hand-Built ${svc.searchPhrasePlural} in ${city.name}`,
@@ -106,8 +106,8 @@ export function generateCityService(
 
   // Why local — short paragraph specific to JL's local advantage
   const whyLocalVariants = [
-    `We're based in Woburn and reach ${city.name} on a regular schedule. That means same-day callbacks, on-site estimates within 48 hours, and crews that know which materials handle ${city.county} County conditions best.`,
-    `JL Masonry has been serving ${city.name} homeowners for over 15 years. Our crews understand the ${city.architectureStyle.split(",")[0].toLowerCase()} aesthetic that dominates ${neighborhood}, and we stock material samples that match ${city.name}'s historic vocabulary.`,
+    `We're based in Woburn and reach ${city.name} on a regular schedule. That means a free on-site estimate and a crew that knows which materials handle ${city.county} County conditions.`,
+    `JL Masonry works out of Woburn and takes on projects in ${city.name}. Our crews understand the ${city.architectureStyle.split(",")[0].toLowerCase()} aesthetic that dominates ${neighborhood}, and we stock material samples that match ${city.name}'s historic vocabulary.`,
     `Choosing a ${svc.shortLabel.toLowerCase()} contractor in ${city.name} means choosing someone who'll show up. We do — and the same crew you meet at the estimate is the crew that builds the project.`,
   ];
   const whyLocal = pick(whyLocalVariants, seed, "w");
@@ -135,10 +135,10 @@ export function generateCityService(
     // (original 5-step narrative, kept as the baseline for ~1/3 of pages)
     [
       `Free on-site estimate at your ${city.name} property — we walk the site, listen, and ask the right questions.`,
-      `Written quote within 48 hours with materials, scope, schedule, and price — itemized, in plain English.`,
+      `Written quote with materials, scope, and schedule, itemized and in plain English.`,
       `Permits and town coordination handled by us (${city.county} County conservation, historic, and wetlands overlays where applicable).`,
       `Hand-built by our crew — daily site cleanup, daily progress photos, foreman on-site every working day.`,
-      `Final walk-through with you, punch list addressed, and written workmanship warranty in your hands before we leave.`,
+      `Final walk-through with you, punch list addressed, and the site cleaned before we leave.`,
     ],
     // Variant 2 — "Discovery → Design → Schedule → Install → Warranty"
     // (re-frames the same workflow with a design-led narrative)
@@ -147,24 +147,24 @@ export function generateCityService(
       `Design and material selection — samples brought to your home so the colors and textures match the ${city.architectureStyle.split(",")[0].toLowerCase()} character of your block.`,
       `Schedule locked in writing — a real start date, a real end date, and the same crew on-site every day.`,
       `Install by our own masons — no day-laborers, no subs we just met. Daily photos sent to you so you always know where the job stands.`,
-      `Written workmanship warranty handed over before we pull off the property — and we answer the phone after the job is done.`,
+      `A final walk-through before we pull off the property, and we answer the phone after the job is done.`,
     ],
     // Variant 3 — "Site visit → Plan → Build → Backed by" (4 steps, faster
     // cadence — useful where homeowners just want a quick mental model)
     [
-      `Site visit at your ${city.name} home — typically within 48 hours of your call.`,
+      `Site visit at your ${city.name} home at a time that suits you.`,
       `Plan and price in writing — materials, scope, schedule, and a firm number you can budget against.`,
       `Hand-laid build — same crew from estimate to final clean-up, never sub-contracted out.`,
-      `Backed by a written warranty plus the local reputation of a Woburn-based shop that's been around since 2010.`,
+      `Handled by a masonry shop based in Woburn.`,
     ],
   ];
   const process = pick(processVariants, seed, "p");
 
   // Closing pitch
   const closingVariants = [
-    `${city.name} homeowners deserve masonry that lasts. ${svc.whyNow} Call (617) 913-9845 or request your free estimate online — we'll be at your property within 48 hours.`,
+    `${city.name} homeowners deserve masonry that lasts. ${svc.whyNow} Call (617) 913-9845 or request your free estimate online.`,
     `Whether you're in ${neighborhood} or ${altNeighborhood}, we'd love to walk your property and give you an honest quote. No deposit, no obligation, no high-pressure sales — just a real number from real masons.`,
-    `${svc.whyNow} Let's talk about your ${city.name} project — call (617) 913-9845 or send a request through the form on this page. Most ${city.name} estimates happen within 48 hours.`,
+    `${svc.whyNow} Let's talk about your ${city.name} project — call (617) 913-9845 or send a request through the form on this page.`,
   ];
   const closingPitch = pick(closingVariants, seed, "c");
 
@@ -185,7 +185,7 @@ export function generateCityService(
 
   const metaDescVariants = [
     `Local ${svc.searchPhrase} serving ${city.name}, ${city.state}. ${svc.searchPhrasePlural[0].toUpperCase() + svc.searchPhrasePlural.slice(1)} built to last every New England winter. Free estimates. Call (617) 913-9845.`,
-    `JL Masonry builds custom ${svc.searchPhrasePlural} in ${city.name}, MA. ${city.county} County's trusted mason. Free quote in 48 hours.`,
+    `JL Masonry builds custom ${svc.searchPhrasePlural} in ${city.name}, MA. ${city.county} County mason. Free on-site quote.`,
     `Expert ${svc.searchPhrasePlural} for ${city.name} homeowners. Serving ${neighborhood}, ${altNeighborhood} & all of ${city.name}. Call (617) 913-9845 for a free estimate.`,
   ];
   const metaDescription = pickFit(
@@ -232,8 +232,8 @@ export function generateCityOverview(city: City) {
   return {
     headline: `Masonry & Hardscape Services in ${city.name}, ${city.state}`,
     subheadline: `Hand-built patios, stone walls, walkways, chimneys, and retaining walls for ${city.name} homeowners. Serving ${neighborhood}, ${altNeighborhood}, and all of ${city.name}, ${city.county} County.`,
-    intro: `JL Masonry & Construction is the trusted masonry contractor for ${city.name}, ${city.state}. From ${neighborhood} to ${altNeighborhood}, we build ${city.architectureStyle.toLowerCase()}-appropriate stonework, patios, retaining walls, and chimneys. ${city.localProof}.`,
-    localContext: `${city.name} (population ${city.population}) sits in ${city.region}. ${city.climateNote}. Our crews are based in Woburn and reach ${city.name} on a regular schedule — usually within 48 hours of your first call.`,
+    intro: `JL Masonry & Construction is a masonry contractor serving ${city.name}, ${city.state}. From ${neighborhood} to ${altNeighborhood}, we build ${city.architectureStyle.toLowerCase()}-appropriate stonework, patios, retaining walls, and chimneys. ${city.localProof}.`,
+    localContext: `${city.name} (population ${city.population}) sits in ${city.region}. ${city.climateNote}. Our crews are based in Woburn and reach ${city.name} on a regular schedule for free on-site estimates.`,
     metaTitle: firstFit(
       [
         `Masonry Contractor in ${city.name}, MA | JL Masonry`,

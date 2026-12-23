@@ -1,0 +1,255 @@
+{
+ "town": "Norwood",
+ "state": "MA",
+ "slug": "norwood",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 20,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Dedham",
+   "slug": "dedham",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Canton",
+   "slug": "canton",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Walpole",
+   "slug": "walpole",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Sharon",
+   "slug": "sharon",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Medfield",
+   "slug": "medfield",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Dover",
+   "slug": "dover",
+   "miles": 6,
+   "direction": "northwest"
+  },
+  {
+   "town": "Needham",
+   "slug": "needham",
+   "miles": 6,
+   "direction": "north"
+  },
+  {
+   "town": "Stoughton",
+   "slug": "stoughton",
+   "miles": 7,
+   "direction": "southeast"
+  }
+ ],
+ "measured": {
+  "elevationFt": 126,
+  "milesFromCoast": 15,
+  "housing": {
+   "homes": 13815,
+   "typicalYearBuilt": 1960,
+   "pctBuiltBefore1940": 25,
+   "pctBuiltBefore1960": 49,
+   "pctBuiltBefore1980": 71,
+   "pctOwnerOccupied": 54,
+   "pctSingleFamily": 47,
+   "pctIn2to4FamilyBuildings": 19,
+   "pctByDecade": {
+    "pre1940": 25,
+    "1940s": 4,
+    "1950s": 20,
+    "1960s": 12,
+    "1970s": 10,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 5,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6460,
+   "attached": 976,
+   "two": 1199,
+   "threeFour": 1461,
+   "fivePlus": 3710,
+   "mobile": 9,
+   "total": 13815
+  },
+  "heating": {
+   "occupiedHomes": 13259,
+   "homes": {
+    "gas": 8215,
+    "bottled": 265,
+    "electric": 2292,
+    "oil": 2299,
+    "wood": 39,
+    "other": 69,
+    "none": 80
+   },
+   "pct": {
+    "gas": 62,
+    "bottled": 2,
+    "electric": 17,
+    "oil": 17,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 651700,
+  "utilities": {
+   "electric": "Norwood Municipal Light Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2019-07-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 303,
+   "datedBefore1800": 9,
+   "dated1800s": 194,
+   "dated1900to1949": 90,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     51
+    ],
+    [
+     "Italianate",
+     45
+    ],
+    [
+     "Victorian Eclectic",
+     30
+    ],
+    [
+     "Queen Anne",
+     27
+    ],
+    [
+     "Greek Revival",
+     20
+    ],
+    [
+     "Classical Revival",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 129,
+   "frostNightsRange": [
+    105,
+    149
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "17",
+  "19",
+  "20",
+  "25",
+  "27",
+  "30",
+  "35",
+  "39",
+  "40",
+  "45",
+  "47",
+  "49",
+  "51",
+  "54",
+  "62",
+  "69",
+  "71",
+  "80",
+  "90",
+  "105",
+  "121",
+  "126",
+  "129",
+  "149",
+  "194",
+  "265",
+  "303",
+  "780",
+  "976",
+  "1199",
+  "1461",
+  "1680",
+  "1960",
+  "1991",
+  "2019",
+  "2020",
+  "2024",
+  "2026",
+  "2292",
+  "2299",
+  "3710",
+  "6460",
+  "8215",
+  "13259",
+  "13815",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "651700"
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "town": "Leominster",
+ "state": "MA",
+ "slug": "leominster",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 31,
+  "direction": "west",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Fitchburg",
+   "slug": "fitchburg",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Lunenburg",
+   "slug": "lunenburg",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Shirley",
+   "slug": "shirley",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Sterling",
+   "slug": "sterling",
+   "miles": 6,
+   "direction": "south"
+  },
+  {
+   "town": "Lancaster",
+   "slug": "lancaster",
+   "miles": 7,
+   "direction": "southeast"
+  },
+  {
+   "town": "Princeton",
+   "slug": "princeton",
+   "miles": 8,
+   "direction": "southwest"
+  },
+  {
+   "town": "Clinton",
+   "slug": "clinton",
+   "miles": 8,
+   "direction": "southeast"
+  },
+  {
+   "town": "Ayer",
+   "slug": "ayer",
+   "miles": 9,
+   "direction": "east"
+  }
+ ],
+ "measured": {
+  "elevationFt": 390,
+  "milesFromCoast": 43,
+  "housing": {
+   "homes": 19255,
+   "typicalYearBuilt": 1967,
+   "pctBuiltBefore1940": 23,
+   "pctBuiltBefore1960": 41,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 62,
+   "pctSingleFamily": 47,
+   "pctIn2to4FamilyBuildings": 20,
+   "pctByDecade": {
+    "pre1940": 23,
+    "1940s": 6,
+    "1950s": 13,
+    "1960s": 12,
+    "1970s": 11,
+    "1980s": 16,
+    "1990s": 8,
+    "2000s": 7,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8983,
+   "attached": 956,
+   "two": 2003,
+   "threeFour": 1934,
+   "fivePlus": 5129,
+   "mobile": 250,
+   "total": 19255
+  },
+  "heating": {
+   "occupiedHomes": 18483,
+   "homes": {
+    "gas": 6287,
+    "bottled": 409,
+    "electric": 4494,
+    "oil": 6729,
+    "wood": 262,
+    "solar": 5,
+    "other": 158,
+    "none": 139
+   },
+   "pct": {
+    "gas": 34,
+    "bottled": 2,
+    "electric": 24,
+    "oil": 36,
+    "wood": 1,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 380400,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2013-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 60,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 115,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 344,
+   "datedBefore1800": 21,
+   "dated1800s": 206,
+   "dated1900to1949": 100,
+   "oldestDatedYear": 1720,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     54
+    ],
+    [
+     "Queen Anne",
+     50
+    ],
+    [
+     "Federal",
+     31
+    ],
+    [
+     "Italianate",
+     26
+    ],
+    [
+     "Greek Revival",
+     23
+    ],
+    [
+     "Second Empire",
+     23
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Cluett Peabody and Company",
+    "Monument Square Historic District",
+    "Reed, W. S. Toy Company - Wachusett Shirt Company Historic District",
+    "Wachusett Shirt Company",
+    "Whitney, F. A. Carriage Company Complex District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 135,
+   "frostNightsRange": [
+    112,
+    161
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "20",
+  "21",
+  "23",
+  "24",
+  "26",
+  "31",
+  "33",
+  "34",
+  "35",
+  "36",
+  "41",
+  "43",
+  "46",
+  "47",
+  "50",
+  "54",
+  "60",
+  "62",
+  "64",
+  "100",
+  "112",
+  "115",
+  "135",
+  "139",
+  "158",
+  "161",
+  "206",
+  "250",
+  "262",
+  "344",
+  "390",
+  "409",
+  "780",
+  "956",
+  "1720",
+  "1934",
+  "1967",
+  "1991",
+  "2003",
+  "2013",
+  "2020",
+  "2024",
+  "2026",
+  "4494",
+  "5129",
+  "6287",
+  "6729",
+  "8983",
+  "18483",
+  "19255",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "380400"
+ ]
+}

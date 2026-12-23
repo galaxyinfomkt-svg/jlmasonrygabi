@@ -1,0 +1,252 @@
+{
+ "town": "Saugus",
+ "state": "MA",
+ "slug": "saugus",
+ "county": "Essex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 7,
+  "direction": "east",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Melrose",
+   "slug": "melrose",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Lynn",
+   "slug": "lynn",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Malden",
+   "slug": "malden",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Wakefield",
+   "slug": "wakefield",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Stoneham",
+   "slug": "stoneham",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Medford",
+   "slug": "medford",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Peabody",
+   "slug": "peabody",
+   "miles": 6,
+   "direction": "northeast"
+  },
+  {
+   "town": "Reading",
+   "slug": "reading",
+   "miles": 6,
+   "direction": "northwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 21,
+  "milesFromCoast": 5,
+  "housing": {
+   "homes": 11402,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 29,
+   "pctBuiltBefore1960": 47,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 72,
+   "pctSingleFamily": 66,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 29,
+    "1940s": 5,
+    "1950s": 12,
+    "1960s": 14,
+    "1970s": 11,
+    "1980s": 14,
+    "1990s": 4,
+    "2000s": 4,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7476,
+   "attached": 510,
+   "two": 882,
+   "threeFour": 436,
+   "fivePlus": 2050,
+   "mobile": 48,
+   "total": 11402
+  },
+  "heating": {
+   "occupiedHomes": 10958,
+   "homes": {
+    "gas": 6001,
+    "bottled": 231,
+    "electric": 2114,
+    "oil": 2427,
+    "wood": 88,
+    "other": 85,
+    "none": 12
+   },
+   "pct": {
+    "gas": 55,
+    "bottled": 2,
+    "electric": 19,
+    "oil": 22,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 603400,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2016-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 317,
+   "datedBefore1800": 6,
+   "dated1800s": 132,
+   "dated1900to1949": 134,
+   "oldestDatedYear": 1630,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     33
+    ],
+    [
+     "Craftsman",
+     33
+    ],
+    [
+     "Greek Revival",
+     29
+    ],
+    [
+     "Italianate",
+     29
+    ],
+    [
+     "Colonial Revival",
+     28
+    ],
+    [
+     "Queen Anne",
+     22
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Breakheart Reservation Parkways",
+    "Lynn Fells Parkway"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 99,
+   "frostNightsRange": [
+    72,
+    116
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "14",
+  "19",
+  "21",
+  "22",
+  "25",
+  "28",
+  "29",
+  "30",
+  "33",
+  "40",
+  "47",
+  "48",
+  "55",
+  "66",
+  "72",
+  "85",
+  "88",
+  "99",
+  "116",
+  "119",
+  "132",
+  "134",
+  "231",
+  "317",
+  "436",
+  "510",
+  "780",
+  "882",
+  "1630",
+  "1962",
+  "1991",
+  "2016",
+  "2020",
+  "2024",
+  "2026",
+  "2050",
+  "2114",
+  "2427",
+  "6001",
+  "7476",
+  "10958",
+  "11402",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "603400"
+ ]
+}

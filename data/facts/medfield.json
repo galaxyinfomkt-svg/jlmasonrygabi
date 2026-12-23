@@ -1,0 +1,256 @@
+{
+ "town": "Medfield",
+ "state": "MA",
+ "slug": "medfield",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 22,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Millis",
+   "slug": "millis",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Dover",
+   "slug": "dover",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Walpole",
+   "slug": "walpole",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Norfolk",
+   "slug": "norfolk",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Sherborn",
+   "slug": "sherborn",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Norwood",
+   "slug": "norwood",
+   "miles": 5,
+   "direction": "east"
+  },
+  {
+   "town": "Medway",
+   "slug": "medway",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Holliston",
+   "slug": "holliston",
+   "miles": 6,
+   "direction": "west"
+  }
+ ],
+ "measured": {
+  "elevationFt": 186,
+  "milesFromCoast": 20,
+  "housing": {
+   "homes": 4820,
+   "typicalYearBuilt": 1970,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 86,
+   "pctSingleFamily": 81,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 5,
+    "1950s": 9,
+    "1960s": 23,
+    "1970s": 15,
+    "1980s": 10,
+    "1990s": 10,
+    "2000s": 9,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3912,
+   "attached": 246,
+   "two": 177,
+   "threeFour": 70,
+   "fivePlus": 415,
+   "mobile": 0,
+   "total": 4820
+  },
+  "heating": {
+   "occupiedHomes": 4680,
+   "homes": {
+    "gas": 2756,
+    "bottled": 228,
+    "electric": 489,
+    "oil": 1207
+   },
+   "pct": {
+    "gas": 59,
+    "bottled": 5,
+    "electric": 10,
+    "oil": 26
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 911100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 478,
+   "datedBefore1800": 69,
+   "dated1800s": 231,
+   "dated1900to1949": 138,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     48
+    ],
+    [
+     "Queen Anne",
+     44
+    ],
+    [
+     "Greek Revival",
+     42
+    ],
+    [
+     "Federal",
+     27
+    ],
+    [
+     "Italianate",
+     21
+    ],
+    [
+     "Victorian Eclectic",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Clark - Kingsbury Farm Historic District",
+    "Medfield State Hospital",
+    "Medfield Town Center Historic District",
+    "Metcalf, John Historic District",
+    "Vine Lake Cemetery"
+   ],
+   "nationalRegisterDistricts": [
+    "Medfield State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 129,
+   "frostNightsRange": [
+    109,
+    151
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "13",
+  "15",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25",
+  "26",
+  "27",
+  "35",
+  "40",
+  "42",
+  "44",
+  "48",
+  "49",
+  "59",
+  "64",
+  "69",
+  "70",
+  "81",
+  "86",
+  "109",
+  "120",
+  "129",
+  "138",
+  "151",
+  "177",
+  "186",
+  "228",
+  "231",
+  "246",
+  "415",
+  "478",
+  "489",
+  "780",
+  "1207",
+  "1650",
+  "1970",
+  "1991",
+  "2017",
+  "2020",
+  "2024",
+  "2026",
+  "2756",
+  "3912",
+  "4680",
+  "4820",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "911100"
+ ]
+}

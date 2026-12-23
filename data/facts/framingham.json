@@ -1,0 +1,277 @@
+{
+ "town": "Framingham",
+ "state": "MA",
+ "slug": "framingham",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 19,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Ashland",
+   "slug": "ashland",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Natick",
+   "slug": "natick",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Sherborn",
+   "slug": "sherborn",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Holliston",
+   "slug": "holliston",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Southborough",
+   "slug": "southborough",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Wayland",
+   "slug": "wayland",
+   "miles": 6,
+   "direction": "northeast"
+  },
+  {
+   "town": "Wellesley",
+   "slug": "wellesley",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Hopkinton",
+   "slug": "hopkinton",
+   "miles": 6,
+   "direction": "southwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 163,
+  "milesFromCoast": 24,
+  "housing": {
+   "homes": 27918,
+   "typicalYearBuilt": 1966,
+   "pctBuiltBefore1940": 17,
+   "pctBuiltBefore1960": 40,
+   "pctBuiltBefore1980": 73,
+   "pctOwnerOccupied": 55,
+   "pctSingleFamily": 52,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 17,
+    "1940s": 3,
+    "1950s": 19,
+    "1960s": 18,
+    "1970s": 15,
+    "1980s": 9,
+    "1990s": 8,
+    "2000s": 2,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 14534,
+   "attached": 1369,
+   "two": 1154,
+   "threeFour": 2016,
+   "fivePlus": 8845,
+   "mobile": 0,
+   "total": 27918
+  },
+  "heating": {
+   "occupiedHomes": 26803,
+   "homes": {
+    "gas": 12270,
+    "bottled": 581,
+    "electric": 7677,
+    "oil": 5678,
+    "coal": 33,
+    "wood": 162,
+    "solar": 75,
+    "other": 273,
+    "none": 54
+   },
+   "pct": {
+    "gas": 46,
+    "bottled": 2,
+    "electric": 29,
+    "oil": 21,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 627300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2014-01-01",
+   "specialized": "2026-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 953,
+   "datedBefore1800": 56,
+   "dated1800s": 457,
+   "dated1900to1949": 271,
+   "oldestDatedYear": 1662,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     121
+    ],
+    [
+     "Italianate",
+     80
+    ],
+    [
+     "Greek Revival",
+     78
+    ],
+    [
+     "Queen Anne",
+     69
+    ],
+    [
+     "Federal",
+     57
+    ],
+    [
+     "Classical Revival",
+     41
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Brewer, Col. David House",
+    "Framingham Centre Common Historic District",
+    "H. H. Richardson Depot Historic District",
+    "Maynard, Jonathan Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Concord Square Historic District",
+    "Framingham Centre Common Historic District",
+    "Irving Square Historic District",
+    "Saxonville Historic District",
+    "Sudbury Aqueduct Linear District",
+    "Sudbury Dam Historic District",
+    "Weston Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    117,
+    157
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "24",
+  "25",
+  "29",
+  "33",
+  "35",
+  "40",
+  "41",
+  "46",
+  "48",
+  "52",
+  "54",
+  "55",
+  "56",
+  "57",
+  "69",
+  "73",
+  "75",
+  "78",
+  "80",
+  "117",
+  "119",
+  "121",
+  "137",
+  "157",
+  "162",
+  "163",
+  "271",
+  "273",
+  "457",
+  "581",
+  "780",
+  "953",
+  "1154",
+  "1369",
+  "1662",
+  "1966",
+  "1991",
+  "2014",
+  "2016",
+  "2020",
+  "2024",
+  "2026",
+  "5678",
+  "7677",
+  "8845",
+  "12270",
+  "14534",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "26803",
+  "27918",
+  "301.2",
+  "627300"
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "town": "Weston",
+ "state": "MA",
+ "slug": "weston",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 11,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Wayland",
+   "slug": "wayland",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Waltham",
+   "slug": "waltham",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Lincoln",
+   "slug": "lincoln",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Wellesley",
+   "slug": "wellesley",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Newton",
+   "slug": "newton",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Sudbury",
+   "slug": "sudbury",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Watertown",
+   "slug": "watertown",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Natick",
+   "slug": "natick",
+   "miles": 6,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 182,
+  "milesFromCoast": 18,
+  "housing": {
+   "homes": 3969,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 23,
+   "pctBuiltBefore1960": 45,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 88,
+   "pctSingleFamily": 88,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 23,
+    "1940s": 6,
+    "1950s": 16,
+    "1960s": 12,
+    "1970s": 8,
+    "1980s": 8,
+    "1990s": 9,
+    "2000s": 11,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3510,
+   "attached": 70,
+   "two": 69,
+   "threeFour": 31,
+   "fivePlus": 289,
+   "mobile": 0,
+   "total": 3969
+  },
+  "heating": {
+   "occupiedHomes": 3776,
+   "homes": {
+    "gas": 2570,
+    "bottled": 47,
+    "electric": 394,
+    "oil": 741,
+    "other": 15,
+    "none": 9
+   },
+   "pct": {
+    "gas": 68,
+    "bottled": 1,
+    "electric": 10,
+    "oil": 20
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1694400,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1411,
+   "datedBefore1800": 63,
+   "dated1800s": 286,
+   "dated1900to1949": 697,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     486
+    ],
+    [
+     "Contemporary",
+     134
+    ],
+    [
+     "Postwar Traditional",
+     79
+    ],
+    [
+     "Queen Anne",
+     69
+    ],
+    [
+     "Cape",
+     62
+    ],
+    [
+     "Ranch",
+     56
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Crescent Street Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Boston Post Road Historic District",
+    "Case's Corner Historic District",
+    "Charles River Reservation Parkways",
+    "Crescent Street Historic District",
+    "Glen Road Historic District",
+    "Kendal Green Historic District",
+    "Silver Hill Historic District",
+    "Wellington Farm Historic District",
+    "Weston Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    107,
+    152
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "18",
+  "20",
+  "23",
+  "27",
+  "31",
+  "35",
+  "40",
+  "45",
+  "47",
+  "48",
+  "56",
+  "62",
+  "63",
+  "65",
+  "68",
+  "69",
+  "70",
+  "79",
+  "88",
+  "107",
+  "119",
+  "132",
+  "134",
+  "152",
+  "182",
+  "286",
+  "289",
+  "394",
+  "486",
+  "697",
+  "741",
+  "780",
+  "1411",
+  "1650",
+  "1964",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "2570",
+  "3510",
+  "3776",
+  "3969",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "1694400"
+ ]
+}

@@ -37,7 +37,10 @@ export function priceSpecification(costRange: string) {
     : { "@type": "PriceSpecification", minPrice: min, maxPrice: max, priceCurrency: "USD" };
 }
 
-export function offerFor(costRange: string) {
-  const spec = priceSpecification(costRange);
-  return spec ? { "@type": "Offer", priceSpecification: spec } : undefined;
+export function offerFor(costRange: string): undefined {
+  // No price anywhere on the site, schema included (indexacao fase 2, 22/12/2026): the owner has not confirmed
+  // the ranges in lib/service-meta.ts. priceSpecification() stays for when he does.
+  void priceSpecification;
+  void costRange;
+  return undefined;
 }

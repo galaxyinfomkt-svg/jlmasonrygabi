@@ -1,0 +1,262 @@
+{
+ "town": "Melrose",
+ "state": "MA",
+ "slug": "melrose",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 5,
+  "direction": "east",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Stoneham",
+   "slug": "stoneham",
+   "miles": 2,
+   "direction": "northwest"
+  },
+  {
+   "town": "Malden",
+   "slug": "malden",
+   "miles": 2,
+   "direction": "south"
+  },
+  {
+   "town": "Saugus",
+   "slug": "saugus",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Wakefield",
+   "slug": "wakefield",
+   "miles": 3,
+   "direction": "north"
+  },
+  {
+   "town": "Medford",
+   "slug": "medford",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Winchester",
+   "slug": "winchester",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Woburn",
+   "slug": "woburn",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Reading",
+   "slug": "reading",
+   "miles": 5,
+   "direction": "north"
+  }
+ ],
+ "measured": {
+  "elevationFt": 54,
+  "milesFromCoast": 8,
+  "housing": {
+   "homes": 12771,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 52,
+   "pctBuiltBefore1960": 70,
+   "pctBuiltBefore1980": 84,
+   "pctOwnerOccupied": 67,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 14,
+   "pctByDecade": {
+    "pre1940": 52,
+    "1940s": 6,
+    "1950s": 12,
+    "1960s": 7,
+    "1970s": 7,
+    "1980s": 5,
+    "1990s": 2,
+    "2000s": 3,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6772,
+   "attached": 462,
+   "two": 1316,
+   "threeFour": 494,
+   "fivePlus": 3526,
+   "mobile": 151,
+   "total": 12771
+  },
+  "heating": {
+   "occupiedHomes": 12401,
+   "homes": {
+    "gas": 7832,
+    "bottled": 118,
+    "electric": 1755,
+    "oil": 2487,
+    "wood": 10,
+    "other": 93,
+    "none": 106
+   },
+   "pct": {
+    "gas": 63,
+    "bottled": 1,
+    "electric": 14,
+    "oil": 20,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 822900,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 681,
+   "datedBefore1800": 10,
+   "dated1800s": 528,
+   "dated1900to1949": 129,
+   "oldestDatedYear": 1640,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     162
+    ],
+    [
+     "Victorian Eclectic",
+     104
+    ],
+    [
+     "Colonial Revival",
+     99
+    ],
+    [
+     "Italianate",
+     50
+    ],
+    [
+     "Second Empire",
+     48
+    ],
+    [
+     "Greek Revival",
+     28
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Melrose Town Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Lynn Fells Parkway",
+    "Melrose Town Center Historic District",
+    "Middlesex Fells Reservation Parkways"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 114,
+   "frostNightsRange": [
+    89,
+    130
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "20",
+  "26",
+  "28",
+  "30",
+  "40",
+  "48",
+  "49",
+  "50",
+  "52",
+  "53",
+  "54",
+  "63",
+  "67",
+  "70",
+  "84",
+  "89",
+  "93",
+  "99",
+  "104",
+  "106",
+  "114",
+  "118",
+  "119",
+  "129",
+  "130",
+  "151",
+  "162",
+  "462",
+  "494",
+  "528",
+  "681",
+  "780",
+  "1316",
+  "1640",
+  "1755",
+  "1938",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2026",
+  "2487",
+  "3526",
+  "6772",
+  "7832",
+  "12401",
+  "12771",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "822900"
+ ]
+}

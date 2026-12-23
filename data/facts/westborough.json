@@ -1,0 +1,265 @@
+{
+ "town": "Westborough",
+ "state": "MA",
+ "slug": "westborough",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 28,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Northborough",
+   "slug": "northborough",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Shrewsbury",
+   "slug": "shrewsbury",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Southborough",
+   "slug": "southborough",
+   "miles": 5,
+   "direction": "northeast"
+  },
+  {
+   "town": "Hopkinton",
+   "slug": "hopkinton",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Grafton",
+   "slug": "grafton",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Marlborough",
+   "slug": "marlborough",
+   "miles": 6,
+   "direction": "northeast"
+  },
+  {
+   "town": "Upton",
+   "slug": "upton",
+   "miles": 7,
+   "direction": "south"
+  },
+  {
+   "town": "Berlin",
+   "slug": "berlin",
+   "miles": 8,
+   "direction": "north"
+  }
+ ],
+ "measured": {
+  "elevationFt": 304,
+  "milesFromCoast": 34,
+  "housing": {
+   "homes": 8342,
+   "typicalYearBuilt": 1976,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 26,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 62,
+   "pctSingleFamily": 50,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 14,
+    "1970s": 17,
+    "1980s": 9,
+    "1990s": 15,
+    "2000s": 10,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4200,
+   "attached": 591,
+   "two": 423,
+   "threeFour": 433,
+   "fivePlus": 2612,
+   "mobile": 83,
+   "total": 8342
+  },
+  "heating": {
+   "occupiedHomes": 7964,
+   "homes": {
+    "gas": 3904,
+    "bottled": 215,
+    "electric": 2048,
+    "oil": 1601,
+    "wood": 97,
+    "other": 68,
+    "none": 31
+   },
+   "pct": {
+    "gas": 49,
+    "bottled": 3,
+    "electric": 26,
+    "oil": 20,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 685300,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-07-01",
+   "specialized": "2027-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 721,
+   "datedBefore1800": 60,
+   "dated1800s": 496,
+   "dated1900to1949": 115,
+   "oldestDatedYear": 1699,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     153
+    ],
+    [
+     "Greek Revival",
+     118
+    ],
+    [
+     "Federal",
+     63
+    ],
+    [
+     "Queen Anne",
+     51
+    ],
+    [
+     "Colonial Revival",
+     41
+    ],
+    [
+     "Second Empire",
+     40
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Lyman School for Boys",
+    "Vintonville Historic District",
+    "West Main Street Historic District",
+    "Westborough State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    115,
+    156
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "20",
+  "26",
+  "28",
+  "29",
+  "31",
+  "34",
+  "35",
+  "40",
+  "41",
+  "48",
+  "49",
+  "50",
+  "51",
+  "57",
+  "60",
+  "62",
+  "63",
+  "68",
+  "83",
+  "97",
+  "115",
+  "118",
+  "136",
+  "153",
+  "156",
+  "215",
+  "304",
+  "423",
+  "433",
+  "496",
+  "591",
+  "721",
+  "780",
+  "1601",
+  "1699",
+  "1976",
+  "1991",
+  "2018",
+  "2020",
+  "2024",
+  "2026",
+  "2027",
+  "2048",
+  "2612",
+  "3904",
+  "4200",
+  "7964",
+  "8342",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "685300"
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "town": "Waltham",
+ "state": "MA",
+ "slug": "waltham",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 8,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Watertown",
+   "slug": "watertown",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Newton",
+   "slug": "newton",
+   "miles": 3,
+   "direction": "southeast"
+  },
+  {
+   "town": "Belmont",
+   "slug": "belmont",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Weston",
+   "slug": "weston",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Arlington",
+   "slug": "arlington",
+   "miles": 5,
+   "direction": "northeast"
+  },
+  {
+   "town": "Lincoln",
+   "slug": "lincoln",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Lexington",
+   "slug": "lexington",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Wellesley",
+   "slug": "wellesley",
+   "miles": 6,
+   "direction": "southwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 63,
+  "milesFromCoast": 14,
+  "housing": {
+   "homes": 26728,
+   "typicalYearBuilt": 1961,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 49,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 50,
+   "pctSingleFamily": 37,
+   "pctIn2to4FamilyBuildings": 23,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 6,
+    "1950s": 15,
+    "1960s": 11,
+    "1970s": 9,
+    "1980s": 9,
+    "1990s": 7,
+    "2000s": 8,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9898,
+   "attached": 2328,
+   "two": 2921,
+   "threeFour": 3217,
+   "fivePlus": 8310,
+   "mobile": 42,
+   "total": 26728
+  },
+  "heating": {
+   "occupiedHomes": 25498,
+   "homes": {
+    "gas": 13624,
+    "bottled": 736,
+    "electric": 5993,
+    "oil": 4830,
+    "wood": 21,
+    "other": 93,
+    "none": 201
+   },
+   "pct": {
+    "gas": 53,
+    "bottled": 3,
+    "electric": 24,
+    "oil": 19,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 748700,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 907,
+   "datedBefore1800": 21,
+   "dated1800s": 548,
+   "dated1900to1949": 268,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     147
+    ],
+    [
+     "Queen Anne",
+     93
+    ],
+    [
+     "Greek Revival",
+     80
+    ],
+    [
+     "Italianate",
+     80
+    ],
+    [
+     "Second Empire",
+     46
+    ],
+    [
+     "Federal",
+     33
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "American Waltham Watch Company Historic District",
+    "Boston Manufacturing Company Historic District",
+    "Central Square Historic District",
+    "Charles Street Workers' Housing Historic District",
+    "East Main Street Historic District",
+    "Fernald, Walter E. State School",
+    "Lawton Place Historic District",
+    "Lyman Street Historic District",
+    "Metropolitan State Hospital",
+    "Moody Street Historic District",
+    "North Lexington Street Historic District",
+    "Piety Corner Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 129,
+   "frostNightsRange": [
+    107,
+    150
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "14",
+  "15",
+  "19",
+  "21",
+  "23",
+  "24",
+  "27",
+  "28",
+  "30",
+  "33",
+  "37",
+  "40",
+  "42",
+  "46",
+  "48",
+  "49",
+  "50",
+  "53",
+  "63",
+  "69",
+  "80",
+  "93",
+  "107",
+  "119",
+  "129",
+  "147",
+  "150",
+  "201",
+  "268",
+  "548",
+  "736",
+  "780",
+  "907",
+  "1700",
+  "1961",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "2328",
+  "2921",
+  "3217",
+  "4830",
+  "5993",
+  "8310",
+  "9898",
+  "13624",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "25498",
+  "26728",
+  "301.2",
+  "748700"
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "town": "Dover",
+ "state": "MA",
+ "slug": "dover",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 17,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Wellesley",
+   "slug": "wellesley",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Needham",
+   "slug": "needham",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Medfield",
+   "slug": "medfield",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Natick",
+   "slug": "natick",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Sherborn",
+   "slug": "sherborn",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Norwood",
+   "slug": "norwood",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Dedham",
+   "slug": "dedham",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Millis",
+   "slug": "millis",
+   "miles": 7,
+   "direction": "southwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 170,
+  "milesFromCoast": 18,
+  "housing": {
+   "homes": 1998,
+   "typicalYearBuilt": 1970,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 98,
+   "pctSingleFamily": 96,
+   "pctIn2to4FamilyBuildings": 1,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 3,
+    "1950s": 10,
+    "1960s": 27,
+    "1970s": 10,
+    "1980s": 13,
+    "1990s": 8,
+    "2000s": 6,
+    "2010s": 11,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1914,
+   "attached": 47,
+   "two": 0,
+   "threeFour": 10,
+   "fivePlus": 27,
+   "mobile": 0,
+   "total": 1998
+  },
+  "heating": {
+   "occupiedHomes": 1917,
+   "homes": {
+    "gas": 161,
+    "bottled": 181,
+    "electric": 141,
+    "oil": 1367,
+    "other": 67
+   },
+   "pct": {
+    "gas": 8,
+    "bottled": 9,
+    "electric": 7,
+    "oil": 71,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1340300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 160,
+   "datedBefore1800": 32,
+   "dated1800s": 55,
+   "dated1900to1949": 66,
+   "oldestDatedYear": 1685,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     33
+    ],
+    [
+     "Greek Revival",
+     17
+    ],
+    [
+     "Federal",
+     14
+    ],
+    [
+     "Colonial",
+     12
+    ],
+    [
+     "Victorian Eclectic",
+     8
+    ],
+    [
+     "Craftsman",
+     6
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Elm Bank",
+    "Medfield State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    111,
+    154
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "23",
+  "24",
+  "27",
+  "32",
+  "33",
+  "35",
+  "40",
+  "47",
+  "48",
+  "55",
+  "61",
+  "66",
+  "67",
+  "71",
+  "96",
+  "98",
+  "111",
+  "120",
+  "132",
+  "141",
+  "154",
+  "160",
+  "161",
+  "170",
+  "181",
+  "780",
+  "1367",
+  "1685",
+  "1914",
+  "1917",
+  "1970",
+  "1991",
+  "1998",
+  "2017",
+  "2020",
+  "2024",
+  "2026",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "1340300"
+ ]
+}

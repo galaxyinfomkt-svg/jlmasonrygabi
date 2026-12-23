@@ -1,0 +1,258 @@
+{
+ "town": "Northbridge",
+ "state": "MA",
+ "slug": "northbridge",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 34,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Upton",
+   "slug": "upton",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Grafton",
+   "slug": "grafton",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Uxbridge",
+   "slug": "uxbridge",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Hopedale",
+   "slug": "hopedale",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Sutton",
+   "slug": "sutton",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Mendon",
+   "slug": "mendon",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Millbury",
+   "slug": "millbury",
+   "miles": 6,
+   "direction": "northwest"
+  },
+  {
+   "town": "Milford",
+   "slug": "milford",
+   "miles": 7,
+   "direction": "east"
+  }
+ ],
+ "measured": {
+  "elevationFt": 309,
+  "milesFromCoast": 38,
+  "housing": {
+   "homes": 7173,
+   "typicalYearBuilt": 1973,
+   "pctBuiltBefore1940": 25,
+   "pctBuiltBefore1960": 39,
+   "pctBuiltBefore1980": 56,
+   "pctOwnerOccupied": 70,
+   "pctSingleFamily": 56,
+   "pctIn2to4FamilyBuildings": 17,
+   "pctByDecade": {
+    "pre1940": 25,
+    "1940s": 5,
+    "1950s": 10,
+    "1960s": 9,
+    "1970s": 8,
+    "1980s": 14,
+    "1990s": 13,
+    "2000s": 10,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4047,
+   "attached": 953,
+   "two": 706,
+   "threeFour": 507,
+   "fivePlus": 960,
+   "mobile": 0,
+   "total": 7173
+  },
+  "heating": {
+   "occupiedHomes": 6710,
+   "homes": {
+    "gas": 1944,
+    "bottled": 278,
+    "electric": 1063,
+    "oil": 3260,
+    "wood": 113,
+    "other": 52
+   },
+   "pct": {
+    "gas": 29,
+    "bottled": 4,
+    "electric": 16,
+    "oil": 49,
+    "wood": 2,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 448600,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 452,
+   "datedBefore1800": 2,
+   "dated1800s": 204,
+   "dated1900to1949": 34,
+   "oldestDatedYear": 1775,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     76
+    ],
+    [
+     "Queen Anne",
+     58
+    ],
+    [
+     "Colonial Revival",
+     12
+    ],
+    [
+     "Federal",
+     11
+    ],
+    [
+     "Italianate",
+     7
+    ],
+    [
+     "Stick Style",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Whitinsville - Downtown Crossroads Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Blackstone Canal Historic District",
+    "Linwood Historic District",
+    "Rockdale Common Housing District",
+    "Whitinsville Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    119,
+    156
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "25",
+  "29",
+  "34",
+  "35",
+  "38",
+  "39",
+  "40",
+  "49",
+  "52",
+  "56",
+  "58",
+  "70",
+  "76",
+  "113",
+  "119",
+  "137",
+  "156",
+  "204",
+  "278",
+  "309",
+  "452",
+  "507",
+  "706",
+  "780",
+  "953",
+  "960",
+  "1063",
+  "1775",
+  "1944",
+  "1973",
+  "1991",
+  "2017",
+  "2020",
+  "2024",
+  "2026",
+  "3260",
+  "4047",
+  "6710",
+  "7173",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "448600"
+ ]
+}

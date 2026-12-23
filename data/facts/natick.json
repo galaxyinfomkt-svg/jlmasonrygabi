@@ -1,0 +1,267 @@
+{
+ "town": "Natick",
+ "state": "MA",
+ "slug": "natick",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 17,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Wellesley",
+   "slug": "wellesley",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Sherborn",
+   "slug": "sherborn",
+   "miles": 3,
+   "direction": "south"
+  },
+  {
+   "town": "Framingham",
+   "slug": "framingham",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Dover",
+   "slug": "dover",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Wayland",
+   "slug": "wayland",
+   "miles": 6,
+   "direction": "north"
+  },
+  {
+   "town": "Needham",
+   "slug": "needham",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Ashland",
+   "slug": "ashland",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Weston",
+   "slug": "weston",
+   "miles": 6,
+   "direction": "north"
+  }
+ ],
+ "measured": {
+  "elevationFt": 175,
+  "milesFromCoast": 20,
+  "housing": {
+   "homes": 15777,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 45,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 68,
+   "pctSingleFamily": 57,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 8,
+    "1950s": 15,
+    "1960s": 6,
+    "1970s": 10,
+    "1980s": 15,
+    "1990s": 7,
+    "2000s": 7,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9005,
+   "attached": 611,
+   "two": 981,
+   "threeFour": 725,
+   "fivePlus": 4455,
+   "mobile": 0,
+   "total": 15777
+  },
+  "heating": {
+   "occupiedHomes": 15287,
+   "homes": {
+    "gas": 7470,
+    "bottled": 613,
+    "electric": 3603,
+    "oil": 3465,
+    "wood": 33,
+    "solar": 20,
+    "other": 20,
+    "none": 63
+   },
+   "pct": {
+    "gas": 49,
+    "bottled": 4,
+    "electric": 24,
+    "oil": 23
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 821000,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas), National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2025-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 519,
+   "datedBefore1800": 29,
+   "dated1800s": 319,
+   "dated1900to1949": 96,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     61
+    ],
+    [
+     "Victorian Eclectic",
+     58
+    ],
+    [
+     "Colonial Revival",
+     51
+    ],
+    [
+     "Queen Anne",
+     49
+    ],
+    [
+     "Italianate",
+     42
+    ],
+    [
+     "Second Empire",
+     31
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Clark Houses",
+    "Eliot, John Historic District",
+    "Wilson, Henry Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Cochituate Aqueduct Linear District",
+    "Eliot, John Historic District",
+    "Hunnewell Estates Historic District",
+    "Natick Center Historic District",
+    "Sudbury Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 135,
+   "frostNightsRange": [
+    114,
+    155
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "15",
+  "17",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25",
+  "29",
+  "31",
+  "33",
+  "35",
+  "40",
+  "42",
+  "45",
+  "48",
+  "49",
+  "51",
+  "57",
+  "58",
+  "61",
+  "63",
+  "68",
+  "96",
+  "114",
+  "119",
+  "135",
+  "155",
+  "175",
+  "319",
+  "519",
+  "611",
+  "613",
+  "725",
+  "780",
+  "981",
+  "1700",
+  "1968",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2025",
+  "2026",
+  "3465",
+  "3603",
+  "4455",
+  "7470",
+  "9005",
+  "15287",
+  "15777",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "821000"
+ ]
+}

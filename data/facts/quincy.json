@@ -1,0 +1,270 @@
+{
+ "town": "Quincy",
+ "state": "MA",
+ "slug": "quincy",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 17,
+  "direction": "southeast",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Milton",
+   "slug": "milton",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Braintree",
+   "slug": "braintree",
+   "miles": 3,
+   "direction": "south"
+  },
+  {
+   "town": "Weymouth",
+   "slug": "weymouth",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Randolph",
+   "slug": "randolph",
+   "miles": 7,
+   "direction": "south"
+  },
+  {
+   "town": "Brookline",
+   "slug": "brookline",
+   "miles": 8,
+   "direction": "northwest"
+  },
+  {
+   "town": "Dedham",
+   "slug": "dedham",
+   "miles": 8,
+   "direction": "west"
+  },
+  {
+   "town": "Canton",
+   "slug": "canton",
+   "miles": 10,
+   "direction": "southwest"
+  },
+  {
+   "town": "Cambridge",
+   "slug": "cambridge",
+   "miles": 10,
+   "direction": "northwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 36,
+  "milesFromCoast": 4,
+  "housing": {
+   "homes": 48072,
+   "typicalYearBuilt": 1958,
+   "pctBuiltBefore1940": 37,
+   "pctBuiltBefore1960": 52,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 45,
+   "pctSingleFamily": 33,
+   "pctIn2to4FamilyBuildings": 21,
+   "pctByDecade": {
+    "pre1940": 37,
+    "1940s": 7,
+    "1950s": 8,
+    "1960s": 6,
+    "1970s": 10,
+    "1980s": 9,
+    "1990s": 5,
+    "2000s": 6,
+    "2010s": 9,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 15717,
+   "attached": 2415,
+   "two": 5170,
+   "threeFour": 5050,
+   "fivePlus": 19464,
+   "mobile": 221,
+   "total": 48072
+  },
+  "heating": {
+   "occupiedHomes": 45285,
+   "homes": {
+    "gas": 24617,
+    "bottled": 1318,
+    "electric": 13409,
+    "oil": 5414,
+    "wood": 7,
+    "solar": 43,
+    "other": 129,
+    "none": 348
+   },
+   "pct": {
+    "gas": 54,
+    "bottled": 3,
+    "electric": 30,
+    "oil": 12,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 618500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1344,
+   "datedBefore1800": 19,
+   "dated1800s": 329,
+   "dated1900to1949": 826,
+   "oldestDatedYear": 1600,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     501
+    ],
+    [
+     "Queen Anne",
+     98
+    ],
+    [
+     "Four-square",
+     79
+    ],
+    [
+     "Craftsman",
+     58
+    ],
+    [
+     "Italianate",
+     50
+    ],
+    [
+     "Victorian Eclectic",
+     49
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Adams Birthplace Historic District",
+    "Adams National Historic Site Complex",
+    "Quincy Center Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Adams National Historic Site Complex",
+    "Baxter Street Historic District",
+    "Blue Hills Reservation Parkways",
+    "Furnace Brook Parkway",
+    "Mount Wollaston Cemetery",
+    "Quincy Shore Drive"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 97,
+   "frostNightsRange": [
+    71,
+    111
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "17",
+  "19",
+  "21",
+  "23",
+  "30",
+  "33",
+  "36",
+  "37",
+  "40",
+  "43",
+  "45",
+  "49",
+  "50",
+  "51",
+  "52",
+  "54",
+  "58",
+  "68",
+  "71",
+  "79",
+  "97",
+  "98",
+  "111",
+  "121",
+  "129",
+  "221",
+  "329",
+  "348",
+  "501",
+  "780",
+  "826",
+  "1318",
+  "1344",
+  "1600",
+  "1958",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2026",
+  "2415",
+  "5050",
+  "5170",
+  "5414",
+  "13409",
+  "15717",
+  "19464",
+  "24617",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "45285",
+  "48072",
+  "618500"
+ ]
+}

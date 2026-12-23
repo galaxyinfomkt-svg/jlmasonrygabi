@@ -1,0 +1,260 @@
+{
+ "town": "Peabody",
+ "state": "MA",
+ "slug": "peabody",
+ "county": "Essex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 12,
+  "direction": "east",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Salem",
+   "slug": "salem",
+   "miles": 2,
+   "direction": "east"
+  },
+  {
+   "town": "Beverly",
+   "slug": "beverly",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Danvers",
+   "slug": "danvers",
+   "miles": 3,
+   "direction": "north"
+  },
+  {
+   "town": "Lynn",
+   "slug": "lynn",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Saugus",
+   "slug": "saugus",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Wakefield",
+   "slug": "wakefield",
+   "miles": 7,
+   "direction": "west"
+  },
+  {
+   "town": "Reading",
+   "slug": "reading",
+   "miles": 8,
+   "direction": "west"
+  },
+  {
+   "town": "Melrose",
+   "slug": "melrose",
+   "miles": 8,
+   "direction": "southwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 26,
+  "milesFromCoast": 3,
+  "housing": {
+   "homes": 23081,
+   "typicalYearBuilt": 1966,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 40,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 66,
+   "pctSingleFamily": 51,
+   "pctIn2to4FamilyBuildings": 14,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 4,
+    "1950s": 13,
+    "1960s": 18,
+    "1970s": 7,
+    "1980s": 12,
+    "1990s": 7,
+    "2000s": 13,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11700,
+   "attached": 1120,
+   "two": 2055,
+   "threeFour": 1135,
+   "fivePlus": 6526,
+   "mobile": 545,
+   "total": 23081
+  },
+  "heating": {
+   "occupiedHomes": 22390,
+   "homes": {
+    "gas": 11333,
+    "bottled": 732,
+    "electric": 4370,
+    "oil": 5377,
+    "wood": 114,
+    "other": 201,
+    "none": 263
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 3,
+    "electric": 20,
+    "oil": 24,
+    "wood": 1,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 596200,
+  "utilities": {
+   "electric": "Peabody Municipal Light Plant",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2024-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 334,
+   "datedBefore1800": 21,
+   "dated1800s": 238,
+   "dated1900to1949": 65,
+   "oldestDatedYear": 1644,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     67
+    ],
+    [
+     "Italianate",
+     50
+    ],
+    [
+     "Colonial Revival",
+     27
+    ],
+    [
+     "Federal",
+     23
+    ],
+    [
+     "Second Empire",
+     15
+    ],
+    [
+     "Colonial",
+     14
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Peabody Civic Center",
+    "Washington Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 110,
+   "frostNightsRange": [
+    81,
+    127
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "26",
+  "27",
+  "30",
+  "40",
+  "48",
+  "50",
+  "51",
+  "64",
+  "65",
+  "66",
+  "67",
+  "81",
+  "110",
+  "114",
+  "119",
+  "127",
+  "201",
+  "238",
+  "263",
+  "334",
+  "545",
+  "732",
+  "780",
+  "1120",
+  "1135",
+  "1644",
+  "1966",
+  "1991",
+  "2020",
+  "2024",
+  "2026",
+  "2055",
+  "4370",
+  "5377",
+  "6526",
+  "11333",
+  "11700",
+  "22390",
+  "23081",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "596200"
+ ]
+}

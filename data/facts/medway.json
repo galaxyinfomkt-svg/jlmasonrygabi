@@ -1,0 +1,258 @@
+{
+ "town": "Medway",
+ "state": "MA",
+ "slug": "medway",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 26,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Millis",
+   "slug": "millis",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Norfolk",
+   "slug": "norfolk",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Franklin",
+   "slug": "franklin",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Holliston",
+   "slug": "holliston",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Bellingham",
+   "slug": "bellingham",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Medfield",
+   "slug": "medfield",
+   "miles": 6,
+   "direction": "northeast"
+  },
+  {
+   "town": "Milford",
+   "slug": "milford",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Wrentham",
+   "slug": "wrentham",
+   "miles": 6,
+   "direction": "southeast"
+  }
+ ],
+ "measured": {
+  "elevationFt": 192,
+  "milesFromCoast": 25,
+  "housing": {
+   "homes": 4768,
+   "typicalYearBuilt": 1976,
+   "pctBuiltBefore1940": 19,
+   "pctBuiltBefore1960": 32,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 86,
+   "pctSingleFamily": 81,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 19,
+    "1940s": 2,
+    "1950s": 11,
+    "1960s": 10,
+    "1970s": 11,
+    "1980s": 20,
+    "1990s": 16,
+    "2000s": 5,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3851,
+   "attached": 182,
+   "two": 162,
+   "threeFour": 180,
+   "fivePlus": 385,
+   "mobile": 8,
+   "total": 4768
+  },
+  "heating": {
+   "occupiedHomes": 4744,
+   "homes": {
+    "gas": 2283,
+    "bottled": 140,
+    "electric": 479,
+    "oil": 1777,
+    "wood": 33,
+    "other": 32
+   },
+   "pct": {
+    "gas": 48,
+    "bottled": 3,
+    "electric": 10,
+    "oil": 37,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 617300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 405,
+   "datedBefore1800": 32,
+   "dated1800s": 318,
+   "dated1900to1949": 43,
+   "oldestDatedYear": 1730,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     85
+    ],
+    [
+     "Italianate",
+     75
+    ],
+    [
+     "Federal",
+     44
+    ],
+    [
+     "Colonial Revival",
+     18
+    ],
+    [
+     "Victorian Eclectic",
+     13
+    ],
+    [
+     "Queen Anne",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Evergreen Cemetery",
+    "Medway Village Historic District",
+    "Rabbit Hill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    120,
+    159
+   ],
+   "daysNeverAboveFreezing": 22,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25",
+  "26",
+  "32",
+  "33",
+  "35",
+  "37",
+  "40",
+  "43",
+  "44",
+  "48",
+  "50",
+  "54",
+  "75",
+  "81",
+  "85",
+  "86",
+  "120",
+  "137",
+  "140",
+  "159",
+  "162",
+  "180",
+  "182",
+  "192",
+  "318",
+  "385",
+  "405",
+  "479",
+  "780",
+  "1730",
+  "1777",
+  "1976",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2026",
+  "2283",
+  "3851",
+  "4744",
+  "4768",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "617300"
+ ]
+}

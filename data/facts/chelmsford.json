@@ -1,0 +1,264 @@
+{
+ "town": "Chelmsford",
+ "state": "MA",
+ "slug": "chelmsford",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 14,
+  "direction": "northwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Westford",
+   "slug": "westford",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Carlisle",
+   "slug": "carlisle",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Littleton",
+   "slug": "littleton",
+   "miles": 7,
+   "direction": "southwest"
+  },
+  {
+   "town": "Acton",
+   "slug": "acton",
+   "miles": 9,
+   "direction": "southwest"
+  },
+  {
+   "town": "Bedford",
+   "slug": "bedford",
+   "miles": 9,
+   "direction": "southeast"
+  },
+  {
+   "town": "Concord",
+   "slug": "concord",
+   "miles": 10,
+   "direction": "south"
+  },
+  {
+   "town": "Groton",
+   "slug": "groton",
+   "miles": 11,
+   "direction": "west"
+  },
+  {
+   "town": "Burlington",
+   "slug": "burlington",
+   "miles": 11,
+   "direction": "southeast"
+  }
+ ],
+ "measured": {
+  "elevationFt": 244,
+  "milesFromCoast": 25,
+  "housing": {
+   "homes": 13942,
+   "typicalYearBuilt": 1967,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 32,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 82,
+   "pctSingleFamily": 67,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 3,
+    "1950s": 14,
+    "1960s": 25,
+    "1970s": 11,
+    "1980s": 13,
+    "1990s": 7,
+    "2000s": 6,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9302,
+   "attached": 1114,
+   "two": 376,
+   "threeFour": 219,
+   "fivePlus": 2652,
+   "mobile": 265,
+   "total": 13942
+  },
+  "heating": {
+   "occupiedHomes": 13450,
+   "homes": {
+    "gas": 10367,
+    "bottled": 304,
+    "electric": 1409,
+    "oil": 1062,
+    "wood": 37,
+    "solar": 20,
+    "other": 137,
+    "none": 114
+   },
+   "pct": {
+    "gas": 77,
+    "bottled": 2,
+    "electric": 10,
+    "oil": 8,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 593700,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 345,
+   "datedBefore1800": 34,
+   "dated1800s": 223,
+   "dated1900to1949": 50,
+   "oldestDatedYear": 1664,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     39
+    ],
+    [
+     "Greek Revival",
+     35
+    ],
+    [
+     "Federal",
+     31
+    ],
+    [
+     "Colonial Revival",
+     26
+    ],
+    [
+     "Queen Anne",
+     22
+    ],
+    [
+     "Victorian Eclectic",
+     22
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Chelmsford Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Chelmsford Center Historic District",
+    "Middlesex Canal",
+    "Middlesex Canal Historic and Archaeological District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    119,
+    161
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "20",
+  "22",
+  "25",
+  "26",
+  "30",
+  "31",
+  "32",
+  "34",
+  "35",
+  "37",
+  "39",
+  "48",
+  "50",
+  "67",
+  "68",
+  "77",
+  "82",
+  "114",
+  "117",
+  "119",
+  "137",
+  "144",
+  "161",
+  "219",
+  "223",
+  "244",
+  "265",
+  "304",
+  "345",
+  "376",
+  "780",
+  "1062",
+  "1114",
+  "1409",
+  "1664",
+  "1967",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2026",
+  "2652",
+  "9302",
+  "10367",
+  "13450",
+  "13942",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "593700"
+ ]
+}

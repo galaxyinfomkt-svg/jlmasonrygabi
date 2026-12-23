@@ -1,0 +1,260 @@
+{
+ "town": "Acton",
+ "state": "MA",
+ "slug": "acton",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 14,
+  "direction": "west",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Maynard",
+   "slug": "maynard",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Concord",
+   "slug": "concord",
+   "miles": 5,
+   "direction": "east"
+  },
+  {
+   "town": "Littleton",
+   "slug": "littleton",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Boxborough",
+   "slug": "boxborough",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Stow",
+   "slug": "stow",
+   "miles": 5,
+   "direction": "southwest"
+  },
+  {
+   "town": "Carlisle",
+   "slug": "carlisle",
+   "miles": 5,
+   "direction": "northeast"
+  },
+  {
+   "town": "Westford",
+   "slug": "westford",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Sudbury",
+   "slug": "sudbury",
+   "miles": 7,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 267,
+  "milesFromCoast": 26,
+  "housing": {
+   "homes": 9575,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 9,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 75,
+   "pctSingleFamily": 63,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 9,
+    "1940s": 2,
+    "1950s": 13,
+    "1960s": 18,
+    "1970s": 19,
+    "1980s": 10,
+    "1990s": 12,
+    "2000s": 10,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6061,
+   "attached": 790,
+   "two": 248,
+   "threeFour": 178,
+   "fivePlus": 2254,
+   "mobile": 0,
+   "total": 9575
+  },
+  "heating": {
+   "occupiedHomes": 9409,
+   "homes": {
+    "gas": 4896,
+    "bottled": 412,
+    "electric": 1816,
+    "oil": 2230,
+    "wood": 55
+   },
+   "pct": {
+    "gas": 52,
+    "bottled": 4,
+    "electric": 19,
+    "oil": 24,
+    "wood": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 807300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 822,
+   "datedBefore1800": 73,
+   "dated1800s": 491,
+   "dated1900to1949": 182,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     112
+    ],
+    [
+     "Greek Revival",
+     105
+    ],
+    [
+     "Italianate",
+     100
+    ],
+    [
+     "Queen Anne",
+     57
+    ],
+    [
+     "Victorian Eclectic",
+     46
+    ],
+    [
+     "Federal",
+     41
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Acton Centre Historic District",
+    "South Acton Village Historic District",
+    "West Acton Village Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Acton Centre Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 138,
+   "frostNightsRange": [
+    116,
+    156
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "4",
+  "5",
+  "6",
+  "7",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "19",
+  "23",
+  "24",
+  "26",
+  "28",
+  "35",
+  "41",
+  "46",
+  "48",
+  "50",
+  "52",
+  "55",
+  "57",
+  "61",
+  "63",
+  "73",
+  "75",
+  "100",
+  "105",
+  "112",
+  "116",
+  "117",
+  "138",
+  "156",
+  "178",
+  "182",
+  "248",
+  "267",
+  "412",
+  "491",
+  "780",
+  "790",
+  "822",
+  "1650",
+  "1816",
+  "1974",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2026",
+  "2230",
+  "2254",
+  "4896",
+  "6061",
+  "9409",
+  "9575",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "807300"
+ ]
+}

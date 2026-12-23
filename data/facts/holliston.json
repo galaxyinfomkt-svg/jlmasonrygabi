@@ -1,0 +1,254 @@
+{
+ "town": "Holliston",
+ "state": "MA",
+ "slug": "holliston",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 24,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Sherborn",
+   "slug": "sherborn",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Millis",
+   "slug": "millis",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Medway",
+   "slug": "medway",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Ashland",
+   "slug": "ashland",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Hopkinton",
+   "slug": "hopkinton",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Framingham",
+   "slug": "framingham",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Medfield",
+   "slug": "medfield",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Milford",
+   "slug": "milford",
+   "miles": 6,
+   "direction": "southwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 194,
+  "milesFromCoast": 26,
+  "housing": {
+   "homes": 5884,
+   "typicalYearBuilt": 1966,
+   "pctBuiltBefore1940": 18,
+   "pctBuiltBefore1960": 36,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 87,
+   "pctSingleFamily": 80,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 18,
+    "1940s": 2,
+    "1950s": 16,
+    "1960s": 24,
+    "1970s": 12,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 5,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4707,
+   "attached": 328,
+   "two": 90,
+   "threeFour": 287,
+   "fivePlus": 451,
+   "mobile": 21,
+   "total": 5884
+  },
+  "heating": {
+   "occupiedHomes": 5684,
+   "homes": {
+    "gas": 3277,
+    "bottled": 144,
+    "electric": 666,
+    "oil": 1550,
+    "wood": 11,
+    "other": 21,
+    "none": 15
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 3,
+    "electric": 12,
+    "oil": 27
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 650300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2015-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 353,
+   "datedBefore1800": 29,
+   "dated1800s": 245,
+   "dated1900to1949": 39,
+   "oldestDatedYear": 1660,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     113
+    ],
+    [
+     "Federal",
+     47
+    ],
+    [
+     "Italianate",
+     31
+    ],
+    [
+     "Colonial Revival",
+     16
+    ],
+    [
+     "Victorian Eclectic",
+     11
+    ],
+    [
+     "Altered beyond recognition",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "East Holliston Historic District",
+    "Hollis, Thomas Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 139,
+   "frostNightsRange": [
+    120,
+    161
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "18",
+  "21",
+  "23",
+  "24",
+  "26",
+  "27",
+  "29",
+  "31",
+  "35",
+  "36",
+  "39",
+  "40",
+  "47",
+  "49",
+  "58",
+  "72",
+  "80",
+  "87",
+  "90",
+  "113",
+  "120",
+  "139",
+  "144",
+  "161",
+  "194",
+  "245",
+  "287",
+  "328",
+  "353",
+  "451",
+  "666",
+  "780",
+  "1550",
+  "1660",
+  "1966",
+  "1991",
+  "2015",
+  "2020",
+  "2024",
+  "2026",
+  "3277",
+  "4707",
+  "5684",
+  "5884",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "650300"
+ ]
+}

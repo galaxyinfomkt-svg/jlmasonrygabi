@@ -8,7 +8,6 @@ import {
   Camera,
   CheckCircle2,
   Clock,
-  DollarSign,
   MapPin,
   Phone,
   ShieldCheck,
@@ -26,6 +25,8 @@ import PageBreadcrumb from "@/components/PageBreadcrumb";
 import CityServiceSchema from "@/components/CityServiceSchema";
 import LeadConnectorForm from "@/components/LeadConnectorForm";
 import QuoteModal from "@/components/QuoteModal";
+import LocalBody, { plainFaqs } from "@/components/LocalBody";
+import { cityServicePage } from "@/lib/local-pages";
 
 export function generateStaticParams() {
   const params: { city: string; service: string }[] = [];
@@ -51,6 +52,8 @@ export async function generateMetadata({
   if (!city || !svc) return {};
 
   const content = generateCityService(city, svc);
+  const lp = cityServicePage(city.slug, svc.slug);
+  if (lp) content.metaDescription = lp.meta;
   const url = `${site.website}/${city.slug}/${svc.slug}`;
   const ogImage = getServicePhotos(svc.slug).hero.src;
 
@@ -89,6 +92,8 @@ export default async function CityServicePage({
   if (!city || !svc || svc.cityPages === false) notFound();
 
   const c = generateCityService(city, svc);
+  // Authored text for this page (data/local/<service>/<city>.json), if written yet.
+  const lp = cityServicePage(city.slug, svc.slug);
   const photos = getServicePhotos(svc.slug);
   const url = `${site.website}/${city.slug}/${svc.slug}`;
 
@@ -101,7 +106,7 @@ export default async function CityServicePage({
 
   return (
     <>
-      <CityServiceSchema city={city} service={svc} url={url} />
+      <CityServiceSchema city={city} service={svc} url={url} faqs={lp ? plainFaqs(lp) : undefined} />
       <Header />
 
       <PageBreadcrumb
@@ -156,7 +161,9 @@ export default async function CityServicePage({
               </h1>
 
               <p className="mt-6 text-base lg:text-lg text-brand-light/80 leading-relaxed text-pretty max-w-xl">
-                {c.subheadline}
+                {lp
+                  ? `${svc.longLabel} for homes and properties in ${city.name}, ${city.county} County.`
+                  : c.subheadline}
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -280,7 +287,19 @@ export default async function CityServicePage({
       {/* Body content */}
       <section className="bg-brand-dark py-16 lg:py-24">
         <div className="container-edge grid lg:grid-cols-[1.5fr_1fr] gap-10 lg:gap-14">
+          {lp ? (
+            <div className="space-y-12">
+              <main id="main">
+                <LocalBody
+                  page={lp}
+                  faqTitle={`Questions about ${svc.shortLabel.toLowerCase()} work in ${city.name}`}
+                />
+              </main>
+              <ClosingCta city={city.name} label={svc.shortLabel} />
+            </div>
+          ) : (
           <div className="space-y-12">
+            <main id="main" className="space-y-12">
             {/* Intro */}
             <div>
               <div className="eyebrow">
@@ -369,6 +388,8 @@ export default async function CityServicePage({
               </ol>
             </div>
 
+            </main>
+
             {/* FAQ */}
             {svc.faqs.length > 0 && (
               <div>
@@ -407,20 +428,22 @@ export default async function CityServicePage({
               </div>
             </div>
           </div>
+          )}
 
           {/* Sidebar */}
           <aside className="space-y-6">
+            {!lp && (
             <div className="p-6 bg-brand-dark border border-white/10 rounded-sm">
               <h4 className="font-display text-xl text-brand-light mb-4">
                 {svc.shortLabel} at a glance
               </h4>
               <dl className="space-y-3 text-sm">
                 <Row icon={Clock} label="Typical duration" value={svc.durationTypical} />
-                <Row icon={DollarSign} label="Cost range" value={svc.costRange} />
                 <Row icon={BadgeCheck} label="Best season" value={svc.bestSeason} />
                 <Row icon={ShieldCheck} label="Lifespan" value={svc.lifespan} />
               </dl>
             </div>
+            )}
 
             <div className="p-6 bg-brand-dark border border-white/10 rounded-sm">
               <h4 className="font-display text-xl text-brand-light mb-4">
@@ -488,6 +511,28 @@ function Row({
           {label}
         </dt>
         <dd className="text-brand-light/90 mt-0.5">{value}</dd>
+      </div>
+    </div>
+  );
+}
+
+function ClosingCta({ city, label }: { city: string; label: string }) {
+  return (
+    <div className="p-7 lg:p-9 bg-brand-dark border border-brand-gold/30 rounded-sm">
+      <h3 className="font-display text-2xl lg:text-3xl text-brand-light">
+        Ready to start your {city} {label.toLowerCase()} project?
+      </h3>
+      <p className="mt-3 text-brand-light/75 leading-relaxed">
+        Call or send a request and we will set up a free on-site estimate.
+      </p>
+      <div className="mt-6 flex flex-wrap gap-3">
+        <a href={site.phoneHref} className="btn-primary">
+          <Phone className="h-4 w-4" />
+          Call {site.phone}
+        </a>
+        <a href="#cs-form" className="btn-ghost">
+          Send a Request <ArrowRight className="h-4 w-4" />
+        </a>
       </div>
     </div>
   );

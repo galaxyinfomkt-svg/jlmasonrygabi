@@ -1,0 +1,263 @@
+{
+ "town": "Bedford",
+ "state": "MA",
+ "slug": "bedford",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 6,
+  "direction": "west",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Lexington",
+   "slug": "lexington",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Burlington",
+   "slug": "burlington",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Concord",
+   "slug": "concord",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Carlisle",
+   "slug": "carlisle",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Lincoln",
+   "slug": "lincoln",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Woburn",
+   "slug": "woburn",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Winchester",
+   "slug": "winchester",
+   "miles": 8,
+   "direction": "east"
+  },
+  {
+   "town": "Acton",
+   "slug": "acton",
+   "miles": 8,
+   "direction": "west"
+  }
+ ],
+ "measured": {
+  "elevationFt": 134,
+  "milesFromCoast": 18,
+  "housing": {
+   "homes": 5970,
+   "typicalYearBuilt": 1976,
+   "pctBuiltBefore1940": 9,
+   "pctBuiltBefore1960": 32,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 69,
+   "pctSingleFamily": 64,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 9,
+    "1940s": 3,
+    "1950s": 20,
+    "1960s": 13,
+    "1970s": 9,
+    "1980s": 7,
+    "1990s": 13,
+    "2000s": 13,
+    "2010s": 12,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3810,
+   "attached": 652,
+   "two": 226,
+   "threeFour": 269,
+   "fivePlus": 1013,
+   "mobile": 0,
+   "total": 5970
+  },
+  "heating": {
+   "occupiedHomes": 5869,
+   "homes": {
+    "gas": 3534,
+    "bottled": 250,
+    "electric": 784,
+    "oil": 1288,
+    "other": 13
+   },
+   "pct": {
+    "gas": 60,
+    "bottled": 4,
+    "electric": 13,
+    "oil": 22
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 898500,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 686,
+   "datedBefore1800": 41,
+   "dated1800s": 235,
+   "dated1900to1949": 279,
+   "oldestDatedYear": 1638,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     174
+    ],
+    [
+     "Greek Revival",
+     53
+    ],
+    [
+     "Victorian Eclectic",
+     52
+    ],
+    [
+     "Postwar Traditional",
+     37
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Cape",
+     29
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Bedford Historic District",
+    "Old Burying Ground"
+   ],
+   "nationalRegisterDistricts": [
+    "Bedford Depot Park Historic District",
+    "Bedford Veterans Administration Hospital Historic",
+    "Historic Wilson Mill - Old Burlington Road",
+    "Old Bedford Center Historic District",
+    "Old Billerica Road Historic District",
+    "Old Burying Ground",
+    "Two Brothers Rocks - Dudley Road Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    108,
+    152
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "18",
+  "20",
+  "22",
+  "29",
+  "30",
+  "32",
+  "33",
+  "37",
+  "41",
+  "48",
+  "50",
+  "52",
+  "53",
+  "54",
+  "60",
+  "64",
+  "69",
+  "108",
+  "118",
+  "132",
+  "134",
+  "152",
+  "174",
+  "226",
+  "235",
+  "250",
+  "269",
+  "279",
+  "652",
+  "686",
+  "780",
+  "784",
+  "1013",
+  "1288",
+  "1638",
+  "1976",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "3534",
+  "3810",
+  "5869",
+  "5970",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "898500"
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "town": "Hopedale",
+ "state": "MA",
+ "slug": "hopedale",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 31,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Milford",
+   "slug": "milford",
+   "miles": 1,
+   "direction": "northeast"
+  },
+  {
+   "town": "Mendon",
+   "slug": "mendon",
+   "miles": 2,
+   "direction": "south"
+  },
+  {
+   "town": "Upton",
+   "slug": "upton",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Bellingham",
+   "slug": "bellingham",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Northbridge",
+   "slug": "northbridge",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Uxbridge",
+   "slug": "uxbridge",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Hopkinton",
+   "slug": "hopkinton",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Medway",
+   "slug": "medway",
+   "miles": 7,
+   "direction": "east"
+  }
+ ],
+ "measured": {
+  "elevationFt": 288,
+  "milesFromCoast": 33,
+  "housing": {
+   "homes": 2336,
+   "typicalYearBuilt": 1959,
+   "pctBuiltBefore1940": 35,
+   "pctBuiltBefore1960": 51,
+   "pctBuiltBefore1980": 59,
+   "pctOwnerOccupied": 80,
+   "pctSingleFamily": 55,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 35,
+    "1940s": 9,
+    "1950s": 6,
+    "1960s": 8,
+    "1970s": 1,
+    "1980s": 26,
+    "1990s": 5,
+    "2000s": 7,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1283,
+   "attached": 602,
+   "two": 154,
+   "threeFour": 33,
+   "fivePlus": 264,
+   "mobile": 0,
+   "total": 2336
+  },
+  "heating": {
+   "occupiedHomes": 2194,
+   "homes": {
+    "gas": 367,
+    "bottled": 32,
+    "electric": 338,
+    "oil": 1430,
+    "wood": 11,
+    "solar": 16
+   },
+   "pct": {
+    "gas": 17,
+    "bottled": 1,
+    "electric": 15,
+    "oil": 65,
+    "wood": 1,
+    "solar": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 466100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2021-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 630,
+   "datedBefore1800": 1,
+   "dated1800s": 225,
+   "dated1900to1949": 331,
+   "oldestDatedYear": 1791,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     187
+    ],
+    [
+     "English Revival",
+     63
+    ],
+    [
+     "Victorian Eclectic",
+     60
+    ],
+    [
+     "Bungalow",
+     59
+    ],
+    [
+     "Greek Revival",
+     32
+    ],
+    [
+     "Postwar Traditional",
+     28
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Bancroft Memorial Library",
+    "Hopedale Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    122,
+    158
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "15",
+  "16",
+  "17",
+  "25",
+  "26",
+  "28",
+  "31",
+  "32",
+  "33",
+  "35",
+  "40",
+  "50",
+  "51",
+  "55",
+  "59",
+  "60",
+  "63",
+  "65",
+  "80",
+  "120",
+  "122",
+  "137",
+  "154",
+  "158",
+  "187",
+  "225",
+  "264",
+  "288",
+  "331",
+  "338",
+  "367",
+  "602",
+  "630",
+  "780",
+  "1283",
+  "1430",
+  "1791",
+  "1959",
+  "1991",
+  "2020",
+  "2021",
+  "2024",
+  "2026",
+  "2194",
+  "2336",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "466100"
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "town": "Winchester",
+ "state": "MA",
+ "slug": "winchester",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 2,
+  "direction": "southeast",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Woburn",
+   "slug": "woburn",
+   "miles": 2,
+   "direction": "northwest"
+  },
+  {
+   "town": "Stoneham",
+   "slug": "stoneham",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Arlington",
+   "slug": "arlington",
+   "miles": 3,
+   "direction": "south"
+  },
+  {
+   "town": "Medford",
+   "slug": "medford",
+   "miles": 3,
+   "direction": "southeast"
+  },
+  {
+   "town": "Melrose",
+   "slug": "melrose",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Malden",
+   "slug": "malden",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Belmont",
+   "slug": "belmont",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Lexington",
+   "slug": "lexington",
+   "miles": 4,
+   "direction": "west"
+  }
+ ],
+ "measured": {
+  "elevationFt": 22,
+  "milesFromCoast": 11,
+  "housing": {
+   "homes": 8521,
+   "typicalYearBuilt": 1954,
+   "pctBuiltBefore1940": 39,
+   "pctBuiltBefore1960": 59,
+   "pctBuiltBefore1980": 78,
+   "pctOwnerOccupied": 82,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 39,
+    "1940s": 6,
+    "1950s": 14,
+    "1960s": 12,
+    "1970s": 7,
+    "1980s": 8,
+    "1990s": 6,
+    "2000s": 4,
+    "2010s": 4,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5875,
+   "attached": 727,
+   "two": 527,
+   "threeFour": 153,
+   "fivePlus": 1203,
+   "mobile": 36,
+   "total": 8521
+  },
+  "heating": {
+   "occupiedHomes": 8340,
+   "homes": {
+    "gas": 4822,
+    "bottled": 145,
+    "electric": 1238,
+    "oil": 2021,
+    "coal": 10,
+    "other": 89,
+    "none": 15
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 2,
+    "electric": 15,
+    "oil": 24,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1215200,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": "2025-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1642,
+   "datedBefore1800": 5,
+   "dated1800s": 691,
+   "dated1900to1949": 728,
+   "oldestDatedYear": 1640,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     488
+    ],
+    [
+     "Queen Anne",
+     193
+    ],
+    [
+     "Craftsman",
+     147
+    ],
+    [
+     "Italianate",
+     86
+    ],
+    [
+     "Victorian Eclectic",
+     70
+    ],
+    [
+     "Garrison Colonial",
+     70
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Everett Avenue - Sheffield Road Historic District",
+    "Firth - Glengarry Historic District",
+    "Middlesex Canal Historic and Archaeological District",
+    "Middlesex Fells Reservation Parkways",
+    "Mystic Valley Parkway",
+    "Wedgemere Historic District",
+    "Winchester Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 118,
+   "frostNightsRange": [
+    96,
+    136
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "22",
+  "24",
+  "27",
+  "30",
+  "36",
+  "39",
+  "40",
+  "49",
+  "58",
+  "59",
+  "69",
+  "70",
+  "78",
+  "82",
+  "86",
+  "89",
+  "96",
+  "118",
+  "119",
+  "136",
+  "145",
+  "147",
+  "153",
+  "193",
+  "488",
+  "527",
+  "691",
+  "727",
+  "728",
+  "780",
+  "1203",
+  "1238",
+  "1640",
+  "1642",
+  "1954",
+  "1991",
+  "2011",
+  "2020",
+  "2021",
+  "2024",
+  "2025",
+  "2026",
+  "4822",
+  "5875",
+  "8340",
+  "8521",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "1215200"
+ ]
+}

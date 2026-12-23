@@ -11,9 +11,11 @@ type Props = {
   city: City;
   service?: ServiceMeta;
   url: string;
+  /** Questions of the authored page (lib/local-pages); replaces the service's generic FAQ in the schema. */
+  faqs?: { q: string; a: string }[];
 };
 
-export default function CityServiceSchema({ city, service, url }: Props) {
+export default function CityServiceSchema({ city, service, url, faqs }: Props) {
   const place = {
     "@context": "https://schema.org",
     "@type": "Place",
@@ -93,12 +95,13 @@ export default function CityServiceSchema({ city, service, url }: Props) {
     ].flat(),
   };
 
+  const faqList = faqs ?? (service ? service.faqs : []);
   const faqSchema =
-    service && service.faqs.length > 0
+    faqList.length > 0
       ? {
           "@context": "https://schema.org",
           "@type": "FAQPage",
-          mainEntity: service.faqs.map((f) => ({
+          mainEntity: faqList.map((f) => ({
             "@type": "Question",
             name: f.q,
             acceptedAnswer: { "@type": "Answer", text: f.a },

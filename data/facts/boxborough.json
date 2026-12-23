@@ -1,0 +1,251 @@
+{
+ "town": "Boxborough",
+ "state": "MA",
+ "slug": "boxborough",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 19,
+  "direction": "west",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Harvard",
+   "slug": "harvard",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Stow",
+   "slug": "stow",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Littleton",
+   "slug": "littleton",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Acton",
+   "slug": "acton",
+   "miles": 5,
+   "direction": "east"
+  },
+  {
+   "town": "Maynard",
+   "slug": "maynard",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Bolton",
+   "slug": "bolton",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Ayer",
+   "slug": "ayer",
+   "miles": 6,
+   "direction": "northwest"
+  },
+  {
+   "town": "Hudson",
+   "slug": "hudson",
+   "miles": 7,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 316,
+  "milesFromCoast": 30,
+  "housing": {
+   "homes": 2353,
+   "typicalYearBuilt": 1989,
+   "pctBuiltBefore1940": 1,
+   "pctBuiltBefore1960": 10,
+   "pctBuiltBefore1980": 46,
+   "pctOwnerOccupied": 73,
+   "pctSingleFamily": 59,
+   "pctIn2to4FamilyBuildings": 1,
+   "pctByDecade": {
+    "pre1940": 1,
+    "1940s": 7,
+    "1950s": 2,
+    "1960s": 11,
+    "1970s": 24,
+    "1980s": 5,
+    "1990s": 29,
+    "2000s": 9,
+    "2010s": 11,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1395,
+   "attached": 115,
+   "two": 16,
+   "threeFour": 0,
+   "fivePlus": 807,
+   "mobile": 0,
+   "total": 2353
+  },
+  "heating": {
+   "occupiedHomes": 2279,
+   "homes": {
+    "gas": 542,
+    "bottled": 60,
+    "electric": 710,
+    "oil": 901,
+    "wood": 29,
+    "other": 37
+   },
+   "pct": {
+    "gas": 24,
+    "bottled": 3,
+    "electric": 31,
+    "oil": 40,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 706900,
+  "utilities": {
+   "electric": "Littleton Electric Light & Water Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2020-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 165,
+   "datedBefore1800": 29,
+   "dated1800s": 42,
+   "dated1900to1949": 44,
+   "oldestDatedYear": 1690,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     17
+    ],
+    [
+     "Federal",
+     14
+    ],
+    [
+     "Postwar Traditional",
+     13
+    ],
+    [
+     "Ranch",
+     13
+    ],
+    [
+     "Victorian Eclectic",
+     12
+    ],
+    [
+     "Greek Revival",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Boxborough Old Town Center"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    114,
+    156
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "24",
+  "29",
+  "30",
+  "31",
+  "35",
+  "37",
+  "40",
+  "42",
+  "44",
+  "46",
+  "48",
+  "50",
+  "59",
+  "60",
+  "73",
+  "114",
+  "115",
+  "117",
+  "136",
+  "156",
+  "165",
+  "316",
+  "542",
+  "710",
+  "780",
+  "807",
+  "901",
+  "1395",
+  "1690",
+  "1989",
+  "1991",
+  "2020",
+  "2024",
+  "2026",
+  "2279",
+  "2353",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "706900"
+ ]
+}

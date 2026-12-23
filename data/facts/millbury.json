@@ -1,0 +1,260 @@
+{
+ "town": "Millbury",
+ "state": "MA",
+ "slug": "millbury",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 37,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Sutton",
+   "slug": "sutton",
+   "miles": 3,
+   "direction": "south"
+  },
+  {
+   "town": "Auburn",
+   "slug": "auburn",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Grafton",
+   "slug": "grafton",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Worcester",
+   "slug": "worcester",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Northbridge",
+   "slug": "northbridge",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Shrewsbury",
+   "slug": "shrewsbury",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Oxford",
+   "slug": "oxford",
+   "miles": 8,
+   "direction": "southwest"
+  },
+  {
+   "town": "Upton",
+   "slug": "upton",
+   "miles": 8,
+   "direction": "east"
+  }
+ ],
+ "measured": {
+  "elevationFt": 418,
+  "milesFromCoast": 42,
+  "housing": {
+   "homes": 5819,
+   "typicalYearBuilt": 1965,
+   "pctBuiltBefore1940": 26,
+   "pctBuiltBefore1960": 42,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 75,
+   "pctSingleFamily": 67,
+   "pctIn2to4FamilyBuildings": 18,
+   "pctByDecade": {
+    "pre1940": 26,
+    "1940s": 5,
+    "1950s": 11,
+    "1960s": 15,
+    "1970s": 8,
+    "1980s": 10,
+    "1990s": 8,
+    "2000s": 7,
+    "2010s": 10,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3911,
+   "attached": 440,
+   "two": 601,
+   "threeFour": 416,
+   "fivePlus": 435,
+   "mobile": 16,
+   "total": 5819
+  },
+  "heating": {
+   "occupiedHomes": 5572,
+   "homes": {
+    "gas": 1835,
+    "bottled": 342,
+    "electric": 929,
+    "oil": 2122,
+    "wood": 201,
+    "solar": 62,
+    "other": 81
+   },
+   "pct": {
+    "gas": 33,
+    "bottled": 6,
+    "electric": 17,
+    "oil": 38,
+    "wood": 4,
+    "solar": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 450100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 484,
+   "datedBefore1800": 25,
+   "dated1800s": 191,
+   "dated1900to1949": 54,
+   "oldestDatedYear": 1725,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     84
+    ],
+    [
+     "Federal",
+     50
+    ],
+    [
+     "Victorian Eclectic",
+     36
+    ],
+    [
+     "Colonial Revival",
+     31
+    ],
+    [
+     "Queen Anne",
+     20
+    ],
+    [
+     "Bungalow",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Blackstone Canal Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 140,
+   "frostNightsRange": [
+    119,
+    162
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "10",
+  "11",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "25",
+  "26",
+  "30",
+  "31",
+  "33",
+  "35",
+  "36",
+  "37",
+  "38",
+  "42",
+  "48",
+  "50",
+  "54",
+  "62",
+  "65",
+  "67",
+  "75",
+  "81",
+  "84",
+  "118",
+  "119",
+  "140",
+  "162",
+  "191",
+  "201",
+  "342",
+  "416",
+  "418",
+  "435",
+  "440",
+  "484",
+  "601",
+  "780",
+  "929",
+  "1725",
+  "1835",
+  "1965",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "2122",
+  "3911",
+  "5572",
+  "5819",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "450100"
+ ]
+}

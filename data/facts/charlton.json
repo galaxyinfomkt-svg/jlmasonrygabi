@@ -1,0 +1,261 @@
+{
+ "town": "Charlton",
+ "state": "MA",
+ "slug": "charlton",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 48,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Oxford",
+   "slug": "oxford",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Dudley",
+   "slug": "dudley",
+   "miles": 7,
+   "direction": "south"
+  },
+  {
+   "town": "Webster",
+   "slug": "webster",
+   "miles": 7,
+   "direction": "southeast"
+  },
+  {
+   "town": "Spencer",
+   "slug": "spencer",
+   "miles": 8,
+   "direction": "north"
+  },
+  {
+   "town": "Auburn",
+   "slug": "auburn",
+   "miles": 8,
+   "direction": "northeast"
+  },
+  {
+   "town": "Leicester",
+   "slug": "leicester",
+   "miles": 8,
+   "direction": "north"
+  },
+  {
+   "town": "Sutton",
+   "slug": "sutton",
+   "miles": 11,
+   "direction": "east"
+  },
+  {
+   "town": "Millbury",
+   "slug": "millbury",
+   "miles": 11,
+   "direction": "east"
+  }
+ ],
+ "measured": {
+  "elevationFt": 885,
+  "milesFromCoast": 54,
+  "housing": {
+   "homes": 5197,
+   "typicalYearBuilt": 1985,
+   "pctBuiltBefore1940": 8,
+   "pctBuiltBefore1960": 17,
+   "pctBuiltBefore1980": 40,
+   "pctOwnerOccupied": 85,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 8,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 7,
+    "1970s": 15,
+    "1980s": 22,
+    "1990s": 15,
+    "2000s": 19,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4286,
+   "attached": 96,
+   "two": 154,
+   "threeFour": 299,
+   "fivePlus": 351,
+   "mobile": 11,
+   "total": 5197
+  },
+  "heating": {
+   "occupiedHomes": 5007,
+   "homes": {
+    "gas": 174,
+    "bottled": 555,
+    "electric": 871,
+    "oil": 2926,
+    "wood": 226,
+    "other": 194,
+    "none": 61
+   },
+   "pct": {
+    "gas": 3,
+    "bottled": 11,
+    "electric": 17,
+    "oil": 58,
+    "wood": 5,
+    "other": 4,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 427500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": null,
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 171,
+   "datedBefore1800": 35,
+   "dated1800s": 59,
+   "dated1900to1949": 49,
+   "oldestDatedYear": 1726,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     25
+    ],
+    [
+     "Colonial Revival",
+     17
+    ],
+    [
+     "Greek Revival",
+     14
+    ],
+    [
+     "Victorian Eclectic",
+     10
+    ],
+    [
+     "Colonial",
+     9
+    ],
+    [
+     "Craftsman",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Northside Historic District Central",
+    "Northside Historic District East",
+    "Northside Historic District South"
+   ],
+   "nationalRegisterDistricts": [
+    "Charlton Center Historic District",
+    "Northside Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 135,
+   "frostNightsRange": [
+    113,
+    152
+   ],
+   "daysNeverAboveFreezing": 38,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "14",
+  "15",
+  "17",
+  "19",
+  "22",
+  "25",
+  "35",
+  "38",
+  "40",
+  "48",
+  "49",
+  "50",
+  "54",
+  "58",
+  "59",
+  "61",
+  "82",
+  "85",
+  "96",
+  "113",
+  "118",
+  "135",
+  "152",
+  "154",
+  "171",
+  "174",
+  "194",
+  "226",
+  "299",
+  "351",
+  "555",
+  "780",
+  "871",
+  "885",
+  "1726",
+  "1985",
+  "1991",
+  "2017",
+  "2020",
+  "2024",
+  "2026",
+  "2926",
+  "4286",
+  "5007",
+  "5197",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "427500"
+ ]
+}

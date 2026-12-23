@@ -1,0 +1,252 @@
+{
+ "town": "Ashland",
+ "state": "MA",
+ "slug": "ashland",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 22,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Framingham",
+   "slug": "framingham",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Hopkinton",
+   "slug": "hopkinton",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Southborough",
+   "slug": "southborough",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Holliston",
+   "slug": "holliston",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Sherborn",
+   "slug": "sherborn",
+   "miles": 5,
+   "direction": "east"
+  },
+  {
+   "town": "Natick",
+   "slug": "natick",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Marlborough",
+   "slug": "marlborough",
+   "miles": 7,
+   "direction": "northwest"
+  },
+  {
+   "town": "Westborough",
+   "slug": "westborough",
+   "miles": 8,
+   "direction": "west"
+  }
+ ],
+ "measured": {
+  "elevationFt": 181,
+  "milesFromCoast": 26,
+  "housing": {
+   "homes": 8094,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 29,
+   "pctBuiltBefore1980": 42,
+   "pctOwnerOccupied": 75,
+   "pctSingleFamily": 56,
+   "pctIn2to4FamilyBuildings": 13,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 3,
+    "1950s": 13,
+    "1960s": 6,
+    "1970s": 8,
+    "1980s": 20,
+    "1990s": 13,
+    "2000s": 15,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4500,
+   "attached": 1204,
+   "two": 212,
+   "threeFour": 847,
+   "fivePlus": 1331,
+   "mobile": 0,
+   "total": 8094
+  },
+  "heating": {
+   "occupiedHomes": 7643,
+   "homes": {
+    "gas": 4935,
+    "bottled": 313,
+    "electric": 801,
+    "oil": 1520,
+    "wood": 52,
+    "none": 22
+   },
+   "pct": {
+    "gas": 65,
+    "bottled": 4,
+    "electric": 10,
+    "oil": 20,
+    "wood": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 611700,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2013-01-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 220,
+   "datedBefore1800": 15,
+   "dated1800s": 109,
+   "dated1900to1949": 70,
+   "oldestDatedYear": 1740,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     34
+    ],
+    [
+     "Greek Revival",
+     25
+    ],
+    [
+     "Victorian Eclectic",
+     21
+    ],
+    [
+     "Second Empire",
+     14
+    ],
+    [
+     "Altered beyond recognition",
+     11
+    ],
+    [
+     "Bungalow",
+     8
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 138,
+   "frostNightsRange": [
+    120,
+    158
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "20",
+  "21",
+  "22",
+  "25",
+  "26",
+  "29",
+  "34",
+  "35",
+  "40",
+  "42",
+  "48",
+  "52",
+  "56",
+  "65",
+  "70",
+  "75",
+  "109",
+  "119",
+  "120",
+  "138",
+  "158",
+  "181",
+  "212",
+  "220",
+  "313",
+  "780",
+  "801",
+  "847",
+  "1204",
+  "1331",
+  "1520",
+  "1740",
+  "1984",
+  "1991",
+  "2013",
+  "2020",
+  "2024",
+  "2025",
+  "2026",
+  "4500",
+  "4935",
+  "7643",
+  "8094",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "611700"
+ ]
+}

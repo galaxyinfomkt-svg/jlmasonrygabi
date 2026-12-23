@@ -1,0 +1,257 @@
+{
+ "town": "Upton",
+ "state": "MA",
+ "slug": "upton",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 31,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Northbridge",
+   "slug": "northbridge",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Hopedale",
+   "slug": "hopedale",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Grafton",
+   "slug": "grafton",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Milford",
+   "slug": "milford",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Mendon",
+   "slug": "mendon",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Hopkinton",
+   "slug": "hopkinton",
+   "miles": 6,
+   "direction": "northeast"
+  },
+  {
+   "town": "Westborough",
+   "slug": "westborough",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Uxbridge",
+   "slug": "uxbridge",
+   "miles": 7,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 299,
+  "milesFromCoast": 35,
+  "housing": {
+   "homes": 3055,
+   "typicalYearBuilt": 1981,
+   "pctBuiltBefore1940": 18,
+   "pctBuiltBefore1960": 26,
+   "pctBuiltBefore1980": 48,
+   "pctOwnerOccupied": 87,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 18,
+    "1940s": 1,
+    "1950s": 7,
+    "1960s": 9,
+    "1970s": 12,
+    "1980s": 15,
+    "1990s": 17,
+    "2000s": 16,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2507,
+   "attached": 138,
+   "two": 142,
+   "threeFour": 114,
+   "fivePlus": 154,
+   "mobile": 0,
+   "total": 3055
+  },
+  "heating": {
+   "occupiedHomes": 3003,
+   "homes": {
+    "gas": 923,
+    "bottled": 85,
+    "electric": 287,
+    "oil": 1616,
+    "wood": 76,
+    "other": 16
+   },
+   "pct": {
+    "gas": 31,
+    "bottled": 3,
+    "electric": 10,
+    "oil": 54,
+    "wood": 3,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 576700,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2015-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 401,
+   "datedBefore1800": 38,
+   "dated1800s": 255,
+   "dated1900to1949": 63,
+   "oldestDatedYear": 1723,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     98
+    ],
+    [
+     "Federal",
+     28
+    ],
+    [
+     "Italianate",
+     25
+    ],
+    [
+     "Queen Anne",
+     25
+    ],
+    [
+     "Victorian Eclectic",
+     20
+    ],
+    [
+     "Postwar Traditional",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Upton Center Historic District",
+    "Upton State Forest - Civilian Conservation Corps"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    118,
+    155
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "25",
+  "26",
+  "27",
+  "28",
+  "31",
+  "35",
+  "38",
+  "40",
+  "48",
+  "49",
+  "54",
+  "63",
+  "76",
+  "82",
+  "85",
+  "87",
+  "98",
+  "114",
+  "118",
+  "119",
+  "136",
+  "138",
+  "142",
+  "154",
+  "155",
+  "255",
+  "287",
+  "299",
+  "401",
+  "780",
+  "923",
+  "1616",
+  "1723",
+  "1981",
+  "1991",
+  "2015",
+  "2020",
+  "2024",
+  "2026",
+  "2507",
+  "3003",
+  "3055",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "576700"
+ ]
+}

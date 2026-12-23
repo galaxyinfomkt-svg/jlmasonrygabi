@@ -1,0 +1,25 @@
+{
+ "_note": "Confirmed facts only: what lib/site.ts and the About page already state with a source. Anything in 'notConfirmed' may not appear on a page until the owner confirms it in writing.",
+ "name": "JL Masonry & Construction",
+ "shortName": "JL Masonry",
+ "base": "Woburn, MA 01801",
+ "phone": "(617) 913-9845",
+ "hours": "Mon-Sat 7am-5pm, closed Sunday",
+ "owner": "Jonildo Leitao (owner of the company)",
+ "llcFounded": "2017 (BBB public record)",
+ "estimates": "free on-site estimate",
+ "services": ["patios", "stone walls", "walkways", "chimneys", "retaining walls", "concrete sidewalks", "residential masonry", "commercial masonry", "custom projects", "hardscape", "brick repointing", "granite and stone steps", "stone fire pits"],
+ "notConfirmed": [
+  "MA HIC registration number",
+  "licensed / insured / bonded",
+  "years in business other than the 2017 LLC date",
+  "Google rating, review count, testimonials",
+  "number of projects or towns",
+  "prices or price ranges",
+  "job durations, reply times, estimate turnaround",
+  "warranty in years",
+  "brands installed",
+  "named past jobs in a given city"
+ ],
+ "forbiddenWords": ["best", "#1", "premier", "bonded", "same-day", "guarantee", "guaranteed", "trusted", "top-rated", "award-winning", "Google review", "5-star", "five-star", "GHL", "GoHighLevel", "licensed", "insured", "warranty", "affordable", "cheap", "leading"]
+}

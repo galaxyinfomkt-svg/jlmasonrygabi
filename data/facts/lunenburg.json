@@ -1,0 +1,253 @@
+{
+ "town": "Lunenburg",
+ "state": "MA",
+ "slug": "lunenburg",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 30,
+  "direction": "west",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Fitchburg",
+   "slug": "fitchburg",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Leominster",
+   "slug": "leominster",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Shirley",
+   "slug": "shirley",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Ayer",
+   "slug": "ayer",
+   "miles": 7,
+   "direction": "east"
+  },
+  {
+   "town": "Groton",
+   "slug": "groton",
+   "miles": 8,
+   "direction": "east"
+  },
+  {
+   "town": "Harvard",
+   "slug": "harvard",
+   "miles": 10,
+   "direction": "southeast"
+  },
+  {
+   "town": "Lancaster",
+   "slug": "lancaster",
+   "miles": 10,
+   "direction": "south"
+  },
+  {
+   "town": "Sterling",
+   "slug": "sterling",
+   "miles": 11,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 570,
+  "milesFromCoast": 42,
+  "housing": {
+   "homes": 4876,
+   "typicalYearBuilt": 1972,
+   "pctBuiltBefore1940": 12,
+   "pctBuiltBefore1960": 37,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 81,
+   "pctSingleFamily": 78,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 12,
+    "1940s": 7,
+    "1950s": 18,
+    "1960s": 11,
+    "1970s": 12,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 11,
+    "2010s": 14,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3814,
+   "attached": 134,
+   "two": 141,
+   "threeFour": 299,
+   "fivePlus": 411,
+   "mobile": 77,
+   "total": 4876
+  },
+  "heating": {
+   "occupiedHomes": 4744,
+   "homes": {
+    "gas": 931,
+    "bottled": 525,
+    "electric": 488,
+    "oil": 2424,
+    "coal": 11,
+    "wood": 351,
+    "none": 14
+   },
+   "pct": {
+    "gas": 20,
+    "bottled": 11,
+    "electric": 10,
+    "oil": 51,
+    "wood": 7
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 463900,
+  "utilities": {
+   "electric": "Unitil (Fitchburg Gas & Electric)",
+   "gas": "National Grid (Boston Gas), Unitil (Fitchburg Gas & Electric)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2014-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 60,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 115,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 133,
+   "datedBefore1800": 15,
+   "dated1800s": 54,
+   "dated1900to1949": 33,
+   "oldestDatedYear": 1724,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     23
+    ],
+    [
+     "Federal",
+     12
+    ],
+    [
+     "Colonial Revival",
+     6
+    ],
+    [
+     "Cape",
+     5
+    ],
+    [
+     "Queen Anne",
+     4
+    ],
+    [
+     "Bungalow",
+     4
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Lunenburg Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 138,
+   "frostNightsRange": [
+    118,
+    163
+   ],
+   "daysNeverAboveFreezing": 34,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "18",
+  "20",
+  "23",
+  "30",
+  "33",
+  "34",
+  "35",
+  "37",
+  "42",
+  "46",
+  "51",
+  "54",
+  "60",
+  "77",
+  "78",
+  "81",
+  "115",
+  "118",
+  "133",
+  "134",
+  "138",
+  "141",
+  "163",
+  "299",
+  "351",
+  "411",
+  "488",
+  "525",
+  "570",
+  "780",
+  "931",
+  "1724",
+  "1972",
+  "1991",
+  "2014",
+  "2020",
+  "2024",
+  "2026",
+  "2424",
+  "3814",
+  "4744",
+  "4876",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "463900"
+ ]
+}

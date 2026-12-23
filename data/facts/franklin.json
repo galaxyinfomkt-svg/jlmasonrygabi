@@ -1,0 +1,259 @@
+{
+ "town": "Franklin",
+ "state": "MA",
+ "slug": "franklin",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 30,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Wrentham",
+   "slug": "wrentham",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Bellingham",
+   "slug": "bellingham",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Medway",
+   "slug": "medway",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Norfolk",
+   "slug": "norfolk",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Millis",
+   "slug": "millis",
+   "miles": 6,
+   "direction": "north"
+  },
+  {
+   "town": "Milford",
+   "slug": "milford",
+   "miles": 7,
+   "direction": "northwest"
+  },
+  {
+   "town": "Foxborough",
+   "slug": "foxborough",
+   "miles": 8,
+   "direction": "east"
+  },
+  {
+   "town": "Hopedale",
+   "slug": "hopedale",
+   "miles": 8,
+   "direction": "northwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 301,
+  "milesFromCoast": 27,
+  "housing": {
+   "homes": 13011,
+   "typicalYearBuilt": 1985,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 41,
+   "pctOwnerOccupied": 78,
+   "pctSingleFamily": 62,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 2,
+    "1950s": 8,
+    "1960s": 11,
+    "1970s": 7,
+    "1980s": 17,
+    "1990s": 20,
+    "2000s": 11,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8129,
+   "attached": 1287,
+   "two": 554,
+   "threeFour": 663,
+   "fivePlus": 2341,
+   "mobile": 27,
+   "total": 13011
+  },
+  "heating": {
+   "occupiedHomes": 12370,
+   "homes": {
+    "gas": 7435,
+    "bottled": 402,
+    "electric": 1981,
+    "oil": 2425,
+    "wood": 58,
+    "solar": 15,
+    "other": 11,
+    "none": 43
+   },
+   "pct": {
+    "gas": 60,
+    "bottled": 3,
+    "electric": 16,
+    "oil": 20
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 611700,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 369,
+   "datedBefore1800": 21,
+   "dated1800s": 234,
+   "dated1900to1949": 100,
+   "oldestDatedYear": 1710,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     74
+    ],
+    [
+     "Italianate",
+     62
+    ],
+    [
+     "Colonial Revival",
+     38
+    ],
+    [
+     "Greek Revival",
+     34
+    ],
+    [
+     "Queen Anne",
+     26
+    ],
+    [
+     "Craftsman",
+     21
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Dean Junior College Historic District",
+    "Franklin Common Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    115,
+    152
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "21",
+  "23",
+  "24",
+  "26",
+  "27",
+  "30",
+  "34",
+  "35",
+  "38",
+  "40",
+  "41",
+  "43",
+  "50",
+  "58",
+  "60",
+  "62",
+  "74",
+  "78",
+  "100",
+  "115",
+  "121",
+  "132",
+  "152",
+  "234",
+  "301",
+  "369",
+  "402",
+  "554",
+  "663",
+  "780",
+  "1287",
+  "1710",
+  "1981",
+  "1985",
+  "1991",
+  "2018",
+  "2020",
+  "2024",
+  "2026",
+  "2341",
+  "2425",
+  "7435",
+  "8129",
+  "12370",
+  "13011",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "611700"
+ ]
+}

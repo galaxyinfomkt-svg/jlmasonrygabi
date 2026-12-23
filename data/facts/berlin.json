@@ -1,0 +1,255 @@
+{
+ "town": "Berlin",
+ "state": "MA",
+ "slug": "berlin",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 26,
+  "direction": "west",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Clinton",
+   "slug": "clinton",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Boylston",
+   "slug": "boylston",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Hudson",
+   "slug": "hudson",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Bolton",
+   "slug": "bolton",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Northborough",
+   "slug": "northborough",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Marlborough",
+   "slug": "marlborough",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Lancaster",
+   "slug": "lancaster",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Shrewsbury",
+   "slug": "shrewsbury",
+   "miles": 7,
+   "direction": "southwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 322,
+  "milesFromCoast": 35,
+  "housing": {
+   "homes": 1495,
+   "typicalYearBuilt": 1992,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 32,
+   "pctBuiltBefore1980": 43,
+   "pctOwnerOccupied": 77,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 13,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 3,
+    "1970s": 8,
+    "1980s": 5,
+    "1990s": 10,
+    "2000s": 19,
+    "2010s": 17,
+    "2020s": 6
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 787,
+   "attached": 300,
+   "two": 163,
+   "threeFour": 25,
+   "fivePlus": 215,
+   "mobile": 5,
+   "total": 1495
+  },
+  "heating": {
+   "occupiedHomes": 1447,
+   "homes": {
+    "gas": 402,
+    "bottled": 103,
+    "electric": 188,
+    "oil": 674,
+    "wood": 36,
+    "solar": 17,
+    "other": 27
+   },
+   "pct": {
+    "gas": 28,
+    "bottled": 7,
+    "electric": 13,
+    "oil": 47,
+    "wood": 2,
+    "solar": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 616600,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 110,
+   "datedBefore1800": 21,
+   "dated1800s": 83,
+   "dated1900to1949": 4,
+   "oldestDatedYear": 1740,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     42
+    ],
+    [
+     "Federal",
+     40
+    ],
+    [
+     "Italianate",
+     10
+    ],
+    [
+     "Victorian Eclectic",
+     10
+    ],
+    [
+     "Colonial",
+     10
+    ],
+    [
+     "Altered beyond recognition",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Wachusett Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    113,
+    157
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "10",
+  "11",
+  "13",
+  "17",
+  "19",
+  "21",
+  "22",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "32",
+  "35",
+  "36",
+  "40",
+  "42",
+  "43",
+  "47",
+  "48",
+  "50",
+  "53",
+  "77",
+  "83",
+  "103",
+  "110",
+  "113",
+  "117",
+  "136",
+  "157",
+  "163",
+  "188",
+  "215",
+  "300",
+  "322",
+  "402",
+  "674",
+  "780",
+  "787",
+  "1447",
+  "1495",
+  "1740",
+  "1991",
+  "1992",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "616600"
+ ]
+}

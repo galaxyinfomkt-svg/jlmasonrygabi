@@ -1,0 +1,261 @@
+{
+ "town": "Belmont",
+ "state": "MA",
+ "slug": "belmont",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 6,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Watertown",
+   "slug": "watertown",
+   "miles": 2,
+   "direction": "south"
+  },
+  {
+   "town": "Arlington",
+   "slug": "arlington",
+   "miles": 2,
+   "direction": "northeast"
+  },
+  {
+   "town": "Waltham",
+   "slug": "waltham",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Cambridge",
+   "slug": "cambridge",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Medford",
+   "slug": "medford",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Somerville",
+   "slug": "somerville",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Lexington",
+   "slug": "lexington",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Newton",
+   "slug": "newton",
+   "miles": 4,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 58,
+  "milesFromCoast": 12,
+  "housing": {
+   "homes": 10881,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 57,
+   "pctBuiltBefore1960": 76,
+   "pctBuiltBefore1980": 87,
+   "pctOwnerOccupied": 65,
+   "pctSingleFamily": 45,
+   "pctIn2to4FamilyBuildings": 38,
+   "pctByDecade": {
+    "pre1940": 57,
+    "1940s": 9,
+    "1950s": 10,
+    "1960s": 7,
+    "1970s": 4,
+    "1980s": 2,
+    "1990s": 1,
+    "2000s": 2,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4936,
+   "attached": 650,
+   "two": 3228,
+   "threeFour": 942,
+   "fivePlus": 1125,
+   "mobile": 0,
+   "total": 10881
+  },
+  "heating": {
+   "occupiedHomes": 10412,
+   "homes": {
+    "gas": 7240,
+    "bottled": 159,
+    "electric": 1052,
+    "oil": 1921,
+    "solar": 5,
+    "other": 30,
+    "none": 5
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 2,
+    "electric": 10,
+    "oil": 18
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1159000,
+  "utilities": {
+   "electric": "Belmont Municipal Light Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 843,
+   "datedBefore1800": 8,
+   "dated1800s": 258,
+   "dated1900to1949": 315,
+   "oldestDatedYear": 1654,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     337
+    ],
+    [
+     "Craftsman",
+     124
+    ],
+    [
+     "English Revival",
+     91
+    ],
+    [
+     "Queen Anne",
+     84
+    ],
+    [
+     "Italianate",
+     43
+    ],
+    [
+     "Greek Revival",
+     39
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Common Street Historic District",
+    "Pleasant Street Historic District",
+    "Richardson Farm Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "McLean Hospital National Register District",
+    "Metropolitan State Hospital",
+    "Pleasant Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 120,
+   "frostNightsRange": [
+    97,
+    138
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "18",
+  "26",
+  "30",
+  "38",
+  "39",
+  "40",
+  "43",
+  "45",
+  "48",
+  "57",
+  "58",
+  "65",
+  "70",
+  "76",
+  "84",
+  "87",
+  "91",
+  "97",
+  "119",
+  "120",
+  "124",
+  "138",
+  "159",
+  "258",
+  "315",
+  "337",
+  "650",
+  "780",
+  "843",
+  "942",
+  "1052",
+  "1125",
+  "1654",
+  "1921",
+  "1938",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2025",
+  "2026",
+  "3228",
+  "4936",
+  "7240",
+  "10412",
+  "10881",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "1159000"
+ ]
+}

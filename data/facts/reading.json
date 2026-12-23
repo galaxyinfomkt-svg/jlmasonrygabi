@@ -1,0 +1,258 @@
+{
+ "town": "Reading",
+ "state": "MA",
+ "slug": "reading",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 4,
+  "direction": "northeast",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Wakefield",
+   "slug": "wakefield",
+   "miles": 2,
+   "direction": "southeast"
+  },
+  {
+   "town": "Stoneham",
+   "slug": "stoneham",
+   "miles": 3,
+   "direction": "south"
+  },
+  {
+   "town": "Woburn",
+   "slug": "woburn",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Melrose",
+   "slug": "melrose",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Burlington",
+   "slug": "burlington",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Winchester",
+   "slug": "winchester",
+   "miles": 5,
+   "direction": "southwest"
+  },
+  {
+   "town": "Saugus",
+   "slug": "saugus",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Malden",
+   "slug": "malden",
+   "miles": 7,
+   "direction": "south"
+  }
+ ],
+ "measured": {
+  "elevationFt": 91,
+  "milesFromCoast": 11,
+  "housing": {
+   "homes": 9951,
+   "typicalYearBuilt": 1960,
+   "pctBuiltBefore1940": 27,
+   "pctBuiltBefore1960": 51,
+   "pctBuiltBefore1980": 75,
+   "pctOwnerOccupied": 82,
+   "pctSingleFamily": 71,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 27,
+    "1940s": 9,
+    "1950s": 15,
+    "1960s": 13,
+    "1970s": 11,
+    "1980s": 4,
+    "1990s": 7,
+    "2000s": 5,
+    "2010s": 10,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7085,
+   "attached": 310,
+   "two": 377,
+   "threeFour": 323,
+   "fivePlus": 1856,
+   "mobile": 0,
+   "total": 9951
+  },
+  "heating": {
+   "occupiedHomes": 9740,
+   "homes": {
+    "gas": 4233,
+    "bottled": 420,
+    "electric": 931,
+    "oil": 4088,
+    "none": 68
+   },
+   "pct": {
+    "gas": 43,
+    "bottled": 4,
+    "electric": 10,
+    "oil": 42,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 809000,
+  "utilities": {
+   "electric": "Reading Municipal Light Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2021-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 419,
+   "datedBefore1800": 41,
+   "dated1800s": 209,
+   "dated1900to1949": 136,
+   "oldestDatedYear": 1694,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     74
+    ],
+    [
+     "Colonial Revival",
+     69
+    ],
+    [
+     "Federal",
+     55
+    ],
+    [
+     "Queen Anne",
+     46
+    ],
+    [
+     "Craftsman",
+     37
+    ],
+    [
+     "Italianate",
+     31
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Kemp Place",
+    "Summer Avenue Local Historic District",
+    "West Street Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Reading Common Historic District",
+    "Woburn Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 122,
+   "frostNightsRange": [
+    98,
+    140
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "13",
+  "15",
+  "27",
+  "30",
+  "31",
+  "37",
+  "41",
+  "42",
+  "43",
+  "46",
+  "49",
+  "50",
+  "51",
+  "55",
+  "68",
+  "69",
+  "71",
+  "74",
+  "75",
+  "82",
+  "91",
+  "98",
+  "118",
+  "122",
+  "136",
+  "140",
+  "209",
+  "310",
+  "323",
+  "377",
+  "419",
+  "420",
+  "780",
+  "931",
+  "1694",
+  "1856",
+  "1960",
+  "1991",
+  "2020",
+  "2021",
+  "2024",
+  "2026",
+  "4088",
+  "4233",
+  "7085",
+  "9740",
+  "9951",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "809000"
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "town": "Walpole",
+ "state": "MA",
+ "slug": "walpole",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 24,
+  "direction": "south",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Sharon",
+   "slug": "sharon",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Norfolk",
+   "slug": "norfolk",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Medfield",
+   "slug": "medfield",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Norwood",
+   "slug": "norwood",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Foxborough",
+   "slug": "foxborough",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Canton",
+   "slug": "canton",
+   "miles": 5,
+   "direction": "east"
+  },
+  {
+   "town": "Millis",
+   "slug": "millis",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Wrentham",
+   "slug": "wrentham",
+   "miles": 7,
+   "direction": "southwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 148,
+  "milesFromCoast": 18,
+  "housing": {
+   "homes": 9801,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 31,
+   "pctBuiltBefore1980": 53,
+   "pctOwnerOccupied": 84,
+   "pctSingleFamily": 72,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 4,
+    "1950s": 13,
+    "1960s": 14,
+    "1970s": 8,
+    "1980s": 17,
+    "1990s": 14,
+    "2000s": 8,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7072,
+   "attached": 817,
+   "two": 271,
+   "threeFour": 282,
+   "fivePlus": 1304,
+   "mobile": 55,
+   "total": 9801
+  },
+  "heating": {
+   "occupiedHomes": 9372,
+   "homes": {
+    "gas": 5081,
+    "bottled": 279,
+    "electric": 1038,
+    "oil": 2932,
+    "other": 16,
+    "none": 26
+   },
+   "pct": {
+    "gas": 54,
+    "bottled": 3,
+    "electric": 11,
+    "oil": 31
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 687100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2021-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 389,
+   "datedBefore1800": 34,
+   "dated1800s": 139,
+   "dated1900to1949": 160,
+   "oldestDatedYear": 1685,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     74
+    ],
+    [
+     "Victorian Eclectic",
+     43
+    ],
+    [
+     "Federal",
+     24
+    ],
+    [
+     "Greek Revival",
+     24
+    ],
+    [
+     "Postwar Traditional",
+     18
+    ],
+    [
+     "Italianate",
+     17
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 129,
+   "frostNightsRange": [
+    109,
+    147
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "24",
+  "26",
+  "31",
+  "34",
+  "35",
+  "40",
+  "43",
+  "50",
+  "53",
+  "54",
+  "55",
+  "72",
+  "74",
+  "84",
+  "109",
+  "121",
+  "129",
+  "139",
+  "147",
+  "148",
+  "160",
+  "271",
+  "279",
+  "282",
+  "389",
+  "780",
+  "817",
+  "1038",
+  "1304",
+  "1685",
+  "1977",
+  "1991",
+  "2020",
+  "2021",
+  "2024",
+  "2026",
+  "2932",
+  "5081",
+  "7072",
+  "9372",
+  "9801",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "687100"
+ ]
+}

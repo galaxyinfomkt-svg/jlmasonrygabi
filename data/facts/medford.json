@@ -1,0 +1,272 @@
+{
+ "town": "Medford",
+ "state": "MA",
+ "slug": "medford",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 5,
+  "direction": "southeast",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Malden",
+   "slug": "malden",
+   "miles": 2,
+   "direction": "east"
+  },
+  {
+   "town": "Somerville",
+   "slug": "somerville",
+   "miles": 2,
+   "direction": "south"
+  },
+  {
+   "town": "Arlington",
+   "slug": "arlington",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Winchester",
+   "slug": "winchester",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Cambridge",
+   "slug": "cambridge",
+   "miles": 3,
+   "direction": "south"
+  },
+  {
+   "town": "Melrose",
+   "slug": "melrose",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Belmont",
+   "slug": "belmont",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Stoneham",
+   "slug": "stoneham",
+   "miles": 4,
+   "direction": "north"
+  }
+ ],
+ "measured": {
+  "elevationFt": 13,
+  "milesFromCoast": 9,
+  "housing": {
+   "homes": 25587,
+   "typicalYearBuilt": 1942,
+   "pctBuiltBefore1940": 49,
+   "pctBuiltBefore1960": 64,
+   "pctBuiltBefore1980": 76,
+   "pctOwnerOccupied": 54,
+   "pctSingleFamily": 34,
+   "pctIn2to4FamilyBuildings": 34,
+   "pctByDecade": {
+    "pre1940": 49,
+    "1940s": 6,
+    "1950s": 9,
+    "1960s": 5,
+    "1970s": 7,
+    "1980s": 8,
+    "1990s": 3,
+    "2000s": 6,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8648,
+   "attached": 1712,
+   "two": 6929,
+   "threeFour": 1832,
+   "fivePlus": 6388,
+   "mobile": 78,
+   "total": 25587
+  },
+  "heating": {
+   "occupiedHomes": 24339,
+   "homes": {
+    "gas": 15034,
+    "bottled": 528,
+    "electric": 4723,
+    "oil": 3543,
+    "solar": 67,
+    "other": 255,
+    "none": 189
+   },
+   "pct": {
+    "gas": 62,
+    "bottled": 2,
+    "electric": 19,
+    "oil": 15,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 755500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 2153,
+   "datedBefore1800": 20,
+   "dated1800s": 876,
+   "dated1900to1949": 975,
+   "oldestDatedYear": 1645,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     323
+    ],
+    [
+     "Queen Anne",
+     289
+    ],
+    [
+     "Italianate",
+     152
+    ],
+    [
+     "Craftsman",
+     122
+    ],
+    [
+     "Greek Revival",
+     100
+    ],
+    [
+     "Altered beyond recognition",
+     81
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Fletcher, Jonathan House",
+    "Hillside Avenue Historic District",
+    "Marm Simonds Hill Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Fells Connector Parkways",
+    "Hillside Avenue Historic District",
+    "Middlesex Canal Historic and Archaeological District",
+    "Middlesex Fells Reservation Parkways",
+    "Middlesex Fells Reservoirs Historic District",
+    "Mystic Valley Parkway",
+    "Old Ship Street Historic District",
+    "Revere Beach Parkway",
+    "Unitarian Universalist Church and Parsonage"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 110,
+   "frostNightsRange": [
+    87,
+    127
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "13",
+  "15",
+  "19",
+  "20",
+  "26",
+  "30",
+  "34",
+  "40",
+  "48",
+  "49",
+  "54",
+  "62",
+  "64",
+  "67",
+  "76",
+  "78",
+  "81",
+  "87",
+  "100",
+  "110",
+  "119",
+  "122",
+  "127",
+  "152",
+  "189",
+  "255",
+  "289",
+  "323",
+  "528",
+  "780",
+  "876",
+  "975",
+  "1645",
+  "1712",
+  "1832",
+  "1942",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2026",
+  "2153",
+  "3543",
+  "4723",
+  "6388",
+  "6929",
+  "8648",
+  "15034",
+  "24339",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "25587",
+  "301.2",
+  "755500"
+ ]
+}

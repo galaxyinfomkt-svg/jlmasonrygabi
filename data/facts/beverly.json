@@ -1,0 +1,266 @@
+{
+ "town": "Beverly",
+ "state": "MA",
+ "slug": "beverly",
+ "county": "Essex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 15,
+  "direction": "east",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Danvers",
+   "slug": "danvers",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Salem",
+   "slug": "salem",
+   "miles": 3,
+   "direction": "south"
+  },
+  {
+   "town": "Peabody",
+   "slug": "peabody",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Lynn",
+   "slug": "lynn",
+   "miles": 7,
+   "direction": "southwest"
+  },
+  {
+   "town": "Saugus",
+   "slug": "saugus",
+   "miles": 9,
+   "direction": "southwest"
+  },
+  {
+   "town": "Wakefield",
+   "slug": "wakefield",
+   "miles": 10,
+   "direction": "west"
+  },
+  {
+   "town": "Reading",
+   "slug": "reading",
+   "miles": 11,
+   "direction": "west"
+  },
+  {
+   "town": "Melrose",
+   "slug": "melrose",
+   "miles": 12,
+   "direction": "southwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 29,
+  "milesFromCoast": 2,
+  "housing": {
+   "homes": 17630,
+   "typicalYearBuilt": 1956,
+   "pctBuiltBefore1940": 35,
+   "pctBuiltBefore1960": 56,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 60,
+   "pctSingleFamily": 50,
+   "pctIn2to4FamilyBuildings": 19,
+   "pctByDecade": {
+    "pre1940": 35,
+    "1940s": 5,
+    "1950s": 16,
+    "1960s": 8,
+    "1970s": 8,
+    "1980s": 12,
+    "1990s": 6,
+    "2000s": 3,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8902,
+   "attached": 633,
+   "two": 1070,
+   "threeFour": 2202,
+   "fivePlus": 4815,
+   "mobile": 0,
+   "total": 17630
+  },
+  "heating": {
+   "occupiedHomes": 16980,
+   "homes": {
+    "gas": 8538,
+    "bottled": 441,
+    "electric": 3454,
+    "oil": 4284,
+    "wood": 93,
+    "solar": 23,
+    "other": 103,
+    "none": 44
+   },
+   "pct": {
+    "gas": 50,
+    "bottled": 3,
+    "electric": 20,
+    "oil": 25,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 650300,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2026-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1108,
+   "datedBefore1800": 133,
+   "dated1800s": 534,
+   "dated1900to1949": 344,
+   "oldestDatedYear": 1636,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     158
+    ],
+    [
+     "Queen Anne",
+     107
+    ],
+    [
+     "Greek Revival",
+     92
+    ],
+    [
+     "Colonial",
+     85
+    ],
+    [
+     "Federal",
+     78
+    ],
+    [
+     "Italianate",
+     73
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Fish Flake Hill Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Beverly Center Historic District",
+    "Beverly Depot - Odell Park Historic District",
+    "Fish Flake Hill Historic District",
+    "Hospital Point Range Light",
+    "Lynch, David S. Memorial Park"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 107,
+   "frostNightsRange": [
+    74,
+    126
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "19",
+  "20",
+  "23",
+  "25",
+  "29",
+  "30",
+  "35",
+  "44",
+  "47",
+  "50",
+  "56",
+  "60",
+  "72",
+  "73",
+  "74",
+  "78",
+  "85",
+  "92",
+  "93",
+  "103",
+  "107",
+  "119",
+  "126",
+  "133",
+  "158",
+  "344",
+  "441",
+  "534",
+  "633",
+  "780",
+  "1070",
+  "1108",
+  "1636",
+  "1956",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "2202",
+  "3454",
+  "4284",
+  "4815",
+  "8538",
+  "8902",
+  "16980",
+  "17630",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "650300"
+ ]
+}

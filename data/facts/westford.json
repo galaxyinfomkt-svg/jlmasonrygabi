@@ -1,0 +1,261 @@
+{
+ "town": "Westford",
+ "state": "MA",
+ "slug": "westford",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 16,
+  "direction": "northwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Littleton",
+   "slug": "littleton",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Chelmsford",
+   "slug": "chelmsford",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Carlisle",
+   "slug": "carlisle",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Acton",
+   "slug": "acton",
+   "miles": 7,
+   "direction": "south"
+  },
+  {
+   "town": "Groton",
+   "slug": "groton",
+   "miles": 7,
+   "direction": "west"
+  },
+  {
+   "town": "Boxborough",
+   "slug": "boxborough",
+   "miles": 8,
+   "direction": "southwest"
+  },
+  {
+   "town": "Ayer",
+   "slug": "ayer",
+   "miles": 8,
+   "direction": "west"
+  },
+  {
+   "town": "Harvard",
+   "slug": "harvard",
+   "miles": 9,
+   "direction": "southwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 394,
+  "milesFromCoast": 28,
+  "housing": {
+   "homes": 9241,
+   "typicalYearBuilt": 1983,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 45,
+   "pctOwnerOccupied": 86,
+   "pctSingleFamily": 79,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 1,
+    "1950s": 8,
+    "1960s": 10,
+    "1970s": 10,
+    "1980s": 15,
+    "1990s": 19,
+    "2000s": 11,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7317,
+   "attached": 728,
+   "two": 161,
+   "threeFour": 74,
+   "fivePlus": 956,
+   "mobile": 5,
+   "total": 9241
+  },
+  "heating": {
+   "occupiedHomes": 8795,
+   "homes": {
+    "gas": 6117,
+    "bottled": 349,
+    "electric": 810,
+    "oil": 1417,
+    "wood": 75,
+    "other": 19,
+    "none": 8
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 4,
+    "electric": 9,
+    "oil": 16,
+    "wood": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 748500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2014-07-01",
+   "specialized": "2028-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 726,
+   "datedBefore1800": 40,
+   "dated1800s": 302,
+   "dated1900to1949": 278,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     166
+    ],
+    [
+     "Colonial Revival",
+     96
+    ],
+    [
+     "Cape",
+     34
+    ],
+    [
+     "Federal",
+     29
+    ],
+    [
+     "Greek Revival",
+     23
+    ],
+    [
+     "Bungalow",
+     19
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Brookside Historic District",
+    "Forge Village Historic District",
+    "Graniteville Historic District",
+    "Parker Village Historic District",
+    "Westford Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    123,
+    165
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "15",
+  "16",
+  "19",
+  "23",
+  "25",
+  "28",
+  "29",
+  "30",
+  "34",
+  "35",
+  "40",
+  "45",
+  "48",
+  "50",
+  "70",
+  "74",
+  "75",
+  "79",
+  "86",
+  "96",
+  "116",
+  "123",
+  "144",
+  "161",
+  "165",
+  "166",
+  "278",
+  "302",
+  "349",
+  "394",
+  "726",
+  "728",
+  "780",
+  "810",
+  "956",
+  "1417",
+  "1700",
+  "1983",
+  "1991",
+  "2014",
+  "2020",
+  "2024",
+  "2026",
+  "2028",
+  "6117",
+  "7317",
+  "8795",
+  "9241",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "748500"
+ ]
+}

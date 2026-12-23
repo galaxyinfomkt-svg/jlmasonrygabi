@@ -28,6 +28,8 @@ import PageBreadcrumb from "@/components/PageBreadcrumb";
 import CityServiceSchema from "@/components/CityServiceSchema";
 import LeadConnectorForm from "@/components/LeadConnectorForm";
 import QuoteModal from "@/components/QuoteModal";
+import LocalBody, { plainFaqs } from "@/components/LocalBody";
+import { hubPage } from "@/lib/local-pages";
 
 export function generateStaticParams() {
   return cities.map((c) => ({ city: c.slug }));
@@ -43,6 +45,8 @@ export async function generateMetadata({
   if (!city) return {};
 
   const ctx = generateCityOverview(city);
+  const lp = hubPage(city.slug);
+  if (lp) ctx.metaDescription = lp.meta;
   const url = `${site.website}/${city.slug}`;
   const ogImage = ogImageForCity(city.slug);
 
@@ -79,6 +83,8 @@ export default async function CityPage({
   if (!city) notFound();
 
   const ctx = generateCityOverview(city);
+  // Authored text for this city (data/local/_hub/<city>.json), if written yet.
+  const lp = hubPage(city.slug);
   const url = `${site.website}/${city.slug}`;
 
   // Find sibling cities in same region for internal linking
@@ -88,7 +94,7 @@ export default async function CityPage({
 
   return (
     <>
-      <CityServiceSchema city={city} url={url} />
+      <CityServiceSchema city={city} url={url} faqs={lp ? plainFaqs(lp) : undefined} />
       <Header />
 
       <PageBreadcrumb
@@ -144,7 +150,9 @@ export default async function CityPage({
               </h1>
 
               <p className="mt-6 text-base lg:text-lg text-brand-light/80 leading-relaxed text-pretty max-w-xl">
-                {ctx.subheadline}
+                {lp
+                  ? `Patios, walls, walkways, chimneys and stonework for homes in ${city.name}, ${city.county} County.`
+                  : ctx.subheadline}
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -204,9 +212,42 @@ export default async function CityPage({
       </section>
 
       {/* Local context */}
+      {lp ? (
+        <section className="bg-brand-stone py-16 lg:py-24">
+          <div className="container-edge grid lg:grid-cols-[1.6fr_1fr] gap-10 lg:gap-14">
+            <main id="main">
+              <LocalBody page={lp} faqTitle={`Questions from ${city.name} homeowners`} />
+            </main>
+            <aside className="space-y-6">
+              <div className="bg-brand-dark border border-white/10 rounded-sm p-6 lg:p-8">
+                <h3 className="font-display text-2xl text-brand-light mb-5">{city.name} at a Glance</h3>
+                <dl className="grid grid-cols-2 gap-x-6 gap-y-4 text-sm">
+                  <div>
+                    <dt className="text-brand-light/55 uppercase tracking-[0.15em] text-[0.65rem] font-semibold">County</dt>
+                    <dd className="text-brand-light mt-1">{city.county} County</dd>
+                  </div>
+                  <div>
+                    <dt className="text-brand-light/55 uppercase tracking-[0.15em] text-[0.65rem] font-semibold">ZIP</dt>
+                    <dd className="text-brand-light mt-1">{city.zip}</dd>
+                  </div>
+                </dl>
+                <div className="mt-6 pt-6 border-t border-white/10 flex flex-wrap gap-3">
+                  <a href={site.phoneHref} className="btn-primary">
+                    <Phone className="h-4 w-4" />
+                    Call {site.phone}
+                  </a>
+                  <a href="#contact" className="btn-ghost">
+                    Free Estimate <ArrowRight className="h-4 w-4" />
+                  </a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </section>
+      ) : (
       <section className="bg-brand-stone py-16 lg:py-24">
         <div className="container-edge grid lg:grid-cols-2 gap-10 lg:gap-14">
-          <div>
+          <main id="main">
             <div className="eyebrow">
               <span className="h-px w-9 bg-brand-gold" />
               Why {city.name} Homeowners Choose Us
@@ -221,7 +262,7 @@ export default async function CityPage({
               <p>{ctx.intro}</p>
               <p>{ctx.localContext}</p>
             </div>
-          </div>
+          </main>
           <div className="bg-brand-dark border border-white/10 rounded-sm p-6 lg:p-8">
             <h3 className="font-display text-2xl text-brand-light mb-5">
               {city.name} at a Glance
@@ -289,6 +330,7 @@ export default async function CityPage({
           </div>
         </div>
       </section>
+      )}
 
       {/* Services for this city */}
       <section className="bg-brand-dark py-16 lg:py-24" aria-labelledby="services-h">

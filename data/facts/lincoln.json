@@ -1,0 +1,272 @@
+{
+ "town": "Lincoln",
+ "state": "MA",
+ "slug": "lincoln",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 9,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Concord",
+   "slug": "concord",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Weston",
+   "slug": "weston",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Lexington",
+   "slug": "lexington",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Bedford",
+   "slug": "bedford",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Waltham",
+   "slug": "waltham",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Wayland",
+   "slug": "wayland",
+   "miles": 5,
+   "direction": "southwest"
+  },
+  {
+   "town": "Sudbury",
+   "slug": "sudbury",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Belmont",
+   "slug": "belmont",
+   "miles": 7,
+   "direction": "east"
+  }
+ ],
+ "measured": {
+  "elevationFt": 254,
+  "milesFromCoast": 19,
+  "housing": {
+   "homes": 2880,
+   "typicalYearBuilt": 1972,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 34,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 57,
+   "pctSingleFamily": 57,
+   "pctIn2to4FamilyBuildings": 14,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 2,
+    "1950s": 18,
+    "1960s": 12,
+    "1970s": 18,
+    "1980s": 6,
+    "1990s": 8,
+    "2000s": 11,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1646,
+   "attached": 525,
+   "two": 51,
+   "threeFour": 354,
+   "fivePlus": 304,
+   "mobile": 0,
+   "total": 2880
+  },
+  "heating": {
+   "occupiedHomes": 2693,
+   "homes": {
+    "gas": 1176,
+    "bottled": 74,
+    "electric": 716,
+    "oil": 652,
+    "wood": 17,
+    "other": 15,
+    "none": 43
+   },
+   "pct": {
+    "gas": 44,
+    "bottled": 3,
+    "electric": 27,
+    "oil": 24,
+    "wood": 1,
+    "other": 1,
+    "none": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1208200,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 659,
+   "datedBefore1800": 49,
+   "dated1800s": 102,
+   "dated1900to1949": 153,
+   "oldestDatedYear": 1636,
+   "stylesMostRecorded": [
+    [
+     "Contemporary",
+     249
+    ],
+    [
+     "Colonial Revival",
+     83
+    ],
+    [
+     "Greek Revival",
+     28
+    ],
+    [
+     "Federal",
+     26
+    ],
+    [
+     "Colonial",
+     23
+    ],
+    [
+     "Cape",
+     18
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Brown's Wood Historic District",
+    "Cory - Brown - Hunt Historic District",
+    "Grange Complex - Codman Estate",
+    "Gropius House",
+    "King, William T. and Elizabeth Mauran House",
+    "Lincoln Historic District",
+    "Woods End Road Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Grange Complex - Codman Estate",
+    "Gropius House",
+    "Lincoln Center Historic District",
+    "Minute Man National Historical Park",
+    "Woods End Road Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    108,
+    151
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "23",
+  "24",
+  "26",
+  "27",
+  "28",
+  "34",
+  "35",
+  "40",
+  "43",
+  "44",
+  "48",
+  "49",
+  "51",
+  "57",
+  "64",
+  "74",
+  "83",
+  "102",
+  "108",
+  "118",
+  "132",
+  "151",
+  "153",
+  "249",
+  "254",
+  "304",
+  "354",
+  "525",
+  "652",
+  "659",
+  "716",
+  "780",
+  "1176",
+  "1636",
+  "1646",
+  "1972",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2026",
+  "2693",
+  "2880",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "1208200"
+ ]
+}

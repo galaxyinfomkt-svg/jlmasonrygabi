@@ -1,0 +1,256 @@
+{
+ "town": "Millis",
+ "state": "MA",
+ "slug": "millis",
+ "county": "Norfolk County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 24,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Medway",
+   "slug": "medway",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Medfield",
+   "slug": "medfield",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Norfolk",
+   "slug": "norfolk",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Holliston",
+   "slug": "holliston",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Sherborn",
+   "slug": "sherborn",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Walpole",
+   "slug": "walpole",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Franklin",
+   "slug": "franklin",
+   "miles": 6,
+   "direction": "south"
+  },
+  {
+   "town": "Dover",
+   "slug": "dover",
+   "miles": 7,
+   "direction": "northeast"
+  }
+ ],
+ "measured": {
+  "elevationFt": 176,
+  "milesFromCoast": 23,
+  "housing": {
+   "homes": 3471,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 31,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 83,
+   "pctSingleFamily": 68,
+   "pctIn2to4FamilyBuildings": 14,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 2,
+    "1950s": 16,
+    "1960s": 13,
+    "1970s": 16,
+    "1980s": 17,
+    "1990s": 7,
+    "2000s": 4,
+    "2010s": 5,
+    "2020s": 6
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2355,
+   "attached": 354,
+   "two": 87,
+   "threeFour": 402,
+   "fivePlus": 273,
+   "mobile": 0,
+   "total": 3471
+  },
+  "heating": {
+   "occupiedHomes": 3309,
+   "homes": {
+    "gas": 1449,
+    "bottled": 152,
+    "electric": 387,
+    "oil": 1281,
+    "wood": 10,
+    "solar": 22,
+    "other": 8
+   },
+   "pct": {
+    "gas": 44,
+    "bottled": 5,
+    "electric": 12,
+    "oil": 39,
+    "solar": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 603500,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2016-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 302,
+   "datedBefore1800": 35,
+   "dated1800s": 113,
+   "dated1900to1949": 113,
+   "oldestDatedYear": 1600,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     27
+    ],
+    [
+     "Greek Revival",
+     22
+    ],
+    [
+     "Georgian",
+     20
+    ],
+    [
+     "Victorian Eclectic",
+     18
+    ],
+    [
+     "Bungalow",
+     15
+    ],
+    [
+     "Italianate",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Millis Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    120,
+    158
+   ],
+   "daysNeverAboveFreezing": 21,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "27",
+  "31",
+  "35",
+  "39",
+  "40",
+  "44",
+  "49",
+  "61",
+  "68",
+  "83",
+  "87",
+  "113",
+  "120",
+  "137",
+  "152",
+  "158",
+  "176",
+  "273",
+  "302",
+  "354",
+  "387",
+  "402",
+  "780",
+  "1281",
+  "1449",
+  "1600",
+  "1974",
+  "1991",
+  "2016",
+  "2020",
+  "2024",
+  "2026",
+  "2355",
+  "3309",
+  "3471",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "603500"
+ ]
+}

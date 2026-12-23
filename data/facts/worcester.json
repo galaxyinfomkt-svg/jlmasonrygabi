@@ -1,0 +1,285 @@
+{
+ "town": "Worcester",
+ "state": "MA",
+ "slug": "worcester",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromWoburn": {
+  "miles": 36,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre"
+ },
+ "nearestServedCities": [
+  {
+   "town": "Auburn",
+   "slug": "auburn",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Shrewsbury",
+   "slug": "shrewsbury",
+   "miles": 5,
+   "direction": "northeast"
+  },
+  {
+   "town": "Millbury",
+   "slug": "millbury",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Leicester",
+   "slug": "leicester",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Holden",
+   "slug": "holden",
+   "miles": 7,
+   "direction": "northwest"
+  },
+  {
+   "town": "Grafton",
+   "slug": "grafton",
+   "miles": 7,
+   "direction": "southeast"
+  },
+  {
+   "town": "West Boylston",
+   "slug": "west-boylston",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Paxton",
+   "slug": "paxton",
+   "miles": 7,
+   "direction": "northwest"
+  }
+ ],
+ "measured": {
+  "elevationFt": 484,
+  "milesFromCoast": 43,
+  "housing": {
+   "homes": 85876,
+   "typicalYearBuilt": 1951,
+   "pctBuiltBefore1940": 41,
+   "pctBuiltBefore1960": 59,
+   "pctBuiltBefore1980": 75,
+   "pctOwnerOccupied": 43,
+   "pctSingleFamily": 32,
+   "pctIn2to4FamilyBuildings": 34,
+   "pctByDecade": {
+    "pre1940": 41,
+    "1940s": 8,
+    "1950s": 10,
+    "1960s": 8,
+    "1970s": 9,
+    "1980s": 10,
+    "1990s": 6,
+    "2000s": 5,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 27107,
+   "attached": 4984,
+   "two": 7433,
+   "threeFour": 21346,
+   "fivePlus": 24573,
+   "mobile": 433,
+   "total": 85876
+  },
+  "heating": {
+   "occupiedHomes": 79501,
+   "homes": {
+    "gas": 40718,
+    "bottled": 2884,
+    "electric": 22805,
+    "oil": 11115,
+    "coal": 59,
+    "wood": 450,
+    "solar": 213,
+    "other": 547,
+    "none": 710
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 4,
+    "electric": 29,
+    "oil": 14,
+    "wood": 1,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 374400,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 2808,
+   "datedBefore1800": 23,
+   "dated1800s": 1278,
+   "dated1900to1949": 1343,
+   "oldestDatedYear": 1717,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     472
+    ],
+    [
+     "Triple-decker",
+     437
+    ],
+    [
+     "Queen Anne",
+     368
+    ],
+    [
+     "Classical Revival",
+     211
+    ],
+    [
+     "Victorian Eclectic",
+     196
+    ],
+    [
+     "Second Empire",
+     133
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Crown Hill Historic District",
+    "Elm Park Neighborhood Local Historic District",
+    "Elm Street Historic District",
+    "Lincoln Estate - Elm Park Historic District",
+    "Massachusetts Avenue Historic District",
+    "Montvale Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Beaver Street Historic District",
+    "Blackstone Canal Historic District",
+    "Boynton, The and Windsor, The",
+    "Castle Street Row",
+    "Clark University Historic District",
+    "Crystal Street Historic District",
+    "Dale and Ethan Allen Streets Historic District",
+    "Elm Street Historic District",
+    "Euclid Avenue - Montrose Street Historic District",
+    "Fay Street Historic District",
+    "Hammond Heights Historic District",
+    "Harding - Winter Street Manufacturing District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 138,
+   "frostNightsRange": [
+    115,
+    162
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "14",
+  "23",
+  "29",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "41",
+  "43",
+  "48",
+  "50",
+  "51",
+  "59",
+  "75",
+  "115",
+  "117",
+  "133",
+  "138",
+  "162",
+  "196",
+  "211",
+  "213",
+  "368",
+  "433",
+  "437",
+  "450",
+  "472",
+  "484",
+  "547",
+  "710",
+  "780",
+  "1278",
+  "1343",
+  "1717",
+  "1951",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2026",
+  "2808",
+  "2884",
+  "4984",
+  "7433",
+  "11115",
+  "21346",
+  "22805",
+  "24573",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "27107",
+  "301.2",
+  "40718",
+  "79501",
+  "85876",
+  "374400"
+ ]
+}
