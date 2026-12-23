@@ -1,0 +1,42 @@
+{
+ "meta": "Commercial masonry in Boxborough, MA: aging brick veneer and steel lintels on 1970s complexes, block site walls from the 1990s, 50 psf ground snow.",
+ "answer": "In Boxborough, about 34 percent of homes, 807 of 2,353, are in buildings of five or more units, so commercial masonry here usually means a multi-unit property owned by an association or a landlord. Most of those buildings come from two building waves, the 1970s and the 1990s, and each wave left its own masonry problems in Boxborough.",
+ "sections": [
+  {
+   "heading": "The 1970s buildings: veneer and steel",
+   "paragraphs": [
+    "The 1970s built 24 percent of Boxborough's homes. Multi-unit buildings of that period often have brick veneer tied to a wood or block backup, with steel angles carrying the brick over each window and door. Fifty years on, many of those angles have rusted. Rust takes up more space than steel, so it jacks the brick upward, which shows as a horizontal crack along the lintel line or a stair-step crack rising from the corner of an opening.",
+    "The repair opens the brick above the opening, cleans and coats the steel or replaces it, installs flashing with weep openings so water can drain out, and relays the brick. Done one opening at a time, it can move around a building while residents stay in their units."
+   ]
+  },
+  {
+   "heading": "The 1990s properties: walls, steps and drives",
+   "paragraphs": [
+    "The 1990s built another 29 percent of homes, and properties from that decade lean on segmental block retaining walls, precast steps and concrete curbing. Those materials last when the base and drainage under them were done right. Where they were not, a block wall rolls forward at its tallest section, steps drop away from the threshold, and curbs crack where plows hit them every winter. Repairs at this stage are usually local: rebuild one bay of wall with proper drainage stone and an outlet, reset one flight of steps, replace the broken curb sections. The [retaining walls page for Boxborough](/boxborough/retaining-walls) covers the wall side in more detail."
+   ]
+  },
+  {
+   "heading": "Snow at 316 feet",
+   "paragraphs": [
+    "The state code puts Boxborough's ground snow load at 50 psf and the flat-roof load at 35 psf. On a property with long drives and parking areas, plowed snow piles against walls and stair cheeks for months. Masonry that sits under a snow pile stays wet, takes salt and freezes repeatedly, so the walls and steps beside the plow drop points tend to fail first. Choosing where the snow goes is a free repair. The [commercial masonry service page](/services/commercial-masonry) covers which materials stand up to salt and plowing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why does our 1970s building have cracks only above the windows?",
+   "a": "That pattern almost always comes from rusting steel lintels. The cracks sit where the steel bears on the brick. Fixing the steel stops the cracking; repointing the crack alone does not."
+  },
+  {
+   "q": "Can one section of a block retaining wall be rebuilt without redoing the whole wall?",
+   "a": "Usually, yes. The failed section is taken down to the base, the drainage behind it is corrected, and it is rebuilt to tie into the sound sections on each side."
+  },
+  {
+   "q": "How do we get a scope for our property?",
+   "a": "Call (617) 913-9845. The shop in Woburn is 19 miles east, and the site walk and estimate are free. The [Boxborough page](/boxborough) covers other masonry in town."
+  }
+ ],
+ "sources": "Structures and decade built: Census ACS 2020-2024 (B25024, B25034). Snow loads: 780 CMR Table 301.2(2). Elevation: town centre point.",
+ "derived": {"34": "807/2353*100"},
+ "updated": "December 23, 2026"
+}

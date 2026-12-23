@@ -1,0 +1,42 @@
+{
+ "meta": "Commercial masonry in Princeton: church, town and village buildings in five National Register districts, with granite steps built for a hill winter.",
+ "answer": "Princeton has almost no apartment buildings, with 21 homes in structures of five or more units and no attached houses at all, so commercial masonry in [Princeton](/princeton) means the shared buildings of its villages: a church, a town-owned building, a store, most of them inside one of five National Register districts.",
+ "sections": [
+  {
+   "heading": "Few buildings, long memories",
+   "paragraphs": [
+    "The Census puts only 38 Princeton homes in three- and four-unit buildings and 33 in two-family houses; 1325 of the 1417 homes are detached. The masonry that serves the public is therefore concentrated in a handful of older buildings, and each one tends to be cared for by a board or committee whose members change from one decade to the next. The most useful thing such a group can keep is a written condition report, wall by wall with photos, so the next committee can see what was repaired, with which mortar, and what was put off.",
+    "Our proposals are written that way on purpose, by elevation, so that a committee can fund the urgent items first. The [commercial masonry service page](/services/commercial-masonry) explains how parapets, copings and lintels are repaired."
+   ]
+  },
+  {
+   "heading": "East Princeton, Russell Corner and the other villages",
+   "paragraphs": [
+    "MACRIS lists East Princeton Village, Four Corners - Goodnow Farm, Princeton Center, Russell Corner and West Village as National Register districts. Of 285 inventoried properties, 128 are dated to the 1800s and 32 to the years before 1800, and Greek Revival (43) leads the styles. Brick and stone of that age want lime-based mortar, and an old granite step or foundation stone should be reset on a firm base rather than buried under a concrete patch."
+   ]
+  },
+  {
+   "heading": "Steps, landings and ramps in a hard freeze",
+   "paragraphs": [
+    "At 1,142 feet, the town averages 45 days a year that never rise above freezing and 136 frost nights. On a public building, the masonry people walk on suffers first: entry steps, landings and ramps. The salt that keeps them open all winter attacks concrete and mortar joints. Granite treads hold up far better than poured concrete, and where concrete stays it should be dense, air-entrained and pitched to drain.",
+    "The roof is the other half. The code sets a 50 psf ground snow load and a 35 psf flat-roof load here, and deep, slow-melting snow sits against any parapet or chimney for weeks, soaking the top courses."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our church's poured concrete steps are scaling. Repair or replace?",
+   "a": "If the scaling is shallow and the steps are sound, resurfacing can buy time, though in this climate it often peels again. Granite treads on a new base are the longer answer."
+  },
+  {
+   "q": "Who signs off on work at a town-owned building?",
+   "a": "The department or committee responsible for the building. We give them a written scope by elevation that they can approve directly or put out to bid."
+  },
+  {
+   "q": "Do you work in Princeton?",
+   "a": "Yes, it is 37 miles west of the Woburn shop. See the [Princeton page](/princeton) or [commercial masonry in Sterling](/sterling/commercial-masonry), 6 miles east, or call (617) 913-9845."
+  }
+ ],
+ "sources": "Structure types: Census ACS 2020-2024 (B25024). Villages, styles and dates: MACRIS via MassGIS. Snow loads: 780 CMR. Freezing days and frost nights: NOAA 1991-2020.",
+ "updated": "December 23, 2026"
+}

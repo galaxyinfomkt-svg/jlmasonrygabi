@@ -1,0 +1,46 @@
+{
+ "meta": "Concrete sidewalks in Newton, MA: front walks that split to two doors, low steps at Postwar Traditional and Ranch houses, and walks in local districts.",
+ "answer": "[Newton](/newton) has 6980 homes in two- to four-unit buildings, and many of them have two front walks, or one walk that forks to two doors. JL Masonry pours [concrete sidewalks](/services/sidewalks) in Newton for those houses and for the Postwar Traditional and Ranch houses the state inventory records by the hundreds, 704 and 522 of them.",
+ "sections": [
+  {
+   "heading": "Walks that fork",
+   "paragraphs": [
+    "Where one walk splits into two legs, the inside corner of the fork is where cracks start, because the concrete there is pulled two ways as it shrinks and as the ground moves. A joint cut right at the branch gives each leg its own panel and keeps the crack from wandering.",
+    "On a two-family lot, the split is also where the most feet land and where snow gets piled from both directions. A slightly thicker slab at the junction and a slope that drains away from both doors keep it flat and dry."
+   ]
+  },
+  {
+   "heading": "Low entries at postwar houses",
+   "paragraphs": [
+    "Postwar Traditional and Ranch houses usually sit close to grade, with a single step or a short stoop at the door. When the walk in front of them settles or the stoop heaves, the step height grows uneven and people trip. Replacing the walk is the moment to reset that rise: the walk is built back up to the right level, and a stoop that moved gets its own footing below frost.",
+    "Newton's frost count runs from 102 to 144 nights a year, and the city lies 13 miles from the coast, so salt from the street does as much harm as cold. A new walk is cured moist and kept free of salt through its first winter."
+   ]
+  },
+  {
+   "heading": "Walks in the local districts",
+   "paragraphs": [
+    "Newton's local historic districts include Auburndale, Newtonville, Newton Upper Falls and the Lasell Neighborhood. Before changing the material or the layout of a front walk the street can see in one of them, ask the city's preservation staff. Brick and stone paths are on [Newton walkways](/newton/walkways).",
+    "Where an older Newton walk was laid in brick or bluestone and only the base has failed, the original units can often be lifted, the base rebuilt and the same pieces relaid, which keeps the look the district records."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where should the joint go where our walk splits?",
+   "a": "Right at the branch, cut so each leg is its own panel. Without it, the corner of the fork is where the first crack shows up."
+  },
+  {
+   "q": "Our door step is higher above the walk than it used to be. Why?",
+   "a": "Either the walk settled or the step heaved. Each has its own fix: a new compacted base for the walk, or a footing below frost for the step."
+  },
+  {
+   "q": "Can granite curbing edge a front walk?",
+   "a": "Yes. Set on a compacted base with its top flush with the concrete or a hair above it, granite gives a clean edge and keeps mowers off. A town nearby is covered on [Wellesley sidewalks](/wellesley/sidewalks)."
+  }
+ ],
+ "sources": "Building types: Census ACS 2020-2024 (B25024). Styles and local districts: MACRIS via MassGIS. Frost range and coast distance: NOAA RCC-ACIS, PRISM 1991-2020; town centre data.",
+ "derived": {
+  "6980": "5277+1703"
+ },
+ "updated": "December 23, 2026"
+}

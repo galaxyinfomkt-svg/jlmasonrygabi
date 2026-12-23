@@ -1,0 +1,43 @@
+{
+ "meta": "Stone walls in Medford, MA: front walls on small city lots, 975 properties from 1900 to the 1940s, Hillside Avenue and Marm Simonds Hill, mortar at sea level.",
+ "answer": "In [Medford](/medford) a stone wall is most often a short mortared front wall along the sidewalk, since 49 percent of the city's homes predate 1940 and lots are narrow. The state inventory dates 975 Medford properties to the years from 1900 through the 1940s and only 20 to before 1800, so most of the stone in view belongs to the early twentieth century.",
+ "sections": [
+  {
+   "heading": "Front walls on city lots",
+   "paragraphs": [
+    "Colonial Revival leads the inventory with 323 records and Queen Anne follows with 289. Houses of those types were often given a low granite or fieldstone wall at the front, sometimes with posts at the walk and a cap of cut stone. A hundred years on, the typical faults are cement patches over old lime joints, a cap loosened by a tree root, and a corner knocked by a car.",
+    "The first step is finding out what the original mortar was. Lime-laid walls are repointed with a soft lime mix; walls built with cement can take a stronger mix. Mismatched patches are cut out before new pointing goes in so the joints read as one wall. Dry and mortared methods are compared on the [stone wall service page](/services/stone-walls)."
+   ]
+  },
+  {
+   "heading": "Shared lots and shared walls",
+   "paragraphs": [
+    "Only 34 percent of Medford homes are single-family, and 6,929 are in two-family buildings. A wall at the front of a two-family lot can belong to a condominium association, two owners, or a landlord, and the people paying need to agree before work starts. The estimate can be written so each party sees the same scope.",
+    "Medford's centre is 13 feet above sea level and 9 miles from the coast. Frost nights average 110 a year and only 2 nights go to zero, so walls suffer less from heave and more from water and road salt splashed onto the base from the street."
+   ]
+  },
+  {
+   "heading": "Inside the local districts",
+   "paragraphs": [
+    "Hillside Avenue Historic District, Marm Simonds Hill Historic District and the Jonathan Fletcher House are local historic listings in Medford. A front wall in those areas should be shown to the commission before stone or mortar is changed.",
+    "Middlesex Fells Reservoirs, Old Ship Street and the Middlesex Canal district are on the National Register. That listing alone does not usually add a review for a private front wall, but an owner near those areas often wants the same granite and the same joint as the walls next door."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our wall also holds back the front yard. Is it a stone wall or a retaining wall?",
+   "a": "If soil is piled higher on one side, it is retaining, and it needs drainage behind it. See [Medford retaining walls](/medford/retaining-walls)."
+  },
+  {
+   "q": "Can a fallen corner be rebuilt to match?",
+   "a": "Yes, using the original stones where they survive. Replacement stone is chosen by color and size and the joint width is copied from the rest of the wall."
+  },
+  {
+   "q": "Do you work in Somerville and Malden too?",
+   "a": "Yes, both are 2 miles from Medford; see [Somerville stone walls](/somerville/stone-walls). The shop in Woburn is 5 miles away."
+  }
+ ],
+ "sources": "MACRIS (2,153 Medford records, oldest 1645) and local district list via MassGIS. ACS 2020-2024 structures. NOAA normals, 1991-2020.",
+ "updated": "December 23, 2026"
+}

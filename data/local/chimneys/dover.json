@@ -1,0 +1,47 @@
+{
+ "meta": "Dover chimney work on large single-family houses: several flues per house, oil-to-propane switches, 120 mph design wind, and lime-laid 1700s stacks.",
+ "answer": "Dover is a town of detached houses, 1,914 of its 1,998 homes, and 1,367 of them burn oil, so a Dover chimney usually carries boiler exhaust every day of the heating season. The first things JL Masonry checks on a Dover house are how many flues there are, which ones are active, and whether each is lined for the fuel it carries now.",
+ "sections": [
+  {
+   "heading": "Larger houses, more flues",
+   "paragraphs": [
+    "Many houses here have two masonry chimneys, or one wide chimney with three or four flues: the boiler, one or two fireplaces, and sometimes a flue for a basement or kitchen stove. Each flue ages on its own. The boiler flue takes hot exhaust and acid daily, while the fireplace flues sit cold and damp most of the year. A camera inspection should cover all of them, because the fireplace flue nobody has used in years is often the one with open tile joints.",
+    "Ownership helps here: 98 percent of Dover homes are lived in by their owners, so repairs can be planned around one household's schedule and one budget, and the whole chimney can be dealt with in one visit rather than one flue at a time."
+   ]
+  },
+  {
+   "heading": "When oil becomes propane",
+   "paragraphs": [
+    "Bottled gas already heats 181 Dover homes. When an oil boiler gives way to a propane unit, the exhaust changes: cooler, wetter and without the soot film that used to coat the tile. A clay flue that handled oil for years can begin shedding mortar and tile flakes after a few seasons on the new fuel. If the new boiler is a sealed unit vented out the side wall, the old flue may be left with only a water heater, which is the worst combination for condensation. Either way, the liner decision belongs in the boiler plan, not after it."
+   ]
+  },
+  {
+   "heading": "Wind across a big roof",
+   "paragraphs": [
+    "The state code gives Dover a design wind speed of 120 mph and a ground snow load of 40 psf. A tall chimney above a two-story colonial catches both. A stack with eroded joints near the roofline acts like a lever at that point, and a gust that would never move a sound chimney can open a crack at the flashing line. Repointing the courses just above the roof and resetting the step flashing deal with the part of the chimney that moves most."
+   ]
+  },
+  {
+   "heading": "Eighteenth-century chimneys",
+   "paragraphs": [
+    "The state inventory lists 160 Dover properties, 32 of them dated before 1800 and the earliest at 1685; Colonial (12) and Federal (14) houses are among them. A chimney of that age may be soft handmade brick above the roof and fieldstone below, all in lime mortar. Repairs there use lime mortar and matched brick, and a liner for a working boiler is fitted without cutting into the early masonry where possible."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We just switched from oil to propane. Do we need a liner?",
+   "a": "Often, yes. The colder, wetter exhaust from propane appliances is hard on unlined or oversized clay flues. A camera inspection after the switch shows whether the tile is sound and what liner size suits the new boiler."
+  },
+  {
+   "q": "Can a fireplace flue that has sat unused for years go back into service?",
+   "a": "After a sweep and a close inspection. Look for cracked tiles, missing mortar and animal nests; each has to be dealt with before the first fire. NFPA 211 calls for a more detailed inspection whenever the use of a flue changes."
+  },
+  {
+   "q": "How do we book a visit in Dover?",
+   "a": "Call (617) 913-9845. Dover is 17 miles from Woburn, to the south, and the estimate is free. The [Dover page](/dover) covers the rest of the town, [chimneys in Wellesley](/wellesley/chimneys) covers a neighbouring town, and general repair options are on the [chimney service page](/services/chimneys)."
+  }
+ ],
+ "sources": "Structures, tenure and fuel: ACS 2020-2024 5-year (B25024, B25003, B25040). Wind and snow: 780 CMR Table 301.2(2). Early properties: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

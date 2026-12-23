@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Burlington: 2010s rebuilds on postwar lots, bulkhead and window-well repairs, and the town's 21 houses dated before 1800.",
+ "answer": "Burlington built 14 percent of its homes in the 2010s, a late wave on lots first developed after the war, so residential masonry in Burlington often means joining new work to old: an addition's poured foundation against original block, or a new brick front on a postwar frame.",
+ "sections": [
+  {
+   "heading": "Where a new foundation meets an old one",
+   "paragraphs": [
+    "An addition's foundation settles on its own schedule, while the old house has finished settling long ago. Tying the two rigidly together invites a crack at the joint, so the usual detail is a separation joint with a flexible seal, waterproofing lapped across it on the outside, and footings for the new part that reach the depth the old one should have had. Where the old basement wall is block, its top course is checked and filled before anything bears on it.",
+    "Burlington has followed the state stretch energy code since July 2019 and is not on the specialized list. New walls under that code are thicker and tighter, and brick veneer on them needs longer ties, a clear drainage space and flashing with weeps at the base."
+   ]
+  },
+  {
+   "heading": "Bulkheads, window wells and the basement door",
+   "paragraphs": [
+    "Most postwar houses here have a concrete bulkhead stair and steel doors at the back. The cheek walls crack, the doors rust at the sill, and water runs in under them every spring. With 130 frost nights a year and a ground snow load of 50 psf in the building code, snow piles beside the bulkhead and melts straight into it.",
+    "Rebuilding the cheek walls, setting the doors on a sloped curb, and placing a drain at the foot of the stairs usually ends the leak. Basement window wells need the same thinking: a gravel bottom tied into drainage, a clear cover, and soil sloped away so meltwater does not collect against the glass."
+   ]
+  },
+  {
+   "heading": "The town's oldest houses",
+   "paragraphs": [
+    "The state inventory holds only 98 Burlington properties, but 21 of them are dated before 1800, the oldest to 1640, with Greek Revival the most recorded style. No local or National Register district appears on the list. Those houses usually stand on fieldstone or granite with soft lime joints, and they are repointed by hand in a matching soft mix. The [Burlington page](/burlington) covers the rest of the town, [Burlington sidewalks](/burlington/sidewalks) the concrete walks, and the [residential masonry service page](/services/residential-masonry) explains foundations and veneer in general."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water comes in under our bulkhead doors every spring. What fixes it?",
+   "a": "Usually a combination: a raised, sloped curb under the doors, repaired cheek walls, and a drain at the bottom of the stair. Caulk alone tends to fail by the next thaw."
+  },
+  {
+   "q": "Should our addition's foundation be tied into the old one?",
+   "a": "Generally not rigidly. A separation joint lets each part settle on its own, and the waterproofing bridges the gap so it stays dry."
+  },
+  {
+   "q": "Do you also take residential masonry in Woburn?",
+   "a": "Yes, [Woburn residential masonry](/woburn/residential-masonry) is 3 miles southeast, where our shop is. Call (617) 913-9845 for a free estimate at the house."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Energy code: Mass. DOER adoption list. Snow load: 780 CMR Table 301.2(2). Frost: NOAA RCC-ACIS 1991-2020. Inventory: MACRIS.",
+ "updated": "December 23, 2026"
+}

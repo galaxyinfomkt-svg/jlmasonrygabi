@@ -1,0 +1,41 @@
+{
+ "meta": "Custom stonework for Milton's Colonial Revival and Garrison houses: entry piers, gas grill islands and seat walls drawn to the facade.",
+ "answer": "Milton's state inventory records 1,583 Colonial Revival houses and 430 Garrison Colonials, and 7,042 of its 9,335 homes are detached. A custom project in Milton, whether a pair of entry piers, a grill island or a curved seat wall, is usually drawn to answer one of those two house types, on a lot that 85 percent of owners live on themselves.",
+ "sections": [
+  {
+   "heading": "Read the facade before the drawing",
+   "paragraphs": [
+    "A Colonial Revival front is built on balance: a centred door, matched windows, often a fanlight or a small portico. Masonry placed in front of it should keep that discipline. Two brick piers framing the walk, spaced to echo the door surround and topped with flat granite or bluestone caps, look as if they arrived with the house. A Garrison Colonial reads differently. Its upper floor hangs out over the lower one, so the front already carries a strong horizontal shadow, and a low seat wall or a long brick planter usually sits better beside it than tall piers do.",
+    "The Postwar Traditional (371) and Craftsman (306) houses on the list ask for less. On many of them one stone lamp post base where the walk meets the drive is the whole project, and the effort goes into matching the stone to the foundation rather than into size."
+   ]
+  },
+  {
+   "heading": "Gas meter or propane bay",
+   "paragraphs": [
+    "Of 9,094 occupied homes, 6,077 heat with utility gas from National Grid (Boston Gas) and 1,997 burn oil. Where a meter is already on the house, a grill island or a gas fire table can often be fed from it: a gas fitter sizes the line and pulls the permit, and we build a sleeve through the block core plus an access door at the shutoff valve. An oil-heated house may have no gas line at all, so its island is laid out around a propane cylinder in a vented bay, or the owner asks the utility about a new service before anything is ordered. That choice moves cabinets and doors, so it is settled first. The [custom projects guide](/services/custom-projects) explains how the core and the stone skin go together."
+   ]
+  },
+  {
+   "heading": "What the weather does to a freestanding piece",
+   "paragraphs": [
+    "At 125 feet, 7 miles inland, Milton averages 110 frost nights and 51 inches of precipitation a year. Small structures fail from the top down: water that soaks through a flat cap freezes inside and pries the units apart. Each cap gets a slight slope and an overhang with a drip groove, the joints beneath it are packed full, and the footing sits below frost depth. A pier that will carry a light fixture or a gate hinge gets its conduit or anchor set while the core is open, because drilling into finished brick later is how hairline cracks begin."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our house is in the Milton Hill district. Does that limit what we can add out front?",
+   "a": "The state lists Milton Hill, Brush Hill and Milton Centre as National Register districts, and our sheet shows no local historic district in Milton. Ask the town what applies to your lot before the design is final; we can bring a dimensioned sketch to that conversation."
+  },
+  {
+   "q": "Brick or fieldstone piers for a Garrison Colonial?",
+   "a": "Look at the chimney and the foundation first. If the chimney is brick, brick piers or a brick seat wall tie the yard to the house. If the foundation shows stone, split fieldstone with a granite cap is the closer match."
+  },
+  {
+   "q": "Do you take custom work that far south of Woburn?",
+   "a": "Yes, Milton is about 16 miles away. The [Milton page](/milton) lists everything else we do in town, and [Quincy custom projects](/quincy/custom-projects) covers the city 3 miles east. For an on-site visit call (617) 913-9845."
+  }
+ ],
+ "sources": "Styles and National Register districts: MACRIS via MassGIS. Detached homes, tenure and heating fuel: ACS 2020-2024 (B25024, B25003, B25040). Gas utility: MassGIS. Frost, rain: PRISM 1991-2020.",
+ "updated": "December 23, 2026"
+}

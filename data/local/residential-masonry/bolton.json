@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Bolton: stone veneer on 1990s to 2010s houses, Cape and Colonial foundations, and front steps built for 31 frozen days at 378 feet.",
+ "answer": "Nearly half of Bolton's homes, 47 percent, were built in the 1990s, 2000s and 2010s. Residential masonry in Bolton on those houses is often stone veneer, the thin natural or manufactured stone that faces a foundation, a chimney chase or an entry, and much of it is now old enough to show where its details were skipped.",
+ "sections": [
+  {
+   "heading": "Where thin stone veneer goes wrong",
+   "paragraphs": [
+    "Adhered veneer is stuck to the house, not stacked: a water-resistive barrier on the sheathing, metal lath, a scratch coat of mortar, then the stone. At the bottom it needs a weep screed that lets water out, and it should stop a few inches above the soil and above any roof, deck or patio it meets. Where the stone was run down into the mulch, set tight to a deck ledger, or carried past a roof edge with no kick-out flashing, water gets behind it and stays.",
+    "The signs are white salt bloom on the lower stones, loose pieces that sound hollow, and soft trim or stained drywall on the inside of that wall. A moisture meter and a small test opening tell how far the damage reaches. The repair cuts the veneer back at the problem edge, installs the missing screed or flashing, and resets stone over a fresh scratch coat. Patching joints alone does not reach the cause."
+   ]
+  },
+  {
+   "heading": "Capes, Colonials and older foundations",
+   "paragraphs": [
+    "The state inventory holds 584 Bolton properties, 53 of them dated before 1800, with Cape (29), Colonial (13) and Postwar Traditional (15) among the styles recorded. Bolton Center, the East End and Pan are listed as National Register districts. Early Capes and Colonials usually sit on fieldstone or split granite, and many have a large chimney base in the cellar built of rubble and brick. Those foundations want lime-rich mortar pressed in by hand, with loose stones reset on their own beds, and gutters that keep roof water well away from the wall."
+   ]
+  },
+  {
+   "heading": "Front steps on high, cold ground",
+   "paragraphs": [
+    "At 378 feet, Bolton averages 31 days that never climb above freezing and about 5 nights at or below zero. Granite slab steps on a stone or concrete base cope with that well if water drains out from under them. A new concrete stoop needs air-entrained concrete and footings at the 48-inch frost depth the state code calls for, or the first hard winter lifts it away from the threshold. The [Bolton page](/bolton) has the rest of the town, [Bolton stone walls](/bolton/stone-walls) the field walls, and the general guide is on the [residential masonry service page](/services/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The manufactured stone on our foundation has white stains near the bottom. Is that a problem?",
+   "a": "It is a sign that water is moving through the veneer and drying at the base. Check whether the stone touches soil or mulch and whether a weep screed exists. If pieces sound hollow, the backing needs a closer look."
+  },
+  {
+   "q": "Can an old granite slab step be reset instead of replaced?",
+   "a": "Usually yes. The slab is lifted, the base under it is rebuilt to drain, and the stone is set back with a slight pitch forward so rain runs off the tread."
+  },
+  {
+   "q": "Do you take residential work in Stow too?",
+   "a": "Yes, [Stow residential masonry](/stow/residential-masonry) is 5 miles east of Bolton. For an estimate on site, call (617) 913-9845."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Styles, pre-1800 count and Register districts: MACRIS via MassGIS. Freezing days and below-zero nights: NOAA RCC-ACIS 1991-2020.",
+ "derived": {"47": "18+15+14"},
+ "updated": "December 23, 2026"
+}

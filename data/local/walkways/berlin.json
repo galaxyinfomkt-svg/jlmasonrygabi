@@ -1,0 +1,48 @@
+{
+ "meta": "Walkways in Berlin, MA: first walks for houses built since 2000, settling over backfill, townhouse paths, and stone entries for the old Federal farmhouses.",
+ "answer": "In [Berlin](/berlin) a walkway is often being built for the first time, not replaced. The 2000s and 2010s alone account for 36 percent of the town's homes and the 2020s another 6 percent, so many lots still have the builder's temporary path, or none at all, between the driveway and the door.",
+ "sections": [
+  {
+   "heading": "Building over the backfill",
+   "paragraphs": [
+    "On a recent house the soil next to the foundation is backfill: earth pushed back into the excavation after the walls went up. It keeps settling for years, and a walk laid on top of it sinks along the house side first, tipping water toward the basement. That is the single most common failure on a young lot.",
+    "The cure is in the digging. Remove the soft fill under the walk's path down to firm ground, replace it with crushed stone compacted in thin layers, and only then set the bedding and the surface. Where the walk meets the stoop, the stoop's own footing should carry the last few feet so the two do not part company. It costs more on day one and saves tearing the walk up after the third winter."
+   ]
+  },
+  {
+   "heading": "Townhouse and attached-home paths",
+   "paragraphs": [
+    "Berlin has 300 attached homes out of 1,495, about one in five, plus 215 in buildings of five or more units. Those homes share walks, and a repair has to match what is already there on either side. Concrete pavers can be matched by the unit, a crack in one poured panel cannot, which is why associations often move toward pavers when the first panels fail."
+   ]
+  },
+  {
+   "heading": "The farmhouse side of town",
+   "paragraphs": [
+    "Underneath the new building is a much older town. The state inventory lists 110 Berlin properties, with 42 recorded as Greek Revival, 40 as Federal and 21 dated before 1800; the oldest goes back to 1740. A house from that era looks right with a walk of large cut bluestone or reused granite slabs, laid in a straight line from the road to a granite step. Brick also suits, laid in a pattern that will not creep sideways under foot traffic."
+   ]
+  },
+  {
+   "heading": "Cold at 322 feet",
+   "paragraphs": [
+    "Berlin sits at 322 feet and averages 136 frost nights a year, anywhere from 113 to 157, with 29 days that stay below freezing and about 5 nights at zero or colder. On a new lot without mature trees the walk gets full sun on one side and drifting snow on the other. Pitch it across its width and keep downspouts from emptying onto it. Material choices are compared on the [walkway service page](/services/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our builder left a gravel path. Can a permanent walk go on top of it?",
+   "a": "Sometimes the gravel can stay as part of the base, but it has to be dug out first to check how deep it goes and what lies under it. A thin layer over soft backfill is not a base."
+  },
+  {
+   "q": "Should the walk go in before or after the lawn?",
+   "a": "Before the final grading and seed, after any heavy equipment is gone. The finished walk then sets the grade the lawn is shaped to."
+  },
+  {
+   "q": "Is Berlin far for a walk project?",
+   "a": "No. We also work in nearby towns such as [Hudson](/hudson/walkways), which has its own walkway page."
+  }
+ ],
+ "sources": "Homes by decade and type: Census ACS 2020-2024 (B25034, B25024). Styles and dates: MACRIS. Elevation and climate: NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {"36": "19+17"},
+ "updated": "December 23, 2026"
+}

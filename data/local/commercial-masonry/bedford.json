@@ -1,0 +1,43 @@
+{
+ "meta": "Commercial masonry in Bedford, MA: apartment and condo buildings from 1990 on, flat-roof parapets, lintels, and brick inside listed historic districts.",
+ "answer": "Commercial masonry in Bedford is largely work on apartment and condominium property, since 1,013 of the town's homes are in buildings of five or more units and another 652 are attached townhouses. Add the brick of the town centre and the depot area, much of it inside listed historic districts, and most Bedford jobs in this category are about keeping shared or public-facing masonry sound.",
+ "sections": [
+  {
+   "heading": "Complexes from the 1990s onward",
+   "paragraphs": [
+    "The 1990s and the 2000s each built 13 percent of Bedford's homes and the 2010s another 12, so 38 percent of the stock was built from 1990 on. A lot of that is multi-unit housing with brick veneer on the lower floors, poured or precast steps at each entry, segmental block site walls and concrete curbs along the drives.",
+    "At this age the problems are predictable. Veneer cracks in a stair-step line above a window when the steel angle over the opening starts to rust and swell. Precast steps settle away from the door sill. Block site walls bulge where drainage was skipped. Each of these is cheaper to correct while it is still one opening, one step or one section of wall than after it spreads."
+   ]
+  },
+  {
+   "heading": "Parapets and roof edges",
+   "paragraphs": [
+    "Under the state building code, Bedford has a ground snow load of 50 psf and a flat-roof load of 30 psf, with a design wind speed of 118 mph. Buildings with flat roofs and masonry parapets take snow on the roof side and wind-driven rain on the street side. The weak point is almost always the top: the coping stones or cap units, their joints and the flashing beneath them. Once a coping joint opens, water runs down inside the parapet, freezes and pushes the top courses outward.",
+    "A coping repair should reset the units on a through-wall flashing, seal or rake out and repoint the joints, and leave a drip that keeps water off the face. Where the parapet has already moved, the top courses are taken down and relaid before the new coping goes on. Details for that work are on the [commercial masonry service page](/services/commercial-masonry)."
+   ]
+  },
+  {
+   "heading": "Older brick in the centre and at the depot",
+   "paragraphs": [
+    "The Bedford Historic District and the Old Burying Ground are local historic districts, and the National Register lists the Old Bedford Center, the Bedford Depot Park area and the Bedford Veterans Administration Hospital, among others. Under the state historic districts act (c. 40C), exterior changes visible from a public way inside a local district need approval from the town's commission first. For brick buildings of that era, the repair also has to respect soft brick and lime mortar, so the repointing mix is matched to the original rather than chosen for strength."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There is a stair-step crack in the brick above our building's windows. What causes it?",
+   "a": "Most often the steel lintel over the opening has rusted and expanded, lifting the brick above it. The repair removes the brick over the opening, cleans or replaces the steel, adds flashing and weep openings, and relays the brick."
+  },
+  {
+   "q": "Can the work be phased around residents?",
+   "a": "Yes. A building can be done one entry or one elevation at a time, with a safe path kept open past each work area. The scope should say which doors stay usable at each stage."
+  },
+  {
+   "q": "Who handles the walks and curbs at the property?",
+   "a": "Concrete walks and curbs fall under [sidewalks in Bedford](/bedford/sidewalks). The [Bedford page](/bedford) covers other masonry in town. The Woburn shop is 6 miles east; call (617) 913-9845 for a free site visit."
+  }
+ ],
+ "sources": "Structures and decade built: Census ACS 2020-2024 (B25024, B25034). Loads: 780 CMR Table 301.2(2). Districts: MACRIS via MassGIS.",
+ "derived": {"38": "13+13+12"},
+ "updated": "December 23, 2026"
+}

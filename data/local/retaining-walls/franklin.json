@@ -1,0 +1,45 @@
+{
+ "meta": "Franklin, MA retaining walls built with 2000s and 2010s houses now on their first repairs, walls over 4 feet that need a permit, and 50 inches of rain a year.",
+ "answer": "In Franklin, 21 percent of homes were built in the 2000s and 2010s, and the retaining walls that came with those houses are reaching the age where the first repairs show up. A retaining wall in Franklin also has to handle about 50 inches of precipitation a year, which is why its drain matters more than its face.",
+ "derived": {
+  "21": "11+10"
+ },
+ "sections": [
+  {
+   "heading": "The first repair on a newer wall",
+   "paragraphs": [
+    "A wall that is fifteen or twenty years old rarely fails all at once. The early signs are small: one corner block nudged forward, a cap stone that rocks, a band of moss or a wet stain along the lower courses, a sinkhole in the lawn just behind the top of the wall. Each one points at something specific. A wet stain means water is coming through the face rather than leaving through a drain. A sinkhole behind the wall means fine soil is washing into the stone or out through the joints, usually because no fabric separates the drainage stone from the native soil.",
+    "Repairs at this stage are much smaller than a rebuild. Caps can be reset with fresh adhesive, a clogged outlet can be cleared, and a short section can be taken down to the problem course and relaid with fabric and clean stone behind it."
+   ]
+  },
+  {
+   "heading": "When a wall needs a permit",
+   "paragraphs": [
+    "The state building code allows a retaining wall up to 4 feet tall, measured from the bottom of its footing, without a building permit as long as no extra load sits on the soil above. Many Franklin lots from the 1990s, the town's largest building decade at 20 percent, were graded with walls close to that line, and a few were built taller in steps. Two short walls stacked close together act like one tall one and can need a permit and an engineer's design. If a repair turns into a rebuild that raises the wall or adds a driveway above it, the permit question comes back."
+   ]
+  },
+  {
+   "heading": "Cold and wet in the same season",
+   "paragraphs": [
+    "Franklin averages 132 frost nights a year at 301 feet, up to 152 in a cold winter, and about 24 days that never get above freezing. When saturated backfill freezes, it expands against the wall. A good drain keeps that soil drier going into winter.",
+    "Building methods are described on the [retaining walls service page](/services/retaining-walls). Our other services in town are on the [Franklin page](/franklin), and [Bellingham retaining walls](/bellingham/retaining-walls) are 4 miles west."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "A small hole keeps opening in the lawn above our wall. What is happening?",
+   "a": "Soil is washing out behind the wall, usually because there is no filter fabric between the drainage stone and the soil. The section needs to be opened and the fabric added."
+  },
+  {
+   "q": "Can we raise our existing 3-foot wall by two courses?",
+   "a": "Only if the base and the geogrid, if any, were designed for the new height. Adding courses on a wall built for a lower height overloads it. Above 4 feet, a permit is needed."
+  },
+  {
+   "q": "Is a wall that leans a little dangerous?",
+   "a": "Segmental walls are built leaning back into the slope. A wall that leans outward, toward you, is moving and should be checked. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "sources": "Decade shares: Census ACS 2020-2024. Frost nights, freezing days, precipitation: NOAA RCC-ACIS normals 1991-2020. Height threshold: 780 CMR, state building code.",
+ "updated": "December 23, 2026"
+}

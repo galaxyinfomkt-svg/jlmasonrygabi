@@ -1,0 +1,46 @@
+{
+ "meta": "Retaining walls in Northbridge, MA: 49 inches of rain and snowmelt a year, timber and block yard walls from the 1980s and 1990s, and old mill-village stone.",
+ "answer": "Northbridge gets about 49 inches of precipitation in an average year, and every inch that lands on the slope above a wall ends up leaning on it unless it has a way out. So on a [retaining wall](/services/retaining-walls) job in [Northbridge](/northbridge), JL Masonry looks first at where the water goes, and only then at block or stone.",
+ "sections": [
+  {
+   "heading": "Following the water down the slope",
+   "paragraphs": [
+    "Walls give out from behind. Rain soaks the backfill, the soil gains weight, and in winter that soggy soil freezes and swells against the back of the face. The town centre averages 137 frost nights, and a cold year pushes the count to 156, so a bank that is still wet in December is a bank that will push.",
+    "On a site visit we trace the gutters and downspouts that empty near the wall, the lawn grade running down to it, and whether the yard next door sheds onto yours. Sometimes the first repair for a wall that has just started to tip is to reroute a downspout and shape a shallow swale along the top, and the masonry comes after."
+   ]
+  },
+  {
+   "heading": "Yard walls from the 1980s and 1990s",
+   "paragraphs": [
+    "Those two decades put up 27 percent of Northbridge homes (14 and 13 percent), a bigger share than the 1950s and 1960s together, at 10 and 9 percent. Lots graded in those years were often leveled with landscape timbers or with early concrete block stacked on bare soil, with little gravel behind.",
+    "Timber rots from the lowest course upward; dry block with no drainage bellies out about halfway up. Neither holds a patch for long. The lasting repair is to take the wall down, dig out the old fill, set a compacted gravel footing below frost and rebuild in segmental block or stone, with a pipe at the heel and clean crushed rock behind the face."
+   ]
+  },
+  {
+   "heading": "Old stone in the mill villages",
+   "paragraphs": [
+    "The National Register lists four districts in town, among them Linwood, Rockdale Common Housing and Whitinsville, and the local Whitinsville - Downtown Crossroads district adds a town layer on top. In those older parts of Northbridge a wall can sit on a shared lot line and belong to two owners, so talk with the neighbor before anything is dismantled, and with the town if the wall faces the street inside the local district.",
+    "One state rule applies everywhere: under 780 CMR, a retaining wall over 4 feet tall needs a building permit. The stone side of the work is on [Northbridge stone walls](/northbridge/stone-walls), and the next town south is on [Uxbridge retaining walls](/uxbridge/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a slumped dry stone wall worth saving?",
+   "a": "Usually, if the original stones are still on the lot. The wall is taken down to firm ground and relaid with the same stones, leaning back into the hill. No mortar goes in, because a dry wall drains through its joints."
+  },
+  {
+   "q": "Does our wall have to lean back, or can it stand straight?",
+   "a": "Segmental block steps back a little with each course, and stone is laid with a batter so the face tips into the slope. A dead-plumb face belongs to poured concrete designed with steel and a footing."
+  },
+  {
+   "q": "Our downspout empties right above the wall. Does it matter?",
+   "a": "More than almost anything else on the lot. A roof dumps its water at one spot. Pipe that downspout past the end of the wall, or into a dry well, so it never soaks the backfill."
+  }
+ ],
+ "sources": "Precipitation and frost: NOAA RCC-ACIS, PRISM 1991-2020. Decade shares: Census ACS 2020-2024 (B25034). Districts: MACRIS via MassGIS. Permit height: 780 CMR.",
+ "updated": "December 23, 2026",
+ "derived": {
+  "27": "14+13"
+ }
+}

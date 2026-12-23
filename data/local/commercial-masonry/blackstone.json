@@ -1,0 +1,42 @@
+{
+ "meta": "Commercial masonry in Blackstone, MA: brick in mill-village districts, rental buildings run by small landlords, and parapets under a 121 mph design wind.",
+ "answer": "In Blackstone, commercial masonry is mostly the work of small landlords and building owners: 462 homes sit in buildings of five or more units and 259 in three- and four-unit buildings, many of them old brick or block. Five National Register listings, including the Blackstone Manufacturing Company Historic District and East Blackstone Village, also put industrial-era brick on the list of Blackstone buildings that need careful repair.",
+ "sections": [
+  {
+   "heading": "Mill-village brick",
+   "paragraphs": [
+    "Industrial brick of the 1800s was usually laid in lime mortar, thick walls with headers tying the outer layer to the inner ones. These walls are tolerant of a lot, but not of hard mortar. When an earlier repair used a strong cement mix, the brick next to each joint starts to spall, because the joint no longer gives way and water exits through the brick instead. A careful repointing job starts by testing the existing mortar, then uses a lime-based mix that is softer than the brick.",
+    "Other common items on these buildings are arched window heads with loose voussoirs, sills of granite or brownstone that have tipped back toward the wall, and parapets that have leaned from decades of freeze and thaw. Each of these can be repaired in place if caught before the masonry around it is disturbed."
+   ]
+  },
+  {
+   "heading": "Rental buildings and their owners",
+   "paragraphs": [
+    "About 27 percent of Blackstone households rent. For an owner with one or two rental buildings, masonry spending has to be planned year by year. The useful way to do that is a walkaround that ranks each problem: anything that can fall or trip someone first, anything that lets water into the structure second, appearance last. A loose brick over a doorway and a heaved front step come before repointing a side wall."
+   ]
+  },
+  {
+   "heading": "Wind and rain on the top of the wall",
+   "paragraphs": [
+    "The state code gives Blackstone a design wind speed of 121 mph, and the town centre gets 51 inches of precipitation a year. Rain driven against a tall brick wall concentrates at the parapet and at the window heads, where joints are most exposed. A coping with a through-wall flashing and a drip, plus repointed heads over the upper windows, keeps most of that water out. The [commercial masonry service page](/services/commercial-masonry) describes those repairs step by step."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "An earlier contractor repointed our brick with hard mortar. Should it come out?",
+   "a": "If the brick next to the joints is spalling, yes, at least in those areas. The hard mortar is cut out carefully and replaced with a softer lime mix. Where the brick is still sound, the joints can wait and be watched."
+  },
+  {
+   "q": "Do you work on mixed-use buildings with a storefront downstairs?",
+   "a": "Yes. Storefront work usually involves the lintel over the display window, the brick piers on each side and the sill. Scheduling keeps the shop entrance open while each section is done."
+  },
+  {
+   "q": "How far are you from Blackstone?",
+   "a": "Blackstone is 38 miles southwest of the Woburn shop. Call (617) 913-9845 for a free site visit. The [Blackstone page](/blackstone) covers other work in town, and [commercial masonry in Milford](/milford/commercial-masonry) covers a nearby town."
+  }
+ ],
+ "sources": "Structures and tenure: ACS 2020-2024 (B25024, B25003). National Register listings: MACRIS via MassGIS. Wind: 780 CMR Table 301.2(2). Precipitation: PRISM normals.",
+ "derived": {"27": "100-73"},
+ "updated": "December 23, 2026"
+}

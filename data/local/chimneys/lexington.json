@@ -1,0 +1,42 @@
+{
+ "meta": "Lexington chimneys on mid-century houses: low, wide stacks through flat roofs in Six Moon Hill and Peacock Farm, split-level boiler flues, oil heat.",
+ "answer": "Lexington has two National Register districts made up of mid-century modern houses, Six Moon Hill and Peacock Farm, and its many Contemporary and split-level homes carry chimneys unlike the colonial kind: low, wide masonry masses that pass through flat or shallow roofs. JL Masonry handles Lexington chimney work with those shapes in mind, along with the 3,868 homes that still send oil exhaust up a flue.",
+ "sections": [
+  {
+   "heading": "Chimneys on flat and low roofs",
+   "paragraphs": [
+    "A Contemporary house of the 1950s or 1960s, decades that together built 31 percent of the town's homes, often has a chimney that is more wall than tower: a broad block or brick mass, sometimes with a fireplace open on two sides, rising only a short way above a flat or low-pitched roof. With so little height, the base of the chimney sits in standing water and drifted snow. The state code sets the flat-roof snow load here at 30 psf, and that snow rests against the masonry until it melts.",
+    "Leaks on these houses usually come through the seam between the roof membrane and the masonry rather than through the brick. A counterflashing let into a mortar joint and lapped over the membrane flashing gives the roofer and the mason each a part they can maintain. Crowns on these chimneys are often dead flat as well; a slight pitch and a drip edge keep water from sitting on top."
+   ]
+  },
+  {
+   "heading": "Split-levels and raised ranches",
+   "paragraphs": [
+    "The split-level and raised ranch, third on the state's list of styles recorded in town, usually put the chimney on an outside wall with the boiler on the lower level. That makes a tall exterior stack, exposed on three sides, carrying oil or gas exhaust up past the living floors. Where a gas boiler or a high-efficiency oil unit replaced the original, the old clay flue is often too big for it, and a liner sized to the new appliance stops condensation from soaking the brick."
+   ]
+  },
+  {
+   "heading": "Keeping the design intact",
+   "paragraphs": [
+    "On a house where the chimney is part of the architecture, a repair should keep its proportions, the color of the block or brick and the profile of the joints. A rebuild that adds a tall cap or changes the material is easy to spot on a low house. Lexington's local list also covers older areas, such as the East Village Historic District, where a chimney change visible from the street goes to the district commission."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our mid-century chimney leaks only in heavy rain. Is it the brick?",
+   "a": "Usually not. On a low chimney through a flat roof, the joint between roof and masonry is the most likely path. Wet the roof seam and the brick separately with a hose; whichever one leaks tells you whether to call a roofer, a mason or both."
+  },
+  {
+   "q": "Can a two-sided fireplace be converted to gas?",
+   "a": "Often, with a gas appliance rated for that kind of opening, and the flue then has to suit it. Some two-sided fireboxes are awkward to fit, so an inspection of the firebox and flue comes first."
+  },
+  {
+   "q": "Are you close to Lexington?",
+   "a": "The shop is in Woburn, 4 miles northeast of the town centre, and on-site estimates are free; call (617) 913-9845. The [Lexington page](/lexington) covers the rest of the town, [chimneys in Bedford](/bedford/chimneys) covers the next town, and the [chimney service page](/services/chimneys) explains repairs in general."
+  }
+ ],
+ "sources": "Styles and districts: MACRIS via MassGIS. Decade built and fuel: Census ACS 2020-2024 (B25034, B25040). Roof snow: 780 CMR Table 301.2(2).",
+ "derived": {"31": "17+14"},
+ "updated": "December 23, 2026"
+}

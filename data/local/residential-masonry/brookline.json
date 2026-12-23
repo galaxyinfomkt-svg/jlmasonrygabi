@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Brookline: rusting lintels and parapets on early 1900s brick, front stairs for three- and four-unit houses, and the local districts.",
+ "answer": "Brookline's inventory dates 2,061 buildings to the first half of the 1900s, the largest block of its 3,665 records, and 14,668 of its homes sit in buildings of five or more units. Residential masonry in Brookline therefore centres on what brick of that age does once the steel inside it and the mortar around it wear out.",
+ "sections": [
+  {
+   "heading": "Steel inside old brick",
+   "paragraphs": [
+    "Brick buildings from that era hide a lot of steel: angles over windows, beams over storefronts and bays, ties and anchors set into the wall. As that steel rusts it swells, and the brick above it lifts. The signs are a horizontal crack along the top of a window, bricks pushed out at the corner of an opening, or rust bleeding through a mortar joint. Repointing over that crack lasts a season. The courses above the steel have to come out so it can be cleaned and coated or replaced, flashed, and the brick relaid to match in size, color and joint.",
+    "Parapets are the other weak spot. A low wall above the roofline is wet on both faces and freezes from both sides, so it leans or loses its mortar long before the wall below. A sound coping that sheds water off both sides keeps it standing."
+   ]
+  },
+  {
+   "heading": "Front stairs for three and four units",
+   "paragraphs": [
+    "With 4,526 homes in three- and four-unit buildings, many Brookline front stairs serve several households. Brick or concrete treads between brick cheek walls settle as the fill inside them compacts, water gets in through the top joints, and the cheek walls bulge. Rebuilding is staged so residents keep a way in and out, and the new stair drains through its base instead of holding water inside."
+   ]
+  },
+  {
+   "heading": "Local districts and new work",
+   "paragraphs": [
+    "The state list names eleven local historic district entries in Brookline, among them Cottage Farm, Pill Hill, Chestnut Hill North and Lawrence. In those districts, exterior changes that show from the street, such as replacing brick steps with concrete or changing the mortar color or joint shape, go to the town's district commission first. Repair in kind is usually the simplest path through review.",
+    "Among the town's styles, Shingle Style (177) and Classical Revival (170) houses tend to keep their masonry to foundations, porches and chimneys, often in granite or fieldstone. New additions now follow the specialized energy code Brookline adopted for July 2023. The [residential masonry service page](/services/residential-masonry) explains veneer and foundations in general."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why is the brick bulging above our bay window?",
+   "a": "Rusting steel inside the wall is the usual cause. The brick over it has to be removed so the steel can be treated or replaced and flashed before the wall is rebuilt."
+  },
+  {
+   "q": "Can our brick front stairs be rebuilt in concrete?",
+   "a": "Outside a local district, generally yes. Inside one, ask the commission first; they often prefer brick to match the building."
+  },
+  {
+   "q": "Does Brookline's mild coastal winter change when masonry can be done?",
+   "a": "It helps. The town averages 112 frost nights and only 2 nights at or below zero, so mortar work often runs later into the fall. The [Brookline page](/brookline) and [Brookline chimneys](/brookline/chimneys) cover more, and [Somerville residential masonry](/somerville/residential-masonry) is 4 miles north."
+  }
+ ],
+ "sources": "Dates, styles and local districts: MACRIS via MassGIS. Units per building: Census ACS 2020-2024 (B25024). Energy code: DOER adoption list. Frost: NOAA RCC-ACIS 1991-2020.",
+ "updated": "December 23, 2026"
+}

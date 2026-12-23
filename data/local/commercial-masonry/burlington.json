@@ -1,0 +1,49 @@
+{
+ "meta": "Commercial masonry in Burlington: brick veneer on apartment complexes from two building waves, weep holes, steel lintels and plowed lot walls.",
+ "answer": "In [Burlington](/burlington), 2331 homes, about 22 percent of the housing, sit in buildings of five or more units, so commercial masonry here is mostly apartment and condominium work on large complexes rather than on downtown storefronts. The town is 3 miles from our Woburn shop, which makes repeat inspections of a big property practical.",
+ "sections": [
+  {
+   "heading": "Two generations of apartment walls",
+   "paragraphs": [
+    "Census decade counts put 15 percent of Burlington homes in the 1970s and 14 percent in the 2010s, and the two eras built brick in different ways. A 1970s complex usually has brick over block, steel angle lintels above the windows and caulked control joints that hardened long ago. A complex from the 2010s is more likely a thin brick veneer tied back to a framed wall across an air space, with weep openings at the base and over each opening. Both fail at window heads and sills, but the repairs differ, and a proposal that treats them the same way is a warning sign."
+   ]
+  },
+  {
+   "heading": "Weeps, ties and a drained cavity",
+   "paragraphs": [
+    "On veneer, water that passes through the brick is meant to run down the back and leave through the weeps. When mortar droppings or mulch block them, that water stays in the wall, and the first sign is staining under sills or white salt near the ground. Opening a few weeps and looking in with a light shows whether the cavity drains. Burlington has followed the stretch energy code since 2019, and an older wall that gains insulation during a renovation leaves its brick face colder and slower to dry, so drainage matters more than it used to."
+   ]
+  },
+  {
+   "heading": "Lintels by the elevation",
+   "paragraphs": [
+    "On the older blocks, the steel angle over each window rusts, swells and lifts the brick above it, which shows as a stair-step crack climbing from the corner of the opening. Replacing a lintel means taking out the brick above it, so a property manager usually groups the work by face and does a whole elevation at once. The [commercial masonry service page](/services/commercial-masonry) explains the lintel repair itself."
+   ]
+  },
+  {
+   "heading": "Curbs, sign bases and the plow",
+   "paragraphs": [
+    "Big complexes carry block walls, brick sign bases and concrete curbs along their parking areas. Burlington is 15 miles from the coast with a 30 psf flat-roof snow load, and plows push frozen piles straight into those walls. A cap knocked loose in February lets water into the cores all spring. Setting a wall back from the plow line, or guarding the corner that gets hit every winter, costs less than rebuilding it again."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "White powder shows up on our condo brick every spring. Should we worry?",
+   "a": "It is efflorescence, salt left behind as water dries out of the wall. The powder brushes off; what matters is where the water enters, usually at sills, caps or blocked weeps."
+  },
+  {
+   "q": "Can lintels be replaced while residents live in the units?",
+   "a": "Yes. The work is done from outside, one opening at a time, with the window protected and the brick above it supported. Residents of the affected units are told ahead of time."
+  },
+  {
+   "q": "Is Burlington close to you?",
+   "a": "It borders Woburn, where the shop is. See the [Burlington page](/burlington) or [commercial masonry in Winchester](/winchester/commercial-masonry), or call (617) 913-9845."
+  }
+ ],
+ "sources": "Housing by units and by decade: ACS 2020-2024 (B25024, B25034). Energy code status: Mass. DOER adoption list. Snow load: 780 CMR, 10th edition.",
+ "derived": {
+  "22": "2331/10371*100"
+ },
+ "updated": "December 23, 2026"
+}

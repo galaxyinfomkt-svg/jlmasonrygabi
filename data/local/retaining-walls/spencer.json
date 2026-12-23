@@ -1,0 +1,45 @@
+{
+ "meta": "Retaining walls in Spencer, MA: frost up to 160 nights, tenant parking behind two- to four-family houses, and lime-mortar stone around 1800s homes.",
+ "answer": "Spencer's frost count tops out at 160 nights in a cold year, and the town averages 6 nights at or below zero, cold enough to drive frost deep behind any wall holding wet soil. JL Masonry sets the footing and the drainage of each [retaining wall](/services/retaining-walls) in [Spencer](/spencer) for those coldest stretches.",
+ "sections": [
+  {
+   "heading": "Parking behind the two- and three-family houses",
+   "paragraphs": [
+    "A quarter of Spencer's homes, 25 percent, are in buildings of two to four units, 1432 homes in all, and 63 percent of the town's homes are owner-occupied, so many of those buildings are rented. Their lots are often tight, with parking cut into the grade behind the house and a wall holding the yard above it.",
+    "With tenants nosing cars up to the face and snow shoved against it, that wall carries far more than soil. A lean of even an inch at the top deserves a look. For owners who rent, we write up what we find and the order of repairs, so the work can be scheduled around the parking."
+   ]
+  },
+  {
+   "heading": "Italianate and Victorian houses on old stone",
+   "paragraphs": [
+    "The state inventory records 291 Spencer buildings from the 1800s, led by the Italianate (78) and Greek Revival (67) styles, and two Register districts, Spencer Town Center and East Main Street - Cherry Street. Walls around houses of that age were typically granite or fieldstone, set dry or in soft lime mortar.",
+    "Repointing such a wall with a hard modern cement mortar traps moisture and spalls the stone faces. We repair with a lime-based mix, or relay the wall dry, matching what was there."
+   ]
+  },
+  {
+   "heading": "Where the frost gets in",
+   "paragraphs": [
+    "A wall that heaves a little every winter shows it on top first: caps rocking, gaps opening between stones. The cause is nearly always water standing near the footing. Lowering the drain to the base, adding crushed stone behind, and grading the top so runoff swings around the end of the wall comes before any stone is reset. Once the water is handled, the loose caps are reset on a fresh bed and the wall stops moving."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a hairline crack in a poured concrete wall a problem?",
+   "a": "Not on its own. Concrete shrinks as it cures and cracks a little. Watch for a crack that widens, steps out of line or leaks soil; those mean the wall is moving."
+  },
+  {
+   "q": "Can a new block wall be faced to match the old stone?",
+   "a": "Yes. The block does the structural work and a stone veneer or a thin layer of real stone goes in front. The drainage behind stays exactly the same. House-side work is on [Spencer residential masonry](/spencer/residential-masonry), and a neighbor town on [Charlton retaining walls](/charlton/retaining-walls)."
+  },
+  {
+   "q": "Our tenants park right against the wall. What should we tell them?",
+   "a": "Install wheel stops so bumpers never touch the face, keep plowed snow off the top, and ask tenants to report any bulge or any cap that moves."
+  }
+ ],
+ "sources": "Frost range and zero-degree nights: NOAA RCC-ACIS, PRISM 1991-2020. Building types and tenure: Census ACS 2020-2024. 1800s records and districts: MACRIS via MassGIS.",
+ "derived": {
+  "1432": "792+640"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,43 @@
+{
+ "meta": "Stone walls in Salem, MA: 2 miles from the coast, 212 properties before 1800, McIntire and Washington Square districts, brick and granite garden walls.",
+ "answer": "[Salem](/salem) has 212 inventoried properties dated before 1800 and 518 recorded in the Federal style, second only to Colonial Revival with 698. Stone walls in Salem are often granite or brick garden walls of that era, laid in lime mortar two miles from the sea.",
+ "sections": [
+  {
+   "heading": "Garden walls behind Federal houses",
+   "paragraphs": [
+    "Salem's inventory holds 4,251 properties, and 2,197 of them are dated to the 1800s. Walls from those years tend to be formal: dressed granite at the street, brick or mixed stone around rear gardens, often with an iron fence set into the cap. They were laid in lime mortar, which is softer than the stone and meant to wear first.",
+    "That is the rule for repairs too. Joints are repointed with a lime-based mortar softer than the brick or stone around it, so any movement or salt damage shows in the joint, which can be renewed, and not in the masonry itself. Hard cement patches from past repairs are cut out. General construction of stone walls is on the [stone wall service page](/services/stone-walls)."
+   ]
+  },
+  {
+   "heading": "Salt air and low ground",
+   "paragraphs": [
+    "The city centre sits at 14 feet and 2 miles from the coast. Frost is mild here, 103 frost nights a year and one night at zero, but salt in the air and from winter roads works into mortar and soft stone. Wet base courses decay fastest, so the ground at the foot of a wall is graded to drain away from it.",
+    "The design wind in the code is 119 mph. A tall freestanding garden wall must be thick enough at the base for its height, or be anchored at piers, because wind and a heavy iron fence can rock a thin wall over time.",
+    "Precipitation averages 48 inches a year. Garden walls in narrow side yards dry slowly in the shade, so their base joints stay damp longest, and those are the ones checked first and repointed when the joint has gone soft."
+   ]
+  },
+  {
+   "heading": "The local districts",
+   "paragraphs": [
+    "Salem has a long list of local historic districts, including McIntire, Derby Street, Washington Square, Lafayette Street and Salem Common. A visible wall or fence change in one of them should go to the historical commission with photos and a mortar and stone description before work starts."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a brick garden wall be rebuilt with the old brick?",
+   "a": "Usually yes. Bricks are cleaned of mortar and relaid; any broken units are replaced with salvaged brick of similar size and color."
+  },
+  {
+   "q": "Our property is a condo. Who signs off on the wall?",
+   "a": "Only 24 percent of Salem homes are single-family, so most walls are shared. The association normally approves the scope and pays from common funds."
+  },
+  {
+   "q": "Do you work in Peabody and Beverly as well?",
+   "a": "Yes, Peabody is 2 miles and Beverly 3; see [Peabody stone walls](/peabody/stone-walls). For brick and stone front stairs and stoops, see [Salem residential masonry](/salem/residential-masonry)."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (4,251 Salem records, oldest 1637; local district list). NOAA RCC-ACIS 1991-2020. 780 CMR wind table. ACS 2020-2024.",
+ "updated": "December 23, 2026"
+}

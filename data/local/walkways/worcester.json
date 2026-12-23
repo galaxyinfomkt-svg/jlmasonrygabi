@@ -1,0 +1,47 @@
+{
+ "meta": "Walkways in Worcester, MA: walks and steps on hillside lots at 484 feet, triple-decker side paths, 162 frost nights in a cold year, Crown Hill.",
+ "answer": "[Worcester](/worcester) builds its walkways on hills and in the cold. The city centre sits at 484 feet, frost nights range from 115 to 162 a year, and about 33 days never rise above freezing, so a walk here often has to climb from the street to a house set well above it and stay safe through a long freeze.",
+ "sections": [
+  {
+   "heading": "Walks that are mostly steps",
+   "paragraphs": [
+    "On a steep city lot the front walk is often a flight of steps with short landings, rising from a retaining wall at the sidewalk to a porch. The details that matter are consistent risers, treads deep enough for a full foot, and a handrail on at least one side. Granite steps suit a hill like this; poured concrete steps cost less to build but need a solid footing below frost depth and careful reinforcement.",
+    "Between the flights, the level parts of the walk need a slight cross-slope so water does not run down the full length of the walk and freeze at the bottom step. A drain at the base of the flight, connected to a dry well or the street where allowed, catches what does."
+   ]
+  },
+  {
+   "heading": "Paths for three-deckers",
+   "paragraphs": [
+    "Triple-decker is the second most recorded style in the city's inventory, with 437 entries, and 21,346 Worcester homes are in buildings of three or four units. A three-decker usually has a front walk to the porch and a side path to the back stairs, used by three households and their bins. Owner occupancy is 43 percent, so the walk is often maintained by a landlord. Concrete with tight control joints or pavers on a deep base are the practical choices; both can be repaired a section at a time."
+   ]
+  },
+  {
+   "heading": "Inside the local districts",
+   "paragraphs": [
+    "Worcester has six local historic districts, among them Crown Hill, Montvale and the Massachusetts Avenue district. In those areas, a front walk is part of what the commission reviews, so a change of material should be cleared before work starts. Brick and granite are the traditional choices for the older houses there."
+   ]
+  },
+  {
+   "heading": "Building for a hard freeze",
+   "paragraphs": [
+    "With about 5 nights a year at zero or below, the base under a walk has to be deep and free-draining, and steps need footings below the frost line. Salt and sand tracked up a long flight wear the treads unevenly, so a set of steps in heavy use should have treads that can be lifted and reset one at a time. The [walkway service page](/services/walkways) explains the build."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our front steps lean toward the street. Can they be fixed without replacing the walk?",
+   "a": "Often. The steps are reset on a new footing and the walk is adjusted to meet them. If the wall below is moving, that comes first; see [Worcester retaining walls](/worcester/retaining-walls)."
+  },
+  {
+   "q": "What surface is safest on a sloped walk in winter?",
+   "a": "A textured one: broom-finished concrete, thermal-finished granite or pavers with a rough face. Smooth polished stone is slippery when wet."
+  },
+  {
+   "q": "Do you also work in Shrewsbury?",
+   "a": "Yes. [Shrewsbury walkways](/shrewsbury/walkways) has its own page."
+  }
+ ],
+ "sources": "Elevation and climate: NOAA RCC-ACIS, PRISM 1991-2020. Units and tenure: Census ACS 2020-2024 (B25024, B25003). Styles and districts: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

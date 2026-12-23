@@ -1,0 +1,46 @@
+{
+ "meta": "Stone walls in Medway, MA: 318 properties from the 1800s, 137 frost nights, Medway Village and Rabbit Hill, and old walls through 1980s and 1990s yards.",
+ "answer": "The state inventory dates 318 of the 405 [Medway](/medway) properties to the 1800s, while 36 percent of the town's homes were built in the 1980s and 1990s. Much of Medway's stone wall work happens where those two layers meet: an old farm wall crossing a newer back yard.",
+ "sections": [
+  {
+   "heading": "Old lines through newer yards",
+   "paragraphs": [
+    "Greek Revival (85 records) and Italianate (75) are the styles recorded most often in Medway, and the walls that bounded those farms still mark many lot lines. Subdivisions of the 1980s, which built 20 percent of today's homes, often kept the walls as edges and planted along them. Forty years of roots, mulch beds and lawn grading have since buried the bottom course or pushed it out.",
+    "Resetting such a run means digging the base back out, pulling the topsoil and mulch that crept against it, and laying the lower courses on drained crushed stone. The upper courses go back with their weathered faces outward and long stones crossing between the faces.",
+    "The 1990s added another 16 percent of homes, and 81 percent of all Medway housing is single-family. A typical request is to bring an old line back to height where kids and mowers have knocked the top down, or to carry it a few yards further so it frames a new lawn in the same stone."
+   ]
+  },
+  {
+   "heading": "Cold nights and wet ground",
+   "paragraphs": [
+    "Medway averages 137 frost nights a year, ranging from 120 to 159, which is more than its 192-foot elevation might suggest. Precipitation is about 50 inches. That combination is hard on a wall whose base sits in damp soil: water freezes under the bottom stones and lifts them unevenly. A base trench filled with crushed stone, wider than the wall, keeps the bottom course dry and level.",
+    "For a mortared wall, a footing at 48 inches is the frost depth in the state code. A dry wall needs no footing, which is one reason dry work suits so many Medway yards. Both are described on the [stone wall service page](/services/stone-walls)."
+   ]
+  },
+  {
+   "heading": "Village and Rabbit Hill",
+   "paragraphs": [
+    "Medway Village Historic District and Rabbit Hill Historic District are on the National Register, along with Evergreen Cemetery. The state list shows no local district in Medway, so a private wall does not go to a district commission, though owners near the village usually keep the old stone and a dry face."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our wall runs along the property line. Who owns it?",
+   "a": "A boundary wall often sits right on the line, so both neighbours have a stake. It helps to agree on the plan, and to check the plot plan, before the wall is reset."
+  },
+  {
+   "q": "Can the wall be opened for a garden gate?",
+   "a": "Yes. The ends of the opening are rebuilt square with long stones laid in alternating directions so they do not unravel."
+  },
+  {
+   "q": "Do you work in Millis and Franklin?",
+   "a": "Yes, Millis is 3 miles away and Franklin 4. See [Millis stone walls](/millis/stone-walls), or [patios in Medway](/medway/patios) for a terrace beside the wall."
+  }
+ ],
+ "sources": "MACRIS through MassGIS (405 Medway records, oldest 1730). ACS 2020-2024, decades built. NOAA RCC-ACIS PRISM normals 1991-2020.",
+ "updated": "December 23, 2026",
+ "derived": {
+  "36": "20+16"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "meta": "Rutland residential masonry for a young housing stock: settling backfill under stoops, brick and stone veneer fronts, and foundations in 7 nights below zero.",
+ "answer": "Rutland's typical home was built in 1990, and the 1990s, 2000s and 2010s together account for 48 percent of the housing. Residential masonry in Rutland is therefore mostly about houses still settling into their lots: stoops sinking over backfill, veneer cracking at corners, and poured foundations meeting their first hard winters at 1,122 feet.",
+ "derived": {
+  "48": "18+17+13"
+ },
+ "sections": [
+  {
+   "heading": "Backfill that is still going down",
+   "paragraphs": [
+    "When a foundation is poured, the hole is dug wider than the walls, and the gap is refilled with the excavated soil. That fill keeps compacting for years. On newer Rutland houses we see the results right at the front door: a stoop slab that has dropped an inch or two at the outer edge, a walk that now drains toward the foundation, a gap opening between the top step and the sill.",
+    "Mudjacking or foam can lift a slab that is in one piece, but it does nothing about the soft fill underneath, and a slab that has cracked across will keep moving. For a stoop that matters to the house, the lasting repair is a new footing taken down through the fill to firm ground below the 48-inch frost line, then a new landing and steps on top."
+   ]
+  },
+  {
+   "heading": "Veneer fronts and their weak points",
+   "paragraphs": [
+    "Many houses from these decades have brick or stone veneer only on the front face, with siding on the rest. The veneer depends on its flashing and weep openings: water that gets behind it has to drain out at the bottom and above windows and doors. Mortar dropped into the air space during construction often blocks the weeps. Signs to watch are white salt staining low on the wall, cracks that step up from window corners, and veneer that has pulled away where it meets the siding at the outside corners.",
+    "Rutland averages 143 frost nights a year and 7 nights at or below zero. Water trapped behind veneer at those temperatures freezes in the joints and pushes units outward, so clearing weeps and resealing the transitions is worth doing before the damage spreads."
+   ]
+  },
+  {
+   "heading": "Older houses and the few on record",
+   "paragraphs": [
+    "Only 23 Rutland properties are in the state inventory, the earliest dated 1717, and no historic district of either kind is listed, so repairs to the older farmhouses are the owner's call. Those houses usually stand on fieldstone and need lime mortar, not cement. How we judge cracks and choose mortars is on the [residential masonry page](/services/residential-masonry); everything else we do in town is on the [Rutland page](/rutland), and [Princeton residential masonry](/princeton/residential-masonry) lies 7 miles northeast."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our house is from the 2000s and the front steps have sunk. Is that a defect?",
+   "a": "It is common, and it usually comes from fill around the foundation settling, not from the steps themselves. Whether it was a construction defect depends on how the stoop was supported, which we can see once it is opened."
+  },
+  {
+   "q": "There is a crack in our stone veneer near the garage corner. Should we worry?",
+   "a": "A single crack at a corner is often from the framing moving with the seasons. If it widens, or if the veneer bulges or stains below the crack, water is getting in and the flashing needs attention."
+  },
+  {
+   "q": "Is a sealer worth putting on brick veneer?",
+   "a": "Rarely. A sealer can trap moisture that is already behind the brick. Clear weeps and sound joints do more. For a free on-site estimate call (617) 913-9845."
+  }
+ ],
+ "sources": "Year built and decade shares: Census ACS 2020-2024. Frost and below-zero nights: NOAA RCC-ACIS, PRISM grid, 1991-2020. Inventory count and oldest date: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

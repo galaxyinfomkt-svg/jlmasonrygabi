@@ -1,0 +1,43 @@
+{
+ "meta": "Northbridge chimneys: shared stacks on 1800s double houses, corbeled Queen Anne and Stick Style tops, oil and wood flues under a 119 mph design wind.",
+ "answer": "Northbridge has a National Register district named for its housing, the Rockdale Common Housing District, and 1,213 homes in buildings of two to four units, so many Northbridge chimneys rise from double houses where one stack serves both sides. JL Masonry works on those shared chimneys and on the decorated brick tops of the town's Queen Anne houses.",
+ "sections": [
+  {
+   "heading": "Double houses and the shared chimney",
+   "paragraphs": [
+    "Worker housing of the 1800s was often built as pairs under one roof, with a central chimney carrying a flue for each side. Today the two halves may have different owners, different boilers and different ideas about upkeep, but the crown, the flashing and the brick above the roof are still one piece of masonry. Water that gets in on one side reaches the other.",
+    "A repair on a shared chimney goes smoothly when both owners see the same inspection: photos of the top, a camera run down each flue, and a scope that separates common work from work on one flue. That way one side can line its flue for a new boiler without leaving the shared crown in poor shape."
+   ]
+  },
+  {
+   "heading": "Queen Anne and Stick Style tops",
+   "paragraphs": [
+    "After Greek Revival (76 records), Queen Anne (58) is the style the state inventory records most in town, and Stick Style appears 7 times. Both used the chimney as ornament: corbeled bands, recessed panels, sometimes brick laid in patterns near the cap. Those projections catch water and snow, and they are usually the first courses to loosen. Rebuilding them means taking photos and measurements first, then relaying the same pattern brick by brick in a mortar soft enough for old units."
+   ]
+  },
+  {
+   "heading": "What goes up the flue",
+   "paragraphs": [
+    "Oil heats 3,260 occupied homes in Northbridge and wood heats 113. Oil leaves soot and acidic scale on the tile; wood leaves creosote that has to be swept out before it can ignite. Both fuels need a sound liner and a chimney cap. A flue that switched from oil to wood, or the other way, should be inspected at the change, since the old tile may not suit the new fuel.",
+    "The state code gives the town a design wind speed of 119 mph. A tall chimney on a narrow double house, with loose top courses, is exposed to that wind on every side, which is one more reason to keep the upper joints tight."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "My neighbour and I share a chimney. Who pays for the crown?",
+   "a": "That depends on your deeds or any agreement between owners, not on the mason. What helps is a written estimate that lists shared work, like the crown and flashing, separately from work on one flue."
+  },
+  {
+   "q": "Can a decorative Queen Anne chimney top be saved?",
+   "a": "Usually. Loose bricks are taken down, cleaned and relaid in the same pattern, with replacements only where units are broken. A soft mortar protects the old brick."
+  },
+  {
+   "q": "Do you work as far out as Northbridge?",
+   "a": "Yes, 34 miles southwest of the Woburn shop. Call (617) 913-9845 for a free estimate on site. The [Northbridge page](/northbridge) covers more of the town, [chimneys in Uxbridge](/uxbridge/chimneys) covers a neighbouring town, and the [chimney service page](/services/chimneys) explains repair options."
+  }
+ ],
+ "sources": "Districts and styles: MACRIS via MassGIS. Building size and fuel: Census ACS 2020-2024 (B25024, B25040). Wind: 780 CMR Table 301.2(2).",
+ "derived": {"1213": "706+507"},
+ "updated": "December 23, 2026"
+}

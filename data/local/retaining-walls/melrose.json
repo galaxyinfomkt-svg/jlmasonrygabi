@@ -1,0 +1,42 @@
+{
+ "meta": "Melrose retaining walls on Victorian lots: century-old mortared stone and concrete along sidewalks, weep holes, and repairs in the Town Center district.",
+ "answer": "With 52 percent of homes built before 1940 and 528 inventoried buildings from the 1800s, Melrose has many retaining walls that are as old as the houses above them. A retaining wall in Melrose is often a mortared stone or early concrete wall along the sidewalk, holding a front yard above street level.",
+ "sections": [
+  {
+   "heading": "Mortared walls along the street",
+   "paragraphs": [
+    "Victorian and early twentieth-century lots were often built up above the sidewalk, with a wall of granite blocks, fieldstone set in mortar, or poured concrete along the front. These walls are rigid. They do not flex like dry stone or segmental block, so when water builds up behind them they crack, lean as a unit, or push out at the bottom. Many were built with no weep holes at all, or with weeps long since clogged.",
+    "The repair depends on how much the wall has moved. A wall that is plumb but has open, sandy joints can be repointed with a mortar matched to the stone, and new weep openings can be drilled near the base to let water out. A wall that has rotated or cracked through needs to be taken down and rebuilt on a footing below frost, with drainage stone and a pipe behind it."
+   ]
+  },
+  {
+   "heading": "The sidewalk side",
+   "paragraphs": [
+    "A front wall sits on the line between private property and the public sidewalk. Its foundation may be close to the sidewalk slab, and stones that fall land on a public way. Before any rebuild we confirm where the property line runs and whether the city needs to know about work at the edge of the sidewalk.",
+    "Melrose averages 114 frost nights and 49 inches of precipitation a year at 54 feet. Water that runs down the front lawn in a thaw reaches the back of the wall first. A shallow swale or a drain at the top of the wall can take some of that load off."
+   ]
+  },
+  {
+   "heading": "The Town Center district",
+   "paragraphs": [
+    "The Melrose Town Center Historic District is a local district. Inside it, a front wall seen from the street usually comes under the commission, and resetting the original stone or matching it is the approach most likely to be accepted. The [retaining walls service page](/services/retaining-walls) explains drainage and footing; the [Melrose page](/melrose) covers our other services, and [Stoneham retaining walls](/stoneham/retaining-walls) are 2 miles northwest."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The mortar on our front wall is falling out. Can it just be repointed?",
+   "a": "If the wall has not moved, yes. Repointing with the right mortar and opening weep holes can give it years more life. If it leans or is cracked through, repointing alone will not hold."
+  },
+  {
+   "q": "Our concrete front wall has a long crack. Is that serious?",
+   "a": "Check whether the two sides of the crack are offset or the wall leans. A clean crack with both sides aligned is often old shrinkage. An offset crack or a lean means movement."
+  },
+  {
+   "q": "Can a granite front wall be rebuilt with the same stone?",
+   "a": "Usually yes. The stones are numbered or photographed, taken down, and relaid on a new base with drainage behind. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "sources": "Pre-1940 share: Census ACS 2020-2024. 1800s count and local district: MACRIS via MassGIS. Frost nights, precipitation, elevation: NOAA RCC-ACIS, PRISM grid.",
+ "updated": "December 23, 2026"
+}

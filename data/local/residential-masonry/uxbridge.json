@@ -1,0 +1,45 @@
+{
+ "meta": "Uxbridge residential masonry for two building eras: stone and brick under houses from before 1940, and block or poured walls under the 1980s to 2010s homes.",
+ "answer": "Uxbridge housing splits into two groups that need different masons' thinking: 31 percent of homes predate 1940, and the 1980s through the 2010s add another 45 percent. Residential masonry in Uxbridge is lime mortar and old stone on one street and concrete block and veneer on the next, at 248 feet with about 50 inches of precipitation a year.",
+ "derived": {
+  "45": "12+15+9+9"
+ },
+ "sections": [
+  {
+   "heading": "Two foundations, two repairs",
+   "paragraphs": [
+    "Before 1940, Uxbridge houses were set on fieldstone or brick laid in lime. These walls are flexible. They tolerate small movement and let water pass through them, and they fail slowly when joints wash out. The repair is to rake the loose mortar and refill with a lime-based mix softer than the stone or brick, so the joint, not the unit, takes the wear.",
+    "From the 1980s on, foundations are concrete block or poured concrete. Those are rigid and they crack instead of bending. A poured wall with a hairline that has not grown is often left alone or sealed from outside; a block wall with joints opening in a stair pattern, or bowing inward, has active pressure behind it and needs the cause found first. Using the newer repair on the older wall, or the reverse, is the most common mistake we are called to undo."
+   ]
+  },
+  {
+   "heading": "Shared houses near the Common",
+   "paragraphs": [
+    "The Census counts 533 Uxbridge homes in three- and four-unit buildings and 457 in two-family houses. On an older multi-family the front steps, the cellar walls and often a porch tower serve every unit, and with 80 percent of homes owner-occupied the owner usually lives in one of the apartments. Work on those buildings is planned so tenants keep a safe way in and out.",
+    "The Uxbridge Common and Center Historic District is the town's local district. Visible exterior masonry inside it, from granite steps to brick foundations facing the street, goes before the district commission before any change. The town's several National Register districts, mostly mill complexes, do not bring that review on their own."
+   ]
+  },
+  {
+   "heading": "Where to read more",
+   "paragraphs": [
+    "Our method for foundations, veneer and stoops is set out on the [residential masonry page](/services/residential-masonry). Other services in town are on the [Uxbridge page](/uxbridge), and [Mendon residential masonry](/mendon/residential-masonry) is 4 miles northeast."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our old fieldstone cellar was parged with cement years ago and it is flaking. What now?",
+   "a": "Cement over old stone traps moisture, and the flaking is that moisture pushing it off. Loose parging is removed, the joints are repointed with lime, and any new coat is breathable."
+  },
+  {
+   "q": "Is a stair-step crack in a 1990s block foundation serious?",
+   "a": "It means the wall has moved. If it is narrow and has not changed, it may be old settlement. If it is widening or the wall leans, the pressure is ongoing and should be checked soon."
+  },
+  {
+   "q": "Do we need approval to rebuild front steps on a house near the Common?",
+   "a": "If the house is inside the Uxbridge Common and Center Historic District and the steps are visible from the street, yes, ask the commission first. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "sources": "Pre-1940 and later decade shares, units per building, tenure: ACS 2020-2024 5-year. Local and Register districts: MACRIS via MassGIS. Precipitation: NOAA PRISM normals.",
+ "updated": "December 23, 2026"
+}

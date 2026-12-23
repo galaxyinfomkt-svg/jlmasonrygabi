@@ -1,0 +1,42 @@
+{
+ "meta": "West Boylston residential masonry: 41 houses older than 1800 on lime-set stone, Greek Revival foundations, and new 2010s homes settling on their backfill.",
+ "answer": "West Boylston has 41 inventoried buildings dated before 1800, a large number for a town of 2,982 homes, and Greek Revival leads its recorded styles with 44 entries. Residential masonry in West Boylston therefore starts with old stone and lime, but the 2010s also added 10 percent of the housing, so new foundations and stoops are part of the work too.",
+ "sections": [
+  {
+   "heading": "Houses older than 1800",
+   "paragraphs": [
+    "An eighteenth-century house in West Boylston usually stands on large split or field stones, some laid dry and some bedded in lime, with a central or end chimney resting on its own stone base in the cellar. Those bases carry a great deal of weight on a small footprint. When the mortar around them turns to sand, the hearth above can sag and the floor framing around the chimney settles with it.",
+    "Repairs are slow, careful work: loose mortar is picked out by hand, the stones are shimmed and re-bedded where they have shifted, and the joints are filled with a lime mortar that stays softer than the stone. Cement-based patches from past decades are removed where they have cracked off or are holding water against the stone."
+   ]
+  },
+  {
+   "heading": "Greek Revival and Victorian foundations",
+   "paragraphs": [
+    "Greek Revival houses (44) and Victorian Eclectic ones (19) make up much of the 120 properties the state dates to the 1800s. Many have cut granite above grade, a course or two of dressed stone where the frame meets the foundation, with rubble stone below. The granite tends to be sound; the joints between blocks and the rubble behind them are what fail.",
+    "Bigelow Tavern and Oakdale Village are National Register districts. The town has no local historic district on the state list, so foundation work on a listed house is not sent to a commission by the Register listing alone, though repairing in kind is still the right approach for the building."
+   ]
+  },
+  {
+   "heading": "The newest houses in town",
+   "paragraphs": [
+    "Ten percent of homes date from the 2010s. Their foundations are poured concrete with a stoop or front steps set over fill that is still compacting. If a new stoop drops or pulls away from the wall, it was likely built on that fill rather than on a footing below frost, and rebuilding it properly is better than shimming it. The [residential masonry service page](/services/residential-masonry) covers this in more detail. For other services see the [West Boylston page](/west-boylston); [Clinton residential masonry](/clinton/residential-masonry) is 6 miles northeast."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The floor around our old center chimney has dropped. Is the chimney failing?",
+   "a": "Not necessarily. The stone base in the cellar may have lost mortar and settled slightly. We check the base, the stones and the framing around it before recommending a repair."
+  },
+  {
+   "q": "Should old granite foundation blocks be sealed?",
+   "a": "No. Granite and the joints around it need to dry out. Sealing traps moisture. Sound joints with the right mortar protect the wall better."
+  },
+  {
+   "q": "Our new house's front stoop has a gap at the wall. Is that urgent?",
+   "a": "A small gap that is not growing can be watched. If it keeps opening, or the stoop tilts toward the door, water will reach the foundation and it should be rebuilt. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "sources": "Pre-1800 and 1800s counts, styles and Register districts from MACRIS (MassGIS). Total homes and the 2010s share from Census ACS 2020-2024 5-year tables.",
+ "updated": "December 23, 2026"
+}

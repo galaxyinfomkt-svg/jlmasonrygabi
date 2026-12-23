@@ -1,0 +1,42 @@
+{
+ "meta": "Boxborough chimneys: 1970s two-flue brick stacks with oil burners, homes moving to electric heat, and lime-laid chimneys on pre-1800 houses.",
+ "answer": "Boxborough's houses come mostly from the 1970s and the 1990s, 53 percent of homes between those two decades, and 901 occupied homes still heat with oil. That makes the typical Boxborough chimney a brick stack from the 1970s carrying a boiler flue beside the fireplace flue, and that is the chimney JL Masonry sees most here.",
+ "sections": [
+  {
+   "heading": "The 1970s two-flue chimney",
+   "paragraphs": [
+    "A colonial or raised ranch from that decade usually got one masonry chimney with two passages: a large one for the fireplace and a smaller clay-lined one for the oil burner in the basement. After half a century of winters, the parts that wear are the crown, often a thin sloped mortar cap, the joints in the top few courses, and the flashing where the stack meets the shingles. At this age most repairs stay above the roofline.",
+    "Inside, the boiler flue deserves more attention. Oil exhaust deposits soot and scale on the tiles, and a cracked tile lets heat and gas reach the brick and the framing next to it. A camera inspection down the smaller flue shows broken tiles or open joints. When the boiler is replaced with a higher-efficiency model, that flue usually needs a stainless liner sized for the new unit."
+   ]
+  },
+  {
+   "heading": "When the boiler goes away",
+   "paragraphs": [
+    "Electricity already heats 710 Boxborough homes, 31 percent, and the town gets its power from the Littleton Electric Light & Water Department. When an oil house moves to a heat pump, the boiler flue goes cold and starts collecting moisture instead of drying out. That is the point to decide whether to keep the chimney for a future stove, cap it, or take it down below the roof; the [Boxborough page](/boxborough) has more on the rest of the house."
+   ]
+  },
+  {
+   "heading": "Older stacks near the old town center",
+   "paragraphs": [
+    "The state inventory lists 165 properties in town, 29 dated before 1800, and the earliest record is from 1690. Colonial Revival (17) and Federal (14) houses lead the list, and Boxborough Old Town Center is on the National Register. A chimney of that age was laid in lime mortar, often with handmade brick softer than anything made today. Repointing it with a cement-heavy mix traps water behind the hard joint and pops the brick faces, so the mortar is matched to the original and rebuilt courses use salvaged or closely matched brick."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our 1970s chimney has white powder on the outside. Is it failing?",
+   "a": "The powder is salt carried out by water moving through the brick. It means water is getting in, most often through the crown or the flashing. Fix the entry point first; the powder brushes off once the brick dries."
+  },
+  {
+   "q": "Can the fireplace flue take a wood stove insert?",
+   "a": "Usually, with a stainless liner run from the insert to the top of the chimney. The big fireplace flue is too large to draft a small stove properly without one, and the liner is also easier to sweep."
+  },
+  {
+   "q": "Do you work in Boxborough?",
+   "a": "Yes, 19 miles west of Woburn, and the estimate visit is free; call (617) 913-9845. For the next town over see [chimneys in Acton](/acton/chimneys), and the [chimney service page](/services/chimneys) covers crowns, liners and rebuilds."
+  }
+ ],
+ "sources": "Decade built and heating fuel: US Census ACS 2020-2024 (B25034, B25040). Utility: MassGIS provider layers. Inventory and National Register listing: MACRIS.",
+ "derived": {"53": "24+29"},
+ "updated": "December 23, 2026"
+}

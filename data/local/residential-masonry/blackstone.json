@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Blackstone: 1960s and 1980s foundations, stoops and brick fronts, older Italianate and Federal houses, and five Register districts.",
+ "answer": "The 1960s and the 1980s each built 17 percent of Blackstone's homes, so about a third of the town (34 percent) lives on postwar block or poured concrete. Residential masonry in Blackstone for those houses means railing posts, brick-faced lower floors and basement walls, while the 339 inventoried buildings from the 1800s need a softer hand.",
+ "sections": [
+  {
+   "heading": "Two building waves, two kinds of house",
+   "paragraphs": [
+    "The typical 1960s house in town is a ranch on a block or poured foundation with a concrete stoop and a steel railing. The railing posts were set straight into the fresh concrete, and after sixty winters the rust around each post swells and splits the corner of the stoop. Cutting the post out, cleaning the pocket and resetting it in a non-shrink grout, with the top sloped to shed water, stops the splitting before the whole corner falls away.",
+    "The 1980s added many raised ranches, often with brick veneer across the lower floor. That brick sits close to the soil, and season after season mulch and fill creep up until the weep holes are buried and the bottom course stays wet. Pulling the grade back a few inches, reopening the weeps and replacing the spalled bricks at the base usually settles the problem."
+   ]
+  },
+  {
+   "heading": "Which basement cracks to watch",
+   "paragraphs": [
+    "Blackstone averages 127 frost nights, from 103 to 144, and 25 days that never climb above freezing. Wet soil freezing against a block wall pushes, and a crack running level along one course with an inward bow is the one to measure. A hairline vertical crack in a poured wall is usually old shrinkage. Mark both ends with a date in pencil and look again after the thaw; how to read the result is laid out on the [residential masonry service page](/services/residential-masonry)."
+   ]
+  },
+  {
+   "heading": "The older houses and the Register districts",
+   "paragraphs": [
+    "Beyond Greek Revival, the inventory lists 37 Italianate, 29 Federal and 21 Craftsman buildings. Five National Register districts appear on the state list for the town, among them East Blackstone Village, Farnum's Gate and the Blackstone Manufacturing Company district, but no local district does. On those houses brick foundations and granite steps were laid in lime mortar, so repointing uses a soft mix that matches the old joint in color and strength, and the joints are raked out by hand rather than cut with a grinder."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Rust from our stoop railing has cracked the concrete. Does the whole stoop need replacing?",
+   "a": "Not usually. If the rest of the stoop is sound, the post is cut out, the broken corner is rebuilt and the post is reset. A stoop that has also pulled away from the house is a bigger repair."
+  },
+  {
+   "q": "Our house is in a National Register district. Do we need approval to repair the brick?",
+   "a": "Register listing alone does not usually put a private repair under local review, and the state list shows no local district in Blackstone. Ask the town before any work that uses state or federal funds."
+  },
+  {
+   "q": "Do you work in Franklin as well?",
+   "a": "Yes, [Franklin residential masonry](/franklin/residential-masonry) is 9 miles northeast. [Blackstone](/blackstone) has its own page, and an estimate at the house costs nothing; call (617) 913-9845."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Frost nights and freezing days: PRISM normals 1991-2020. Styles and districts: MACRIS inventory, Massachusetts Historical Commission.",
+ "derived": {"34": "17+17"},
+ "updated": "December 23, 2026"
+}

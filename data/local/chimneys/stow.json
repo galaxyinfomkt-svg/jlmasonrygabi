@@ -1,0 +1,42 @@
+{
+ "meta": "Stow chimney repair: propane switches in old flues, Federal and Greek Revival stacks from before 1800, and newer houses with direct-vent heat.",
+ "answer": "Stow has 296 homes heated with bottled gas, 11 percent of those occupied, alongside 1,376 on oil, and the move from oil to propane is one of the most common reasons a Stow chimney needs attention. JL Masonry also works on the town's early stacks: the state lists 30 properties in Stow dated before 1800, the earliest from 1669.",
+ "sections": [
+  {
+   "heading": "Propane in a flue built for oil",
+   "paragraphs": [
+    "Propane burns cleaner than oil, but its exhaust carries more water vapor and runs cooler, especially from a modern high-efficiency boiler. In a clay flue sized for the old oil burner, that vapor condenses on the tile before it reaches the top. Over a few winters the joints soften, tile flakes fall to the cleanout, and the outer brick shows white streaks near the crown.",
+    "The fix is a stainless liner sized for the propane appliance, or venting the new unit out the side wall and deciding separately what to do with the empty flue. A tank in the yard and a boiler in the basement are planned by the heating installer; the chimney question should be on that same list, before the old burner is pulled."
+   ]
+  },
+  {
+   "heading": "Federal and Greek Revival chimneys",
+   "paragraphs": [
+    "Greek Revival (50 records) and Federal (47) are the styles the state inventory records most in Stow. A Federal house often has two tall, slender end chimneys or a pair of interior stacks; a Greek Revival house may have one or two chimneys set on the ridge. Both were laid in lime mortar with soft brick, and many were rebuilt above the roof at some point, so the top courses may be newer and harder than the rest.",
+    "Repairs keep to soft, lime-based mortar and to brick close in size and color. A cement-rich repoint on old brick cracks the faces at every joint. The state code sets the ground snow load here at 50 psf, and snow banked against a tall end chimney keeps its lower courses wet, so the flashing on those houses gets close attention."
+   ]
+  },
+  {
+   "heading": "Houses built since 2000",
+   "paragraphs": [
+    "The 2000s built 13 percent of Stow's homes and the 2010s another 12. Many of those houses vent their furnace through the wall and use a factory-built flue in a framed chase for the fireplace. Masonry work on them is usually a stone or brick veneer chase, an outdoor fireplace, or a crown on a brick chimney that was built for looks as much as for use."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We are switching from oil to propane. Does the chimney need anything?",
+   "a": "Usually a liner sized for the new appliance, or a decision to vent it out the wall. A camera inspection of the existing flue before the switch tells you which makes sense."
+  },
+  {
+   "q": "Our end chimney leans slightly. Is that dangerous?",
+   "a": "A visible lean means the stack should be looked at soon. On old chimneys it often comes from washed-out joints on the weather side or a failing base. Depending on what is found, the top is rebuilt or the stack is braced and repointed."
+  },
+  {
+   "q": "Do you cover Stow?",
+   "a": "Yes, 18 miles west of Woburn. The estimate on site is free; call (617) 913-9845. The [Stow page](/stow) covers more of the town, [chimneys in Sudbury](/sudbury/chimneys) covers a neighbouring town, and the [chimney service page](/services/chimneys) explains each repair."
+  }
+ ],
+ "sources": "Heating fuel and decade built: ACS 2020-2024 (B25040, B25034). Pre-1800 records and styles: Mass. Historical Commission (MACRIS). Snow: 780 CMR Table 301.2(2).",
+ "updated": "December 23, 2026"
+}

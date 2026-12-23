@@ -1,0 +1,43 @@
+{
+ "meta": "Northborough outdoor kitchens and fire features: choosing propane, house tank or utility gas, and building a small structure for 139 frost nights.",
+ "answer": "In Northborough, 2,459 of 5,929 occupied homes heat with oil and 444 with bottled gas, while 2,095 have utility gas. Before an outdoor kitchen or fire feature in Northborough is drawn, the first decision is what will fuel it, and the second is how a freestanding structure lasts through about 139 frost nights a year at 301 feet.",
+ "sections": [
+  {
+   "heading": "Three ways to feed a grill island",
+   "paragraphs": [
+    "On a street with Eversource (NSTAR Gas) service at the house, a fitter can run a line from the meter to the island and permit it. The masonry side is a sleeve through the block core and an access door at the valve so the shutoff is never buried behind stone.",
+    "In one of the 444 homes already on a propane tank, the island can often tee off that tank. The fitter checks whether the regulator and tank size carry the extra appliance; the trench from tank to island is planned with the patio so it is dug once.",
+    "An oil-heated house usually starts with a cylinder stored inside the island. Propane is heavier than air, so that bay needs vents at the bottom, not only at the top, and a door that opens away from the grill. Owners who want no gas at all choose a charcoal grill or a wood-fired oven built on a masonry hearth, which changes the island into a heavier base with fire brick and a clearance from the house wall. The [custom projects page](/services/custom-projects) covers how cores are laid out for each case."
+   ]
+  },
+  {
+   "heading": "Cold enough to test every joint",
+   "paragraphs": [
+    "Frost nights range from 120 in a mild year to 160 in a hard one, with 27 days that never climb above freezing and about 5 nights at or below zero. A grill island is a small mass with a lot of exposed surface, so it freezes through quickly. Footings go below frost depth, counters are single slabs of granite or thick bluestone rather than tile, and stone veneer is set over a drainage gap so water behind it can escape. Covering the counter in winter helps, but the build has to survive owners who forget.",
+    "A roof over the cooking area is a separate question. Northborough's ground snow load is 50 psf, so a pergola with a solid roof is framed to that number by a carpenter or engineer, and we leave anchor points in the masonry for its posts."
+   ]
+  },
+  {
+   "heading": "Around the 1980 house",
+   "paragraphs": [
+    "The typical Northborough home dates from 1980, and the 1980s alone account for 18 percent of the housing. Those back yards were graded for lawn, so the island often sits on a new patio that also has to fix the pitch away from the foundation. Inside the Meeting House Common Historic District, a local district, anything visible from the street goes to the commission before work starts."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can an outdoor kitchen share the propane tank that heats our water?",
+   "a": "Often, if the tank and regulator can carry another appliance. A gas fitter makes that call and connects it; we build the island with the line sleeve and valve access ready for him."
+  },
+  {
+   "q": "Will a tiled counter hold up through a Northborough winter?",
+   "a": "Tile on a grill island tends to loosen after a few freeze cycles because water gets under it. One solid slab of granite or bluestone, sealed and sloped slightly, is the safer surface."
+  },
+  {
+   "q": "Do you build in Northborough?",
+   "a": "Yes, it is about 27 miles southwest of our Woburn shop. See the [Northborough page](/northborough) for other services, or [Westborough custom projects](/westborough/custom-projects) for the town 4 miles south. Call (617) 913-9845."
+  }
+ ],
+ "sources": "Heating fuel and decade built: Census ACS 2020-2024 (B25040, B25034). Gas utility: MassGIS layers. Snow load: 780 CMR, Table 301.2(2). Frost: NOAA RCC-ACIS 1991-2020. Local district: MACRIS.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,43 @@
+{
+ "meta": "Walkways in Milton, MA: brick and bluestone walks for Colonial Revival and Garrison houses, 51 inches of rain, and frost 7 miles from salt water.",
+ "answer": "[Milton](/milton) gets 51 inches of precipitation a year, and its walkways show it. Water, more than deep cold, is what moves a walk here: the town sits 7 miles from the coast at 125 feet, with about 110 frost nights a year and only around 2 nights at zero, so the ground under a walk spends winter wet and cycling around freezing.",
+ "sections": [
+  {
+   "heading": "Draining a walk in a wet town",
+   "paragraphs": [
+    "On saturated soil a walk does not need to be built deeper so much as built to drain. The base should be clean, angular crushed stone with the fine dust left out, so water passes through it instead of sitting in it. The surface needs a steady fall across its width, toward lawn or a bed, never toward the house. Where a walk crosses a low spot that floods after storms, a perforated pipe in a gravel trench beside it can carry that water off.",
+    "Downspouts are the usual culprit when a walk sinks near the house. If one empties onto the walk or into the soil right beside it, extend it or route it underground before any new walk goes down."
+   ]
+  },
+  {
+   "heading": "Walks for Milton's Colonial houses",
+   "paragraphs": [
+    "Milton's state inventory holds 4,634 properties, and it is dominated by two styles: 1,583 Colonial Revival and 430 Garrison Colonial buildings, most from the first half of the 1900s. Those houses have a centred front door, often with a small portico, and a walk that runs straight to it. Brick in a herringbone or basket weave and cut bluestone with a brick or granite border are both at home there. Keep the walk as wide as the door surround, and finish it at the step without a lip.",
+    "Owner occupancy is 85 percent, so most walks are replaced by the family who lives with them. That favours a surface that can be repaired section by section: sand-set brick or stone can be lifted and relaid where a root or frost has disturbed it."
+   ]
+  },
+  {
+   "heading": "Postwar Milton",
+   "paragraphs": [
+    "The 1940s and 1950s together built 23 percent of homes, and the inventory lists 196 Ranch and 168 Cape houses. Their original walks are poured concrete, and by now the panels near the driveway tend to be tilted. Replacing them with pavers or a new pour on a proper base is covered on the [walkway service page](/services/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a mortared brick walk better in a wet climate?",
+   "a": "Not necessarily. Mortar joints crack where water freezes under the slab. A sand-set walk on a free-draining base copes with wet ground more easily."
+  },
+  {
+   "q": "Can moss on a shaded walk be stopped?",
+   "a": "Improve the slope so water leaves quickly, trim back overhanging branches, and avoid sealers that trap moisture. Moss grows where the walk stays damp."
+  },
+  {
+   "q": "Do you work in Quincy as well?",
+   "a": "Yes. [Quincy walkways](/quincy/walkways) has its own page, and [Milton stone walls](/milton/stone-walls) covers the walls along the town's older lots."
+  }
+ ],
+ "sources": "Precipitation and frost: NOAA RCC-ACIS 1991-2020. Inventory and styles: MACRIS via MassGIS. Homes by decade and tenure: Census ACS 2020-2024.",
+ "derived": {"23": "9+14"},
+ "updated": "December 23, 2026"
+}

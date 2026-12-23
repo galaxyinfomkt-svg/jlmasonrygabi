@@ -1,0 +1,41 @@
+{
+ "meta": "Arlington chimney repair on two-family houses: one stack shared by two units, Queen Anne and Craftsman tops, and tall flues under a 119 mph design wind.",
+ "answer": "In Arlington, 4,957 homes sit in two-unit buildings, so the chimney on a typical side-by-side or up-and-down house serves two households at once, often with two boilers, two water heaters and two opinions about who pays. JL Masonry plans Arlington chimney work around that split: which flue belongs to which unit, what each one vents today, and how the brick above the roof is holding up.",
+ "sections": [
+  {
+   "heading": "One stack, two flues, two households",
+   "paragraphs": [
+    "A two-family built before 1940, the period behind 47 percent of the town's housing, usually has a single brick chimney with a separate flue for each apartment, and sometimes a third if a fireplace was added downstairs. Each unit then upgrades its heat on its own schedule. Upstairs may now send a gas water heater into a flue built for coal, while downstairs moved to a heat pump and left its flue empty. Both flues share the same brick, the same crown and the same weather, so trouble in one rarely stays there.",
+    "The usual pattern is moisture from the active flue soaking into the masonry beside the idle one. Look for brown staining where the stack crosses the attic, damp plaster where it passes a closet, or loose mortar collecting in a cleanout. A camera run down every flue, not only the one in use, shows whether the brick partition between them is still whole. If it has gaps, exhaust can drift from one apartment's flue into the other's."
+   ]
+  },
+  {
+   "heading": "Queen Anne and Craftsman tops",
+   "paragraphs": [
+    "After Colonial Revival (307 records), the state inventory lists Queen Anne (128) and Craftsman (100) as the styles recorded most often here. Both put effort into the chimney top: corbeled bands and patterned courses on the Queen Anne houses, broad exterior stacks of rough or clinker brick on the Craftsman ones. When those top courses fail, the repair should copy each projection course by course instead of trading it for a plain concrete slab. Photos taken before anything is dismantled keep the profile honest. Inside the seven local districts, Jason - Gray or Pleasant Street among them, that profile is exactly what the commission looks at."
+   ]
+  },
+  {
+   "heading": "Wind, hard freezes and slender stacks",
+   "paragraphs": [
+    "The state code assigns Arlington a design wind speed of 119 mph, and many two-families sit on narrow lots with the chimney rising well above a steep roof. A tall, slim stack with soft lime joints and a worn crown can flex under wind long before it looks dangerous from the sidewalk. The town also averages 26 days that never climb above freezing and 3 nights at or below zero, the stretches when water trapped in a cracked crown splits the top bricks. A look at the roofline joints and the top few courses each fall is small money next to dismantling a leaning stack in January."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We own the top unit of a two-family. Can we fix only our flue?",
+   "a": "You can line your own flue, but the crown, the flashing and the brick above the roof belong to both units, so those repairs should be agreed with your neighbour first. A written scope that separates shared work from unit work makes that conversation easier."
+  },
+  {
+   "q": "The downstairs flue has nothing venting into it now. Should it be capped?",
+   "a": "Yes, at the top, with a cover that still lets the flue breathe. A flue sealed tight at both ends traps moisture in the brick. If that unit will never use it again, it can also be closed off at the basement end."
+  },
+  {
+   "q": "How do we get an estimate?",
+   "a": "The Woburn shop is a short 4-mile drive north of town, and the on-site estimate is free; call (617) 913-9845. The [Arlington page](/arlington) covers other masonry in town, [chimneys in Belmont](/belmont/chimneys) covers the town next door, and the [chimney service page](/services/chimneys) explains repair options in general."
+  }
+ ],
+ "sources": "Building types and decade built: Census ACS 2020-2024 (B25024, B25034). Styles and local districts: MACRIS via MassGIS. Wind: 780 CMR Table 301.2(2). Cold days: NOAA RCC-ACIS, 1991-2020 normals.",
+ "updated": "December 23, 2026"
+}
