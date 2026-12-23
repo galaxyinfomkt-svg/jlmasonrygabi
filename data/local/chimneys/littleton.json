@@ -1,0 +1,46 @@
+{
+ "meta": "Littleton chimney repair: propane and oil boilers on flues not built for them, wood stoves, Victorian Eclectic stacks and 139 frost nights a year.",
+ "answer": "In Littleton, 473 homes heat with bottled propane and 1,184 with oil, so a large share of chimneys vent a boiler that does not run on piped gas. JL Masonry, 18 miles east in Woburn, repairs Littleton chimneys and matches each liner to the fuel and the appliance at the other end of the flue.",
+ "sections": [
+  {
+   "heading": "Propane in a flue built for oil",
+   "paragraphs": [
+    "Bottled gas is the main fuel for 12 percent of Littleton households. Many of those boilers replaced an oil burner and were connected to the same flue. Propane exhaust is cooler and carries more water vapour than oil exhaust, and in a big clay flue it condenses before it reaches the top. The water is acidic and works on the mortar from the inside. A liner sized for the propane appliance, or a direct vent through the wall if the installer prefers, ends that. A camera inspection shows how far the damage has gone."
+   ]
+  },
+  {
+   "heading": "Oil and wood flues",
+   "paragraphs": [
+    "Oil still runs 1,184 houses, 31 percent. An oil flue needs tile with tight joints or a stainless liner, since soot and acid get into any open joint. Wood is the main fuel in 87 homes, and a stove that burns all winter adds creosote and big temperature swings. Gas heats 43 percent of homes; in those houses the old chimney may carry the boiler, the water heater, or nothing. The [chimney service guide](/services/chimneys) explains each liner type."
+   ]
+  },
+  {
+   "heading": "Victorian Eclectic and Federal stacks",
+   "paragraphs": [
+    "The state inventory counts 353 Littleton properties, with 43 dated before 1800 and the oldest to 1676. Colonial Revival leads at 43 records, followed by Victorian Eclectic at 39 and Federal at 33. Victorian chimneys often carry decorative brickwork at the top, and Federal stacks are usually soft brick in lime mortar. No local or National Register district appears on the state list for Littleton, but matching the original brick and mortar is still the sound way to repair them."
+   ]
+  },
+  {
+   "heading": "Cold at the top of the stack",
+   "paragraphs": [
+    "Littleton averages 139 frost nights a year, with a range of 116 to 159, and 5 nights at or below zero. The ground snow load in the code is 50 psf. A crown that holds water cracks under that cycle, and loose top courses follow. A cast crown with a drip edge, repointed upper joints and counterflashing cut into the mortar keep the top dry."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We are replacing the oil boiler with propane. Does the chimney change?",
+   "a": "Often it does. The propane boiler may need a smaller liner, or it may vent through the wall, leaving the chimney idle. Ask the installer how it will vent, then have the flue checked before the switch."
+  },
+  {
+   "q": "Is there a historic district review for chimney work in Littleton?",
+   "a": "The state list shows no local historic district in Littleton, so a chimney repair does not go before a district commission. A building permit may still apply to a rebuild; ask the building department."
+  },
+  {
+   "q": "Can the chimney and the patio be looked at on one visit?",
+   "a": "Yes. The on-site estimate is free and can cover both. See [Littleton patios](/littleton/patios) for the yard side, and the [Littleton page](/littleton) for the town overview."
+  }
+ ],
+ "sources": "ACS 2020-2024 house heating fuel (B25040); MACRIS inventory via MassGIS; NOAA RCC-ACIS normals, town centre; 780 CMR Table 301.2(2) ground snow load.",
+ "updated": "December 23, 2026"
+}

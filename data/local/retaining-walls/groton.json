@@ -1,0 +1,46 @@
+{
+ "meta": "Retaining walls in Groton: 144 frost nights at 332 feet, timber and block walls from the 1980s and 1990s build-out, early fieldstone banks in the old districts.",
+ "answer": "Groton is cold ground for a retaining wall: the town centre sits at 332 feet, averages 144 frost nights a year and reaches zero or below on 6 nights in a typical winter. JL Masonry builds [retaining walls](/services/retaining-walls) in Groton on a deeper, better drained base than a coastal yard needs, because frost heave, more than age, is what moves walls here.",
+ "sections": [
+  {
+   "heading": "The walls that came with the 1980s and 1990s houses",
+   "paragraphs": [
+    "Groton grew late. Census estimates date 27 percent of its homes to the 1990s and 17 percent to the 1980s, so 44 percent of the town went up in those two decades. Many of those lots were cut into a slope, and the wall that held the driveway or the back lawn was often pressure-treated timber or a short run of block with little or no stone behind it. Those walls have now been through three decades of winters.",
+    "Timber rots from the soil side first, so a wall that looks fine from the lawn can be soft where it touches the backfill. Push a screwdriver into an exposed end and you will know. Replacing it is a good moment to correct the grade: I usually set the new line slightly off the old one so the base bears on undisturbed soil, and I run the new pipe to a daylight outlet down the slope, which most Groton lots can offer."
+   ]
+  },
+  {
+   "heading": "Frost at 332 feet",
+   "paragraphs": [
+    "Thirty-one days a year here never climb above freezing. Backfill that is wet when that cold arrives locks solid against the block, then thaws unevenly in March and lets the wall settle out of line. The defence is to keep water out of the soil touching the units: open-graded stone directly behind them, fabric separating that stone from the native fill, and a compacted base deep enough that frost does not reach wet soil under the first course.",
+    "Snow adds weight. The code sets Groton's ground snow load at 60 psf, and a plow ridge parked on top of a driveway wall all winter is both extra load and a slow source of meltwater. Leave a setback or put a fence at the top so the pile lands elsewhere."
+   ]
+  },
+  {
+   "heading": "Old stone in the historic core",
+   "paragraphs": [
+    "The state inventory records 591 Groton properties, 66 dated before 1800 and the oldest to 1660. The town has three numbered local historic districts and a separate local listing for the Groton Inn. Dry-laid fieldstone banks on those older lots are repaired with their own stone rather than replaced with block, and if a wall faces a street inside a district, check with the town before changing it.",
+    "Freestanding fieldstone is covered on [stone walls in Groton](/groton/stone-walls), the [Groton page](/groton) covers the rest of the town, and the neighbouring town is on [retaining walls in Ayer](/ayer/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should a rotting timber wall be replaced with block or stone?",
+   "a": "On a 1990s lot with a lawn above, block is compact and easy to line up with a driveway. On a wooded edge, large natural stone settles into the setting. Either one needs the same drainage behind it."
+  },
+  {
+   "q": "Why did my wall lean after one hard winter?",
+   "a": "Almost always water froze in the backfill or under the base. If the wall has no pipe, or the outlet is buried, that section is rebuilt with drainage; pushing it back does not fix the cause."
+  },
+  {
+   "q": "Does a short wall need a permit?",
+   "a": "Under the state code a wall of 4 feet or less, measured from the bottom of the footing, is exempt unless it carries a load such as a driveway. Taller walls need a permit and usually an engineered design."
+  }
+ ],
+ "sources": "ACS 2020-2024 decade-built estimates; NOAA RCC-ACIS normals 1991-2020; 780 CMR snow load table and wall exemption; MACRIS inventory.",
+ "derived": {
+  "44": "27+17"
+ },
+ "updated": "December 23, 2026"
+}

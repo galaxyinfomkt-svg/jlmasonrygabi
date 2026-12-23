@@ -1,0 +1,42 @@
+{
+ "meta": "Retaining walls in Newton: rebuilding old mortared walls on tight lots, two-family driveways cut into banks, local district review, 48 inches of rain.",
+ "answer": "Newton is a city of tight, terraced lots: 49 percent of its homes predate 1940, and 5,277 are in two-family buildings, so many yards share a wall with a neighbour or hold a driveway that was cut in later. JL Masonry builds and rebuilds [retaining walls](/services/retaining-walls) in Newton with the city's 48 inches of yearly precipitation and its old mortared stone in mind.",
+ "sections": [
+  {
+   "heading": "Old walls with no room behind them",
+   "paragraphs": [
+    "Before 1940 most Newton retaining walls were mortared fieldstone or concrete, built tight to the lot line with no space behind them for drainage stone. That is the core problem when one fails: the replacement has to fit the same narrow footprint. A segmental wall above a few courses needs geogrid running well back into the soil, and on a two-family lot that soil may belong to the neighbour. In those spots a poured or mortared wall on a footing below frost, with drainage board on its back and weep holes through the face, is often the design that fits.",
+    "The city averages 127 frost nights and 26 days that stay below freezing. A mortared wall with blocked weeps spends those weeks holding a frozen, saturated bank, which is why the cracks show up in spring."
+   ]
+  },
+  {
+   "heading": "Driveways carved into the bank",
+   "paragraphs": [
+    "The postwar decades added Ranch and Postwar Traditional houses, 522 and 704 entries in the state inventory, and many of their driveways were cut into a slope with a wall on one or both sides. A driveway at the top of a wall is a load. The state building code exempts walls of 4 feet or less from a permit only when they carry no such surcharge, so a driveway wall is usually a permitted, engineered job whatever its height."
+   ]
+  },
+  {
+   "heading": "Inside the local districts",
+   "paragraphs": [
+    "Newton's local historic districts include Auburndale, Chestnut Hill, Newtonville, Newton Upper Falls and the Lasell neighborhood. If a wall faces the street in one of them, the city may review its material and design, and a rebuild in matching stone is simpler to present than a switch to block. Ask before any material is ordered.",
+    "Front walks often meet these walls at a set of steps; see [walkways in Newton](/newton/walkways). The [Newton page](/newton) covers the city's other masonry, and next door is [Wellesley retaining walls](/wellesley/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can block replace an old stone wall on a small lot?",
+   "a": "Sometimes. A short block wall holds by its own weight and fits a tight footprint. A taller one needs grid running back into the yard above, and if that yard is a neighbour's, a different design is needed."
+  },
+  {
+   "q": "What is the white powder on my wall?",
+   "a": "Efflorescence, salts carried out by water moving through the masonry. Brushing it off treats the symptom; it tells you water is getting into or behind the wall, and the cure is drainage."
+  },
+  {
+   "q": "Is every crack in an old mortared wall serious?",
+   "a": "No. A hairline crack that follows the mortar and has not opened in years is usually cosmetic. A crack through the stone itself, one that widens over a winter, or one paired with a lean is structural."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 housing and building-type counts; MACRIS inventory and local district list via MassGIS; NOAA RCC-ACIS normals; 780 CMR.",
+ "updated": "December 23, 2026"
+}

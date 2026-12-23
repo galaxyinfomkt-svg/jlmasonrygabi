@@ -1,0 +1,51 @@
+{
+ "meta": "Concrete walks and driveway aprons in Paxton, MA: pouring at 1,129 feet, original 1950s and 1960s slabs, the plow edge and digging near town lines.",
+ "answer": "Concrete in [Paxton](/paxton) cures and ages at 1,129 feet of elevation, with 48 days in an average year that never climb above freezing. Sidewalk and apron work here is mostly about two things: getting a sound pour into a short warm season, and replacing the concrete laid during the 1950s and 1960s, when 39 percent of the town's homes were built.",
+ "sections": [
+  {
+   "heading": "The original slabs",
+   "paragraphs": [
+    "A house built in the 1950s or 1960s usually got a poured apron at the road and a concrete walk at the same time. Some concrete of that period was mixed without enough entrained air, the microscopic bubbles that let freezing water expand inside the paste. Those slabs show it now: a sandy, pitted surface where the top has scaled away, edges that crumble at the plow line, and panels split across the middle where no control joint was cut.",
+    "A slab like that cannot be resurfaced with lasting success, because a thin topping bonds poorly to weak old paste and lets go in freeze and thaw. The damaged panels come out to the nearest sound joint, the gravel underneath is regraded and compacted, and new air-entrained concrete is placed."
+   ]
+  },
+  {
+   "heading": "Pouring in a hill-town season",
+   "paragraphs": [
+    "Paxton averages 125 frost nights a year, as few as 102 or as many as 146, and the first frost can arrive while the days are still mild. A pour has to be timed so the concrete never freezes before it gains strength. That means no concrete on frozen or frosted subgrade, insulated blankets over the slab on cold nights, and a curing compound or covering so it does not dry too fast on a windy day. The design wind here is 116 mph, a sign of how exposed the higher ground is.",
+    "At the road, the apron needs a thickened, reinforced edge. Paxton's ground snow load of 50 psf means heavy plowing, and a blade that catches a thin edge breaks it off in the first winter."
+   ]
+  },
+  {
+   "heading": "Digging near the town's own lines",
+   "paragraphs": [
+    "Electric service in Paxton comes from the Paxton Municipal Light Department rather than a private utility, and its lines and those of other services may run under the frontage. Massachusetts law requires notifying Dig Safe at 811 at least 72 hours before excavating, not counting weekends and holidays, and that call should come before any apron or walk is cut out."
+   ]
+  },
+  {
+   "heading": "In the Paxton Historic District",
+   "paragraphs": [
+    "Paxton has one local historic district. For a building inside it, new concrete visible from a public way may need the commission's view, and a granite or stone walk can be the more fitting choice at the entry, which is [walkway work in Paxton](/paxton/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can concrete be poured in Paxton late in the fall?",
+   "a": "It can, if the ground is not frozen and the slab is protected with blankets until it has hardened. When nights are already well below freezing, a temporary gravel surface and a spring pour is the safer plan."
+  },
+  {
+   "q": "Our 1960s apron is breaking up only at the road edge. Can part of it be replaced?",
+   "a": "Often yes. The broken edge is saw-cut back to sound concrete, doweled into the remaining slab and poured with a thickened edge. If the rest of the surface is scaling, replacing the full apron is the better use of the work."
+  },
+  {
+   "q": "Do you pour in the towns around Paxton?",
+   "a": "Yes. Neighboring [Holden](/holden/sidewalks) has its own page, and the [sidewalk service page](/services/sidewalks) explains mix, jointing and curing."
+  }
+ ],
+ "sources": "Elevation, freezing days, frost range: NOAA RCC-ACIS 1991-2020. Snow and wind: 780 CMR Table 301.2(2). Housing by decade: ACS 2020-2024. Electric utility: MassGIS.",
+ "derived": {
+  "39": "18+21"
+ },
+ "updated": "December 23, 2026"
+}

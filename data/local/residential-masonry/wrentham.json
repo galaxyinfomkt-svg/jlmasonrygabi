@@ -1,0 +1,41 @@
+{
+ "meta": "Wrentham house masonry: lime-mortar foundations under 1800s homes, brick veneer and weeps on 1980s-1990s houses, Craftsman porch piers, 50 inches of rain.",
+ "answer": "Residential masonry in Wrentham covers two very different houses: an older group, with 42 inventoried buildings from before 1800 and 162 from the 1800s, and a much larger newer one, since the typical Wrentham home was built in 1984. The first needs lime mortar and patience with stone foundations; the second needs attention to brick veneer, flashing and the stoop at the front door.",
+ "sections": [
+  {
+   "heading": "Stone foundations under the older houses",
+   "paragraphs": [
+    "Fieldstone and granite block foundations under 1800s houses were laid in lime mortar or dry. They tolerate small movements and let moisture pass through, which is why repointing them with a hard cement mortar does harm: the stone stays wet and the new joints crack away from it. Repairs use a lime-rich mix softer than the stone, loose stones are reset, and a bulging section is taken down and rebuilt a portion at a time. The same thinking applies to Federal brick, 28 entries in the inventory."
+   ]
+  },
+  {
+   "heading": "Veneer on 1980s and 1990s houses",
+   "paragraphs": [
+    "Those two decades built 30 percent of Wrentham's homes, and many have brick veneer across the front. Veneer is a single layer of brick tied to the frame with an air gap behind it, and it relies on flashing and open weep holes at the bottom to let water out. Wrentham averages 50 inches of precipitation, and the state code's design wind speed here is 122 mph, so wind-driven rain does reach that gap. Where the weeps were mortared shut or the flashing was skipped, the bottom course is opened, flashing installed and the weeps restored. More on veneer is on the [residential masonry page](/services/residential-masonry)."
+   ]
+  },
+  {
+   "heading": "Porch piers, stoops and steps",
+   "paragraphs": [
+    "Craftsman houses, 25 of them on the inventory, often stand on brick or stone porch piers and have a brick or concrete stoop. A pier that leans usually sits on a shallow footing; rebuilding it means shoring the porch, pouring a footing below frost and relaying the pier. Concrete stoops on newer houses tend to crack where they meet the foundation, and the lasting fix is a properly tied and drained replacement instead of a skim coat."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can new brick be matched to our existing walls?",
+   "a": "Usually closely. Bring a loose brick or a clear daylight photo; size, color range and texture are matched from current production or from reclaimed stock. Mortar color is matched with sand and pigment, and the joint profile is tooled to look like the old work."
+  },
+  {
+   "q": "Is a crack in a poured foundation serious?",
+   "a": "Thin vertical shrinkage cracks are common in poured walls and are mainly a water problem; they can be sealed. Horizontal cracks, cracks wider at one end or a wall bowing inward point to soil pressure and need a closer look before any patching."
+  },
+  {
+   "q": "Do you take house masonry in Wrentham and nearby?",
+   "a": "Yes. Wrentham is 30 miles south of Woburn, and the [Wrentham page](/wrentham) lists our other services there. We also work in [Franklin](/franklin/residential-masonry), 4 miles west. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "sources": "Inventory dates and styles: Massachusetts Historical Commission (MACRIS). Year built: Census ACS 2020-2024. Wind speed: 780 CMR 10th ed. Precipitation: NOAA 1991-2020.",
+ "derived": {"30": "16+14"},
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,43 @@
+{
+ "meta": "Commercial masonry in Fitchburg, MA: Monument Park local district, Moran Square and Crocker Field listings, parapets under heavy snow, lime-era brick.",
+ "answer": "Commercial masonry in [Fitchburg](/fitchburg) often means working on a documented building. The state inventory holds 836 Fitchburg records, Monument Park is a local historic district, and Moran Square, Crocker Field and Academy Street are on the National Register, so before a facade, parapet or entry is rebuilt the first question is who has to approve it.",
+ "sections": [
+  {
+   "heading": "Monument Park and the registered districts",
+   "paragraphs": [
+    "Inside Monument Park, exterior work visible from a public way goes before the local historic district commission. That covers more than demolition: new brick that does not match, a changed coping, a rebuilt entry stair in a different material. A National Register listing on its own works differently, so for a building in Moran Square or near Crocker Field, ask the city what review, if any, applies before ordering materials.",
+    "Bring the commission a scope it can read: each elevation, the brick and mortar proposed, photographs of the current condition, and a plain statement of what will look different afterward. In-kind repair is the easiest request to approve."
+   ]
+  },
+  {
+   "heading": "Parapets under heavy snow",
+   "paragraphs": [
+    "The building code assigns Fitchburg a 60 psf ground snow load and a 35 psf flat-roof load, and at 452 feet the city averages 140 frost nights and 35 days that never rise above freezing. On a flat-roofed brick building, snow banks up against the parapet and sits there for weeks of the winter. Sun melts its face, the water runs into the coping joints and the back of the wall, and it freezes again overnight.",
+    "The result shows at the top courses first: spalled brick just under the coping, a parapet leaning out toward the street, stains on the top-floor ceiling. Repair means resetting or replacing the coping with flashed joints and a drip, repointing or rebuilding the parapet in a mortar suited to its brick, and coordinating with the roofer so the counterflashing and the masonry meet properly. The [commercial masonry service page](/services/commercial-masonry) walks through the parapet and lintel details."
+   ]
+  },
+  {
+   "heading": "Brick laid before 1940",
+   "paragraphs": [
+    "Forty-three percent of Fitchburg's housing predates 1940, and 493 of the inventory's records are from the 1800s, Queen Anne (113) and Greek Revival (109) the styles most recorded. Brick of that age is usually softer than modern brick and was laid in lime mortar. Repointing it with a hard, cement-rich mix makes the joint stronger than the brick, and the next freeze breaks the brick faces instead of the mortar. A lime-rich mortar, or Type N where some cement is needed, keeps the joint as the part that gives way.",
+    "With 54 percent of homes owner-occupied and many apartment and mixed buildings in the city, work is usually scheduled around tenants. Plan which entrance stays open each day and where scaffolding and debris will go, and check whether staging on a city sidewalk needs a permit."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our building is inside Monument Park. Can we repoint without approval?",
+   "a": "Ask the commission first. Repointing that matches the existing mortar in color, joint profile and strength is the simplest kind of request, but it is the commission that decides whether it needs a formal review."
+  },
+  {
+   "q": "Should a crumbling brick parapet be rebuilt or taken down?",
+   "a": "Lowering or removing a parapet changes how the building looks from the street and can affect the roof edge, so in a historic district it is rarely the easy option. Rebuilding with through-wall flashing and a proper coping usually solves the water problem that caused the damage."
+  },
+  {
+   "q": "The brick at the base of our downspouts keeps flaking. Why?",
+   "a": "That brick stays wet longer than the rest of the wall, and in a cold winter it freezes while saturated. Salt from the walk makes it worse. Fix the downspout discharge first, then replace the spalled brick with units that match in size and hardness."
+  }
+ ],
+ "sources": "Snow loads: 780 CMR 10th ed. Inventory, styles and districts: Massachusetts Historical Commission. Housing age and tenure: Census ACS 2020-2024. Frost: NOAA 1991-2020.",
+ "updated": "December 23, 2026"
+}

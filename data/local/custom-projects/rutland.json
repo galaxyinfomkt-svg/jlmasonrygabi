@@ -1,0 +1,47 @@
+{
+ "meta": "Custom stonework in Rutland at 1,122 feet: grill islands built around propane, wood-fired ovens, and footings for 45 days a year below freezing.",
+ "answer": "Custom stonework in Rutland is built for a hill town: the centre sits at 1,122 feet, and the state utility map shows no natural gas provider, so outdoor kitchens and fire features run on propane, which already heats 13 percent of homes, or on wood. Add 45 days a year that never rise above freezing, and the footings, caps and drainage of a piece matter as much as its look.",
+ "sections": [
+  {
+   "heading": "Propane and wood instead of a gas main",
+   "paragraphs": [
+    "Rutland has 408 homes heated with bottled gas and 140 with wood. A grill island here is designed around a propane supply: either a tank bay built into the island with vents low in the side, because propane is heavier than air and settles, or a buried line from a larger tank, which the gas fitter installs under a permit. A wood-fired oven or outdoor fireplace adds a firebox, a flue sized to it and a hearth that extends in front of the opening. The [custom projects page](/services/custom-projects) outlines the main builds."
+   ]
+  },
+  {
+   "heading": "Footings for cold ground",
+   "paragraphs": [
+    "The town averages 143 frost nights, from 125 to 162 depending on the winter, and 7 nights at or below zero. Pillars, kitchens and seat walls rest on footings or deep compacted bases; the state code sets footing depth at 48 inches for frost. On a sloped lot a downhill footing is often stepped, so the piece stays level while every section reaches full depth."
+   ]
+  },
+  {
+   "heading": "Adding to newer houses on bigger lots",
+   "paragraphs": [
+    "Homes built in the 1990s, 2000s and 2010s make up 48 percent of Rutland, and 81 percent of all homes are single-family. Those lots often already have a patio and room to grow, so custom work usually extends what is there: a seat wall around the patio, a fire pit with a stone surround, or pillars at the drive. Matching the existing patio's color and thickness is part of the design."
+   ]
+  },
+  {
+   "heading": "Shedding 49 inches of water",
+   "paragraphs": [
+    "Rutland averages 49 inches of precipitation. Countertops pitch slightly toward the front, caps overhang with a drip, and every built piece has crushed stone and an outlet for water at its base. Uphill of a seat wall, a shallow swale stops runoff from pooling against the stone."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can an outdoor fireplace tie into the house chimney?",
+   "a": "It should not. An outdoor fireplace is built as its own structure with its own flue, set away from the house, so the flues in the house chimney stay dedicated to the boiler, furnace or stove inside."
+  },
+  {
+   "q": "We heat with wood. Can a wood storage bay be built into the stonework?",
+   "a": "Yes. A covered bay in a seat wall or beside an outdoor fireplace keeps split wood off the ground. It needs a raised floor or slots for air under the wood and a cap that sheds rain away from the stack."
+  },
+  {
+   "q": "Do you travel as far as Rutland?",
+   "a": "Yes. Rutland is 41 miles west of Woburn, and the [Rutland page](/rutland) lists the other services we take there. We also build custom pieces in [Holden](/holden/custom-projects), 4 miles east. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "sources": "Heating fuel and year built: Census ACS 2020-2024. Gas provider: MassGIS utility layers. Climate: NOAA RCC-ACIS 1991-2020 at the town centre.",
+ "derived": {"48": "18+17+13"},
+ "updated": "December 23, 2026"
+}

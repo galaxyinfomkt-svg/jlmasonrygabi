@@ -1,0 +1,41 @@
+{
+ "meta": "Princeton chimneys at 1,142 feet: oil and wood flues with no gas line in town, snow piling behind the stack, Federal and Greek Revival brick.",
+ "answer": "Princeton has no gas utility on the state's provider map, so its chimneys keep doing the old jobs: oil heats 71 percent of occupied homes and wood another 11 percent. At 1,142 feet, with 45 days a year that never climb above freezing, a Princeton chimney spends the winter carrying hot exhaust up through frozen brick.",
+ "sections": [
+  {
+   "heading": "Snow dams behind the chimney",
+   "paragraphs": [
+    "The state code puts Princeton's ground snow load at 50 psf. A chimney that comes through the roof below the ridge turns into a dam: snow banks up on its uphill side, the warm brick melts the bottom of the drift and the water refreezes at the base of the stack. Many older chimneys in town were built without a cricket, the small peaked roof that splits that snow and steers meltwater around the brick. A stain in the attic that appears after a thaw rather than after a rainstorm points to the uphill flashing."
+   ]
+  },
+  {
+   "heading": "Center chimneys from the 1700s and 1800s",
+   "paragraphs": [
+    "Thirty-two buildings in the state inventory predate 1800, the oldest dated to 1748, and Greek Revival (43 records) and Federal (22) are the styles recorded most. Houses of that era were often built around a massive central chimney or a pair of end chimneys, in soft handmade brick laid in lime. Cement mortar on that brick traps water and the faces spall. Repointing calls for a lime-rich mix, and a rebuilt top should reuse the old brick or match it closely."
+   ]
+  },
+  {
+   "heading": "One stack, three appliances",
+   "paragraphs": [
+    "Twenty-three percent of Princeton homes date from the 1980s and 17 percent from the 1970s. Many of those got a masonry chimney sized for a wood stove or a fireplace, with the oil boiler in a second flue. Today the same stack may serve an oil burner, a stove and a propane heater; 107 homes run on bottled gas. Each appliance needs its own flue or a liner sized to it under NFPA 211, so two appliances sharing one unlined flue is the first thing to rule out.",
+    "Our [chimney service page](/services/chimneys) covers repair versus rebuild in general, and the [Princeton town page](/princeton) covers walls and steps. [Holden chimneys](/holden/chimneys) is the page for the town 7 miles away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do we need a cricket behind our chimney?",
+   "a": "If the stack is wider than a couple of feet on the uphill side, or snow sits against it every winter, yes. A cricket can be framed in and flashed when the chimney is reflashed, without rebuilding the brick."
+  },
+  {
+   "q": "Our Federal house has a center chimney with three fireplaces. Can it be relined?",
+   "a": "Usually. Each flue is measured and camera-inspected, then lined for what it will burn. A fireplace kept for open fires can take clay or stainless; one you plan to close can be capped at the top and sealed at the damper."
+  },
+  {
+   "q": "There is no gas in town. Will our oil flue always need attention?",
+   "a": "As long as it vents oil, yes, at a steady pace. A liner sized to the burner keeps the exhaust warm up to the cap, which limits condensation in the cold top section, and a yearly cleaning removes the soot before it builds up."
+  }
+ ],
+ "sources": "MassGIS utility layers (no gas provider); ACS 2020-24 fuel and year built; 780 CMR snow load; MACRIS oldest dates; NOAA freezing-day normals.",
+ "updated": "December 23, 2026"
+}

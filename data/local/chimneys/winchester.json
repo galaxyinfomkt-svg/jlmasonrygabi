@@ -1,0 +1,41 @@
+{
+ "meta": "Winchester chimney masonry from the cellar up: damp bases at 22 feet, Craftsman shoulders, Colonial Revival crowns and old coal thimbles left open.",
+ "answer": "Winchester's town centre sits 22 feet above sea level, and in a low, damp town a chimney can fail from the bottom as well as the top. The state inventory dates 728 Winchester buildings to the first half of the 1900s, many of them Colonial Revival and Craftsman houses whose brick chimneys run from a cellar floor to well above the ridge.",
+ "sections": [
+  {
+   "heading": "Starting in the cellar",
+   "paragraphs": [
+    "The base of a chimney stands on its own footing in the basement, usually with a cleanout door and an old thimble where a coal or oil boiler once connected. In a house on low ground that base stays damp. White salt deposits, mortar that powders under a fingernail or brick faces flaking near the floor all mean water is wicking up into the masonry. Grading and gutters outside come first, then repointing the base with a mortar suited to the brick. A base that keeps losing mortar can let the whole stack settle, so it is fixed before any money goes into the top."
+   ]
+  },
+  {
+   "heading": "Craftsman shoulders and Colonial Revival crowns",
+   "paragraphs": [
+    "Colonial Revival is the style recorded most in Winchester, with 488 entries, followed by Queen Anne at 193 and Craftsman at 147. A Craftsman chimney is often a wide exterior stack with sloped shoulders where it narrows. Each shoulder is a small brick roof or a mortar wash, and once it cracks, water drops straight into the thick lower part of the stack. A Colonial Revival chimney is more often interior, with a plain rectangular top, and its weak point is the crown."
+   ]
+  },
+  {
+   "heading": "Coal thimbles and idle flues",
+   "paragraphs": [
+    "The Census still lists 10 Winchester homes heated by coal and 1,238 by electricity. In older houses both raise the same question: which flues still work. Old boiler connections in the basement are sometimes left open behind a tin cover or bricked over loosely. A flue that no longer vents anything should be sealed at the thimble and capped at the top, so it neither draws damp cellar air nor takes rain. Gas heats 58 percent of homes and oil 24 percent, and the flue that is still in use needs a liner sized to its appliance.",
+    "Our [chimney service page](/services/chimneys) covers repair versus rebuild, the [Winchester town page](/winchester) covers walks and walls, and [Melrose chimneys](/melrose/chimneys) is 4 miles away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There is white powder on the chimney in our basement. What is it?",
+   "a": "Efflorescence, salts carried out of the brick by water as it evaporates. The powder is harmless; what it tells you is where water moves. In a low-lying house the source is often the ground, not the roof."
+  },
+  {
+   "q": "The shoulders on our Craftsman chimney are cracked. Is that urgent?",
+   "a": "Not an emergency, but worth fixing before the next winter. Each cracked shoulder lets water into the core of the stack, and freezing there loosens brick from the inside. Relaying the shoulder brick or recasting the wash closes it."
+  },
+  {
+   "q": "Our house is in the Wedgemere district. Is chimney work reviewed?",
+   "a": "Wedgemere is a National Register district, and the state list shows no local historic district in Winchester. Check with the town before changing a chimney visible from the street, and match the original brick either way."
+  }
+ ],
+ "sources": "Town-centre elevation; MACRIS dates, styles and National Register districts; ACS 2020-24 heating fuel including coal (B25040).",
+ "updated": "December 23, 2026"
+}

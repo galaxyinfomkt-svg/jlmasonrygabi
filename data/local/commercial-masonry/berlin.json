@@ -1,0 +1,50 @@
+{
+ "meta": "Commercial masonry in Berlin, MA: association walks, block walls and steps in newer complexes, parapets under a 35 psf roof snow load, older brick.",
+ "answer": "Commercial masonry in [Berlin](/berlin) is mostly association and small-building work. Of the town's 1,495 homes, 300 are single-family attached units and 215 sit in buildings of five or more, about 34 percent together, and most of that housing is recent: the typical Berlin home dates from 1992.",
+ "sections": [
+  {
+   "heading": "Shared masonry in newer complexes",
+   "paragraphs": [
+    "Census figures put 19 percent of Berlin homes in the 2000s, 17 percent in the 2010s and 6 percent since 2020. In a complex of that age the masonry belongs to the association: entry walks and stoops, site retaining walls of segmental block, curbs, steps between buildings and block enclosures around trash and utility areas. None of it is old, but this is the age when the first round of repairs shows up.",
+    "The early warnings are easy to spot on a walk around the property. White streaks on block walls mean water is moving through them. A walk that dips at a downspout or a door has lost its base. A block wall that has started to lean at its tallest point is usually missing drainage behind it. Caught at this stage, those repairs stay small: reset a section, add an outlet for trapped water, rebuild one length of wall instead of the whole run."
+   ]
+  },
+  {
+   "heading": "A written scope a board can act on",
+   "paragraphs": [
+    "An association board needs a document it can budget and phase. The useful one lists each building or area separately, describes what is failing and why, and separates work that affects safety, like a tipping step or a heaved walk at an entrance, from work that can wait for the next budget year. Residents still need to reach their doors, so the scope should also say which entrance or walk stays open while each section is done."
+   ]
+  },
+  {
+   "heading": "Snow, wind and flat roofs",
+   "paragraphs": [
+    "The state building code gives Berlin a ground snow load of 50 psf, a flat-roof snow load of 35 psf and a design wind speed of 117 mph. On any building in town with a flat roof and a brick or block parapet, that snow drifts against the parapet, melts in the sun and refreezes at night, and the coping joints take the water first. A coping with sealed or flashed joints and a drip edge that throws water clear of the face is the detail that keeps the top courses dry. The [commercial masonry service page](/services/commercial-masonry) explains parapet and lintel work in full."
+   ]
+  },
+  {
+   "heading": "The older building stock",
+   "paragraphs": [
+    "Twenty-two percent of Berlin homes predate 1940, and the state inventory lists 110 historic properties, with Greek Revival (42) and Federal (40) recorded most often. Older brick in buildings of that age was laid in soft, lime-based mortar, and repointing it with a hard modern mix can crack the brick faces. The Wachusett Aqueduct Linear District is the town's National Register listing; there is no local historic district on the state list."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The block retaining walls at our complex have white streaks. Is that structural?",
+   "a": "Not by itself. The streaks are salts left behind as water passes through the block. They do tell you water is getting in, so check that the drainage behind the wall has a working outlet and that gutters are not emptying onto it."
+  },
+  {
+   "q": "Can the repairs be split across two budget years?",
+   "a": "Yes, if the scope is written that way from the start. Safety items go first, then the work that stops water getting into the masonry, then appearance. Each phase should stand on its own so nothing is left half done between them."
+  },
+  {
+   "q": "Do you also replace the concrete walks at the complex?",
+   "a": "Yes. Concrete walks, aprons and curbs are covered under [sidewalks in Berlin](/berlin/sidewalks). Berlin is 26 miles west of the Woburn shop; call (617) 913-9845 to set up a free site visit."
+  }
+ ],
+ "sources": "Structures and decade built: Census ACS 2020-2024 (B25024, B25034). Snow and wind: 780 CMR Table 301.2(2). Inventory and district: MACRIS.",
+ "derived": {
+  "34": "300/1495*100+215/1495*100"
+ },
+ "updated": "December 23, 2026"
+}

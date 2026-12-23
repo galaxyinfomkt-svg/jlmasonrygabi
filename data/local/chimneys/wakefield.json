@@ -1,0 +1,41 @@
+{
+ "meta": "Wakefield chimneys under oil soot and acid condensate, conversion to gas from the town utility, Federal brick, 1950s Capes and 50 psf of snow.",
+ "answer": "Wakefield chimneys work hard from the inside: 3,752 households still heat with oil, and every burner season leaves soot and acidic moisture in the flue. The other half of the Wakefield story is the change to gas, which 48 percent of homes have made, often through the same old flue.",
+ "sections": [
+  {
+   "heading": "What oil leaves in the flue",
+   "paragraphs": [
+    "Oil soot coats the flue walls and holds sulfur. Mixed with the water vapor that condenses in the upper flue on cold days, it forms a weak acid that softens the mortar between clay tiles and the brick around them. On a Wakefield stack the evidence shows up as tile flakes or mortar sand behind the cleanout door, a crown stained dark around the flue, or top joints soft enough to scrape out with a key. Yearly cleaning removes the soot before it does that work. A tile flue that is cracked or eaten away gets relined, most often in stainless steel sized to the burner."
+   ]
+  },
+  {
+   "heading": "Switching to gas from the town utility",
+   "paragraphs": [
+    "The state's utility map lists the Wakefield Municipal Light Department as a gas provider here, alongside National Grid. When a house converts from oil, the gas boiler or water heater is often connected to the old oil flue. Clean that flue first, because oil soot left behind keeps feeding acid into the new condensate, then make sure the liner suits the gas appliance under NFPA 211."
+   ]
+  },
+  {
+   "heading": "From Federal brick to the 1950s Cape",
+   "paragraphs": [
+    "One end of the stock is old: 39 inventoried buildings predate 1800, the oldest dated to 1644, and Federal (52) and Greek Revival (66) are among the top styles. Their chimneys are soft brick in lime mortar and need soft mortar again when repointed. The other end is the 1950s, when 16 percent of today's homes were built: Capes and Ranches with a single brick chimney, often on an outside wall, now reaching the age when the part above the roof needs its first rebuild.",
+    "Our [chimney service page](/services/chimneys) explains repair versus rebuild. The [Wakefield town page](/wakefield) covers steps, walls and patios, and [Stoneham chimneys](/stoneham/chimneys) is 2 miles away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Snow builds up behind our chimney every winter. Is that a problem?",
+   "a": "It can be. The code sets a 50 psf ground snow load for Wakefield, and meltwater that refreezes at the uphill flashing lifts it a little each year. A cricket behind a wide stack and counterflashing let into the joints stop most thaw leaks."
+  },
+  {
+   "q": "How can I tell if my oil flue is already damaged?",
+   "a": "Open the cleanout at the base and look for tile chips or sandy mortar. From the ground, look for dark staining around the flue tile at the top and missing mortar in the top courses. A camera inspection confirms what you suspect."
+  },
+  {
+   "q": "Our house is a Federal. Can the chimney be repointed with modern mortar?",
+   "a": "Not with hard cement mortar. Brick of that age is soft, and a joint harder than the brick pushes the movement and the water into the brick, so its faces spall. A lime-rich mortar keeps the wear in the joint, where it can be redone."
+  }
+ ],
+ "sources": "ACS 2020-24 house heating fuel (B25040) and year built; MassGIS gas provider layer; MACRIS dates and styles; 780 CMR Table 301.2(2) snow load.",
+ "updated": "December 23, 2026"
+}

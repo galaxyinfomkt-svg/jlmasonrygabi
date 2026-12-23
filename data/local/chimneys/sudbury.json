@@ -1,0 +1,44 @@
+{
+ "meta": "Sudbury chimney masonry for 1950s and 1960s stacks with thin crowns, newer framed chases, propane inserts, and center chimneys in the five districts.",
+ "answer": "Only 6 percent of Sudbury homes predate 1940, so most Sudbury chimneys belong to postwar houses: 17 percent of homes went up in the 1950s and 18 percent in the 1960s. Those stacks are now old enough that the original crowns and clay liners are the parts to test first.",
+ "sections": [
+  {
+   "heading": "The chimney on a 1950s or 1960s house",
+   "paragraphs": [
+    "A Ranch, split-level or early Colonial from those decades usually has one brick chimney with a clay-lined furnace flue and a fireplace flue beside it, often on the outside wall. The original crown was commonly a mortar wash troweled over the top course. Some sixty winters at 135 frost nights a year have opened most of those washes, and water then reaches the tile joints and the brick just under the top. When the brick is still hard and square, the answer is a cast crown, repointed top courses and new counterflashing cut into the joints."
+   ]
+  },
+  {
+   "heading": "Brick chimney or framed chase",
+   "paragraphs": [
+    "About a third of homes, 34 percent, were built from the 1990s on. Some of those houses have a full brick or stone chimney; others have a framed chase, sided or faced with thin stone, around a metal flue. Find out which you have before calling anyone. A mason repairs the first, and the stone facing on the second, while the metal pipe and the framing belong to other trades. The attic or the basement tells you quickly: a masonry chimney shows brick or block there, a chase shows studs."
+   ]
+  },
+  {
+   "heading": "Center chimneys in the old districts",
+   "paragraphs": [
+    "The older end is small but real. Sixty-eight inventoried buildings predate 1800, the oldest dated to 1647, and Federal is among the top styles with 45 records. Five local historic districts are on the state list, among them Old Sudbury, King Philip and the Wayside Inn district. A center chimney of soft brick on a house of that age is repointed in lime-rich mortar and, if it must be rebuilt, put back to the same profile once the commission has seen the plan.",
+    "Our [chimney service page](/services/chimneys) walks through repair versus rebuild, and the [Sudbury town page](/sudbury) covers walls and walks. [Wayland chimneys](/wayland/chimneys) is the page for the town 3 miles off."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The mortar cap on our chimney is cracked. Do we need a whole new top?",
+   "a": "Not if the brick under it is sound. The old wash is chipped off, the top course repointed and a new crown cast with an overhang and a bond break around the flue tile. If bricks under the cap are loose or spalled, those courses come down first."
+  },
+  {
+   "q": "Our propane fireplace insert vents into the old masonry flue. Is that all right?",
+   "a": "Only with a liner sized to the insert, as its maker and NFPA 211 require. Propane exhaust is cool and wet, and in a large clay flue it condenses and soaks the brick. Sudbury has 416 homes heated by bottled gas, so this comes up often."
+  },
+  {
+   "q": "Is it worth keeping a fireplace chimney we never use?",
+   "a": "If you may use it again, cap it, keep the crown tight and have it looked at every few years. If not, taking the stack below the roofline ends the upkeep; outside the five districts that is your decision."
+  }
+ ],
+ "sources": "Census ACS 2020-24 year built (B25034) and heating fuel (B25040); MACRIS dates and styles; Mass. Historical Commission local district list; NOAA frost normals.",
+ "derived": {
+  "34": "10+11+10+3"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,49 @@
+{
+ "meta": "Burlington, MA chimney repair for 1950s and 1960s houses: original crowns, oil flues, shared stacks in larger buildings, and snow at the roofline.",
+ "answer": "Burlington chimneys are mostly postwar: the 1950s and 1960s together built 40 percent of the town's 10,371 homes, and oil is still the main fuel in 3,176 of them. JL Masonry, 3 miles away in Woburn, repairs Burlington stacks with an eye on what they vent now and how many winters their first crown and tile have already taken.",
+ "derived": {
+  "40": "23+17"
+ },
+ "sections": [
+  {
+   "heading": "The original top is usually still there",
+   "paragraphs": [
+    "When we climb a Burlington chimney of that generation, the top is most often the original mortar wash, troweled by hand and now crazed with fine cracks. Water that gets through it runs down inside the brick and shows up as white streaks on the outside of the stack or a dark stain on the attic framing. Swapping the wash for a cast crown that overhangs the brick and sheds water past its face deals with the cause, where a coat of sealer only hides the stain for a season."
+   ]
+  },
+  {
+   "heading": "Oil burners and the conversions that followed",
+   "paragraphs": [
+    "Gas now heats 5,199 occupied homes, 52 percent, and many of them burned oil when they were built. In those houses the flue that was sized for an oil burner may now carry a gas boiler, a water heater, or nothing. In the 3,176 houses still on oil, the tile carries acidic soot all season, and tile joints laid in the 1950s or 1960s are often open by now. A camera inspection tells which case a chimney is in. If the tile is cracked, the usual fix is a stainless liner matched to the appliance, run from the thimble to the top."
+   ]
+  },
+  {
+   "heading": "Chimneys in bigger buildings",
+   "paragraphs": [
+    "Burlington also has 2,331 homes in buildings of five or more units. Where one masonry stack serves several boilers or units, the decision about relining or rebuilding belongs to the owner or association, and every flue in the stack should be looked at on the same visit. Repairing one flue and leaving its neighbour cracked inside the same brick does not solve the leak or the draft problem."
+   ]
+  },
+  {
+   "heading": "Fireplaces, snow and cold days",
+   "paragraphs": [
+    "Only 35 Burlington households burn wood as their main fuel, so most fireplaces here see an occasional fire. An occasional fire in a cracked flue is still a risk, because heat reaches the framing through the gap. The code sets a 50 psf ground snow load for the town, and the record shows 28 days a year that never rise above freezing. Snow piled against the uphill side of a stack melts slowly and works under tired flashing. The [chimney service guide](/services/chimneys) explains repair versus rebuild; the town picture is on the [Burlington page](/burlington)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There are white streaks down my chimney. Is that a leak?",
+   "a": "It is a sign that water is moving through the brick and carrying salts out. The source is usually the crown, the top joints or the flashing. The streaks can be washed off, but they come back until the water path is closed."
+  },
+  {
+   "q": "Should the chimney be inspected before buying a 1960s Burlington house?",
+   "a": "Yes. NFPA 211 calls for a Level 2 inspection, with a camera in the flue, when a house is sold. On a stack of that age it shows whether the tile and crown are original and whether the flue suits the current boiler."
+  },
+  {
+   "q": "Can you look at the front steps on the same visit?",
+   "a": "Yes. Concrete steps and stoops from the same decades often need work at the same time, and both can go on one estimate. See [residential masonry in Burlington](/burlington/residential-masonry) for that side of the job, or the [Woburn chimney page](/woburn/chimneys) next door."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034 year built, B25040 heating fuel, B25024 structures); 780 CMR Table 301.2(2); NOAA 1991-2020 normals; NFPA 211 inspection levels.",
+ "updated": "December 23, 2026"
+}

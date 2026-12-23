@@ -1,0 +1,43 @@
+{
+ "meta": "Hopkinton chimney repair: wood-heated homes, 1800s Greek Revival and Italianate stacks in Hopkinton Center and Woodville, and newer houses' first repairs.",
+ "answer": "Hopkinton has two chimney populations: stacks on the 512 inventoried buildings dated to the 1800s, many of them Greek Revival or Italianate, and chimneys on houses from the 1990s and 2010s, which together hold 39 percent of the town's homes. JL Masonry repairs both, and the 120 Hopkinton homes that heat mainly with wood keep their flues busier than most.",
+ "derived": {
+  "39": "18+21"
+ },
+ "sections": [
+  {
+   "heading": "Wood heat at 435 feet",
+   "paragraphs": [
+    "Wood is the main fuel for 120 occupied homes in Hopkinton, and oil for 2,166, a third of the town. A chimney behind a stove that burns all winter goes from cold to very hot every day, collects creosote, and condenses water when a fire is banked low. The town centre sits at 435 feet with 28 days a year that never rise above freezing, so the outside of the stack can be frozen while the flue inside is hot. That difference cracks crowns and tile. A stove or insert should vent through a stainless liner sized to it, and NFPA 211 calls for a yearly inspection of any chimney in use."
+   ]
+  },
+  {
+   "heading": "Older brick in Hopkinton Center and Woodville",
+   "paragraphs": [
+    "The inventory records 282 Greek Revival and 150 Italianate properties, and the oldest dated building goes back to 1670. Stacks on those houses are soft brick in lime mortar, often taller and thinner than modern chimneys. We repoint them with lime-rich mortar and, where a top must come down, rebuild it with brick matched in size and colour. Both Hopkinton Center and Woodville are local historic districts, so a rebuild visible from the street goes to the district commission first."
+   ]
+  },
+  {
+   "heading": "First repairs on newer houses",
+   "paragraphs": [
+    "The 2010s built 21 percent of Hopkinton's homes and the 1990s 18 percent. On those houses the masonry chimney is usually a fireplace stack, and the first failures show up at the top: a thin crown that cracked early, flashing that relied on sealant, or a cap that was never installed. These are small repairs when caught early and a partial rebuild when water has had years to work into the brick."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We burn wood all winter. How often should the chimney be checked?",
+   "a": "Once a year at minimum, which is what NFPA 211 asks for a chimney in use, and sooner if the stove smokes, the draft changes or you see flakes of tile in the firebox. Heavy creosote build-up means the flue should be swept before more fires."
+  },
+  {
+   "q": "Our house is in the Woodville district. Can the top be rebuilt?",
+   "a": "Yes. Bring photos of the current stack to the commission and plan to match brick, height and cap. Repairs in kind are the easiest to approve."
+  },
+  {
+   "q": "What can I check from the ground?",
+   "a": "With binoculars, look at the crown for cracks, the joints just above the roof, and the flashing. Inside, look for stains next to the chimney. The [chimney service guide](/services/chimneys) lists the warning signs, the [Hopkinton page](/hopkinton) covers the town, and [Upton chimneys](/upton/chimneys) the town next door."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 house heating fuel and year built; MACRIS inventory with local historic districts; NOAA 1991-2020 normals; NFPA 211 inspection requirements.",
+ "updated": "December 23, 2026"
+}

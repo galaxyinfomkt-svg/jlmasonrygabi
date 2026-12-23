@@ -1,0 +1,47 @@
+{
+ "meta": "Chimney repair in Bedford, MA: flues built for oil now venting gas, idle stacks on electric homes, and Colonial Revival brick inside the historic district.",
+ "answer": "In Bedford, chimney work usually starts with the fuel: 3,534 of the 5,869 occupied homes heat with utility gas, and many of those flues were laid up for oil or an open fireplace, not for cool gas exhaust. JL Masonry inspects and repairs Bedford chimneys from the crown down to the attic floor and sizes any liner to what the flue vents today.",
+ "sections": [
+  {
+   "heading": "A gas boiler in a flue built for something else",
+   "paragraphs": [
+    "Gas is the main fuel for 60 percent of Bedford households. A modern gas boiler sends out exhaust so cool that, in a large clay flue, it can drop below its dew point before it reaches the top. The water that forms is mildly acidic. It soaks the upper joints from the inside, which is why a stack can look fine from the lawn while the tile behind the brick is flaking. If the boiler was replaced and nobody looked up the flue, that is the first thing we check, with a camera, before pricing any outside repair.",
+    "Oil is still the fuel in 1,288 homes, 22 percent. A burner that runs all winter leaves soot and sulfur residue on the tile, and the joints between tile sections open with age. When a cracked oil flue is relined, the liner diameter follows the burner's rating, not simply whatever fits down the opening."
+   ]
+  },
+  {
+   "heading": "Stacks with nothing connected",
+   "paragraphs": [
+    "Electricity heats 784 Bedford homes. In many of them the masonry chimney stays on the roof with no appliance below it. An idle stack still takes every storm on its top, and without warm air moving through it, it dries slowly after rain. There are three sensible paths for it: repair the top and cap it so it stays dry, rebuild it above the roof to keep the house's outline, or take it down below the roof deck and close the opening, which brings a roofer into the job."
+   ]
+  },
+  {
+   "heading": "Colonial Revival brick in the historic district",
+   "paragraphs": [
+    "The state inventory records 174 Colonial Revival properties in Bedford, more than any other style. Those houses often carry a red brick stack meant to be seen from the street, so the brick size, colour and joint profile of a rebuild matter far more than on a stack hidden at the back of a newer roof. Inside the Bedford Historic District, a rebuild that changes the brick, height or cap design may need the local commission's review first; a photo of the existing stack makes that conversation short."
+   ]
+  },
+  {
+   "heading": "Snow on the uphill face",
+   "paragraphs": [
+    "The residential code sets Bedford's ground snow load at 50 psf. On a wide chimney that comes through the low side of a pitched roof, snow and meltwater pile against the uphill face, and that is where step flashing usually gives out first. A cricket behind the stack turns the load aside. With 29 days a year that never get above freezing, water that slips behind the flashing in December can stay frozen in the brick until a thaw. Crowns, caps and flashing are explained on the [chimney service page](/services/chimneys); this page covers what Bedford's own records say about its stacks."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched from oil to gas. Is the old flue still right for the new boiler?",
+   "a": "Possibly, but it needs a look. A flue sized for an oil burner is often too big for a gas boiler, and the cooler exhaust condenses inside it. A camera inspection shows whether the tile is whole and whether a smaller liner is needed."
+  },
+  {
+   "q": "Our condo building shares one chimney. Who should ask for the estimate?",
+   "a": "Usually the association, because the stack is common property. Bedford has 1,013 homes in buildings of five or more units; in those, the board or its manager should request the visit so the scope covers every flue in the stack."
+  },
+  {
+   "q": "Can new brick match the rest of a Colonial Revival house?",
+   "a": "Closely, in most cases. We compare size, colour and texture of the old brick and the width and tooling of its joints, then choose brick and mortar to suit. Brick steps or a foundation on the same house fall under [residential masonry in Bedford](/bedford/residential-masonry), and the town overview is on the [Bedford page](/bedford)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 heating fuel (B25040) and units in structure (B25024); MACRIS inventory via MassGIS; 780 CMR 10th ed. Table 301.2(2) snow loads; NOAA 1991-2020 normals.",
+ "updated": "December 23, 2026"
+}

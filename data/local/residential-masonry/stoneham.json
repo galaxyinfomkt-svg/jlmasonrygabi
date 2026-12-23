@@ -1,0 +1,43 @@
+{
+ "meta": "Residential masonry in Stoneham, MA: granite and brick foundations on 1800s houses, shared stairs on two-family homes, and wet freeze-thaw near the coast.",
+ "answer": "Residential masonry in [Stoneham](/stoneham) covers two very different houses. The state inventory dates 172 Stoneham properties to the 1800s, led by Italianate, Greek Revival and Queen Anne, and census tables count 785 homes in two-family buildings, where one set of stairs and one foundation serve two households.",
+ "sections": [
+  {
+   "heading": "Foundations under the nineteenth-century houses",
+   "paragraphs": [
+    "An Italianate or Greek Revival house of that era usually stands on cut granite blocks or brick, laid in soft lime mortar. Those foundations rarely fail all at once. The joints slowly erode, sand gathers on the basement floor under them, and the wall starts taking in water after heavy rain. Left long enough, a stone or a few bricks at the sill line work loose.",
+    "The repair is repointing, done the old way. Joints are raked out by hand to sound mortar, then packed with a lime-rich mix in layers. A hard cement mortar would outlast the brick and force the next movement into the masonry itself. Loose stones are reset on fresh mortar and shimmed tight, and any gutter or grade that is pouring water against that wall gets fixed at the same time.",
+    "Italianate (42), Greek Revival (39), Queen Anne (36) and 17 Second Empire houses lead the inventory. Central Square and Nobility Hill are on the National Register, and there is no local historic district on the state list."
+   ]
+  },
+  {
+   "heading": "Two-family and three-family houses",
+   "paragraphs": [
+    "Besides the 785 two-family homes, 413 sit in three- and four-unit buildings, and 71 percent of all homes are owner-occupied, so a common setup is an owner on one floor with a tenant on another. The masonry that matters most there is shared: the front and rear stairs, the porch piers, the foundation under both units.",
+    "Concrete entry stairs on these houses often rest on a shallow base and tilt toward or away from the house as the ground freezes. Brick porch piers on small pads drop at one corner and put the porch out of level. Anything carrying load needs to bear below the 48-inch frost depth in the state code, which usually means new footings rather than a surface patch. Work can be ordered so one entrance stays usable for each household."
+   ]
+  },
+  {
+   "heading": "Wet freeze and thaw, 10 miles from the coast",
+   "paragraphs": [
+    "Stoneham gets 49 inches of precipitation a year and 117 frost nights, but only about 2 nights at zero or below. That means many mild freezes on wet masonry. Brick that stays damp, at the base of a wall, beside a stair or under a leaking gutter, spalls first. The 1950s added 16 percent of today's homes, with block foundations and brick or concrete stoops that now face the same cycle. The [residential masonry service page](/services/residential-masonry) explains foundations, veneer and stoops in general."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There is sand under the joints of our granite foundation. Is the house in danger?",
+   "a": "Not immediately. Sand on the floor means the mortar is eroding, and the fix is repointing with a lime-rich mortar before stones loosen. A stone that already rocks or a wall that bulges should be looked at in person sooner."
+  },
+  {
+   "q": "Our two-family shares one front stair. Can it be rebuilt without cutting off a unit?",
+   "a": "Often the rear entrance carries both households while the front stair is rebuilt, or the work is split so a walkable path stays open. The order is settled in the written scope before work starts."
+  },
+  {
+   "q": "What mortar suits an 1800s brick foundation?",
+   "a": "A soft one: a lime-rich mix, or Type N where a little cement is wanted. Type S is stronger and belongs below grade on newer block or in retaining work. Matching the mortar to the brick keeps the joint, not the brick, as the part that wears."
+  }
+ ],
+ "sources": "Units in structure and tenure: Census ACS 2020-2024 (B25024, B25003). Inventory and styles: MACRIS via MassGIS. Rain and frost: NOAA RCC-ACIS 1991-2020.",
+ "updated": "December 23, 2026"
+}

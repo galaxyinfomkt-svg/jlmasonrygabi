@@ -1,0 +1,43 @@
+{
+ "meta": "Stone walls in Stoneham, MA: small garden and frontage walls near the street, 49 inches of rain, salt at the sidewalk, and walls for 1800s houses.",
+ "answer": "Stone walls in [Stoneham](/stoneham) tend to be short: garden walls, low frontage walls on house lots, and the stone at the edge of a step or a drive. The state inventory lists just 8 Stoneham properties dated before 1800 against 172 from the 1800s, so most walls here were built for village and suburban lots rather than for fields.",
+ "sections": [
+  {
+   "heading": "Walls a few feet from the sidewalk",
+   "paragraphs": [
+    "A frontage wall on a small lot takes everything the street throws at it. Plow spray lands on the lower courses, salt from the walk soaks into the joints, and meltwater runs along the foot of the wall all winter. The bottom joints on the street side are usually the first to go soft and sandy, while the top still looks sound.",
+    "Lasting repair cuts those joints back to firm mortar and refills them, using a stronger mix against granite at the base and a softer, lime-rich one where the stone is weathered fieldstone. A cap that overhangs slightly sheds water off the face instead of down it. Where the sidewalk or drive slopes toward the wall, regrading so water runs away from it does as much good as the masonry."
+   ]
+  },
+  {
+   "heading": "Wet winters at 153 feet",
+   "paragraphs": [
+    "Stoneham sits at 153 feet, 10 miles from the coast. The deep cold is modest, about 2 nights a year at zero or below, but the town gets 49 inches of precipitation and 117 frost nights, from 97 to 135 across the record, with 27 days that never get above freezing. That pattern means many crossings of the freezing point with wet stone, and water in a joint, more than extreme cold, is what breaks a small wall here.",
+    "For a new garden wall the choice follows from that. Laid dry on a trench of compacted crushed stone, a wall drains through itself and can shift and settle. Laid in mortar, it needs a concrete footing below the 48-inch frost depth in the state code and small weep openings near the base so water trapped behind the face can get out."
+   ]
+  },
+  {
+   "heading": "Walls for Italianate and Greek Revival houses",
+   "paragraphs": [
+    "Italianate (42 records), Greek Revival (39) and Queen Anne (36) lead the Stoneham inventory, with 17 Second Empire houses after them. Houses of those styles were often finished at the front with cut granite: a coping on a low wall, posts at the walk, a curb at the lawn edge. Those pieces are usually worth resetting rather than replacing, since new granite rarely matches the tooling and weathering of the old.",
+    "Central Square Historic District and Nobility Hill Historic District are on the National Register, and the state list shows no local historic district in town. The general method for building and repairing walls is on the [stone wall service page](/services/stone-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our wall at the sidewalk has white streaks. Is it failing?",
+   "a": "White streaks are salts carried out of the mortar and stone by water. They point to water moving through the wall rather than to a structural failure, but the joints where they appear are worth checking for softness, and the water source worth tracing."
+  },
+  {
+   "q": "A granite post at our front walk is leaning. Can it be straightened?",
+   "a": "Usually. The post is dug out, the base is rebuilt with compacted crushed stone or a small concrete footing, and the same post is set back plumb. Reusing it keeps the tooled faces that match the rest of the frontage."
+  },
+  {
+   "q": "Should a new wall and a new front walk be built at the same time?",
+   "a": "When they meet, yes. Building them together lets the grade, the drainage and the edge where stone meets paving be planned once. The walk side is covered under [walkways in Stoneham](/stoneham/walkways)."
+  }
+ ],
+ "sources": "Styles, dates and districts: MACRIS via MassGIS. Rain, frost nights and cold days: NOAA RCC-ACIS, 1991-2020. Elevation and coast distance from the town sheet.",
+ "updated": "December 23, 2026"
+}

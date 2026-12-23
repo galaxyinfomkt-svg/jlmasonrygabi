@@ -1,0 +1,46 @@
+{
+ "meta": "Danvers chimney repair 4 miles from the coast: salt-damaged brick, flashing metal that survives sea air, oil flues and Greek Revival stacks.",
+ "answer": "Danvers chimneys live in salt air: the town centre is 4 miles from the coast at 23 feet above sea level, and a quarter of its 11,536 homes went up before 1940. JL Masonry repairs Danvers chimneys with mortar and flashing chosen for brick that stays damp and salty, and with liners matched to the 3,504 oil-heated homes that still work their flues hard.",
+ "sections": [
+  {
+   "heading": "Brick that flakes on the weather side",
+   "paragraphs": [
+    "Salt carried inland on the wind settles on the exposed face of a stack, soaks in with the rain and crystallizes as the brick dries. The crystals grow inside the surface and push it off in thin flakes, usually on the side that faces the prevailing storms first. Freezing adds to it, but in Danvers it is the lesser half: NOAA normals give the town 116 frost nights a year and only 2 nights at or below zero. Once the faces start to go, sealing them over does not help; the damaged brick has to be cut out and replaced, and the joints repointed so water leaves through the mortar rather than through the brick."
+   ]
+  },
+  {
+   "heading": "Flashing metal near the water",
+   "paragraphs": [
+    "Where the stack meets the roof, the metal matters more here than inland. Aluminum flashing set into a mortar joint corrodes where it touches the lime, and salt speeds that up. Copper or stainless counterflashing, cut into the joint and sealed there, holds up much longer in the same spot. On a big chimney on the uphill slope, a cricket keeps the 50 psf ground snow load the code assigns to Danvers from banking against the brick."
+   ]
+  },
+  {
+   "heading": "Greek Revival and Italianate stacks",
+   "paragraphs": [
+    "The state inventory records 153 Greek Revival and 81 Italianate properties in Danvers, with 425 buildings dated to the 1800s and the oldest to 1650. Chimneys on those houses were laid in lime mortar, often in soft brick. A rebuild above the roofline should reuse sound old brick where it can, match the rest, and use a lime-rich mortar so the joint gives way before the brick. Inside the Salem Village Historic District, Glen Magna Estate or Holten House, visible changes to a chimney go before the local district commission."
+   ]
+  },
+  {
+   "heading": "Oil flues and the rest of the fuel mix",
+   "paragraphs": [
+    "Oil heats 32 percent of occupied homes, gas 49 percent and electricity 15 percent. An oil flue needs sound tile or a stainless liner, because the burner's acidic soot eats open joints. A gas conversion often leaves a flue larger than the new boiler needs. The [chimney service page](/services/chimneys) explains liners and inspection levels in full."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why is the brick flaking on only one side of my chimney?",
+   "a": "That side takes the wind, the rain and the salt that comes with it, so it stays wet longer and loses its face first. Replacing the worst brick and fixing the top so water stops entering usually stops the spread."
+  },
+  {
+   "q": "Which flashing lasts near the coast?",
+   "a": "Copper or stainless counterflashing set into a cut mortar joint. Aluminum against mortar corrodes faster in salt air, and flashing that is only glued to the brick face lets water in behind it."
+  },
+  {
+   "q": "Our house is in the Salem Village district. Can the chimney still be rebuilt?",
+   "a": "Yes, with the commission's review for visible changes. Matching brick, height and cap keeps that review simple. For the town overview see the [Danvers page](/danvers), and for walks and aprons in salt see [Danvers sidewalks](/danvers/sidewalks)."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; distance to coast and elevation from the town fact sheet; MACRIS inventory and local districts via MassGIS; ACS 2020-2024 heating fuel (B25040).",
+ "updated": "December 23, 2026"
+}

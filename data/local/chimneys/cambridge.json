@@ -1,0 +1,46 @@
+{
+ "meta": "Cambridge chimney repair: shared stacks on two- to four-family houses, idle flues in gas and electric homes, and lime-mortar work in the historic districts.",
+ "answer": "Cambridge chimneys sit on old, shared buildings: 47 percent of the city's 54,840 homes were built before 1940, and 29 percent are in two- to four-family buildings where one stack often serves several units. JL Masonry handles Cambridge chimney repair with the access, ownership and soft-brick questions that come with that kind of house.",
+ "sections": [
+  {
+   "heading": "One stack, several flues, several owners",
+   "paragraphs": [
+    "The census counts 6,590 homes in two-unit buildings and 9,347 in three- and four-unit buildings. On those houses a single chimney often holds a separate flue for each unit's boiler or water heater, and only a third of Cambridge homes are lived in by their owners. Before any work, it helps to know who controls the stack: one owner, a condominium association, or a landlord acting for tenants. Relining the flue of one unit is possible, but the inspection should take in every flue in the stack, because a cracked neighbour flue leaks heat and exhaust into the shared brick."
+   ]
+  },
+  {
+   "heading": "Gas, electric and a few coal flues",
+   "paragraphs": [
+    "Gas heats about 64 percent of occupied homes and electricity 28 percent, which is 13,765 households. Oil is down to 1,786. Many stacks that once served coal or oil now vent a gas boiler through a flue far too large for it, so condensation wets the mortar from inside. Others serve nothing and simply take rain. The census still lists 10 Cambridge homes heating with coal; those flues need sound tile or a liner rated for the fuel, like any working chimney."
+   ]
+  },
+  {
+   "heading": "Queen Anne tops and Second Empire roofs",
+   "paragraphs": [
+    "The state inventory lists 1,325 Cambridge properties, with 123 Queen Anne and 122 Second Empire entries among the most recorded styles. Houses of those styles often have tall stacks with corbelled brick at the top, which is decorative and also the part that weathers fastest. A rebuild should copy the corbel pattern course by course, with brick and a lime-based mortar that suit the soft old brick below. Inside a local district such as the Old Cambridge Historic District, a change to a visible chimney goes before the historic commission, so plan for that step."
+   ]
+  },
+  {
+   "heading": "Access is half the plan",
+   "paragraphs": [
+    "On a tight city lot, reaching the top of a chimney safely is often the biggest part of the job: roof brackets, staging, and protection for a neighbouring roof or a walk below. The city sits 22 feet above sea level, 8 miles from the coast, with a 40 psf ground snow load and only about 2 nights a year at or below zero, so wet freeze-thaw cycles, not deep cold, do most of the damage at the top. The repair choices themselves are set out on the [chimney service page](/services/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our three-family shares one chimney. Can one unit reline its flue alone?",
+   "a": "Yes, a single flue can be relined. The other flues in the stack should still be inspected, and the crown and flashing belong to the whole building, so the association or the co-owners should agree on that part of the scope."
+  },
+  {
+   "q": "Does a chimney that vents nothing still need work?",
+   "a": "It needs to stay dry. An idle stack still takes weather on its crown and flashing. A cap and sound top keep it dry; taking it down below the roof is another option, but on a house in a local district that change needs review."
+  },
+  {
+   "q": "Is there more on old Cambridge brick?",
+   "a": "The [Cambridge page](/cambridge) covers repointing and stoops across the city, and [residential masonry in Cambridge](/cambridge/residential-masonry) covers foundations and front steps on the same buildings."
+  }
+ ],
+ "sources": "ACS 2020-2024, Cambridge city: units in structure, tenure, heating fuel; MACRIS inventory and district lists via MassGIS; 780 CMR snow load table; NOAA normals at the city centre.",
+ "updated": "December 23, 2026"
+}

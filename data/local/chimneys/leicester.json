@@ -1,0 +1,49 @@
+{
+ "meta": "Leicester chimney repair at 980 feet: long hard freezes, wood stoves in 203 homes, oil flues, and snow against the stack. Free on-site estimate.",
+ "answer": "Leicester's centre sits at 980 feet, and NOAA normals count 44 days a year when the temperature never rises above freezing, so water inside a Leicester chimney can stay frozen for long spells. JL Masonry repairs chimneys in Leicester with that cold in mind, and with the oil and wood fires that 2,580 homes rely on for heat.",
+ "derived": {
+  "2580": "2377+203"
+ },
+ "sections": [
+  {
+   "heading": "Ice inside the brick",
+   "paragraphs": [
+    "A chimney that takes in water through a cracked crown or an open joint in fall does not get the chance to dry out in a Leicester winter. The water freezes inside the brick and the joints and stays there through a cold spell, expanding the whole time. When it thaws, more water follows into the gaps it opened. That is why a small leak at the top turns into loose courses faster than people expect. Closing the top before the cold sets in, with a sound crown, repointed upper joints and a cap, is worth more than any repair done after."
+   ]
+  },
+  {
+   "heading": "Wood stoves and inserts",
+   "paragraphs": [
+    "Wood is the main fuel in 203 Leicester homes, 5 percent of the town. A stove that runs from fall to spring puts heavy heat and creosote into the flue, and an insert set into an old fireplace often vents into a flue much bigger than it needs, which cools the smoke and lets creosote build up faster. A stainless liner sized to the stove fixes the draft and gives a smooth surface to sweep. On a cold, high stack, an insulated liner keeps the flue warm enough to draw."
+   ]
+  },
+  {
+   "heading": "Oil, propane and the few gas lines",
+   "paragraphs": [
+    "Oil heats 2,377 homes, 59 percent, and bottled gas another 390; piped gas reaches only 259. Oil exhaust leaves acidic residue on clay tile, and a boiler switched to propane may need a smaller liner. Either way, a camera inspection of the flue tells whether the tile can stay. The [chimney service page](/services/chimneys) covers liners and rebuilds in more detail."
+   ]
+  },
+  {
+   "heading": "Snow at the roofline",
+   "paragraphs": [
+    "The code sets Leicester's ground snow load at 50 psf and its flat-roof load at 35. Snow that settles on the uphill side of a wide chimney sits there for weeks of cold and melts against the step flashing. A cricket behind the stack, and counterflashing cut into the mortar instead of glued on, keep that water out. On the town's older houses, including 83 Greek Revival and 14 Craftsman properties in the state inventory, repointing should follow the softness of the original brick."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our insert smokes on cold mornings. Is the chimney the problem?",
+   "a": "Often. A cold, oversized flue does not draw until it warms up, so smoke rolls into the room. A liner sized to the insert, and insulated on an exterior stack, usually fixes it. A blocked cap or heavy creosote can cause the same symptom."
+  },
+  {
+   "q": "Do we need a cap if we burn wood?",
+   "a": "Yes. A cap with a screen keeps rain, snow and animals out and stops embers from landing on the roof. It does not replace a sound crown, which seals the top of the brick around the flue."
+  },
+  {
+   "q": "How does Leicester's height change the repair?",
+   "a": "Longer freezes mean any water left in the brick does more damage, so the top must shed water fully and the mortar must suit the brick. The town overview is on the [Leicester page](/leicester), and [Spencer chimneys](/spencer/chimneys) covers the town next door."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals and PRISM grid, 1991-2020; ACS 2020-2024 table B25040; 780 CMR 10th edition snow loads; MACRIS inventory for Leicester.",
+ "updated": "December 23, 2026"
+}

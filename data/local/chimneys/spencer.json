@@ -1,0 +1,42 @@
+{
+ "meta": "Spencer chimneys in multi-family houses with a flue per apartment, Italianate corbelled caps under 50 psf of snow, and 6 nights a year at zero.",
+ "answer": "A Spencer chimney faces 6 nights a year at or below zero and 38 days that never thaw, and a quarter of Spencer's homes sit in two- to four-family buildings. Many of those older houses run more than one heating system through the same stack, and that is where most of the trouble starts.",
+ "sections": [
+  {
+   "heading": "Several apartments, several flues",
+   "paragraphs": [
+    "Spencer counts 792 homes in two-unit buildings and 640 in three- and four-unit buildings. In a multi-family of the 1800s or early 1900s each apartment usually got its own flue, and the heat in each has changed on its own schedule since. One unit may burn oil, the next run electric baseboard, the owner's floor a propane boiler. The chimney should be documented flue by flue: what it serves, whether it is lined, and whether a flue that vents nothing is still open to the sky.",
+    "With 63 percent of homes owner-occupied, a fair number of these buildings are rentals. For a landlord the photo record carries weight: a dated set of pictures of the crown, the flashing and each flue top shows what was found and what was fixed."
+   ]
+  },
+  {
+   "heading": "Italianate caps and the snow they hold",
+   "paragraphs": [
+    "The inventory lists 78 Italianate and 67 Greek Revival buildings in Spencer, and two areas are on the National Register: the Spencer Town Center and East Main Street - Cherry Street districts. Italianate chimneys often end in a corbelled cap of several projecting courses. Those ledges hold snow, and with a 50 psf ground snow load in the code they hold plenty. Meltwater works into the joints right under the crown. Relaying a corbelled cap in mortar matched to the old brick keeps the look and closes those joints."
+   ]
+  },
+  {
+   "heading": "Deep cold at the top of the flue",
+   "paragraphs": [
+    "At 864 feet the frost range runs from 119 to 160 nights. The cold does the most harm where exhaust cools, the last few feet of an exposed stack. Oil heats 41 percent of homes and wood 113 households, and both put moisture into a flue that condenses when the top is frozen. A liner sized to the appliance keeps the gases warmer all the way to the cap.",
+    "Repair versus rebuild is explained on our [chimney service page](/services/chimneys); the [Spencer town page](/spencer) covers patios and walls, and [Leicester chimneys](/leicester/chimneys) is next door."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our three-family has four flues and we use two. What should happen to the others?",
+   "a": "An unused flue can be capped and screened at the top so it stops taking rain while the stack stays. Spencer has no local historic district on the state list, so taking down a fully idle chimney below the roofline is the owner's call."
+  },
+  {
+   "q": "A tenant smells smoke upstairs. Could the chimney be the cause?",
+   "a": "It can. A cracked flue tile or a broken wall between flues lets exhaust from one unit reach the next. Shut the appliance off, check the carbon monoxide alarms, and have the flue camera-inspected before it runs again."
+  },
+  {
+   "q": "Does a propane boiler need a different liner than oil?",
+   "a": "It needs one sized to the propane unit. Its exhaust is cooler and wetter than oil's, so a big flue left over from an oil burner condenses badly. NFPA 211 is the reference for sizing."
+  }
+ ],
+ "sources": "ACS 2020-24 units in structure, tenure and heating fuel; NOAA RCC-ACIS zero-degree nights and frost range; MACRIS styles and National Register districts.",
+ "updated": "December 23, 2026"
+}

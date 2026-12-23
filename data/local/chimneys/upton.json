@@ -1,0 +1,44 @@
+{
+ "meta": "Upton chimney repair for 1980s to 2000s stacks on their first crown and flashing, oil flues behind new boilers, and Greek Revival brick in the centre.",
+ "answer": "The typical Upton home was built in 1981, and 48 percent of Upton homes date from the 1980s, 1990s and 2000s, so a large share of chimneys here are still on their first crown and first flashing. With oil heating 54 percent of occupied homes, those stacks also carry burner exhaust every winter.",
+ "sections": [
+  {
+   "heading": "First crown, first flashing",
+   "paragraphs": [
+    "A chimney built in the 1980s or 1990s was normally finished with a mortar crown and step flashing tied into the original roof. Since then the crown has seen every winter at 136 frost nights a year, and most of these houses have had at least one new roof. Roofers often reseal the old counterflashing instead of cutting fresh metal into the joints, and many leaks begin right there. On a chimney of this age the brick is usually still hard, so the repair tends to be a new crown and properly let-in counterflashing rather than a rebuild."
+   ]
+  },
+  {
+   "heading": "An oil flue behind a newer boiler",
+   "paragraphs": [
+    "Oil heats 1,616 Upton households. A modern oil boiler runs cooler and more efficiently than the one the chimney was designed around, and its exhaust condenses more readily in a large flue. If the boiler was swapped and the flue never relined, the signs show at the top and the bottom: crumbling joints between flue tiles, a dark stain on the crown, chips of tile at the cleanout door. A camera run and a liner sized to the boiler under NFPA 211 settle it. The 76 homes that burn wood should have the flue swept every season it is used."
+   ]
+  },
+  {
+   "heading": "Greek Revival brick in the old centre",
+   "paragraphs": [
+    "The older part of town is a different job. Greek Revival is the style recorded most in Upton, with 98 buildings, 38 inventoried structures predate 1800, and the Upton Center Historic District is on the National Register. Chimneys on these houses are soft brick in lime mortar: repoint them with a lime-rich mix so the joint gives way before the brick does, and keep the original top profile when a rebuild cannot be avoided.",
+    "Our [chimney service page](/services/chimneys) explains repair versus rebuild, the [Upton town page](/upton) covers patios and walls, and [Grafton chimneys](/grafton/chimneys) is 5 miles away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our house is from the 2000s. Why would the chimney leak already?",
+   "a": "Usually the crown or the flashing, not the brick. A thin mortar crown cracks early, and flashing disturbed during a reroof often stops sealing. Both can be fixed without touching sound brick."
+  },
+  {
+   "q": "Should the chimney be checked when the oil boiler is replaced?",
+   "a": "Yes, before the new boiler is fired. It may need a smaller flue than the old one. NFPA 211 calls for a Level 2 inspection, camera included, whenever the appliance on a flue changes."
+  },
+  {
+   "q": "Can a Greek Revival chimney be rebuilt with new brick?",
+   "a": "It can, if the brick matches in size, color and texture and goes down in lime-rich mortar. Sound old brick from the same stack, cleaned and reused on the outer faces, keeps the top looking original."
+  }
+ ],
+ "sources": "ACS 2020-24 median year built and decade shares; ACS house heating fuel; MACRIS style counts; NFPA 211 inspection levels; NOAA frost normals.",
+ "derived": {
+  "48": "15+17+16"
+ },
+ "updated": "December 23, 2026"
+}
