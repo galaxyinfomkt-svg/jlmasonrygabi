@@ -1,0 +1,42 @@
+{
+ "meta": "Custom stonework in Foxborough, MA: outdoor kitchens planned around gas or propane, wind-ready pillars and fireplaces, Baker Street fronts. JL Masonry.",
+ "answer": "Foxborough's gas comes from Eversource, and 4,003 occupied homes already have that service while 393 run on bottled propane. That is the first fact a custom outdoor kitchen or fire feature in Foxborough has to be drawn around, followed by a 122 mph design wind that matters to anything built tall and standing on its own.",
+ "sections": [
+  {
+   "heading": "Where the burner gets its fuel",
+   "paragraphs": [
+    "On a gas-heated house a grill island or fire table can usually be fed from the existing meter. The line itself is the gas fitter's job, not the mason's; our part is to leave a clear path through the masonry core and a door where the shutoff can be reached. On a propane house the questions change: whether the supplier will run a second line from the tank, or whether the island needs its own vented bay for a cylinder. Thirty-six Foxborough households heat with wood, and for owners who prefer it, a wood-burning outdoor fireplace needs no line at all, only a firebox lined in firebrick and a flue that draws.",
+    "Deciding the fuel before the drawing saves a cabinet being cut apart later. The [custom projects guide](/services/custom-projects) covers how the block core and stone face are built."
+   ]
+  },
+  {
+   "heading": "Tall pieces in a 122 mph zone",
+   "paragraphs": [
+    "The design wind the code assigns to Foxborough is 122 mph. A low seat wall barely notices. An outdoor fireplace with its own chimney, a pergola on masonry piers or a pair of tall pillars at the drive does, because the whole face catches the gust and the force collects at the base. Those pieces get a wider footing taken below frost, a grouted and reinforced core, and a heavy cap set in mortar rather than glued on."
+   ]
+  },
+  {
+   "heading": "Pillars that face the street",
+   "paragraphs": [
+    "In the Baker Street Local Historic District, the town's local district, an entry pillar or lamp base seen from the road is reviewed before it is built. Greek Revival is the style recorded most in [Foxborough](/foxborough), 49 times, and plain granite posts or smooth brick with a simple cap sit well beside those flat-trimmed fronts.",
+    "Foxborough averages 127 frost nights, 145 in a cold year, so countertops and caps are pitched to shed water and overhang enough to drip clear of the stone below."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We heat with propane. Can an outdoor kitchen share our tank?",
+   "a": "Often, if your supplier agrees and the tank can serve another appliance. If not, the island gets a ventilated compartment sized for a standard cylinder. We frame the island for whichever route you choose, so it is settled before the stone goes on."
+  },
+  {
+   "q": "Can a seat wall be added to the paver patio we already have?",
+   "a": "Yes, but not on top of the pavers. The edge is cut back, a footing is poured below frost, and the wall is built on that; the pavers are then relaid tight to its face. A seat wall resting on the patio base alone heaves on its own schedule. The [Foxborough patio page](/foxborough/patios) covers the paving side."
+  },
+  {
+   "q": "Do you take custom work in Wrentham?",
+   "a": "Yes. Wrentham is about four miles west; see [custom projects in Wrentham](/wrentham/custom-projects)."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Gas utility: MassGIS provider layer. Design wind: 780 CMR 10th ed. District and styles: MACRIS. Frost: NOAA RCC-ACIS 1991-2020.",
+ "updated": "December 23, 2026"
+}

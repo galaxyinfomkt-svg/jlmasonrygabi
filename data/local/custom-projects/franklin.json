@@ -1,0 +1,41 @@
+{
+ "meta": "Custom stonework in Franklin, MA: grill islands, seat walls and pillars added to 1990s yards, gas on most lots, styles of the older houses. JL Masonry.",
+ "answer": "Many custom masonry requests in Franklin come from yards first finished in the 1990s, the decade that built 20 percent of the town's homes: the owners now want an outdoor kitchen, a seat wall or a pair of pillars added to a patio and drive that already exist. Utility gas reaches 60 percent of occupied homes in Franklin, so a plumbed grill is within reach on many lots.",
+ "sections": [
+  {
+   "heading": "Building onto what is already there",
+   "paragraphs": [
+    "A grill island or seat wall should never sit on top of paving. Pavers and their sand base move a little with every freeze, and a heavy masonry piece riding on them cracks or leans. The usual approach is to cut back the patio where the new piece will stand, dig and pour a footing below frost, build the block core on it, and relay the pavers tight to the finished face. If the patio itself has sunk or lost its edge, that is the moment to fix it, because the island will be harder to work around later.",
+    "The [custom projects guide](/services/custom-projects) covers how a block core and stone veneer go together, and the [Franklin patio page](/franklin/patios) covers the paving side."
+   ]
+  },
+  {
+   "heading": "Gas at the house, or propane",
+   "paragraphs": [
+    "Of 12,370 occupied Franklin homes, 7,435 heat with gas from Eversource, so on many lots a line can be run from the existing meter to the island. That line is the gas fitter's work; the mason plans a route through the core and a door at the shutoff. Another 402 homes use bottled propane, and there the island either taps the tank, if the supplier allows, or gets a vented bay for a cylinder."
+   ]
+  },
+  {
+   "heading": "Pillars that suit the house behind them",
+   "paragraphs": [
+    "The newer houses take most finishes well: granite posts, a block core faced with thin stone, or brick to match a front step. The older houses in [Franklin](/franklin) are pickier. The state inventory records 74 Victorian Eclectic and 21 Craftsman properties here. A Craftsman front looks right with a squat, tapered pier in fieldstone or clinker-style brick; a Victorian front suits a taller brick pillar with a corbelled cap. Either way the cap is pitched and overhangs so water drips clear of the face."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will a built-in grill island crack the pavers around it?",
+   "a": "Not if it stands on its own footing and the pavers are relaid to it afterward. The cracking happens when an island is set directly on the paver base and the two move at different rates."
+  },
+  {
+   "q": "Can you build stone piers to carry a pergola?",
+   "a": "Yes. Each pier gets a footing below frost and a core that can take the anchor for the post. The carpentry above is usually done by others, so we agree on the anchor detail with them first."
+  },
+  {
+   "q": "Do you come to Medway for custom work?",
+   "a": "Yes. Medway is about four miles north; see [custom projects in Medway](/medway/custom-projects)."
+  }
+ ],
+ "sources": "Decade built and heating fuel: Census ACS 2020-2024 (B25034, B25040). Gas utility: MassGIS provider layers. Styles: Massachusetts Historical Commission MACRIS.",
+ "updated": "December 23, 2026"
+}

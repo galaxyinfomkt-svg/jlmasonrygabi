@@ -1,0 +1,43 @@
+{
+ "meta": "Custom stonework in Clinton, MA: outdoor kitchens fed by propane or a gas main, brick pillars matched to mill-era houses, seat walls in shared yards.",
+ "answer": "In Clinton, the fuel question shapes an outdoor kitchen before any stone is picked: 472 occupied homes run on bottled gas and 2,803 on utility gas, while 1,923 still burn oil, which offers a grill nothing. A [custom stone project](/services/custom-projects) here also has to answer to old brick, since 37 percent of Clinton houses predate 1940.",
+ "sections": [
+  {
+   "heading": "Where the grill gets its gas",
+   "paragraphs": [
+    "If the house already has a National Grid gas meter, a gas fitter can branch a line out to the kitchen island, and we leave a sleeve through the block base for it before the counter is set. On an oil-heated house, the usual choice is a propane cylinder stored in a ventilated bay built into the island, or a buried line from a larger tank. Each layout changes the size and position of the masonry, so settle it with the fitter at the first visit.",
+    "A side burner, a pizza oven and a plain grill station each need a different cutout and a different amount of clearance to the stone. We build the core of concrete block on a reinforced slab, clad it to suit the house and top it with a single slab of granite where possible, because seams near the heat open up first."
+   ]
+  },
+  {
+   "heading": "Pillars that answer to Italianate brick",
+   "paragraphs": [
+    "Italianate is the style the state inventory records most in Clinton, 57 of 349 entries, with Second Empire adding 22 more. Brick on those houses is soft and dark from a century and a half of weather. A new pair of entry pillars in bright modern brick will look like an addition from the street. Reclaimed brick of the same size, laid in a lime-rich mortar tinted to match the old joints, ties a pillar to the house instead.",
+    "Clinton's centre sits 364 feet up and averages 136 frost nights, with 5 nights a year at or below zero. A pillar must therefore stand on a footing taken to the 48-inch frost depth in the state code, with its core filled and its cap sloped to throw water off. A light on top needs a conduit set in the core as the brick rises."
+   ]
+  },
+  {
+   "heading": "Seat walls where yards are shared",
+   "paragraphs": [
+    "Only 40 percent of Clinton homes are single-family, and 1,669 sit in buildings of two to four units, so a back yard often serves several households. A curved seat wall around a fire pit gives a shared yard a gathering place without taking the whole lot. Keep it at seat height, give it a wide flat cap, and set it where snow cleared off the [Clinton patio](/clinton/patios) will not be piled against it every winter."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a pizza oven go in the same island as the grill?",
+   "a": "It can, but it adds weight and heat in one corner. The oven needs its own firebrick core, a separate flue or vent, and a thicker slab under it, so plan both pieces together from the start."
+  },
+  {
+   "q": "We rent out two floors of our house. Do the tenants need a say?",
+   "a": "That depends on your leases, not on the masonry. From our side, the main concern is access: a shared driveway or rear stair has to stay usable while the base is built. More on local work is on the [Clinton page](/clinton)."
+  },
+  {
+   "q": "Do you build custom projects in Sterling as well?",
+   "a": "Yes. [Sterling](/sterling/custom-projects) is 4 miles west of Clinton, and both towns are on our regular route from Woburn."
+  }
+ ],
+ "sources": "Heating fuel by home: Census ACS 2020-2024, table B25040. Units per building: ACS B25024. Styles: MACRIS. Frost and zero-degree nights: NOAA ACIS normals, 1991-2020.",
+ "derived": {"1669": "602+1067"},
+ "updated": "December 23, 2026"
+}

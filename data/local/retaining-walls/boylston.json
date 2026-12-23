@@ -1,0 +1,45 @@
+{
+ "meta": "Retaining walls in Boylston, MA: drainage for 47 inches of yearly precipitation, block walls on newer graded lots, and old fieldstone banks.",
+ "answer": "The usual reason a retaining wall in [Boylston](/boylston) leans is the water held behind it. The town centre sits at 385 feet and averages about 47 inches of precipitation a year, so the soil a wall holds back stays wet through spring and fall and then freezes on as many as 157 nights in a cold year.",
+ "sections": [
+  {
+   "heading": "Graded yards on the newer houses",
+   "paragraphs": [
+    "Some 29 percent of Boylston homes were built in the 1990s, 2000s and 2010s, many on sloping lots leveled with a segmental block wall along one side of the yard. When those walls move, they tend to show it the same way: a belly halfway up, a corner where units have crept forward, a damp line along the lowest course after a storm. Open one up and the gravel behind it is usually thin or missing, or the drain pipe at the bottom was never run to an outlet."
+   ]
+  },
+  {
+   "heading": "Drainage first, block second",
+   "paragraphs": [
+    "Behind a block wall here we want a deep zone of washed, angular stone against the units, a slotted drain line along the footing that discharges downhill to open air, and a geotextile wrapping that stone so fine soil stays out of it. In a town this wet, the drainage is the structure and the face is the finish. A wall with a working drain can hold a bank for many years; a wall without one is resisting water pressure in every storm.",
+    "Underneath, the units sit on a leveling pad of compacted gravel, and the lowest row goes below grade so frost and runoff cannot work under it."
+   ]
+  },
+  {
+   "heading": "Fieldstone banks on old farm lots",
+   "paragraphs": [
+    "Boylston's recorded history runs deep: 23 of its 66 inventoried properties date before 1800, and the earliest recorded year is 1630. On lots of that age, a dry-laid fieldstone wall often holds a bank beside a barn site or along an old lane. Those walls drain through their own open joints. Resetting fallen sections dry, with the long stones turned into the bank and the face battered back slightly, usually serves them far better than pointing the face with mortar, which seals it and builds pressure behind.",
+    "The state building code, 780 CMR, lets a homeowner build a wall up to 4 feet high, counted from the underside of its footing, without a permit, as long as nothing heavy like a drive or a slope bears on it; above that height a permit and normally an engineer's design are required."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can we put a new cap on a leaning block wall and leave it?",
+   "a": "A cap holds the top course together, but it does nothing about the lean. If the wall moved because water was trapped, the face has to come down to the level of the drain and go back up with new stone and pipe behind it."
+  },
+  {
+   "q": "Is one tall wall or two short terraces better on a steep yard?",
+   "a": "Two shorter walls with a planting bench between them spread the load and can each stay under the permit height, provided the upper wall is set far enough back that it does not bear on the lower one."
+  },
+  {
+   "q": "Where do we begin?",
+   "a": "Call (617) 913-9845 to set up a free on-site estimate. The [retaining wall service page](/services/retaining-walls) explains block and stone builds, and [stone walls in Boylston](/boylston/stone-walls) covers freestanding walls along the road."
+  }
+ ],
+ "sources": "Elevation and precipitation: PRISM grid via NOAA RCC-ACIS, 1991-2020. Decade built: ACS 2020-2024 (B25034). Early properties: Massachusetts Historical Commission (MACRIS). Permit height: 780 CMR.",
+ "derived": {
+  "29": "11+8+10"
+ },
+ "updated": "December 23, 2026"
+}

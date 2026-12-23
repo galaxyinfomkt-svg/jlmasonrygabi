@@ -1,0 +1,44 @@
+{
+ "meta": "Concrete sidewalks in Grafton, MA: 49 inches of yearly precipitation, shared walks at condos and townhouses, and 1950s and 1960s slabs coming due.",
+ "answer": "Grafton gets about 49 inches of precipitation in an average year, and a concrete walk that holds water instead of shedding it is the one that flakes first. A [sidewalk](/services/sidewalks) in [Grafton](/grafton) starts with pitch and base, then turns to who uses it, since 930 homes in town are in buildings of five or more units where one path serves many doors.",
+ "sections": [
+  {
+   "heading": "Water first: pitch, base and the slab edge",
+   "paragraphs": [
+    "A walk that is dead flat or dished toward the middle keeps a film of water after every rain, and with 136 frost nights in a normal year that film freezes and thaws on the surface over and over. The cure is built in at the pour: a cross slope of about a quarter inch per foot toward the lawn, a compacted gravel base that drains, and slab edges that sit a little above the soil so runoff leaves the concrete instead of tucking under it.",
+    "Thirty days a year stay below freezing in Grafton and about 5 nights reach zero or colder. Air-entrained concrete holds up to frozen water in its pores, and a broom finish gives grip when the surface glazes over. The first winter is the risky one. Keep salt off new concrete through its first full season and spread sand for traction."
+   ]
+  },
+  {
+   "heading": "The walks poured with 1950s and 1960s houses",
+   "paragraphs": [
+    "About 23 percent of Grafton homes date from the 1950s and 1960s, and plenty of those lots still have the walk poured with the house. Concrete that old fails in a familiar way: a panel tipped up where a tree root got under it, a sunken square by the front steps where backfill settled, and a pitted surface where years of de-icer ate the cement paste.",
+    "Not every old walk has to come out. One raised panel can be sawcut, removed and repoured at the right height, and a walk with sound slabs but open joints may only need the joints cleaned and sealed. Once half the panels have failed, a single new pour with control joints cut at even spacing gives a walk that moves as one piece. Mix, thickness and curing are on the [sidewalk service page](/services/sidewalks)."
+   ]
+  },
+  {
+   "heading": "Shared paths at townhouses and condos",
+   "paragraphs": [
+    "Grafton counts 1,178 attached homes, and roughly 27 percent of all homes are rented. On those properties the walk usually belongs to an association or a landlord, not to the person who uses it. Get the board or owner to approve the route, the finish and the schedule before a pour date is set, and plan the work in sections so every door keeps a usable path while fresh concrete cures behind a rope.",
+    "Massachusetts law requires a Dig Safe call to 811 at least 72 hours before excavation, weekends and holidays excluded. On a shared lot, water and gas services for several units can run under one walk."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water pools at the foot of our Grafton front steps every spring. Does the whole walk have to go?",
+   "a": "Not always. If the low spot covers one or two panels, those can be removed and repoured with the right pitch, and the soil beside them regraded so the water has somewhere to run. If the entire walk drains toward the house, a new pour is the cleaner answer."
+  },
+  {
+   "q": "Concrete or pavers for a front walk at 474 feet with this much frost?",
+   "a": "Both work when the base drains. Concrete gives one continuous surface that is easy to shovel. Pavers can be lifted and relaid after a utility repair. A paver or stone path uses the same layered base described for [patios in Grafton](/grafton/patios)."
+  },
+  {
+   "q": "Do you pour sidewalks in Millbury?",
+   "a": "Yes. Millbury is 4 miles west of Grafton; see [Millbury sidewalks](/millbury/sidewalks)."
+  }
+ ],
+ "sources": "Precipitation, frost nights, cold days: NOAA RCC-ACIS / PRISM normals 1991-2020. Building types and tenure: Census ACS 2020-2024 (B25024, B25003). Dig Safe: M.G.L. c.82 s.40.",
+ "derived": {"23": "12+11", "27": "100-73"},
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,43 @@
+{
+ "meta": "Holden chimneys: crowns and flashing for 50 psf ground snow, flues that outlived an oil boiler, wood stove liners, and work near Holden Center.",
+ "answer": "Chimneys in [Holden](/holden) are designed against a ground snow load of 50 psf and a 116 mph design wind under the state building code, numbers that tell you how much weather sits on the top of the stack. JL Masonry looks at a Holden chimney from the crown down, because at that height above the roofline the cap and flashing fail first.",
+ "sections": [
+  {
+   "heading": "Snow that sits against the stack",
+   "paragraphs": [
+    "Snow drifts against the uphill side of a chimney and stays there. As it melts during the day and refreezes at night, water works under the step flashing and into the brick. The usual signs are a stain on the ceiling beside the chimney, white salt bloom on the bricks in the attic, or loose bricks near the roofline.",
+    "On a wide chimney that runs across the slope, a cricket, a small peaked roof behind the stack, splits the snow and water around it. Many older Holden houses never had one. Adding a cricket with new flashing is often the repair that finally stops a leak that has been patched with caulk for years."
+   ]
+  },
+  {
+   "heading": "One chimney, a different job",
+   "paragraphs": [
+    "The fuel mix in town is changing what a chimney does. The Census counts 1,355 Holden homes on utility gas, 422 on bottled gas and 723 heated mainly by electricity, alongside the oil majority. When an oil boiler is replaced by a high-efficiency gas unit vented through the wall, or by heat pumps, the old flue can be left with nothing in it but cold air and moisture.",
+    "An unused chimney still needs a sound crown and a cap. If a water heater still vents into the old clay flue after the boiler is gone, that smaller appliance can produce condensation the flue was never sized for, and a properly sized liner is the fix. Where 216 households still heat mainly with wood, the flue needs a liner rated for a stove and a yearly sweep, and the masonry needs to be tight."
+   ]
+  },
+  {
+   "heading": "Chimneys on the older houses",
+   "paragraphs": [
+    "Greek Revival is the style most recorded in Holden, with 72 inventoried buildings, followed by Victorian Eclectic with 54. A Greek Revival house usually has plain brick chimneys set at the ridge, while a Victorian may carry several taller, more decorated stacks with corbelled tops. Rebuilding those tops means matching brick size, color and the profile of each corbel course, and using a softer lime mortar where the original bricks are soft.",
+    "The Boyden Road and Holden Center districts are local historic districts. A chimney rebuilt above the roofline is visible from the street, so the change of height, brick or cap style may need district approval before the scaffold goes up."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched to heat pumps. Should the chimney come down?",
+   "a": "It can be taken down below the roofline and the roof patched, or kept and capped. Removing it only above the roof is common when the chimney has no other use. On a house in a historic district, keeping it is usually simpler."
+  },
+  {
+   "q": "Is a metal chimney cap enough to stop leaks?",
+   "a": "A cap keeps rain, animals and debris out of the flue. Leaks through the brick or at the roof line come from the crown, the flashing or the mortar joints, and a cap alone does not fix those."
+  },
+  {
+   "q": "Do you come out to Holden?",
+   "a": "Yes, Holden is about 37 miles west of the Woburn shop. Call (617) 913-9845 for a free inspection. See the [Holden page](/holden) for the town and the [chimney service page](/services/chimneys) for liners and crowns. Owners next door can read about [chimneys in Rutland](/rutland/chimneys)."
+  }
+ ],
+ "sources": "Snow load and wind: 780 CMR 10th ed., Table 301.2(2). Heating fuel: Census ACS 2020-2024 (B25040). Styles and districts: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

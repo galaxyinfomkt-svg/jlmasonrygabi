@@ -1,0 +1,46 @@
+{
+ "meta": "Commercial masonry in Dudley: lime-mortar repointing on 1800s brick, parapet copings under a 50 psf snow load, and stairs on apartment and three-unit buildings.",
+ "answer": "In [Dudley](/dudley), commercial masonry centres on older brick and on buildings that house several families. The National Register lists the Stevens Linen Works Historic District, Dudley Hill and the Black Tavern, and 284 Dudley homes sit in buildings of five or more units, with 574 more in three- and four-unit buildings.",
+ "sections": [
+  {
+   "heading": "Brick from the linen works era",
+   "paragraphs": [
+    "Industrial brick of the 1800s was laid in soft lime mortar, in walls thick enough to soak up water and dry out again. Repointing that brick with hard cement mortar moves the stress to the brick faces, which then spall. The work begins with a mortar sample, a match in strength and colour, and hand raking of the old joints where a grinder would widen them. Of the 472 Dudley properties in the state inventory, 296 are dated to the 1800s."
+   ]
+  },
+  {
+   "heading": "Snow on the parapet and the stack",
+   "paragraphs": [
+    "The code assigns Dudley a ground snow load of 50 psf and a design wind of 119 mph. On a flat-roofed building, drifts build behind the parapet and meltwater sits against the inner face of the wall. Copings need continuous flashing underneath and tight joints; once a coping loosens, the top of the wall saturates and freezes. A tall boiler stack on an apartment building gets the same inspection: crown, cap and the top few courses."
+   ]
+  },
+  {
+   "heading": "Apartment houses with tenants at home",
+   "paragraphs": [
+    "Owners of Dudley's three- and four-unit houses and larger apartment buildings usually need entry stairs, foundation work and walks repaired while tenants stay. We stage the job so one entry is always usable, keep debris off the walks and the parking area, and agree the order of work beforehand. The [commercial masonry page](/services/commercial-masonry) describes how larger jobs are organised."
+   ]
+  },
+  {
+   "heading": "Public steps in a cold town",
+   "paragraphs": [
+    "With 32 days a year below freezing and 6 nights at zero or colder, steps at a building entrance get heavy ice melt use. Granite treads and a landing pitched outward take that better than poured concrete, and a handrail post set into a cored hole with non-shrink grout stays tight through the winter. Oil still heats 53 percent of Dudley homes, so delivery routes to the fill pipes should stay clear of new steps."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our building is in the Stevens Linen Works district. Does that limit repairs?",
+   "a": "A National Register listing does not by itself bring local design review, and the state inventory shows no local historic district in Dudley. Matching the original brick and lime mortar is still the right practice."
+  },
+  {
+   "q": "Can a crumbling coping be repaired without rebuilding the parapet?",
+   "a": "Often. If the brick below is sound, the copings are lifted, flashing is added, loose top courses are relaid, and the copings go back on a full bed."
+  },
+  {
+   "q": "Do you also take commercial jobs in Douglas?",
+   "a": "Yes. Call (617) 913-9845 for a free on-site assessment. The [Dudley page](/dudley) covers the town, and [commercial masonry in Douglas](/douglas/commercial-masonry) covers the town 10 miles east."
+  }
+ ],
+ "sources": "Register districts and dates: MACRIS via MassGIS. Units and heating: ACS 2020-2024 (B25024, B25040). Snow load and wind: 780 CMR Table 301.2(2). Freezing days: PRISM, 1991-2020.",
+ "updated": "December 23, 2026"
+}

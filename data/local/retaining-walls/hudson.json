@@ -1,0 +1,43 @@
+{
+ "meta": "Retaining walls in Hudson, MA: walls beside tuck-under garages, snow piled behind walls at a 50 psf design load, shared drives and wet ground rules.",
+ "answer": "Hudson's design ground snow load is 50 psf, and on many lots the plow or shovel stacks that snow right on top of a retaining wall. A retaining wall in Hudson has to be built for the soil behind it plus a winter's worth of piled, melting snow, and for 48 inches of precipitation a year.",
+ "sections": [
+  {
+   "heading": "Snow piles count as load",
+   "paragraphs": [
+    "A wall along a driveway is the natural place to push snow. Every pile adds weight on the soil the wall is holding back, and when it melts, the water soaks straight down behind the wall. A wall designed only for the soil can start to tip after a heavy winter, usually first at the spot where the pile sits every year.",
+    "On a new wall, that load is planned for: a deeper base, longer geogrid layers on a block wall, a wide zone of clean crushed stone behind the face, and a perforated pipe at the bottom that drains to daylight. On an existing wall, the simplest fix is often to move the snow pile somewhere else and keep the weep outlets open."
+   ]
+  },
+  {
+   "heading": "Garages under the house",
+   "paragraphs": [
+    "The 1960s built 19 percent of the homes now standing in Hudson, the busiest decade, and many of those split-levels and raised ranches have a garage at basement level with walls on each side of the driveway cut into the slope. Those walls were often poured concrete or block with no drainage behind them. Cracks that open wider each spring, a wall that has rotated toward the drive, or a wet stain at the bottom show that water is trapped.",
+    "Replacing one of these walls means excavating behind it, putting in drainage stone and a pipe, and building the new wall with its face leaning slightly into the hill. Where the wall also supports the driveway edge, the base is sized for vehicle weight."
+   ]
+  },
+  {
+   "heading": "Shared driveways and low ground",
+   "paragraphs": [
+    "Hudson has 487 homes in two-unit buildings, and on those lots a retaining wall often lines a driveway used by both households. Agree on the work and the cost split before the old wall comes out. At the bottom of the lot, check for wet ground: under the Wetlands Protection Act, work within 100 feet of a wetland or 200 feet of a perennial stream needs the local Conservation Commission first.",
+    "The [retaining walls service page](/services/retaining-walls) covers wall types and drainage. The [Hudson page](/hudson) covers the rest of the town's masonry."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the old concrete wall by our garage be patched?",
+   "a": "If it is still plumb and the cracks are fine and stable, sealing the cracks and adding drainage can extend its life. If it has moved, patching only hides the movement."
+  },
+  {
+   "q": "Is a block wall or a stone wall better for a driveway edge?",
+   "a": "Both can work. Segmental block with geogrid is built to an engineered layout and handles car loads well; stone suits older lots and lower walls."
+  },
+  {
+   "q": "Do you build retaining walls in Marlborough?",
+   "a": "Yes, see [retaining walls in Marlborough](/marlborough/retaining-walls), 3 miles south of Hudson. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Snow load: 780 CMR Table 301.2(2). Decades built and units per building: ACS 2020-2024. Rainfall and elevation: NOAA PRISM. Wetlands: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

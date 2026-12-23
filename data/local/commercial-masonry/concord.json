@@ -1,0 +1,42 @@
+{
+ "meta": "Commercial masonry in Concord, MA: storefront brick in the Main Street and Monument Square districts, condo and apartment blocks, parapets in 118 mph wind.",
+ "answer": "Commercial masonry in Concord starts with the map: the Main Street Historic District and the North Bridge - Monument Square district are both on the town's list of local districts, so the first check on any shop or office brick near the centre is whether the address falls inside one of them. Outside them, the larger jobs are the 1,290 Concord homes in buildings of five or more units, run by owners or condominium boards.",
+ "sections": [
+  {
+   "heading": "Shopfronts inside a local district",
+   "paragraphs": [
+    "A storefront facade, a brick pier between display windows or a granite step at a shop door is exterior work visible from the street, and in a Concord local district that goes to the historic district commission before it starts. The application is easier when the scope is written as repair in kind: the same brick size and color, a mortar matched in tone and joint profile, and the original sill or lintel stone kept and reset rather than replaced.",
+    "On older commercial brick, the trouble usually sits above the windows. A steel lintel that has rusted swells and lifts the brick over it, opening a stepped crack at each end. The repair is to take down the brick above, clean or replace the steel, add flashing with end dams, and rebuild with the same units. The [commercial masonry guide](/services/commercial-masonry) walks through that sequence in more detail."
+   ]
+  },
+  {
+   "heading": "Condominium and apartment buildings",
+   "paragraphs": [
+    "Owners occupy 76 percent of Concord homes, and the 1960s and 1970s together built 29 percent of the town's housing. A complex from those decades is now old enough for its first serious round of masonry repairs. On such buildings the masonry work is mostly brick veneer, block foundations, entry stoops and site walls along parking areas. Boards usually want the work planned building by building, with a written scope that a property manager can bid and schedule around residents."
+   ]
+  },
+  {
+   "heading": "Wind, snow and the roofline",
+   "paragraphs": [
+    "Concord's design wind speed under 780 CMR is 118 mph, and the flat-roof snow load is 35 psf. Parapets and copings on a flat-roofed block take both: wind loosens a poorly anchored coping, and drifting snow sits against the parapet as it melts. We check that copings are anchored and sloped inward, that the joints between them are sealed, and that through-wall flashing under them is intact before repointing the wall below. Electric service on any lit sign or fixture runs through the Concord Municipal Light Plant, which the electrician coordinates."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our building is within Minute Man National Historical Park's listed area. Does the park review masonry?",
+   "a": "The park is a National Register listing, which on its own does not usually review private repairs. Whether a local district also covers the address is the question to check with the town before work begins."
+  },
+  {
+   "q": "Can facade work be done in sections so the store stays open?",
+   "a": "Yes. Staging and protection can be set up over one bay at a time, with a covered entry kept clear for customers. More on our town work is on the [Concord page](/concord)."
+  },
+  {
+   "q": "We manage a complex in Acton too. Do you cover both towns?",
+   "a": "Yes. [Acton commercial masonry](/acton/commercial-masonry) has its own page, and the two towns are 5 miles apart."
+  }
+ ],
+ "sources": "Local district names: MACRIS via MassGIS. Units per building, tenure, decade built: Census ACS 2020-2024 (B25024, B25003, B25034). Wind and snow: 780 CMR Table 301.2(2). Utility: MassGIS.",
+ "derived": {"29": "15+14"},
+ "updated": "December 23, 2026"
+}

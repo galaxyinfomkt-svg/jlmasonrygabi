@@ -1,0 +1,43 @@
+{
+ "meta": "Residential masonry in Holliston: lime mortar for 1800s brick and stone, foundations and chimneys after oil-to-gas changes, and keeping original detail.",
+ "answer": "Residential masonry in [Holliston](/holliston) often means working on a house that has been changed before. The state inventory records 10 Holliston buildings as altered beyond recognition, a reminder that each repair either keeps an old house's character or wears it down. Holliston's 29 inventoried buildings from before 1800 and its large 1800s stock call for repairs that match the original brick, stone and mortar.",
+ "sections": [
+  {
+   "heading": "Mortar that suits the brick",
+   "paragraphs": [
+    "Brick and stone laid before the 1900s were set in lime mortar, which is softer than the bricks. That is on purpose: the mortar takes the movement and the moisture, and it is the part you replace. Repointing an old wall with a hard Portland cement mix reverses that. The brick then takes the stress, and the faces spall off after a few freeze cycles.",
+    "For pre-1940 houses, 18 percent of Holliston's homes, we match the existing mortar in strength, color and joint shape. Raking out joints by hand around soft brick avoids cutting into the edges."
+   ]
+  },
+  {
+   "heading": "Foundations of the older houses",
+   "paragraphs": [
+    "Fieldstone and rubble foundations under 1800s houses are usually solid once they are dry. Problems show up where water is getting in: loose stones near grade, washed-out mortar at the corners, or a damp wall below a downspout. Repointing with lime mortar and moving water away outside fixes most of it.",
+    "Block foundations under 1960s houses fail differently, with stair-step cracks or a bowed wall where soil pushes from outside. The fix depends on whether the crack is old and still, or still moving."
+   ]
+  },
+  {
+   "heading": "Chimneys after the fuel changed",
+   "paragraphs": [
+    "Oil still heats 1,550 Holliston homes, but utility gas is the main fuel for most. When a house goes from an oil boiler to gas, the chimney often keeps an unlined clay flue sized for the old unit. Gas exhaust is cooler and wetter, and the condensation works on the mortar and clay from inside. A properly sized liner solves that.",
+    "On the outside, the crown and flashing get the most weather. Rebuilding the top few courses with matched brick and a new crown is the most common chimney job."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can new brick be matched to our 1800s house?",
+   "a": "Often, using reclaimed brick or a new brick chosen for size and color. We bring samples to the house and compare them against the wall in daylight."
+  },
+  {
+   "q": "Do you work on two-family houses?",
+   "a": "Yes. Holliston has 90 two-family homes in the Census count. Their steps, porches, chimneys and foundations are the same work as a single-family, with two households to plan around."
+  },
+  {
+   "q": "How do we book a visit?",
+   "a": "Call (617) 913-9845 for a free estimate; we work out of Woburn, 24 miles northeast. Our [residential masonry page](/services/residential-masonry) covers the full scope, the [Holliston page](/holliston) covers the town, and owners nearby can see [residential masonry in Ashland](/ashland/residential-masonry)."
+  }
+ ],
+ "sources": "Inventory records, pre-1800 count, altered buildings: MACRIS via MassGIS. Pre-1940 share, two-family count, heating fuel: Census ACS 2020-2024 (B25034, B25024, B25040).",
+ "updated": "December 23, 2026"
+}

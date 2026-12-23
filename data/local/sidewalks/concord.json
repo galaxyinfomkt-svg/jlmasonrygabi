@@ -1,0 +1,42 @@
+{
+ "meta": "Concrete sidewalks in Concord, MA: walks and aprons for houses and condo complexes, poured for 133 frost nights, and concrete beside historic brick and granite.",
+ "answer": "Concord averages 133 frost nights a year but only 28 days that stay frozen all day, which leaves about 105 nights when wet concrete freezes after dark and thaws by midday. Those cycles, plus winter salt, decide how a [concrete sidewalk](/services/sidewalks) in Concord should be mixed, finished and cured.",
+ "sections": [
+  {
+   "heading": "Concrete that has to cycle",
+   "paragraphs": [
+    "Every thaw lets meltwater soak into the top of a slab, and every freeze expands it. A walk that holds up through that is air-entrained, placed without extra water, finished only after the bleed water has gone, and kept damp for its first days while it gains strength. A broom finish across the walk gives grip and does not trap water the way a hard-troweled surface does.",
+    "Surface flaking on an older walk usually starts with one of those steps skipped, most often a finish worked while the surface was still wet. Once the top layer has scaled, it keeps scaling; resurfacing products rarely last, and replacing the affected panels is the dependable repair."
+   ]
+  },
+  {
+   "heading": "Walks for condominium complexes",
+   "paragraphs": [
+    "Concord counts 1,290 homes in buildings of five or more units, and 336 attached homes such as townhouses. In a complex, the walks are common property maintained by the association, and they take plow blades and snow blowers. We pour those walks with a thickened edge where a vehicle may ride up, cut joints closer together than on a garden walk, and slope them so meltwater does not cross the walk at the low corners and freeze there. Associations usually want panels replaced in a planned order, worst first, so the budget can spread over more than one year."
+   ]
+  },
+  {
+   "heading": "Next to old brick and granite",
+   "paragraphs": [
+    "On a street in one of Concord's local districts, the walk itself may be brick or granite, and replacing it with concrete is a visible change for the commission to see first. Where concrete meets an old granite step, a brick foundation or a stone wall, we place a soft isolation strip between them so the slab can move without pushing on the older masonry. A brick or bluestone path might suit the house better; see [Concord walkways](/concord/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a new driveway apron be poured in the same visit as the walk?",
+   "a": "Yes, and it often makes sense, since both use the same mix. The apron needs a thicker slab and its own joints where it meets the street edge."
+  },
+  {
+   "q": "Is salt really the problem, or is it the cold?",
+   "a": "Both work together. Salt keeps the surface wet longer and increases the number of freeze cycles in the top layer, so a slab that is salted heavily wears faster. Our other Concord services are listed on the [Concord page](/concord)."
+  },
+  {
+   "q": "Do you pour sidewalks in Maynard?",
+   "a": "Yes. Maynard is 5 miles west of Concord and on our route from Woburn."
+  }
+ ],
+ "sources": "Frost nights and freezing days: NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020. Five-plus and attached units: ACS 2020-2024, B25024. Local district list: MACRIS.",
+ "derived": {"105": "133-28"},
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,47 @@
+{
+ "meta": "Chimneys in Lancaster, MA: 1,737 oil-heated homes, propane conversions that leave a flue idle, tall stacks in 116 mph design wind, and 2000s fireplace chimneys.",
+ "answer": "Oil is the heating fuel in 1,737 of Lancaster's 2,960 occupied homes, and piped gas reaches only 375, so most chimneys in Lancaster still carry boiler exhaust every day of the heating season. JL Masonry repairs crowns, flashing, liners and the brick above the roof on those stacks, and on the ones that have gone quiet after a fuel change.",
+ "sections": [
+  {
+   "heading": "What oil exhaust does to a flue",
+   "paragraphs": [
+    "An oil boiler sends warm, sulfur-bearing exhaust up the chimney for months on end. When that exhaust cools near the top of the stack it condenses, and the condensate is acidic. In time it softens the mortar joints in the clay tile, and in an unlined flue it eats at the brick itself. The first outside sign is often brown staining or white salts on the brick just below the crown, on the side that sees the least sun.",
+    "A chimney inspection on an oil house should look down the flue for cracked or missing tile and loose joints, then at the crown, the flashing and the upper courses. When the tile is failing, a stainless liner sized to the boiler under NFPA 211 is the usual repair. The [chimney service page](/services/chimneys) sets out how to choose between repair, partial rebuild and full rebuild."
+   ]
+  },
+  {
+   "heading": "When propane takes over",
+   "paragraphs": [
+    "Bottled propane already heats 471 Lancaster homes, and a switch from oil to propane often brings a high-efficiency unit that vents out a side wall. The chimney is then left with no appliance at all. An idle flue stays cold and damp, the crown keeps taking weather, and nobody is looking at it because nothing depends on it. If the stack is staying, it should be capped and its crown kept sound. If it is no longer wanted, taking it down below the roofline and closing the roof is a cleaner answer than leaving it to fall apart."
+   ]
+  },
+  {
+   "heading": "Wind and snow at the top of the stack",
+   "paragraphs": [
+    "The state code assigns Lancaster a design wind speed of 116 mph and a ground snow load of 50 psf. A tall chimney on a center-chimney house or on a gable end catches both. Snow drifts against the uphill side and melts into the flashing; wind drives rain into a crown that has hairline cracks. With 137 frost nights in an average year and up to 159 in a cold one, a cracked crown lets water freeze inside the top of the stack again and again. A new crown cast with an overhang and a drip edge, and counterflashing let into the mortar joints, protect the masonry below."
+   ]
+  },
+  {
+   "heading": "The newer fireplace chimneys",
+   "paragraphs": [
+    "Nineteen percent of Lancaster homes went up in the 2000s, and some of them were built with masonry fireplaces or brick-faced chases. Those chimneys are now old enough for the first crown repair. Check the crown for cracks, the cap for rust and the brick at the roofline for loose joints."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We burn wood only on weekends. Does the chimney still need attention?",
+   "a": "Yes. Occasional fires are often cooler fires, and cooler fires leave more creosote. Wood is the main fuel in only 39 Lancaster homes, but many more burn some. Have the flue swept and the liner checked before the season starts."
+  },
+  {
+   "q": "Can an old unlined chimney take a new oil boiler?",
+   "a": "Not as it is. The flue should be lined and sized for the boiler. A liner run inside the old stack is the usual way to do that without rebuilding the chimney."
+  },
+  {
+   "q": "Do you work on chimneys in Clinton and Bolton?",
+   "a": "Yes. Clinton is 3 miles south of Lancaster and Bolton 4 miles southeast; see [chimneys in Clinton](/clinton/chimneys). The [Lancaster page](/lancaster) covers the rest of the town."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-24 (B25040). Wind and snow loads: 780 CMR Table 301.2(2). Frost nights: NOAA PRISM 1991-2020. Liners: NFPA 211.",
+ "updated": "December 23, 2026"
+}

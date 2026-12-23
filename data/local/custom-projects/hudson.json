@@ -1,0 +1,42 @@
+{
+ "meta": "Custom stone and brick projects in Hudson, MA: outdoor kitchens on town-owned power, gas-fed fire tables, and brick pillars for Queen Anne houses.",
+ "answer": "In Hudson the electricity under the yard belongs to a town utility, the Hudson Light and Power Department, and 5,216 occupied homes are on gas. A custom project in Hudson, such as an outdoor kitchen with lights and outlets or a gas fire table, is laid out around those two services before the stone is ordered.",
+ "sections": [
+  {
+   "heading": "Power for an outdoor kitchen",
+   "paragraphs": [
+    "A grill island with a refrigerator, outlets and task lights needs an electrical feed from the house, and the trench for it runs through the same ground as the island footing. The electrician sizes the circuit and pulls the permit for it; the mason leaves conduit sleeves in the base and boxes set into the stone at the right heights. Running the conduit before the base is poured is far easier than chiseling a channel later.",
+    "Because the electric utility here is the town's own light department, call it with any question about the meter or the line coming to the house, and have underground lines marked before digging starts. Private lines from the house to a garage or lamp post are not marked by anyone, so tell the crew where you think they run."
+   ]
+  },
+  {
+   "heading": "Gas fire tables and fireplaces",
+   "paragraphs": [
+    "Gas heats 62 percent of occupied homes in Hudson, so many back yards have a gas service close by. A gas fire table or outdoor fireplace is built with a burner pan set in a noncombustible base, an air vent low in the stone so leaking gas cannot pool, and a shutoff that can be reached without leaning over the flame. A gas fitter connects and tests the line. Wood is the alternative, and it asks for more room: a lined firebox and space from the house and trees."
+   ]
+  },
+  {
+   "heading": "Pillars and walls that suit a Victorian house",
+   "paragraphs": [
+    "The inventory records 48 Queen Anne, 33 Victorian Eclectic and 20 Italianate buildings in Hudson. Houses of that era used patterned and corbelled brick, so a new pair of gate pillars or a garden wall can pick up one detail from the house, a band of soldier courses or a stepped cap, rather than copying everything. Brick should be chosen against the house in daylight, with a sample panel of mortar beside it.",
+    "Every heavy piece needs a footing below the 48-inch frost depth set by the state code. The [custom projects service page](/services/custom-projects) lists what is built; the [Hudson page](/hudson) covers the town."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can lights be built into stone pillars?",
+   "a": "Yes. A conduit is set in the footing and run up the core of each pillar to a box under the cap, where a lantern or cap light is mounted. The wiring itself is done by an electrician."
+  },
+  {
+   "q": "Is a gas fire table safer than a wood fire pit near the house?",
+   "a": "It throws fewer sparks and can be turned off at once, which suits small yards. It still needs clearance from siding and overhangs, as the maker's manual sets out."
+  },
+  {
+   "q": "Do you build custom projects in Stow?",
+   "a": "Yes, see [custom projects in Stow](/stow/custom-projects), 4 miles northeast. Estimates in Hudson are free at (617) 913-9845."
+  }
+ ],
+ "sources": "Utility: MassGIS electric and gas provider layers. Heating fuel: ACS 2020-2024 (B25040). Styles: MHC MACRIS via MassGIS. Frost depth: 780 CMR.",
+ "updated": "December 23, 2026"
+}

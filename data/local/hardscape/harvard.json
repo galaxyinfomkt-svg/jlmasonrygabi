@@ -1,0 +1,43 @@
+{
+ "meta": "Hardscape planning in Harvard, MA: one drainage plan for patio, walls, steps and paths, 47 inches of precipitation, wetland setbacks and phased building.",
+ "answer": "A [hardscape](/services/hardscape) plan in [Harvard](/harvard) has to move about 47 inches of precipitation a year off patios, steps and walks without sending it into a neighbor's yard or a wetland. With 89 percent of Harvard homes owner-occupied, many layouts are built in phases, and the first phase sets the drainage for everything after it.",
+ "sections": [
+  {
+   "heading": "Drainage drawn first",
+   "paragraphs": [
+    "Start with where water goes today. Mark the downspouts, the low spots that hold puddles after rain, and the route runoff takes across the lawn. Then place each hard surface so it pitches toward something that can take water: lawn, a planted swale, a dry well or a drain line. A patio, a walk and a set of steps built at different times often each solve drainage their own way and end up dumping water on one another.",
+    "From the house to the farthest stone, grades should step down consistently. A drawing with spot elevations, even a rough one, prevents the most common failure: a patio that drains back toward the foundation because the walk beside it was set first."
+   ]
+  },
+  {
+   "heading": "Building in phases",
+   "paragraphs": [
+    "Build in an order that does not undo earlier work. Retaining walls and drain lines come first, since they fix the grades. Steps and the main patio follow, and walks, edging and planting beds come last. If the work is spread across years, the first phase should include every pipe and sleeve later phases need, such as conduit for lighting under the patio and a sleeve under the walk for irrigation.",
+    "On the 10 percent of Harvard homes built in the 2010s, the builder's rough grade is often the starting point, with little more than a front stoop in place. Older lots usually come with a tired concrete patio and a narrow walk to work around or replace."
+   ]
+  },
+  {
+   "heading": "Cold, wet ground and joints",
+   "paragraphs": [
+    "Frost nights in Harvard run from 110 to 156 a year. Every hard surface in the plan sits on a compacted, free-draining base, and anything rigid, such as steps on a concrete footing, pillars or a mortared wall, sits on a footing below frost depth. Where flexible and rigid pieces meet, a joint lets them move separately.",
+    "The Wetlands Protection Act places work within 100 feet of a wetland under the Conservation Commission, so a layout near wet ground is filed with the commission before it is built."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should the retaining wall go in before the patio?",
+   "a": "Yes, wherever the wall sets the patio's grade. See [Harvard retaining walls](/harvard/retaining-walls) for how those walls are drained."
+  },
+  {
+   "q": "Can a dry well handle our roof water?",
+   "a": "In soil that drains, yes; a test hole shows how fast water soaks in. Where it does not, roof water is better carried to a swale or a lawn area away from the house."
+  },
+  {
+   "q": "Do you design hardscape in Littleton?",
+   "a": "Yes. Littleton is 6 miles northeast of Harvard; see [Littleton hardscape](/littleton/hardscape)."
+  }
+ ],
+ "sources": "Precipitation and frost range: NOAA RCC-ACIS, PRISM 1991-2020. Tenure and building decades: ACS 2020-2024. Wetlands: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

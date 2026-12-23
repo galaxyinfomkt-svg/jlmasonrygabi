@@ -1,0 +1,49 @@
+{
+ "meta": "Patios in Douglas built for the hard winter: 108 to 150 frost nights, 4 nights at zero, new-house fill that keeps settling, and stone to suit older houses.",
+ "answer": "A patio in [Douglas](/douglas) has to be built for the coldest winters, not the average one. The town centre counts 132 frost nights in a normal year, but the 1991-2020 normals range from 108 to 150, with about 4 nights a year at or below zero, so a Douglas patio is decided by its base and drainage well before anyone picks a stone.",
+ "sections": [
+  {
+   "heading": "Depth below the surface",
+   "paragraphs": [
+    "Frost lifts a patio where water sits in the base. The defence is crushed stone set on firm subsoil, deep enough and compacted in layers, with the whole surface pitched away from the house so rain and melt leave quickly. In Douglas we strip all topsoil and organic material, build the stone up in lifts, add a bedding layer and only then the surface. Where the yard drains toward the house, a trench drain or a dry well at the low corner comes first. The [patio service page](/services/patios) explains base and slope in more detail."
+   ]
+  },
+  {
+   "heading": "Flexible or mortared",
+   "paragraphs": [
+    "Pavers and flagstone laid on sand over stone flex with the ground and can be lifted and reset if a corner settles. A mortared patio on a concrete slab looks tighter, but every freeze tests the bond between stone and slab, and once water gets under a piece it pops loose. In a town with 33 days a year that never rise above freezing, we usually recommend a flexible patio with polymeric sand joints and keep mortared work for steps and covered areas."
+   ]
+  },
+  {
+   "heading": "Newer houses, younger fill",
+   "paragraphs": [
+    "Homes built since 2010 make up 11 percent of the Douglas housing stock, and another 14 percent went up in the 2000s. Behind a newer house, the ground beside the foundation is often backfill that is still consolidating. A patio there needs deeper excavation along the wall, compacted replacement stone, and a check that the gutter leaders and the foundation drain are not emptying underneath it."
+   ]
+  },
+  {
+   "heading": "Stone that sits right beside older houses",
+   "paragraphs": [
+    "Douglas also has older homes: 22 percent date before 1940, and the state inventory records 54 Colonial Revival and 33 Colonial properties. Behind those, square-cut bluestone with a granite cobble border tends to look right, while a large tumbled paver can feel out of place. For a propane-fed fire table, the line is run by a gas fitter, since state maps show no gas main in town. We set samples on the ground beside the house before ordering."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our patio rocks in spring and settles again by summer. Why?",
+   "a": "Water is freezing in the base. Either the base is too thin, it sits on topsoil, or the surface pitches toward the house. Lifting the stones and rebuilding the base fixes it; the surface can usually be reused."
+  },
+  {
+   "q": "Can a new patio go over our old concrete slab?",
+   "a": "Only if the slab is sound, drains, and leaves enough height below the door threshold. A cracked or heaved slab is broken out, since it will carry the same movement into the new surface."
+  },
+  {
+   "q": "Do you build patios in Oxford as well?",
+   "a": "Yes. Call (617) 913-9845 for a free on-site estimate. The [Douglas page](/douglas) covers the town, and [patios in Oxford](/oxford/patios) covers the town 8 miles northwest."
+  }
+ ],
+ "sources": "Frost nights and freezing days: PRISM via ACIS, 1991-2020. Decade built: ACS 2020-2024 (B25034). Styles: MACRIS via MassGIS. Gas service: MassGIS utility layers.",
+ "derived": {
+  "11": "7+4"
+ },
+ "updated": "December 23, 2026"
+}

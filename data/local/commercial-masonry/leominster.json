@@ -1,0 +1,50 @@
+{
+ "meta": "Commercial masonry in Leominster, MA: brick factory complexes on the National Register, Monument Square storefronts, rental buildings and 60 psf snow.",
+ "answer": "Four of Leominster's five National Register listings carry company names, among them the W. S. Reed Toy Company and Wachusett Shirt Company district and the F. A. Whitney Carriage Company district, a sign of how much of the town's older commercial masonry was built for industry. JL Masonry repoints, rebuilds and repairs that brick, the storefronts around Monument Square and the town's apartment buildings, from Woburn, 31 miles east.",
+ "sections": [
+  {
+   "heading": "Long brick walls from the factory years",
+   "paragraphs": [
+    "Industrial buildings of the late 1800s and early 1900s were typically built with thick brick walls, rows of tall window openings and arched or stone heads over them. The state inventory dates 206 Leominster properties to the 1800s and 100 to the years from 1900 through the 1940s. On walls that long, wear is uneven: the side facing the weather loses its mortar first, the openings crack at the corners, and brick near the ground soaks up water and salt.",
+    "A survey of a mill-type building marks each elevation by condition so the owner can repoint and repair in phases, starting with the worst face. Mortar for brick of that age should be softer than the brick, often lime-rich, and matched to the original joint in color and profile. Hard cement mortar in an old wall pushes the damage into the brick itself. The [commercial masonry service page](/services/commercial-masonry) covers parapets, lintels and site walls."
+   ]
+  },
+  {
+   "heading": "Storefronts around Monument Square",
+   "paragraphs": [
+    "The Monument Square Historic District is the town's downtown listing. Its buildings put masonry at the sidewalk: brick piers between shop windows, granite or concrete thresholds, and a base course that sits in plowed snow all winter. Repairs at street level are planned around business hours, with the entrance kept open and the sidewalk protected under any work overhead."
+   ]
+  },
+  {
+   "heading": "Snow on the roof and the parapet",
+   "paragraphs": [
+    "Leominster's ground snow load under the state code is 60 psf, and its flat-roof load is 35 psf. On a flat roof, drifting snow builds against parapets and rooftop walls, then melts into the caps. With 33 days a year that never rise above freezing, water caught in a cracked coping joint can stay frozen for a long spell before it thaws. Caps, their joints and the flashing beneath them should be checked every few winters, and loose brick just below a parapet is a sign to look sooner."
+   ]
+  },
+  {
+   "heading": "Rental buildings and the owner's schedule",
+   "paragraphs": [
+    "About 38 percent of Leominster homes are rented. For a landlord or a condo board, a repair plan usually splits into items that affect safe entry, such as stairs, landings and loose brick over a door, and items that can wait for the next season. Tenants need a usable way in throughout."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does a National Register listing mean we need approval to repoint?",
+   "a": "The listing by itself does not add a local review, and the state list shows no local historic district in Leominster. Work that uses public money or tax credits can bring its own rules, so check those first if they apply."
+  },
+  {
+   "q": "Can you match the old brick on an industrial building?",
+   "a": "Usually, by sorting salvaged brick from the same building or finding a close match in size, color and texture. A test panel beside the wall shows the match before the larger repair starts."
+  },
+  {
+   "q": "Do you take commercial work in Fitchburg too?",
+   "a": "Yes. Fitchburg is about 5 miles northwest; see [commercial masonry in Fitchburg](/fitchburg/commercial-masonry). The [Leominster page](/leominster) covers the rest of town."
+  }
+ ],
+ "sources": "Register listings and inventory dates: MHC MACRIS via MassGIS. Snow loads: 780 CMR Table 301.2(2). Freezing days: NOAA PRISM 1991-2020. Tenure: Census ACS 2020-24 (B25003).",
+ "derived": {
+  "38": "100-62"
+ },
+ "updated": "December 23, 2026"
+}

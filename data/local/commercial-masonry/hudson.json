@@ -1,0 +1,49 @@
+{
+ "meta": "Commercial masonry in Hudson, MA for 1,912 apartment homes, three- and four-unit rentals, manufactured home communities and older brick fronts.",
+ "answer": "Hudson has 1,912 homes in buildings of five or more units, 749 in three- and four-unit buildings and 308 manufactured homes, and 27 percent of households rent. Commercial masonry in Hudson is therefore mostly work for landlords, managers and associations: entry stairs, foundations, site walls and the brick faces of older buildings.",
+ "sections": [
+  {
+   "heading": "Three- and four-unit rentals",
+   "paragraphs": [
+    "A three- or four-unit building has more doors, more stairs and more people on them than a single house, and a landlord answers for all of it. The items that tend to come up are concrete or brick front stairs with loose railings set in crumbling concrete, a rear egress stair on block piers, foundation cracks where several utility lines enter, and a walk shared by every tenant.",
+    "Railing posts are a good place to start. When the concrete around a post spalls, the post rocks, and the gap fills with water that freezes and splits more concrete. The fix is to cut out the damaged area, reset the post in a non-shrink grout, and slope the top so water runs away from the steel."
+   ]
+  },
+  {
+   "heading": "Apartment buildings, snow and roofs",
+   "paragraphs": [
+    "Hudson's design ground snow load is 50 psf, with 35 for a flat roof. On an apartment block, that load ends up on parapets, coping and the walls below them as it melts. A coping joint that opens lets water down inside the wall, which shows up floors lower as stains, loose brick or rusting lintels. Coping is reset with flashing under it, and the parapet joints are repointed before the water reaches the steel.",
+    "At ground level, walks and site walls along parking lots take plows and salt every storm, so caps are chosen to shed water and faces to resist scraping."
+   ]
+  },
+  {
+   "heading": "Steps and pads at manufactured homes",
+   "paragraphs": [
+    "The 308 manufactured homes counted in Hudson sit on piers or pads with steps and small walks at each unit. Concrete steps that have pulled away from the door, pads that have cracked, and short retaining walls between terraced sites are routine repairs. Where many units share one owner or manager, grouping them into one visit keeps the details the same from site to site."
+   ]
+  },
+  {
+   "heading": "Older fronts and the local district",
+   "paragraphs": [
+    "Hudson's oldest dated building on the state inventory is from 1693, and 167 are from the 1800s. The Silas Felton Historic District is the town's local district; inside it, exterior masonry changes visible from the street go before the commission first. On brick of that age, repointing is done in a mortar no harder than the brick. For the scope of the service, see [commercial masonry](/services/commercial-masonry); for houses, see the [Hudson page](/hudson)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can repairs at our rental be done while tenants are living there?",
+   "a": "Usually yes. Stairs can be rebuilt one at a time, with another way in kept open, and tenants are told in advance which entry is closed and for how long."
+  },
+  {
+   "q": "Our building is in the Silas Felton district. What needs approval?",
+   "a": "Exterior changes seen from a public way, such as new steps, a rebuilt wall or repointing that changes the joint color. Ask the commission before ordering materials."
+  },
+  {
+   "q": "How do we get a site visit?",
+   "a": "Call (617) 913-9845. The estimate on site is free, and a written list of items can be sent to the owner or board after the walk-through."
+  }
+ ],
+ "sources": "Units per building, manufactured homes and tenure: Census ACS 2020-2024 (B25024, B25003). Snow loads: 780 CMR. Inventory and district: MACRIS.",
+ "derived": {"27": "100-73"},
+ "updated": "December 23, 2026"
+}

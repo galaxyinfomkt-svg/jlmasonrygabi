@@ -1,0 +1,40 @@
+{
+ "meta": "Hardscape in Charlton, MA: one drainage plan for patio, walks, steps and walls on graded lots at 885 feet, with 49 inches of rain and up to 152 frost nights.",
+ "answer": "A hardscape plan in [Charlton](/charlton) starts with slope and water. The town center stands at 885 feet and receives 49 inches of precipitation a year, and many of its houses, 22 percent from the 1980s and 19 percent from the 2000s, sit on graded lots where the patio, walks, steps and walls must all send water toward the same outlet.",
+ "sections": [
+  {
+   "heading": "One drainage plan for every piece",
+   "paragraphs": [
+    "Built one at a time, outdoor projects fight each other. A patio pitched toward a path dumps water onto it; a wall built across a slope with no drain holds water back until frost shoves it out; steps poured later send runoff toward the door. A hardscape plan draws the whole yard first, marks the high and low points, and decides where water leaves: a lawn swale, a dry well, a ditch along the road. Each piece is then pitched toward that outlet."
+   ]
+  },
+  {
+   "heading": "Cut banks, fill slopes and the wall between them",
+   "paragraphs": [
+    "On lots carved out in the 1980s, 1990s and 2000s, the house often sits on a level pad with a cut bank behind it or a filled slope in front. Flattening part of that yard for a patio usually means a retaining wall, and the two are designed together: drainage stone and a pipe behind the wall, a base below the frost, and the patio base kept apart from the wall backfill so each can settle on its own. Wall construction is covered on the [Charlton retaining walls page](/charlton/retaining-walls)."
+   ]
+  },
+  {
+   "heading": "Phasing a yard over several seasons",
+   "paragraphs": [
+    "Few owners build the whole plan at once, and in a town where 85 percent of homes are owner-occupied, the yard tends to grow over years. Phasing works when the hard parts come first: drainage, walls and grade changes, then the patio and walks, then features such as a fire pit or seat wall. That order avoids tearing up new paving to bury a pipe. Charlton's frost count swings from 113 nights in a mild year to 152 in a hard one, so each phase is built for the hard year. The [hardscape service guide](/services/hardscape) lists what a plan should show."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does a hardscape plan for our yard include?",
+   "a": "A sketch of existing grades, where water runs and pools, doors, windows and large trees, then the proposed patio, walks, walls and steps with the direction each one drains and the order they would be built."
+  },
+  {
+   "q": "Pavers or natural stone for a bigger layout?",
+   "a": "Pavers are uniform, repairable unit by unit and practical for large areas near a driveway. Bluestone and granite suit Federal and other older houses, the styles the state inventory records most in Charlton. Mixing works when one material covers the main surfaces and the other is kept for steps or borders."
+  },
+  {
+   "q": "Is Oxford on the same route?",
+   "a": "Yes. [Oxford hardscape work](/oxford/hardscape) is 6 miles east of Charlton center, and both towns are reached from the Woburn shop, 48 miles away."
+  }
+ ],
+ "sources": "Decade built and tenure: US Census ACS 2020-2024 (B25034, B25003). Precipitation and frost range: NOAA RCC-ACIS, PRISM grid, 1991-2020. Styles: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,42 @@
+{
+ "meta": "Stone walls in Hopedale, MA: mostly 1800s and early 1900s work, mortared village walls, dry fieldstone at the edges and wet ground near wetlands.",
+ "answer": "Only one building in Hopedale's state inventory is dated before 1800, the oldest from 1791, while 225 are from the 1800s and 331 from the first half of the 1900s. So most stone walls in Hopedale belong to the nineteenth and early twentieth centuries, and many are mortared or cut-stone walls rather than colonial farm walls.",
+ "sections": [
+  {
+   "heading": "Read the wall before touching it",
+   "paragraphs": [
+    "Three kinds of wall turn up on Hopedale lots. A dry fieldstone wall, stones stacked with no mortar, marks an old field line at the back of a yard. A mortared rubble wall, often granite set in a lime mix, edges a front yard or holds a small grade change. And a dressed wall with squared blocks and tight joints usually went in with a house of the early 1900s. Each one is repaired in its own way, and mixing methods is the most common mistake.",
+    "A dry wall should stay dry. Pouring mortar into its gaps traps water and makes it break in larger pieces when frost moves it. A mortared wall, on the other hand, needs its joints raked and refilled with a mortar softer than the stone, so the joint gives way first and can be renewed again later."
+   ]
+  },
+  {
+   "heading": "Frost, rain and a wall that leans",
+   "paragraphs": [
+    "At 288 feet and 33 miles from the coast, Hopedale gets 137 frost nights in an average year and 50 inches of precipitation. Water that sits behind or under a stone wall is what makes it lean: it freezes, lifts the base course a little, and the wall never settles back in the same place. When a section has bellied out, the stones are numbered or photographed, taken down to the base, the footing is rebuilt with crushed stone that drains, and the wall goes back up with the same face stones in roughly the same spots.",
+    "Where a wall holds back soil, it is really a retaining wall and gets drainage behind it; that work is covered on the [retaining walls page for Hopedale](/hopedale/retaining-walls)."
+   ]
+  },
+  {
+   "heading": "Walls near wet ground",
+   "paragraphs": [
+    "Under the state Wetlands Protection Act, work within 100 feet of a wetland or 200 feet of a perennial stream comes before the local Conservation Commission. Many old field walls run right down to wet ground, so before a wall at the low end of a lot is rebuilt or extended, it is worth asking the commission whether a filing is needed."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our front wall has mortar joints that are falling out. Can we just fill them?",
+   "a": "Only after the loose mortar is raked out to a sound depth. New mortar laid over crumbling old joints falls out with it. Use a mix softer than the stone and match its color so the repair does not show."
+  },
+  {
+   "q": "Can a new wall be built to look like the old fieldstone walls in town?",
+   "a": "Yes. Weathered fieldstone with lichen and rounded edges is chosen over freshly split stone, and it is laid with the same batter and coursing as the older wall beside it."
+  },
+  {
+   "q": "What does a stone wall job cost to look at?",
+   "a": "Nothing. The estimate on site is free; call (617) 913-9845. The [stone walls service page](/services/stone-walls) explains the methods, and the [Hopedale page](/hopedale) covers the other work in town."
+  }
+ ],
+ "sources": "Building dates: MHC inventory (MACRIS) through MassGIS. Elevation, frost nights and rainfall: NOAA PRISM 1991-2020. Wetlands rule: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

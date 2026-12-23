@@ -1,0 +1,48 @@
+{
+ "meta": "Retaining walls in Foxborough, MA: rotting timber and tired block from the 1980s and 1990s, 50 inches of rain, old fieldstone. JL Masonry, Woburn.",
+ "answer": "Foxborough built 27 percent of its homes in the 1980s and 1990s and another 10 percent in the 2000s, so most retaining walls in Foxborough are the timber and segmental block walls those lots were graded with. Each one now has to pass about 50 inches of yearly precipitation through soil that has had decades to settle against it.",
+ "sections": [
+  {
+   "heading": "Timber first, then block",
+   "paragraphs": [
+    "Landscape timbers and railroad ties were a quick way to terrace a new lot, and they fail from the bottom up. The lowest course sits in wet soil, softens, and the wall begins to rotate outward from its foot while the top still looks fine. Bracing a rotted timber wall buys a season at most. The lasting answer is to take it out and build in its place with concrete block or stone on a proper base, which usually means digging out the old backfill too, since it is often clay and roots rather than anything that drains.",
+    "Block walls from the same years usually have the opposite problem: the units are sound, but what is behind them is not."
+   ]
+  },
+  {
+   "heading": "Checking a block wall before it is rebuilt",
+   "paragraphs": [
+    "Walk the wall after a heavy rain. Wet faces, staining below joints, water running from the toe and caps that have lifted or slid all point to water held behind the block. Look for a pipe outlet at the low end; if you cannot find one, there may be none. Gaps that open in a stair-step pattern and a belly near mid-height mean the soil is winning.",
+    "A rebuild takes the failed run down to its base, sets a new leveling pad on compacted stone, places a perforated drain at the heel that daylights somewhere useful, and backfills with clean crushed stone rather than the old soil. Most of the original block can be cleaned and reused. The [retaining wall guide](/services/retaining-walls) explains the materials and the build sequence."
+   ]
+  },
+  {
+   "heading": "Above 4 feet, a permit",
+   "paragraphs": [
+    "Under 780 CMR, a wall more than 4 feet from the bottom of its footing to its top, or any wall holding up a driveway or other surcharge, needs a building permit and usually an engineered design. On a steep Foxborough lot, two shorter terraces with a planted step between them often avoid that and drain better than one tall face."
+   ]
+  },
+  {
+   "heading": "Older stone on older lots",
+   "paragraphs": [
+    "Not every wall in [Foxborough](/foxborough) is from a subdivision. The Massachusetts Historical Commission lists 17 local buildings dated before 1800, the oldest to 1680, and 200 from the 1800s. Near those houses, fieldstone walls holding a yard above the road are common. They are reset by hand, keeping the backward lean, or batter, that lets a dry wall stand."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The timber wall along our driveway is rotting. Can block go in the same spot?",
+   "a": "Usually, though a block wall needs a little more room at its base for the leveling pad and drain stone. If the drive sits on top of the wall, the load counts as a surcharge and the design has to account for it."
+  },
+  {
+   "q": "Water seeps out of the face of our wall after storms. Is that bad?",
+   "a": "Water should leave through the drain, not through the joints. Seepage from the face means the drain zone is clogged with silt or was never built, and pressure is building behind the block. It is worth a look before the wall starts to move."
+  },
+  {
+   "q": "Do you rebuild walls in Walpole as well?",
+   "a": "Yes. Walpole is about five miles north; see [retaining walls in Walpole](/walpole/retaining-walls)."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Precipitation: NOAA RCC-ACIS, PRISM 1991-2020. Permit threshold: 780 CMR 10th ed. Dated buildings: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

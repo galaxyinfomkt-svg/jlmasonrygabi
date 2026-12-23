@@ -1,0 +1,49 @@
+{
+ "meta": "Residential masonry in Douglas: fieldstone cellars, brick veneer on 1980s and 1990s homes, frost-proof stoops, additions under the stretch code.",
+ "answer": "Residential masonry in [Douglas](/douglas) divides by age. About 22 percent of the town's homes predate 1940, many of them farmhouses on fieldstone or split-granite foundations, while the 1980s and 1990s together built 33 percent of the stock, mostly on poured concrete with brick or stone veneer across the front.",
+ "sections": [
+  {
+   "heading": "Fieldstone cellars under the farmhouses",
+   "paragraphs": [
+    "The state inventory counts 312 Douglas properties dated to the 1800s and 28 from before 1800, the oldest to 1740. A cellar wall of that age is stacked fieldstone or rough granite in lime mortar, sometimes with no mortar at all below grade. When stones shift or joints wash out, the sound repair is to reset the loose stones and repoint with a soft, lime-rich mix, not to trowel hard cement over the whole wall. Cement parging traps the damp the old wall used to breathe out, and the stone behind it starts to flake. The [residential masonry page](/services/residential-masonry) covers mortar choice in more depth."
+   ]
+  },
+  {
+   "heading": "Veneer on the newer houses",
+   "paragraphs": [
+    "Brick or stone veneer on a house from those decades hangs on the wall with metal ties and relies on an air gap, flashing and weep openings at the bottom. After thirty or forty winters, the usual faults are blocked weeps, missing flashing over windows, and veneer that runs down into soil or mulch. They show up as white salts, damp sills inside or a crack climbing the mortar from a window corner. Most are repaired by opening the bottom courses, restoring flashing and weeps, and repointing, without stripping the whole face."
+   ]
+  },
+  {
+   "heading": "Stoops that lift every winter",
+   "paragraphs": [
+    "Front stoops in Douglas go through 132 frost nights a year. A stoop poured as a slab at grade rises away from the house each winter and drops back unevenly, opening a gap at the threshold. Rebuilding one means a footing below frost or a set of piers, a brick or granite face, and a tread that sheds water outward rather than toward the door."
+   ]
+  },
+  {
+   "heading": "Additions and the energy code",
+   "paragraphs": [
+    "Douglas adopted the Massachusetts stretch energy code in July 2017, so a new addition is designed to that code. When the addition gets a masonry foundation or a brick face, the foundation insulation and the veneer air gap have to be settled with the builder before the first course goes down."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our fieldstone cellar wall is damp. Should it be sealed?",
+   "a": "No. A sealed fieldstone wall pushes moisture into the stone and the joints, where it freezes. Repoint with lime mortar, keep gutters and grade sending water away, and let the wall dry inward."
+  },
+  {
+   "q": "Can damaged brick veneer be patched so it matches?",
+   "a": "Usually. We cut out the damaged brick, find a close match in size and colour, and tint the mortar to blend. Old brick salvaged from a hidden spot is sometimes the closest match."
+  },
+  {
+   "q": "Do you work in Webster too?",
+   "a": "Yes. Call (617) 913-9845 for a free on-site estimate. The [Douglas page](/douglas) covers the town, and [residential masonry in Webster](/webster/residential-masonry) covers the town 7 miles west."
+  }
+ ],
+ "sources": "Decade built: ACS 2020-2024 (B25034). Dates and styles: MACRIS via MassGIS. Frost nights: PRISM via ACIS, 1991-2020. Stretch code date: Mass. DOER adoption list.",
+ "derived": {
+  "33": "14+19"
+ },
+ "updated": "December 23, 2026"
+}

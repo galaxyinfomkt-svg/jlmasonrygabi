@@ -1,0 +1,40 @@
+{
+ "meta": "Custom stonework in Charlton, MA: driveway pillars, propane-fed outdoor kitchens where no gas main is listed, lined fire pits and seat walls built for 885 feet.",
+ "answer": "Custom stonework in [Charlton](/charlton) is mostly built for owners planning to stay: 82 percent of homes are single-family and 85 percent are owner-occupied, so the requests are entry pillars, outdoor kitchens, fire features and seat walls. At 885 feet, every custom piece in Charlton needs details that keep water out of its core through a hill-town winter.",
+ "sections": [
+  {
+   "heading": "Pillars at the end of the driveway",
+   "paragraphs": [
+    "Brick or stone pillars marking a driveway are a common first project. Each one needs its own footing below the frost line, because a pillar set on the surface leans after a few winters, and a plow throwing snow against it adds a sideways push. A solid cap that overhangs every face with a drip edge keeps water out of the core; a flush cap lets water run down the face and stain it. If a lamp will sit on top, the conduit goes in before the core is filled."
+   ]
+  },
+  {
+   "heading": "Outdoor kitchens without a gas main",
+   "paragraphs": [
+    "The state utility layer lists no natural gas provider for Charlton; only 174 homes use utility gas while 555 heat with bottled propane. A built-in grill here nearly always runs on a tank, so the island needs a vented bay with a door for it and a clear way to swap tanks. Counters should be a single slab of stone or concrete that tolerates freezing; tile on a thin bed tends to pop loose. Any water line to an outdoor sink must drain fully, since Charlton sees 38 days a year that stay below freezing."
+   ]
+  },
+  {
+   "heading": "Fire features and seat walls",
+   "paragraphs": [
+    "In a town where 226 homes heat with wood, many owners want a fire outdoors as well. A stone fire pit or outdoor fireplace needs a firebrick or steel liner, because fieldstone and some granite crack or spall when heated hard. A seat wall at chair height can frame a patio, hold back a slight grade and give guests a place to sit without more furniture; its cap should be smooth, wide and pitched a touch to shed rain. The [fire pit page](/services/fire-pits) covers liners and spacing, and the [custom projects guide](/services/custom-projects) explains how one-off pieces are drawn and priced."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a new piece match the old stone walls on our land?",
+   "a": "Usually. Fieldstone from the property, or from a fallen section of wall, can face a pillar or seat wall so it reads as part of the lot. A concrete or block core carries the load; the stone is the skin."
+  },
+  {
+   "q": "Can you build from a sketch we made?",
+   "a": "Yes. Bring the sketch to the on-site visit. It gets checked against the grade, the frost depth and where water runs, then redrawn with dimensions and materials so you can see exactly what will be built."
+  },
+  {
+   "q": "How does a custom piece fit the rest of the yard?",
+   "a": "It works when it is planned with the patio and walks around it. See [hardscape in Charlton](/charlton/hardscape) for laying out the whole yard so grades and drainage line up."
+  }
+ ],
+ "sources": "Single-family and owner-occupied shares: US Census ACS 2020-2024. Heating fuel: ACS B25040. Gas utility: MassGIS provider layers. Freezing days: NOAA RCC-ACIS, 1991-2020.",
+ "updated": "December 23, 2026"
+}

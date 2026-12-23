@@ -1,0 +1,43 @@
+{
+ "meta": "Commercial masonry in Brookline, MA: brick apartment buildings, storefront blocks in a National Register commercial district, and work over public sidewalks.",
+ "answer": "Commercial masonry in [Brookline](/brookline) is mostly about large brick residential buildings: 14,668 of the town's 28,873 homes are in buildings of five or more units, and 53 percent of households rent. The owner of the masonry is a landlord, a trust or a condo association, and the work has to suit a board, a tenant list and often a preservation review.",
+ "sections": [
+  {
+   "heading": "Apartment blocks with century-old brick",
+   "paragraphs": [
+    "With 52 percent of Brookline's homes built before 1940, a typical commercial job is on load-bearing brick laid in lime mortar. On those walls, a joint that is harder than the brick does damage: moisture moves out through the face instead of the joint, and the brick faces pop off in winter. Repointing calls for mortar tested against a sample of the original, usually a lime-rich or Type N mix, raked out by hand or with a guarded grinder that does not widen the joint.",
+    "Parapets, chimney stacks shared by many units and the brick around window lintels are the usual problem areas. Rusting steel lintels expand and crack the brick above them; replacing the lintel is the repair, and repointing the crack alone will not hold."
+   ]
+  },
+  {
+   "heading": "Storefronts and review boards",
+   "paragraphs": [
+    "Brookline Village Commercial District and the Beacon Street Historic District are both on the National Register, and the town also has local districts of its own, such as Pill Hill and Cottage Farm. National Register listing alone does not usually require review of private work, but a property inside a local district does: changes visible from a public way, including new masonry materials or a rebuilt storefront base, go before the commission. Repair in kind, with matching brick and mortar, is the path that moves through review most easily.",
+    "We prepare sample panels of mortar and brick on site so the owner and the commission can see them in daylight before work begins."
+   ]
+  },
+  {
+   "heading": "Working over the sidewalk",
+   "paragraphs": [
+    "Where a building fronts directly on the public sidewalk, the scaffolding or lift ends up standing on town property. That usually needs a town permit and protection for people walking below. Build that permit into the plan, since it sets when work can start. Facade and lintel work also has to account for 49 inches of precipitation a year at the town centre; fresh joints need covering whenever rain is coming, or it washes the new mortar out."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who should request the estimate for a condominium building?",
+   "a": "The board or its management company, since exterior walls are almost always common elements. Unit owners can point out the problem, and the board decides on the scope."
+  },
+  {
+   "q": "Can you repair the masonry on a building's front steps and walk too?",
+   "a": "Yes. Concrete walks are covered on the [Brookline sidewalk page](/brookline/sidewalks)."
+  },
+  {
+   "q": "How do we arrange a site visit?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; Brookline is 10 miles south of the Woburn shop. The [commercial masonry page](/services/commercial-masonry) covers the full scope, and [Cambridge](/cambridge/commercial-masonry), 3 miles north, has its own page."
+  }
+ ],
+ "sources": "Building size and tenure: Census ACS 2020-2024 (B25024, B25003). Districts: Massachusetts Historical Commission (MACRIS) via MassGIS. Precipitation: PRISM grid via NOAA RCC-ACIS, 1991-2020.",
+ "derived": {"53": "100-47"},
+ "updated": "December 23, 2026"
+}

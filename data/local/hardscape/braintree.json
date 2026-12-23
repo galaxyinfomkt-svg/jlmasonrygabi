@@ -1,0 +1,43 @@
+{
+ "meta": "Hardscape in Braintree, MA: planning walls, patio, steps and drainage together on postwar lots at 79 feet that take 51 inches of precipitation a year.",
+ "answer": "A hardscape plan in [Braintree](/braintree) is first a drainage plan. The town centre sits only 79 feet above sea level and gets about 51 inches of precipitation a year, so on a typical yard every wall, step and paved surface has to agree on where the water goes before anyone picks a stone color.",
+ "sections": [
+  {
+   "heading": "Small postwar lots, one yard at a time",
+   "paragraphs": [
+    "Braintree built heavily in the middle of the last century: the 1940s and 1950s together account for 28 percent of its homes, and the typical house dates to 1957. Lots from that era are compact, often with a back door a few steps above a flat lawn and a garage at the end of a narrow drive. A full hardscape job on one of these lots usually joins three things the original builder left separate: the back steps, a patio, and a path or low wall that ties them to the drive.",
+    "Since 78 percent of homes are owner-occupied, many families plan the work in stages. That is fine, as long as the grades are set once for the whole yard. A patio built this year at the wrong height can force next year's steps into an awkward extra riser."
+   ]
+  },
+  {
+   "heading": "The order the work goes in",
+   "paragraphs": [
+    "On a sloped or wet yard, walls go in first, because they fix the levels everything else meets. Drainage comes next: a perforated pipe behind any wall, and a plan for roof leaders so they discharge onto a splash block or into a dry well rather than across the new patio. Then the steps, then the paving, then the edges and planting beds.",
+    "A low yard close to a wetland or stream may fall under the local Conservation Commission, which can review work within 100 feet of a wetland. Checking that before the design is final saves redrawing it."
+   ]
+  },
+  {
+   "heading": "Materials for a wet, mild-coast winter",
+   "paragraphs": [
+    "Braintree averages 105 frost nights, ranging from 77 to 124, and it lies 5 miles from the coast. That mix of frequent freeze and thaw, salt in the air and heavy rain favors dense materials: granite steps, thermal bluestone or concrete pavers on a deep compacted base, and Type S mortar on any wall below grade. Soft brick and porous stone hold water and flake when it freezes in them."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do we need a landscape architect for a hardscape plan?",
+   "a": "Not for most residential yards. A scaled sketch with grades and drainage marked is enough to build from. A tall wall, or one that holds up a driveway, is different and needs an engineered design."
+  },
+  {
+   "q": "Can new hardscape fix a wet basement?",
+   "a": "It can help. Regrading paved areas to pitch away from the foundation and moving the downspout outlets often reduces water against the wall. It will not cure a failed foundation membrane."
+  },
+  {
+   "q": "Where do we start?",
+   "a": "Call (617) 913-9845 for a free on-site estimate. The [hardscape service page](/services/hardscape) explains the parts of a full yard plan, and [Randolph hardscape](/randolph/hardscape), 3 miles southwest, has its own page."
+  }
+ ],
+ "sources": "Decade built and tenure: Census ACS 2020-2024 (B25034, B25003). Elevation, precipitation and frost nights: PRISM grid via NOAA RCC-ACIS, 1991-2020. Wetlands rule: M.G.L. c.131 s.40.",
+ "derived": {"28": "10+18"},
+ "updated": "December 23, 2026"
+}

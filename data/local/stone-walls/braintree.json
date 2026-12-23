@@ -1,0 +1,42 @@
+{
+ "meta": "Stone walls in Braintree, MA: fieldstone and granite walls on lots recorded back to 1663, dry-laid or mortared, built for 51 inches of rain a year.",
+ "answer": "Freestanding stone walls in [Braintree](/braintree) range from field walls on lots recorded as far back as 1663 to granite garden walls beside houses from the 2010s. The question on almost every one is the same: should it be laid dry, as most of the old walls were, or set in mortar on a footing?",
+ "sections": [
+  {
+   "heading": "What the record shows about older walls",
+   "paragraphs": [
+    "The Massachusetts Historical Commission lists 744 Braintree properties, 26 of them dated before 1800 and 313 in the 1800s. Federal and Greek Revival houses, with 47 and 42 records, belong to the years when walls were built from stone cleared out of the fields and stacked without mortar. Those walls were meant to move a little. When a section bulges or a few stones fall, the repair is to take it down to sound courses and relay it dry, matching the batter and the way the old builder placed long stones through the wall.",
+    "Pointing an old dry wall with mortar is a common mistake. It looks tidy for a year or two, then the joints crack where the wall flexes and water collects behind the face."
+   ]
+  },
+  {
+   "heading": "Dry-laid or mortared for a new wall",
+   "paragraphs": [
+    "A dry-laid wall sits on a trench of compacted crushed stone a little wider than its base. It drains through every joint, which matters in a town that averages 51 inches of precipitation, and it tolerates the heave of 105 frost nights by shifting slightly and settling back. It suits fieldstone and a relaxed, country look.",
+    "A mortared wall gives crisp lines and a flat cap, and it pairs well with cut granite. It is rigid, so it cannot ride the frost; it needs a concrete footing taken down to the 48-inch frost depth set in the state code, or it will crack at its weakest joint the first hard winter. Weep openings near the base let water out of the core."
+   ]
+  },
+  {
+   "heading": "Walls beside parkland and old roads",
+   "paragraphs": [
+    "Part of town falls within the Blue Hills Reservation Parkways district on the National Register. A wall along one of those roads, or a garden wall in view of the Braintree Town Center Historic District, often looks most at home in local fieldstone or split granite with a weathered face rather than bright quarried stone."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can stones from our old wall be reused in the new one?",
+   "a": "Usually, and they should be. Old fieldstone has the weathered color that new stone takes many years to reach. We sort them by size before rebuilding so the larger ones go in the base."
+  },
+  {
+   "q": "Does a freestanding garden wall need a permit?",
+   "a": "A low freestanding wall usually does not, but check with the town building department if it runs along a property line or the road."
+  },
+  {
+   "q": "How do we get started?",
+   "a": "Call (617) 913-9845 for a free on-site estimate. The [stone wall service page](/services/stone-walls) compares wall types in detail, and [Weymouth stone walls](/weymouth/stone-walls), 3 miles east, has its own page."
+  }
+ ],
+ "sources": "Inventory, styles and districts: Massachusetts Historical Commission (MACRIS) via MassGIS. Precipitation and frost nights: PRISM grid via NOAA RCC-ACIS, 1991-2020. Frost depth: 780 CMR.",
+ "updated": "December 23, 2026"
+}

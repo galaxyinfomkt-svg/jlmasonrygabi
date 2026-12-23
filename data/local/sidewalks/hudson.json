@@ -1,0 +1,44 @@
+{
+ "meta": "Concrete sidewalks in Hudson, MA: walks at apartment buildings, newer walks poured since 2000, and pour timing in winters of 115 to 156 frost nights.",
+ "answer": "In [Hudson](/hudson), 1,912 homes sit in buildings of five or more units, so a good share of concrete sidewalk work in Hudson is a shared walk that dozens of people use and that the plow and the salt spreader visit all winter. JL Masonry pours and replaces those walks, the aprons at the drive and the front walks of single houses, from the Woburn shop 22 miles east.",
+ "sections": [
+  {
+   "heading": "A walk that serves a whole building",
+   "paragraphs": [
+    "At an apartment or condo building the walk is a piece of common property. It runs from the lot to several doors, it gets shoveled by machine, and it is salted every time the forecast turns. The panels that fail first are usually the ones at the curb cut and at the entry, where the plow blade catches an edge and where meltwater from the roof lands. Replacing only those panels is often possible if the rest of the run is sound and sits at the right pitch.",
+    "Ask for the new panels to be doweled or tied into the old ones where they meet, so the joint does not open into a trip edge, and for the surface to be pitched toward the lawn and away from the door. On a walk that tenants use daily, the work is laid out in sections so one entrance stays open while the next one is formed. The [sidewalk service page](/services/sidewalks) explains the mix, finish and curing in full."
+   ]
+  },
+  {
+   "heading": "A mild winter and a hard one",
+   "paragraphs": [
+    "NOAA normals give Hudson 137 frost nights in an average year, but the range runs from 115 in a mild year to 156 in a cold one, and about five nights a year drop to zero or below. That spread matters for timing. Concrete placed in late fall can meet its first hard freeze before it has gained strength, and a slab that freezes young will scale at the surface the next spring.",
+    "For a late pour, the questions to ask are whether the mix is air-entrained, whether the slab will be covered with blankets after finishing, and whether de-icing salt will be kept off it through its first winter. Sand or plain grit is the safer choice on new concrete until it has been through one season."
+   ]
+  },
+  {
+   "heading": "Walks from the last two building waves",
+   "paragraphs": [
+    "Twelve percent of Hudson's homes were built in the 2000s and 8 percent in the 2010s, so about 20 percent of the town's houses have walks and aprons poured when the house went up. Builder concrete of that kind was often placed on whatever fill was left after grading. When those walks crack in a line and one side drops, the cause is usually the base under them, and the fix is to remove the panel, dig out the soft fill, compact a gravel base and pour again.",
+    "Older houses near the centre bring a different question. In the Silas Felton Historic District, the local district list for Hudson, a front walk that can be seen from the street may need a word with the commission before it changes material or layout."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our apartment building's walk has heaved at one joint. Can that one spot be fixed?",
+   "a": "Often yes. The raised panel is cut out, the base under it is checked and compacted, and a new panel is poured to the height of its neighbours. If several joints have moved, the base is the problem along the whole run and a longer section should be replaced."
+  },
+  {
+   "q": "Should anyone call before the old concrete is broken out?",
+   "a": "Yes. Massachusetts law requires a call to Dig Safe at 811 at least 72 hours before digging, not counting weekends and holidays, so buried lines are marked before the base is excavated."
+  },
+  {
+   "q": "Do you also pour walks in Marlborough and Stow?",
+   "a": "Yes. Marlborough is 3 miles south of Hudson and Stow about 4 miles northeast. The [Hudson page](/hudson) covers the town as a whole, and patios are on [Hudson patios](/hudson/patios)."
+  }
+ ],
+ "sources": "Units per building and decade built: Census ACS 2020-24 (B25024, B25034). Frost nights and range: NOAA RCC-ACIS, PRISM 1991-2020. District list: MACRIS via MassGIS. Dig Safe: M.G.L. c.82 s.40.",
+ "derived": {"20": "12+8"},
+ "updated": "December 23, 2026"
+}

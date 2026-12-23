@@ -1,0 +1,41 @@
+{
+ "meta": "Residential masonry in Charlton, MA: veneer weeps, stoops and foundations on 1980s to 2000s houses, shared steps on small rentals, lime work on Federal houses.",
+ "answer": "Most houses in [Charlton](/charlton) are younger than visitors expect: the typical home dates to 1985 and only 8 percent were built before 1940. Residential masonry in Charlton is therefore mostly foundations, stoops, brick fronts and fireplaces on recent houses, plus a smaller group of Federal and Greek Revival houses that need lime mortar and a careful match.",
+ "sections": [
+  {
+   "heading": "The 1980s to 2000s house",
+   "paragraphs": [
+    "Poured foundations, brick or stone veneer across the front, a fireplace with a brick face and a precast or poured stoop are the masonry on most Charlton houses. Problems show where materials meet: a stoop separated from the foundation, a crack where veneer meets a window, a gap at the sill. Veneer relies on weep openings and flashing at its base to let water out; when mulch or soil buries them, the wall holds water, and frost on 135 nights a year finds it.",
+    "Before repointing a veneer wall, make sure the weeps are clear and the grade sits below them, or the new joints will fail the same way."
+   ]
+  },
+  {
+   "heading": "Shared houses and small rentals",
+   "paragraphs": [
+    "The Census counts 154 two-family homes and 299 in three- and four-unit buildings, so 9 percent of Charlton homes sit in two- to four-family buildings. Front steps, porch piers and a shared chimney on those buildings carry more traffic and get less attention than on a single owner's house. A loose tread on a common stair is the first repair; a cracked pier footing comes next."
+   ]
+  },
+  {
+   "heading": "The Federal and Greek Revival houses",
+   "paragraphs": [
+    "The state inventory dates 35 Charlton properties before 1800, and Federal is the style it records most, with 25 entries, ahead of Colonial Revival and Greek Revival. Those houses rest on fieldstone or split granite and often have a large central chimney. Work on them follows the old rule: mortar softer than the stone or brick, joints tooled to match, and no cement coating on an old foundation wall. With 58 percent of Charlton homes burning oil, the chimney is often part of the same visit; see [Charlton chimney work](/charlton/chimneys) and the [residential masonry guide](/services/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our stoop has dropped away from the house. Can it be lifted back?",
+   "a": "A precast stoop can sometimes be reset on a new footing. A poured stoop that dropped usually had a shallow base; it is broken out and rebuilt on a footing below the frost line, tied so it cannot rotate toward the foundation again."
+  },
+  {
+   "q": "White powder keeps coming back on our brick front. Is that damage?",
+   "a": "That powder is salt carried out by water moving through the wall. It is a symptom: find the source, such as a gutter overflow, a missing cap or buried weeps, and the staining stops. Dry brushing is fine; pressure washing drives more water in."
+  },
+  {
+   "q": "Our house is in a Northside district. Does that change the repair?",
+   "a": "Exterior work seen from a public way inside the three Northside local districts goes to the district commission first. The repair itself, matched lime mortar and original joint profile, is what the house needs anyway."
+  }
+ ],
+ "sources": "Year built, units per building: US Census ACS 2020-2024 (B25034, B25035, B25024). Heating: ACS B25040. Pre-1800 count, styles, districts: MACRIS. Frost nights: NOAA, 1991-2020.",
+ "updated": "December 23, 2026"
+}

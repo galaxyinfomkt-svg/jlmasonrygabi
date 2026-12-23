@@ -1,0 +1,51 @@
+{
+ "meta": "Retaining walls in Dedham: low ground at 108 feet, 50 inches of rain a year, postwar cut-and-fill yards and apartment lots with parking at the top.",
+ "answer": "Most retaining walls in [Dedham](/dedham) give way to water before cold. The town centre sits only 108 feet above sea level and takes about 50 inches of precipitation a year, and 28 percent of the housing went up in the 1940s and 1950s, when many back yards were cut and filled with little thought for where the rain would go.",
+ "sections": [
+  {
+   "heading": "Wet soil pushes harder",
+   "paragraphs": [
+    "A wall holds back soil, but the load that tips it over is usually the water trapped in that soil. Saturated fill weighs more than dry fill, and in winter it freezes and swells against the back of the stones. On ground this low and this wet, a [retaining wall](/services/retaining-walls) earns its keep out of sight: a column of washed stone behind the face, a slotted drain line along its foot that empties somewhere the water can actually leave, and a geotextile wrapped between the clay and that stone to keep fines out.",
+    "When we look at a leaning wall here, we dig a test hole behind it before talking about a fix. If clay or topsoil sits tight against the back of the stone, resetting the face alone only buys a few seasons."
+   ]
+  },
+  {
+   "heading": "Back yards levelled after the war",
+   "paragraphs": [
+    "Dedham's typical home dates from 1956. Builders of that period often levelled a sloping lot by pushing soil to the low side and holding it with a stacked fieldstone edge, railroad ties or a thin block wall with no footing. Seventy years on, those edges bow in the middle and open at the corners. A replacement is usually segmental block or granite on a compacted stone base, with its bottom row set below the lower lawn.",
+    "The state code exempts walls up to 4 feet, footing included, from the building permit; past that height, or with a driveway loading the top, Dedham's building department will want plans, often stamped by an engineer."
+   ]
+  },
+  {
+   "heading": "Apartment lots and parking edges",
+   "paragraphs": [
+    "About 2,002 Dedham homes are in buildings of five or more units, and those properties often sit on graded lots with parking above or below the neighbours. A wall with cars at its top edge is carrying a surcharge, so the design has to account for that weight and for the snow plowed against it. The code's ground snow load here is 40 psf, and a plowed pile behind a wall melts straight into the backfill at every thaw, one more reason that drain line has to stay open."
+   ]
+  },
+  {
+   "heading": "Brooks, mill ponds and older stone",
+   "paragraphs": [
+    "Dedham's National Register listings include the Mother Brook Lower Mill Pond Historic District and the Stony Brook Reservation Parkways, and the state inventory reaches back to 1637, with 45 properties dated before 1800. A wall near a brook bank should go past the Conservation Commission before anyone digs. On older lots, an old granite wall laid without mortar can often be dismantled and relaid on fresh stone with its own blocks, keeping the weathered faces the yard already has. Freestanding walls are covered on [stone walls in Dedham](/dedham/stone-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our wall only leans out after a wet spring. What is going on?",
+   "a": "Water is building up behind it. The soil soaks, freezes and pushes, and the wall never quite settles back. A drain at the heel and clean stone backfill usually stop the movement; if the wall has already rotated, it is rebuilt on a new base."
+  },
+  {
+   "q": "Can we add a course of block on top of our old wall to gain height?",
+   "a": "Rarely. Extra height adds load to a base sized for a shorter wall, and past 4 feet measured from the footing, the job moves into permit territory with drawings to match."
+  },
+  {
+   "q": "How do we get someone to look at it?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; the shop is in Woburn, 16 miles north. The [Dedham page](/dedham) covers the town, and [retaining walls in Needham](/needham/retaining-walls) covers the town 4 miles northwest."
+  }
+ ],
+ "sources": "Elevation and precipitation: PRISM via ACIS, 1991-2020. Decade built and unit counts: ACS 2020-2024 (B25034, B25024). Districts and dates: MACRIS via MassGIS. Permit height and snow load: 780 CMR.",
+ "derived": {
+  "28": "8+20"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,45 @@
+{
+ "meta": "Hardscape in Fitchburg, MA: yards planned around a 60 psf snow load, shared triple-decker lots and hard cold. JL Masonry, based in Woburn.",
+ "answer": "The building code gives Fitchburg a 60 psf ground snow load, so a hardscape plan in Fitchburg has to decide where a whole winter of shoveled snow will sit before it decides where the patio goes. And with 5,519 homes in two- to four-unit buildings, the layout often serves several households sharing one back lot.",
+ "sections": [
+  {
+   "heading": "Draw the snow pile on the plan",
+   "paragraphs": [
+    "Heavy snow that lingers reshapes a yard. Every shovelful from the walks, the patio and the steps lands somewhere, and wherever it lands it melts in the afternoon sun and freezes again after dark. Put that pile uphill of a patio and the stone turns into a rink by February. On a Fitchburg layout we mark the storage spot first: a lawn strip or planting bed downhill of the paving, wide enough to take a full season, clear of window wells and dryer vents. Paths are then routed so nobody crosses the meltwater line to reach the car or the bins."
+   ]
+  },
+  {
+   "heading": "One lot, three back doors",
+   "paragraphs": [
+    "Only 42 percent of Fitchburg homes are single-family, and 3,205 sit in three- and four-unit buildings. Behind a triple-decker the yard has to carry a rear stair from each porch, a place for trash and recycling, parking, and some corner a tenant might actually sit in. The design problem there is circulation. Each stair should land on a hard surface that leads somewhere useful without cutting through a neighbor's patch, and the bins want a level pad close to the drive.",
+    "Since 54 percent of homes are owner-occupied, many of these lots belong to an owner who lives on one floor and rents the others. That usually points toward tough, plain materials: granite steps, concrete or paver paths with a solid edge, and a patio surface that shrugs off a snowblower."
+   ]
+  },
+  {
+   "heading": "Cold that reaches the base",
+   "paragraphs": [
+    "NOAA normals for Fitchburg run from 120 frost nights in a mild winter to 163 in a hard one, with 35 days that never climb above freezing and about six nights at or below zero. The town centre sits at 452 feet, and the cold stays. Footings for steps, seat walls and piers go down to the 48-inch frost depth in the state code, while the patio and paths ride on drained, compacted stone so no water is trapped under them to freeze.",
+    "How the pieces of a yard fit together, in what order, is laid out in the [hardscape guide](/services/hardscape). For the surface itself, the [Fitchburg patio page](/fitchburg/patios) goes into the details."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We share the back yard with two tenants. Can the work be phased?",
+   "a": "Yes. A sensible order is drainage and the landings at the foot of each rear stair first, since those affect everyone, then the shared paths, and the sitting area last. Each phase is built to the final grades, so the next one joins it without tearing anything out."
+  },
+  {
+   "q": "Our house is near Monument Park. Does a back yard plan need review?",
+   "a": "Monument Park is the local historic district in [Fitchburg](/fitchburg), and its commission looks at exterior work seen from a public way. A front walk or wall inside the district should be checked first. A rear yard hidden from the street is often outside that interest, but ask the commission before materials are ordered."
+  },
+  {
+   "q": "Do you also plan yards in Leominster?",
+   "a": "Yes. Leominster is about five miles southeast, with the same snow and cold to design for. See [hardscape in Leominster](/leominster/hardscape)."
+  }
+ ],
+ "sources": "Snow load: 780 CMR 10th ed., Table 301.2(2). Units in structure and tenure: Census ACS 2020-2024 (B25024, B25003). Cold normals: NOAA RCC-ACIS, PRISM 1991-2020. District: MACRIS via MassGIS.",
+ "derived": {
+  "5519": "2314+3205"
+ },
+ "updated": "December 23, 2026"
+}

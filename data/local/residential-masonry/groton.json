@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Groton, MA: lime-set fieldstone under pre-1940 houses, brick veneer on 1980s and 1990s homes, and stoops on two-unit buildings.",
+ "answer": "In [Groton](/groton), 17 percent of houses were built before 1940 and the inventory dates 66 local buildings before 1800, many resting on fieldstone or brick set in lime. The [residential masonry](/services/residential-masonry) that comes up most in Groton is that old foundation and stoop on one side of town and the brick front of a 1980s or 1990s house on the other.",
+ "sections": [
+  {
+   "heading": "Foundations under the older houses",
+   "paragraphs": [
+    "A pre-1940 Groton house often sits on dry or lime-set fieldstone below grade, sometimes with a brick or cut-granite course above the soil line. The usual trouble is mortar washed out of the cellar joints, stones shifted where a downspout empties beside the wall, and parging that has cracked and holds moisture behind it. The repair is repointing with a lime-rich mortar that stays softer than the stone, resetting the loose pieces, and moving water away at grade so the wall stays drier.",
+    "Cement-heavy mortar, or a thick cement parge coat, on an old foundation usually makes things worse. It stops the wall from drying toward the cellar and drives moisture into the stone."
+   ]
+  },
+  {
+   "heading": "Federal and Greek Revival details",
+   "paragraphs": [
+    "Federal houses (83 records) and Greek Revival houses (81) are among the styles the inventory lists most, and both carry masonry worth keeping: granite steps and sills, brick end walls on some, and stone underpinning that shows above the ground. Inside the four local districts on the state list, the three numbered Groton districts and the Groton Inn, visible changes go before the town commission, so bring material samples and photos."
+   ]
+  },
+  {
+   "heading": "Brick veneer and two-unit stoops",
+   "paragraphs": [
+    "Most Groton houses are newer; the typical one dates to 1988. Brick on those homes is usually a veneer, tied to the frame with metal ties and drained by weep holes along the bottom course. When mulch or a raised patio covers the weeps, water stays behind the brick, and staining or loose brick near the base follows. Opening the weeps and keeping the soil below them is the first fix; rebuilding a section is the later one.",
+    "The census counts 196 homes in two-unit buildings and 77 in three- and four-unit buildings. Their front stoops and steps take more traffic, and a brick or concrete stoop usually cracks first where it meets the house. Resetting the top and flashing that joint keeps water out of the sill."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water seeps through our fieldstone cellar wall each spring. Is that a masonry problem?",
+   "a": "Partly. Repointing helps, but most of the water comes from outside grade, so gutters, downspouts and the slope of the soil are checked first. Then the joints are filled with a lime mortar that lets the wall breathe."
+  },
+  {
+   "q": "Can a brick front step be repaired, or does it need replacing?",
+   "a": "If its base is sound, loose brick and the cap can be reset. If the step has pulled away from the house or its footing has heaved, a rebuild on a footing below the 48-inch frost depth set by the state code is the lasting fix."
+  },
+  {
+   "q": "Do you handle chimneys too, and work in Westford?",
+   "a": "Yes. See [Groton chimney repair](/groton/chimneys), and for the town 7 miles east, [residential masonry in Westford](/westford/residential-masonry)."
+  }
+ ],
+ "sources": "Building age and structure types: Census ACS 2020-2024 (B25034, B25035, B25024). Pre-1800 count, styles, local districts: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

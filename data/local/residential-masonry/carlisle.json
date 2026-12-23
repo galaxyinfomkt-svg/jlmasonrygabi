@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Carlisle, MA: lime repointing for pre-1940 fieldstone foundations, and stoops, parging and brick on the town's 1960s to 1980s houses.",
+ "answer": "Residential masonry in [Carlisle](/carlisle) splits between two kinds of house: the 13 percent built before 1940, many standing on fieldstone laid in lime, and the larger stock from the 1960s to the 1980s, with poured or block foundations, brick fireplaces and a front stoop. A repair that suits one can harm the other.",
+ "sections": [
+  {
+   "heading": "The old house: soft mortar over stone",
+   "paragraphs": [
+    "The state inventory dates 60 Carlisle properties before 1800 and 135 more to the 1800s, and Federal, Greek Revival, Cape and Colonial houses all appear among the styles it records most. Houses of that age usually sit on a dry-laid or lime-pointed fieldstone foundation, often with a brick hearth and stack inside. The common mistake is repointing them with modern portland mortar. Hard mortar does not give with the stone and holds moisture in the wall, so the stone, or the soft old brick above it, takes the damage instead. Joints should get a lime-based mix, matched in color and tooled to the profile already there.",
+    "Inside the Carlisle Historic District, check with the commission before changing masonry that can be seen from a public way. Elsewhere in town the same matching rule simply protects the house."
+   ]
+  },
+  {
+   "heading": "The 1976 house: block, parging and brick veneer",
+   "paragraphs": [
+    "The Census puts the typical Carlisle home in 1976. On houses from those years the usual masonry calls are a stoop that has pulled away from the foundation, a cracked or peeling parge coat on exposed block, a brick front or fireplace face with open joints, and step treads that rock. Most are local repairs: grind and repoint the brick, strip the loose parging and apply a new coat, and rebuild a stoop on a footing below the frost line so it stops settling apart from the house.",
+    "Water usually explains the crack. Check gutters, where the downspouts empty and the grade along the wall before paying for a masonry fix, or the same crack returns."
+   ]
+  },
+  {
+   "heading": "Which pieces were original",
+   "paragraphs": [
+    "Postwar Traditional and Colonial Revival are the two styles the inventory records most often in Carlisle, 44 and 35 houses. A Colonial Revival house often carries a brick front, brick steps and a centre chimney; on a Postwar Traditional house the masonry is usually the chimney, the foundation and the entry steps. Knowing which parts are original helps decide whether to repair to match or rebuild. When the chimney is part of the job, see [chimney work in Carlisle](/carlisle/chimneys), and the [residential masonry guide](/services/residential-masonry) covers foundations and veneer in general."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "A few stones in our fieldstone basement wall are loose. Is that urgent?",
+   "a": "A few loose stones with dry soil behind them can be reset and repointed with lime mortar as ordinary upkeep. Bulging, water running through or soil spilling in mean the wall is moving and should be looked at soon. Avoid coating the inside face with cement, which traps the damp."
+  },
+  {
+   "q": "Can new brick be matched to a 1970s brick front?",
+   "a": "Often closely, rarely exactly. Brick from that period came in many blends, so the match is found by holding sample units against a clean patch of wall, and by matching the mortar color, which changes the look as much as the brick does."
+  },
+  {
+   "q": "Do you only work on old houses?",
+   "a": "No. In a town where 94 percent of homes are owner-occupied, most calls are routine upkeep on houses from the last 60 years: stoops, steps, parging and repointing. The estimate on site is free; call (617) 913-9845."
+  }
+ ],
+ "sources": "Year built and owner occupancy: US Census ACS 2020-2024 (B25034, B25035, B25003). Pre-1800 and 1800s properties, styles, local district: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,42 @@
+{
+ "meta": "Retaining walls in Harvard, MA: when a wall over 4 feet needs a permit, drainage for 47 inches of precipitation, and stone faces that match old fieldstone.",
+ "answer": "In [Harvard](/harvard), a [retaining wall](/services/retaining-walls) usually has two jobs: hold back a slope in a town that gets about 47 inches of precipitation a year, and look right beside old fieldstone on properties whose recorded history reaches back to 1668.",
+ "sections": [
+  {
+   "heading": "Height, permit and design",
+   "paragraphs": [
+    "Under 780 CMR, a retaining wall 4 feet tall or less, measured from the bottom of the footing to the top of the wall, needs no building permit unless it holds up a surcharge such as a driveway or a building. Taller walls need a permit and usually an engineered design. Measure from the footing, not from the lawn: a wall that shows 3 feet above grade with a foot buried is already at the limit.",
+    "Where the grade change is large, two shorter walls with a planted terrace between them often work better than one tall wall. Whether the upper wall counts as a load on the lower one is a question for the building official, so ask before the layout is fixed."
+   ]
+  },
+  {
+   "heading": "Water behind the wall",
+   "paragraphs": [
+    "Most retaining walls fail from water. Rain and snowmelt soak into the slope, freeze and push on the back of the wall. The defense is a zone of clean crushed stone behind the wall, a perforated drain at its base with an outlet to daylight, and filter fabric between that stone and the soil so fines do not clog it. Harvard's 133 frost nights and 31 days below freezing make that zone more important, because saturated soil swells when it freezes.",
+    "Block walls built without drainage often lean at the top and bulge in the middle. Fixing one means taking it down, adding the drain stone and a compacted base, and resetting the block."
+   ]
+  },
+  {
+   "heading": "Stone or block on an old property",
+   "paragraphs": [
+    "On a lot with old fieldstone walls, gray block can look out of place. A stone-faced wall, either dry-laid with drained backfill for low heights or a mortared face on a concrete core for taller ones, ties the new wall in with the old. Matching weathered stone to what is already on the property matters more than which method is chosen. Repairs to freestanding field walls are on [stone walls in Harvard](/harvard/stone-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our Harvard wall holds up the driveway. Does the 4-foot exemption apply?",
+   "a": "A driveway is a surcharge, so even a shorter wall below it may need a permit and a design. Ask the building department before work starts."
+  },
+  {
+   "q": "Why is water coming out through the face of our wall?",
+   "a": "Water is reaching the back of the wall and finding its own way out. A wall should drain through a pipe at its base, so wet joints on the face usually point to a clogged or missing drain."
+  },
+  {
+   "q": "Do you build retaining walls in Littleton?",
+   "a": "Yes. Littleton is 6 miles northeast of Harvard; see [Littleton retaining walls](/littleton/retaining-walls)."
+  }
+ ],
+ "sources": "Permit threshold: 780 CMR, Massachusetts building code. Precipitation and frost: NOAA PRISM, 1991-2020. Oldest inventory date: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,48 @@
+{
+ "meta": "Residential masonry in Hudson, MA: Queen Anne porch piers, two- and three-family foundations, raised ranch veneer and piers under manufactured homes.",
+ "answer": "Hudson has 749 homes in three- and four-unit buildings and 487 in two-unit ones, 14 percent of all housing, and 157 inventoried buildings date from the first half of the 1900s. Residential masonry in Hudson often means work on a multi-family house of that era, where one foundation, one set of stairs and one chimney serve several households.",
+ "sections": [
+  {
+   "heading": "The multi-family house from the early 1900s",
+   "paragraphs": [
+    "A two- or three-family house built in the first half of the 1900s usually stands on a brick or stone foundation with a concrete skim coat added later. The skim hides the real wall. When it bulges or falls away in sheets, the brick behind it is often soft and damp, and simply re-coating it seals the moisture in.",
+    "The better repair is to remove the loose coating, let the wall show where it is wet, fix the water at its source, and repoint or rebuild the brick in a mortar suited to it. Each unit tends to have its own penetrations through that wall for gas, water and electric service, and every one should be packed and sealed while the wall is open."
+   ]
+  },
+  {
+   "heading": "Queen Anne and Victorian porches",
+   "paragraphs": [
+    "Queen Anne is the most recorded style in Hudson, with 48 entries, and Victorian Eclectic follows at 33. These houses have wide porches on brick piers, often with lattice between them and a set of brick or stone steps to the street. Piers go out of plumb when the soil under them stays wet, usually because a downspout empties at the porch corner. Before rebuilding a pier, the drainage is moved; then the pier is taken down to a new footing and relaid in brick that matches."
+   ]
+  },
+  {
+   "heading": "Raised ranches and brick veneer",
+   "paragraphs": [
+    "The 1960s and 1970s built 29 percent of Hudson's homes, and the raised ranch with brick veneer on its lower level is one of their signatures. Look at the bottom course: if the weep holes are buried under mulch or the flashing has rusted through, water stays inside the veneer and stains the brick. Clearing the base, re-flashing a section and repointing the cracked joints keeps the wall dry."
+   ]
+  },
+  {
+   "heading": "Piers under manufactured homes",
+   "paragraphs": [
+    "The Census counts 308 manufactured homes in Hudson. Their block piers and the footings below them settle unevenly over time, and a home that has shifted shows it in doors that stick. Piers can be reset on new footings set below frost, and steps at the entry rebuilt to meet the door. The [residential masonry service page](/services/residential-masonry) describes the work in general; [retaining walls in Hudson](/hudson/retaining-walls) covers sloped lots, and the [Hudson page](/hudson) the town as a whole."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The cement coating on our foundation is peeling off. Should it be redone?",
+   "a": "First find out why. If the wall behind it is wet, a new coat will fail the same way. Fix the water, repair the brick or stone, then decide whether a breathable coating is needed."
+  },
+  {
+   "q": "Our porch pier is leaning. Can it be jacked back?",
+   "a": "A leaning brick pier is rarely pushed back into place. The porch is shored, the pier rebuilt on a sound footing, and the cause, usually water, corrected."
+  },
+  {
+   "q": "Do you work in Marlborough as well?",
+   "a": "Yes, see [residential masonry in Marlborough](/marlborough/residential-masonry), 3 miles south. Estimates are free at (617) 913-9845."
+  }
+ ],
+ "sources": "Units per building, manufactured homes and decades built: Census ACS 2020-2024. Building dates and styles: MACRIS via MassGIS.",
+ "derived": {"29": "19+10"},
+ "updated": "December 23, 2026"
+}

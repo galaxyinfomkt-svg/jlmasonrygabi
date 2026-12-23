@@ -1,0 +1,42 @@
+{
+ "meta": "Retaining walls in Leicester, MA: fieldstone terraces from the 1800s, block walls on 1950s lots, frozen soil at 980 feet and the 4-foot permit line.",
+ "answer": "The state inventory dates 162 Leicester properties to the 1800s and 12 to before 1800, the oldest to 1719, so some retaining walls on Leicester's hillside lots are farm terraces of dry fieldstone that predate the house beside them. JL Masonry repairs and rebuilds those walls, and the block and poured walls of later decades, on ground that sits frozen for long stretches each winter.",
+ "sections": [
+  {
+   "heading": "How frozen soil pushes a wall",
+   "paragraphs": [
+    "At 980 feet, Leicester has 44 days in an average year when the temperature stays below freezing. Wet soil behind a wall freezes and expands toward the open face, and in a long cold spell that pressure is held for weeks rather than released each afternoon. A wall with no drainage behind it takes the full push. That is why many leaning walls in town lean most at the top, where the frost reaches the soil first.",
+    "The cure is to keep water out of the soil right behind the wall. A rebuilt wall gets a zone of clean crushed stone behind it, a perforated pipe at the base wrapped in fabric, and an outlet that carries the water downhill. Heavy clay is kept away from the back of the wall. The [retaining wall service page](/services/retaining-walls) explains the failure signs and the build sequence."
+   ]
+  },
+  {
+   "heading": "The old fieldstone terraces",
+   "paragraphs": [
+    "Dry fieldstone retaining walls work by weight and by batter, a backward lean into the slope. When one bulges, it is usually because a few base stones have shifted or roots have pried the face apart. A bulged section is taken down to sound stone, the base stones are reset on a level, drained bed, and the wall goes back up with the same batter, its stones reused in their original order where possible. Adding mortar to a wall built dry often makes it worse, because the wall can no longer drain through its joints."
+   ]
+  },
+  {
+   "heading": "Walls on postwar lots",
+   "paragraphs": [
+    "About 17 percent of Leicester's homes went up in the 1950s, and lots graded then were often held with poured concrete or concrete block. Those walls are now old enough that weep holes have clogged and the face shows horizontal cracks. A wall that has moved outward at a crack, or that tips more each spring, should be replaced rather than patched. Under the state code, a wall more than 4 feet tall measured from the bottom of its footing needs a building permit and usually an engineered design.",
+    "Where the slope allows, replacing one tall wall with two lower ones set back from each other spreads the load. That is often the way to rebuild a failing postwar wall in a yard that also needs steps and a patio; see [hardscape in Leicester](/leicester/hardscape)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water seeps out of the bottom of our wall all spring. Is that bad?",
+   "a": "Water leaving at the base is a sign the drainage is working. Water coming through the face higher up, or soil washing out with it, means the drain is clogged or missing."
+  },
+  {
+   "q": "Our wall is near a brook. Is there anything to check first?",
+   "a": "Yes. Under the Wetlands Protection Act, work within 100 feet of a wetland or 200 feet of a perennial stream needs the local Conservation Commission's review before it starts."
+  },
+  {
+   "q": "Do you build retaining walls in Holden too?",
+   "a": "Yes. Holden is about 8 miles north of Leicester and is served from the same Woburn shop. The [Leicester page](/leicester) covers other work in town."
+  }
+ ],
+ "sources": "Inventory dates: MHC MACRIS via MassGIS. Freezing days: NOAA PRISM 1991-2020. Decade built: Census ACS 2020-24 (B25034). Permits: 780 CMR. Wetlands: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

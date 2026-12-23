@@ -1,0 +1,49 @@
+{
+ "meta": "Custom stonework in Dudley: outdoor kitchens on gas or propane, wood-fired ovens, piers framed for a 50 psf snow load, stone to suit old houses.",
+ "answer": "A custom stone feature in [Dudley](/dudley) has to stand through 141 frost nights in an average year, up to 156 in a cold one, and about 6 nights at zero or colder. Outdoor kitchens, fire features, piers and seat walls in Dudley are set on footings and capped against water before any finish stone is chosen.",
+ "sections": [
+  {
+   "heading": "Gas from the street or from a tank",
+   "paragraphs": [
+    "In Dudley, 786 occupied homes heat with utility gas from National Grid and 180 with bottled gas, so an outdoor kitchen can be fed either way. A house on the main can usually take a branch line from the meter; a house on oil, which heats 53 percent of homes, needs a propane tank for the grill. A gas fitter runs the line, and the masonry provides a sleeve through the base, a vented enclosure and a removable panel at the shutoff."
+   ]
+  },
+  {
+   "heading": "Households that already burn wood",
+   "paragraphs": [
+    "Wood is the main heat in 132 Dudley homes. A household with a woodpile often wants an outdoor fireplace or a wood oven rather than gas. Those need firebrick and refractory mortar inside, a solid hearth running forward, and a flue sized to the opening so smoke goes up instead of out. A fire pit ringed by a seat wall is simpler: a steel or firebrick liner inside a stone ring, with gravel and drainage below so it never sits full of water. The [custom projects page](/services/custom-projects) lists other features we build."
+   ]
+  },
+  {
+   "heading": "Snow on top of the work",
+   "paragraphs": [
+    "The state code sets Dudley's ground snow load at 50 psf. A pergola, roofed grill station or covered bar resting on masonry piers has to be framed for that load, and the piers carrying it go on footings below the 48-inch frost depth. Counters and caps get a slight pitch and an overhang so melt runs off instead of into the joints."
+   ]
+  },
+  {
+   "heading": "Matching the older houses",
+   "paragraphs": [
+    "The state inventory lists 71 Greek Revival and 64 Victorian Eclectic properties in Dudley, plus 11 Capes. Beside those, fieldstone or split granite fits; a smooth manufactured veneer reads as new. On a 1950s or 1960s house, which together account for 26 percent of homes, brick with a bluestone cap often ties the piece to the existing chimney or steps."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will a stone pizza oven crack in a Dudley winter?",
+   "a": "Not if it is built with firebrick, refractory mortar and an insulated dome under a weather shell, and kept covered. Most cracking comes from wet masonry heated too fast in spring, so the first fires of the year should be small."
+  },
+  {
+   "q": "Do driveway pillars get hit by the plow?",
+   "a": "They can. Setting piers back from the plowed edge and adding a granite curb stone in front of each one keeps the blade off the stone."
+  },
+  {
+   "q": "Do you build custom pieces in Leicester?",
+   "a": "Yes. Call (617) 913-9845 for a free on-site estimate. The [Dudley page](/dudley) covers the town, and [custom projects in Leicester](/leicester/custom-projects) covers the town 14 miles north."
+  }
+ ],
+ "sources": "Heating fuel and decade built: ACS 2020-2024 (B25040, B25034). Gas utility: MassGIS. Frost nights: PRISM via ACIS, 1991-2020. Snow load and frost depth: 780 CMR. Styles: MACRIS.",
+ "derived": {
+  "26": "14+12"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Concord, MA: block foundations and brick veneer on 1960s and 1970s houses, stoops and steps, and repair in kind on district homes.",
+ "answer": "Residential masonry in Concord covers two very different houses. About 29 percent of homes were built in the 1960s and 1970s, typically on poured or block foundations with brick veneer and concrete stoops. Another 23 percent predate 1940, and the state inventory lists 1,725 Concord properties. The same crew has to know both.",
+ "sections": [
+  {
+   "heading": "Block cellars and veneer from the 1960s and 1970s",
+   "paragraphs": [
+    "A concrete block foundation from that era tends to fail in one of two ways: a horizontal crack partway down the wall where soil pressure has pushed it in, or stepped cracks at the corners where one side has settled. The first can be a structural issue and should be measured over a season; the second is often old and stable, and can be repointed and sealed on the outside once the grade is pulled away from the wall.",
+    "Brick veneer on those houses is a single wythe tied to the wood frame, with a gap behind it. It only works if water in that gap can get out. We check for weep openings above the foundation and over windows, clear them where mortar droppings have plugged them, and repoint with a Type N mortar so the joint stays softer than the brick."
+   ]
+  },
+  {
+   "heading": "Stoops, steps and the front entrance",
+   "paragraphs": [
+    "A concrete stoop poured against a 1960s house often pulls away from the foundation, leaving a gap that fills with water and ice. Where the slab is sound, it can be reset or capped with bluestone; where it is hollow or cracked through, it is rebuilt on a footing at the 48-inch frost depth set by the state code. Granite steps on older houses usually just need to be lifted, rebedded and set back on a firm base."
+   ]
+  },
+  {
+   "heading": "Older houses and the district list",
+   "paragraphs": [
+    "On a house in one of Concord's local districts, such as Main Street or Church Street, repointing a foundation that faces the street or rebuilding front steps is visible exterior work, and the commission's view on it should be asked first. A written scope that matches the brick, the sand color and the joint profile is the usual starting point. Chimney work on those houses has its own page, [Concord chimneys](/concord/chimneys), since 1,791 homes in town still heat with oil and an oil flue needs its own inspection."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our block foundation has a white crust inside. Is it failing?",
+   "a": "Usually not. The crust is efflorescence, salt left behind as water moves through the block. It means moisture is getting in, so look first at gutters, downspouts and grading on that side of the house."
+  },
+  {
+   "q": "Can brick veneer be added to a house that has none?",
+   "a": "Yes, if the foundation has a ledge wide enough to carry it or one is added. Our other Concord work is on the [Concord page](/concord), and the [residential masonry guide](/services/residential-masonry) explains how veneer is tied back."
+  },
+  {
+   "q": "Do you work on houses in Carlisle?",
+   "a": "Yes. Carlisle is 5 miles north of Concord, on the same route from Woburn."
+  }
+ ],
+ "sources": "Decade built and pre-1940 share: US Census ACS 2020-2024 (B25034). Oil heat: ACS B25040. Inventory count and local districts: Massachusetts Historical Commission via MassGIS.",
+ "derived": {"29": "15+14"},
+ "updated": "December 23, 2026"
+}

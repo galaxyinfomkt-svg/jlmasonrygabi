@@ -1,0 +1,46 @@
+{
+ "meta": "Custom stonework in Douglas: outdoor kitchens on propane where no gas main runs, wood-fired features, footings for 33 freezing days, stone to suit the house.",
+ "answer": "In [Douglas](/douglas) the fuel question for an outdoor kitchen has a short answer: state utility maps show no gas company serving the town, and only 22 occupied homes report piped gas, so a built-in grill or burner here almost always runs on a propane tank. That, a town centre 613 feet up and a housing stock where 19 percent dates to the 1990s set the terms for one-off stonework.",
+ "sections": [
+  {
+   "heading": "Planning around the propane tank",
+   "paragraphs": [
+    "Bottled gas heats 588 Douglas homes, so many lots already have a tank and a delivery route to it. An island with a grill, a side burner or a gas fire table needs its own line from that supply, run and pressure-tested by a gas fitter. What the masonry has to provide is room: a sleeve through the base, a vented enclosure under the counter so any leaked gas escapes low, and a layout that keeps the tank, the regulator and the hose path clear of the cooking side. Choosing where the island sits is mostly choosing how long that line will be."
+   ]
+  },
+  {
+   "heading": "Wood-burning pieces",
+   "paragraphs": [
+    "Wood is the main heat in 120 Douglas homes, and owners who already split and stack their own often ask for a wood-fired feature instead: an outdoor fireplace with a working flue, a bread or pizza oven, or a firebox built into a seat wall. These need firebrick and refractory mortar wherever flame touches, a hearth that runs forward of the opening, and a flue tall enough to draw. Ordinary mortar inside a firebox crumbles after a few hot fires."
+   ]
+  },
+  {
+   "heading": "Footings for 33 freezing days",
+   "paragraphs": [
+    "The town centre averages 33 days a year that stay below freezing and 4 nights at or below zero, with 132 frost nights in an ordinary winter and up to 150 in a hard one. A heavy stone piece cannot float on a thin slab under that much frost. Pillars and fireplaces get a footing at the 48-inch frost depth the state code sets, and a kitchen island gets either the same or a reinforced slab on deep compacted stone that moves as one unit. Caps and counters overhang with a cut drip so water drops clear of the face."
+   ]
+  },
+  {
+   "heading": "A 1990s house or an older farmhouse",
+   "paragraphs": [
+    "Census data put the typical Douglas home at 1986. A house from those years usually pairs well with a cut-stone veneer over a block core and a thermal bluestone or granite top. The older houses call for something else: the state inventory lists 97 Greek Revival and 61 Federal properties in town, and beside one of those a fieldstone seat wall laid to look dry, or square granite posts with a plain cap, belongs more naturally. We set sample stones against the house before ordering anything."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the propane tank that heats the house also feed an outdoor kitchen?",
+   "a": "Often, if the tank is sized for both loads and the propane supplier agrees. The gas fitter and the supplier decide that; we build the masonry with the sleeve where they want the line."
+  },
+  {
+   "q": "We want a fire pit with a seat wall around it. Is that one job or two?",
+   "a": "One. The ring and the wall share a base, and building them together keeps the stone, caps and grades consistent. The [custom projects page](/services/custom-projects) shows the other features we build."
+  },
+  {
+   "q": "How do we get a visit in Douglas?",
+   "a": "Call (617) 913-9845 for a free on-site estimate. Douglas is 42 miles southwest of the Woburn shop. The [Douglas page](/douglas) covers the town, and [custom projects in Northbridge](/northbridge/custom-projects) covers the town 8 miles northeast."
+  }
+ ],
+ "sources": "Heating fuel and decade built: ACS 2020-2024 (B25040, B25034). Gas service: MassGIS utility layers. Freezing days: PRISM via ACIS, 1991-2020. Styles: MACRIS.",
+ "updated": "December 23, 2026"
+}

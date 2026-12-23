@@ -1,0 +1,41 @@
+{
+ "meta": "Stone walls in Danvers, MA: repairing walls older than 1800, walls on low wet ground 23 feet above sea level, and work in Glen Magna and Salem Village.",
+ "answer": "Danvers has 57 properties in the state inventory dated before 1800, the earliest to 1650, so some [stone walls](/services/stone-walls) in Danvers may have stood for more than two centuries. The town centre is only 23 feet above sea level and 4 miles from the coast, which means many of those walls sit on low, damp ground, and water does more harm to them than frost.",
+ "sections": [
+  {
+   "heading": "Walls on wet, low ground",
+   "paragraphs": [
+    "Danvers gets 48 inches of precipitation a year, and in low parts of a lot the soil under a wall can stay saturated for weeks in spring. A dry-laid fieldstone wall copes with that well, because water passes through its open joints. Trouble starts when the base stones sink unevenly into soft soil, the wall leans, and the cap stones slide off. Rebuilding a section means taking it down to the base, digging out the mud, setting a bed of crushed stone and relaying the largest stones at the bottom with a slight inward batter.",
+    "A mortared wall on the same ground needs weep openings at its base and a drained footing below, or water builds up behind it and pushes joints open. The 48-inch frost depth in the state code applies to mortared walls; dry-laid walls ride the ground and are simpler to reset."
+   ]
+  },
+  {
+   "heading": "Walls near a wetland",
+   "paragraphs": [
+    "Low ground often means a wetland, a brook or a marsh nearby. Under the Wetlands Protection Act, work within 100 feet of a wetland or 200 feet of a perennial stream falls under the Danvers Conservation Commission. Rebuilding an existing wall in place is often reviewed more simply than a new one, but the commission decides that, so ask before any stone is moved."
+   ]
+  },
+  {
+   "heading": "Districts and estate walls",
+   "paragraphs": [
+    "Glen Magna Estate, Holten House and the Salem Village Historic District are the town's local historic districts. Walls on those properties or along those streets are part of what the districts protect, so a rebuild should reuse the original stone, keep the wall's height, batter and cap style, and match the pointing on mortared sections with a lime-rich mix. New stone, if needed, should be the same type and weathered color; split granite looks wrong in a fieldstone wall, and the reverse is true too."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do sea breezes damage a stone wall 4 miles inland?",
+   "a": "Fieldstone and granite barely notice. Salt is harder on the mortar joints of a mortared wall, especially near a salted road, so those joints may need repointing sooner than the stone itself needs any work."
+  },
+  {
+   "q": "A wall on our lot line has partly collapsed. Who pays to fix it?",
+   "a": "That depends on the deed and on any agreement with the neighbor, not on the masonry. We can look at it with both owners and explain the repair. Our other Danvers work is on the [Danvers page](/danvers)."
+  },
+  {
+   "q": "Do you rebuild stone walls in Beverly?",
+   "a": "Yes. Beverly is 3 miles southeast of Danvers, and [Beverly stone walls](/beverly/stone-walls) has its own page."
+  }
+ ],
+ "sources": "Records before 1800 and oldest date: MHC inventory via MassGIS. Elevation, coast distance, precipitation: NOAA RCC-ACIS, PRISM 1991-2020. Wetlands rule: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

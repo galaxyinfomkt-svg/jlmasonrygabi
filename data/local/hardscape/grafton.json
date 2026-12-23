@@ -1,0 +1,42 @@
+{
+ "meta": "Hardscape in Grafton, MA: yard layouts for one-story ranch houses and 2000s lots, planned for hard winters and a 50 psf snow load. JL Masonry.",
+ "answer": "Ranch is the style the state inventory records most often in Grafton, 185 times, and a one-story house sitting close to the ground shapes a Grafton hardscape plan: doors near grade, short steps, and a yard where the patio, paths and planting all meet the house at almost the same height.",
+ "sections": [
+  {
+   "heading": "Laying out around a one-story house",
+   "paragraphs": [
+    "A ranch leaves little vertical room. The back door may be one step above the lawn, the front door two. A patio there has to stay below the sill, keep a strip of foundation visible above the finished surface, and still fall away from the wall. That rules out thick stone on a deep mortar bed in many cases and favors pavers or thin bluestone on a drained base.",
+    "The upside is that a ranch yard can be planned as one level surface flowing out of the house. A wide landing at each door, a patio that steps down once to the lawn, and paths that join the driveway at its grade make a layout with no tripping edges. Long, low seat walls can do the job of railings without blocking the view from the windows."
+   ]
+  },
+  {
+   "heading": "Lots from the 2000s",
+   "paragraphs": [
+    "Grafton's busiest building decade was the 2000s, 16 percent of homes, and those lots usually came with a builder's minimum: a concrete walk, a small patio or deck and a lawn graded just enough to pass. Adding a full hardscape later goes smoothest in phases that share one master grade plan, so the first phase does not have to be torn up for the second. Drainage and any walls come first, then the patio, then paths and planting beds.",
+    "The [hardscape guide](/services/hardscape) explains how grading, drainage and build order fit together."
+   ]
+  },
+  {
+   "heading": "Winters that vary hard",
+   "paragraphs": [
+    "Grafton's NOAA normals run from 114 frost nights in a soft winter to 156 in a severe one. Steps, piers and seat walls stand on footings taken to the state's 48-inch frost depth, and paved surfaces ride on a base that never holds water. The building code also gives [Grafton](/grafton) a 50 psf ground snow load, so the plan should mark a downhill place where shoveled snow can sit without melting back across the patio."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our ranch has a concrete slab right at the back door with no step. Can stone go on top?",
+   "a": "Only if there is height to spare under the sill, which on a ranch there usually is not. More often the slab comes out, the base is rebuilt a little lower, and the new surface is set so it pitches away from the house."
+  },
+  {
+   "q": "We cannot do the whole yard at once. What comes first?",
+   "a": "Anything that moves water or holds soil: regrading, drains and retaining walls. Those are disruptive and sit under everything else. A patio and paths follow on the finished grades, and planting comes last."
+  },
+  {
+   "q": "Do you plan yards in Upton?",
+   "a": "Yes. Upton is about five miles southeast; see [hardscape in Upton](/upton/hardscape), or the [Grafton patio page](/grafton/patios) for the paving itself."
+  }
+ ],
+ "sources": "Styles: Massachusetts Historical Commission MACRIS via MassGIS. Decade built: Census ACS 2020-2024 (B25034). Frost range: NOAA RCC-ACIS 1991-2020. Snow load: 780 CMR.",
+ "updated": "December 23, 2026"
+}

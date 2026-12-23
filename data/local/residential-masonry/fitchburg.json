@@ -1,0 +1,45 @@
+{
+ "meta": "Residential masonry in Fitchburg, MA: triple-decker porch piers, soft brick on Queen Anne houses, cellar chimney bases. JL Masonry of Woburn.",
+ "answer": "House masonry in Fitchburg leans old and multi-unit: the Massachusetts Historical Commission dates 493 Fitchburg buildings to the 1800s and 234 more to the first half of the 1900s, and 5,519 homes stand in buildings of two to four units. The brick and stone we are called to repair usually sit under porches stacked three high, in fieldstone cellars and on Queen Anne and Italianate fronts.",
+ "sections": [
+  {
+   "heading": "Three porches on one set of piers",
+   "paragraphs": [
+    "A three-family house carries its porches one above another, and all of that weight comes down on a few piers or a short wall at the ground. When one support drops or sheds its bricks, every floor above feels it: doors that bind, railings out of line, a gap opening where the porch meets the clapboards. The fix starts at the bottom. The stack is shored on posts, the failed pier is taken apart, a new footing goes in below frost, and the pier is relaid in brick or block. Fitchburg has 3,205 homes in three- and four-unit buildings, and on those the porch supports deserve a look every spring."
+   ]
+  },
+  {
+   "heading": "Soft brick on the Queen Anne fronts",
+   "paragraphs": [
+    "Queen Anne is the style recorded most often in Fitchburg, 113 times, with Victorian Eclectic at 68 and Italianate at 64. Houses of that period often show brick foundation walls above grade and brick fired far softer than anything made now. The rule for them is that the mortar has to give way before the brick does. A lime-rich mix or Type N, tinted to match and tooled to the old joint profile, keeps the faces intact. A hard cement repair drives the freeze damage into the brick instead, and a spalled face cannot be put back.",
+    "The full reasoning on foundations, veneer and stoops is on the [residential masonry page](/services/residential-masonry)."
+   ]
+  },
+  {
+   "heading": "The chimney base in an oil-heated cellar",
+   "paragraphs": [
+    "Fuel oil still heats 4,300 occupied Fitchburg homes and wood another 260. In those houses the masonry chimney works every week of the heating season, and its base in the cellar shows trouble early: a cleanout door that will not shut, damp brick, white salts on the face, loose mortar around the thimble. That is house masonry rather than roof work, and it is worth putting right before a liner or crown job higher up. Above the roofline, see the [Fitchburg chimney page](/fitchburg/chimneys).",
+    "On the exterior, Monument Park is the one local historic district in [Fitchburg](/fitchburg), so visible changes there go to its commission. Academy Street Educational, Crocker Field and Moran Square are on the National Register list."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our fieldstone cellar wall weeps water after storms. Is it failing?",
+   "a": "Some damp is normal; those walls were never built to be dry. What matters is whether stones are moving, joints have emptied out, or the wall bulges inward. Empty joints can be repointed from inside with lime mortar. A bulge or loose stones mean that section is taken down and relaid, and the grade outside is reshaped to send water away."
+  },
+  {
+   "q": "Can new brick match an old Queen Anne foundation?",
+   "a": "Usually closely. We look at salvaged brick first, then new brick chosen for size and color beside the old wall in daylight. The mortar color and joint shape matter as much as the brick itself."
+  },
+  {
+   "q": "Do you also work on houses in Lunenburg?",
+   "a": "Yes. Lunenburg is about four miles east of Fitchburg; see [house masonry in Lunenburg](/lunenburg/residential-masonry)."
+  }
+ ],
+ "sources": "Dated records, styles and districts: Massachusetts Historical Commission MACRIS via MassGIS. Units in structure and heating fuel: Census ACS 2020-2024 (B25024, B25040).",
+ "derived": {
+  "5519": "2314+3205"
+ },
+ "updated": "December 23, 2026"
+}

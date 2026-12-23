@@ -1,0 +1,43 @@
+{
+ "meta": "Stone walls in Hopkinton, MA: field walls on land settled from 1670, walls cut through by 1990s and 2010s subdivisions, and road walls in two districts.",
+ "answer": "Hopkinton has 32 inventoried buildings dated before 1800 and a recorded oldest of 1670, so some of the fieldstone walls on its old farmland may be as old as the houses beside them. Stone wall work in Hopkinton today often means repairing those old field lines where newer subdivisions ran driveways and lot lines through them.",
+ "sections": [
+  {
+   "heading": "Field walls inside newer lots",
+   "paragraphs": [
+    "The 1990s and 2010s together built 39 percent of Hopkinton's homes. On many of those lots, an old wall runs along the back or side line, with a gap where the driveway was pushed through, or a stretch that the excavator nudged and left leaning. These walls are dry-laid, a double face of field stones with smaller rubble in the middle, and they are repaired the same way they were built.",
+    "Closing a gap or rebuilding a run means pulling the loose stones, sorting them by size, and relaying from a firm base with the longest stones set through the wall to tie both faces together. Each course leans slightly inward. Stones found in the yard or under the topsoil usually match it most closely, since they came from the same ground."
+   ]
+  },
+  {
+   "heading": "Road walls in Hopkinton Center and Woodville",
+   "paragraphs": [
+    "A stone wall along the road in front of an old house is part of what a local historic district protects. Hopkinton has two on the state list, Hopkinton Center and Woodville. Rebuilding or cutting an opening in a wall visible from the street there comes before the district commission. Taking photos of the wall as it stands, with a tape measure in the picture, helps both the commission and the mason put it back as it was."
+   ]
+  },
+  {
+   "heading": "Building a new wall at 435 feet",
+   "paragraphs": [
+    "A new freestanding wall in Hopkinton has to handle 135 frost nights in an average year and 49 inches of precipitation. A dry wall copes by moving a little and settling back; it needs a trench of compacted crushed stone under the first course, wider than the wall, so water drains out of the base. A mortared wall needs a concrete footing below the frost line, because a rigid wall that heaves will crack instead of settling.",
+    "If the wall will hold back soil on its uphill side, it is a retaining wall and needs drainage behind it. The [stone walls service page](/services/stone-walls) explains wall types in general, and the [Hopkinton page](/hopkinton) has more about building in town."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who owns the old wall on our property line?",
+   "a": "That depends on your deed and plot plan, not on the mason. If the wall sits on the line, talk to the neighbour before any rebuilding, and agree on what is done and who pays."
+  },
+  {
+   "q": "Can stones be added to make our old wall taller?",
+   "a": "A dry wall can be raised a course or two if its base is wide enough. Going much higher means taking it down and rebuilding with a wider base."
+  },
+  {
+   "q": "Do you repair stone walls in Southborough?",
+   "a": "Yes, see [stone walls in Southborough](/southborough/stone-walls), 5 miles north of Hopkinton. Estimates are free; call (617) 913-9845."
+  }
+ ],
+ "sources": "Oldest dated building, pre-1800 count and districts: MACRIS (MassGIS). Decades built: ACS 2020-2024. Elevation, frost and rain: NOAA PRISM.",
+ "derived": {"39": "18+21"},
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,42 @@
+{
+ "meta": "Commercial masonry in Grafton, MA: brick in the Farnumsville and Fisherville districts, the Common, condo stone veneer, 50 psf snow. JL Masonry.",
+ "answer": "Commercial masonry in Grafton is small in scale and spread across town: 930 homes sit in buildings of five or more units and 1,178 are attached units, while the older commercial and multi-family brick stands in the Farnumsville and Fisherville National Register districts and around the Grafton Common Historic District.",
+ "sections": [
+  {
+   "heading": "Village brick in Farnumsville and Fisherville",
+   "paragraphs": [
+    "Masonry buildings in those two districts tend to show the same aging points. Lintels over doors and windows, often steel hidden behind the brick, rust and lift the courses above them. Stone or brick sills crack and let water into the wall below. Joints on the weather side wash out first. Old brick was made soft and laid in lime mortar, and repointing it with a hard modern mix shifts the freeze damage into the brick faces.",
+    "The repair sequence is the same on a small building as on a large one: stop the water at the top, fix the steel at the openings, then repoint with a mortar that matches the original. The [commercial masonry guide](/services/commercial-masonry) explains lintels and copings in more depth."
+   ]
+  },
+  {
+   "heading": "The Common and its commission",
+   "paragraphs": [
+    "Grafton Common is both a National Register district and the one local historic district in [Grafton](/grafton). For a building owner there, visible exterior changes, from new steps to a replaced storefront base, go to the local commission before work starts. Matching brick, mortar color and joint profile is usually what that review looks at."
+   ]
+  },
+  {
+   "heading": "Condominium complexes from the 2000s",
+   "paragraphs": [
+    "The 2000s were Grafton's largest building decade, 16 percent of homes, and many complexes from those years wear adhered stone veneer, the thin manufactured kind set in mortar over a frame wall. It looks like stone but behaves like a skin. When the weep screed at the bottom was left out, or the veneer was run down into the soil or mulch, water gets behind it and shows up as staining, loose units near the base and rot in the framing. Those repairs begin with removing the bottom courses to look.",
+    "Grafton's ground snow load is 50 psf, and on low flat roofs over entrances or garages, snow drifts sit against the masonry and feed water into it from above."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The stone veneer on our condo buildings is stained and loose near the ground. What is wrong?",
+   "a": "Almost always water behind the veneer, from a missing weep screed, missing flashing at a window or deck ledger, or veneer buried in soil. The bottom courses come off first so the wall can be inspected; then the drainage detail is corrected before the stone goes back."
+  },
+  {
+   "q": "Does work on a building in the Fisherville district need approval?",
+   "a": "Fisherville is a National Register district and is not on the state list of local districts, which is where design review usually comes from. Confirm with the town before starting, and plan a soft mortar for the old brick either way."
+  },
+  {
+   "q": "Do you work on commercial buildings in Westborough?",
+   "a": "Yes. Westborough is about six miles northeast; see [commercial masonry in Westborough](/westborough/commercial-masonry)."
+  }
+ ],
+ "sources": "Districts: Massachusetts Historical Commission MACRIS via MassGIS. Units in structure and decade built: Census ACS 2020-2024 (B25024, B25034). Snow load: 780 CMR 10th ed.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,49 @@
+{
+ "meta": "Commercial masonry in Clinton, MA: downtown storefront blocks, mill-era brick, parapets in drifted snow, and steps and walls on multi-unit rental property.",
+ "answer": "Commercial masonry in [Clinton](/clinton) is concentrated in old brick: the Clinton Central Business District and several mill complexes are on the National Register, and 45 percent of homes are rented. Much of the work in Clinton is for owners of storefront blocks, converted mills and apartment buildings rather than single houses.",
+ "sections": [
+  {
+   "heading": "Storefront blocks downtown",
+   "paragraphs": [
+    "A downtown block takes water from three directions: rain on the parapet, splash at the sidewalk and meltwater from the roof drains. The weak points are the coping, the brick over storefront openings where rusting steel pushes the masonry out, and the base course where salt from the walk climbs into the wall. A horizontal crack with bulging brick above a window usually means the lintel needs attention. The [commercial masonry service page](/services/commercial-masonry) explains that repair."
+   ]
+  },
+  {
+   "heading": "Mill-era brick needs a softer joint",
+   "paragraphs": [
+    "The Bigelow Carpet Mill, Lancaster Mills and the Clinton Wire Cloth Company district all date from the town's industrial years, and the state inventory dates 211 Clinton properties to the 1800s. On a long mill wall, start with a survey that maps the damage elevation by elevation, so the owner can budget the worst areas first. Joints get a mortar weaker than the brick, and spalled units are replaced with salvaged or closely matched brick. A cement-rich patch looks solid for a year or two and then moves the failure into the brick face."
+   ]
+  },
+  {
+   "heading": "Flat roofs in a snowy place",
+   "paragraphs": [
+    "The state code gives Clinton a flat-roof snow load of 35 psf and a design wind of 117 mph. Parapets around flat roofs sit in drifted snow, so they freeze wet more often than any other part of the wall, and Clinton averages 136 frost nights a year, as many as 157. Coping joints, through-wall flashing and the back face of the parapet, the side nobody sees from the street, get checked first."
+   ]
+  },
+  {
+   "heading": "Rental buildings and their entries",
+   "paragraphs": [
+    "With 1,639 homes in buildings of five or more units and 1,067 more in three- and four-unit buildings, routine commercial calls in Clinton are entry steps, stoops and site walls on rental property. No local historic district is on file for the town, but matching the original brick and joint still protects the building's value. Chimneys on those buildings are covered under [Clinton chimney work](/clinton/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can facade work go on while the shop stays open?",
+   "a": "Yes. Work is laid out in bays, with the entry kept open and protected, and the loudest cutting grouped so tenants can plan around it."
+  },
+  {
+   "q": "Where do matching bricks come from?",
+   "a": "Salvaged brick from the same building, from an interior wall or a closed opening, is the closest match. Otherwise samples are compared against a clean section of wall in daylight, and the mortar color is settled with test panels."
+  },
+  {
+   "q": "Is Hudson on your route?",
+   "a": "Yes. [Hudson commercial masonry](/hudson/commercial-masonry) is 6 miles east of Clinton, and Clinton is 27 miles west of the Woburn shop."
+  }
+ ],
+ "sources": "Tenure and units per building: US Census ACS 2020-2024 (B25003, B25024). Districts and 1800s count: MACRIS via MassGIS. Snow, wind: 780 CMR. Frost nights: NOAA, 1991-2020.",
+ "derived": {
+  "45": "100-55"
+ },
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,48 @@
+{
+ "meta": "Stone walls in Hudson, MA: 1800s farm walls cut by 1960s lots, dry-laid repairs, new fieldstone walls and the 100-foot wetland buffer.",
+ "answer": "Only 6 of the Hudson properties on the state inventory are dated before 1800, but 167 date from the 1800s, so most old stone walls in Hudson belong to the farm century that came after the colonial one. JL Masonry rebuilds those dry-laid walls, repoints mortared ones, and builds new fieldstone and granite walls on Hudson lots.",
+ "sections": [
+  {
+   "heading": "Farm walls inside a 1960s subdivision",
+   "paragraphs": [
+    "The 1960s put up 19 percent of the houses standing in Hudson today, and many of them went onto former fields. The builders usually kept the boundary walls and pushed through the interior ones, which is why a Hudson backyard can end in a long run of fieldstone that stops abruptly at the neighbour's driveway. Those walls are now well over a century old and were never built to sit beside a lawn mower, a sprinkler line or a row of shrubs planted against them.",
+    "Roots and soil heaped against one face are the two things that topple an old dry wall. The roots lift stones from below; the soil turns a freestanding wall into a retaining wall it was never meant to be. Before any stone is reset, it helps to pull the soil back so both faces are clear and to cut roots that have grown between the courses."
+   ]
+  },
+  {
+   "heading": "Resetting a fallen run",
+   "paragraphs": [
+    "A collapsed section is taken down to sound stone at each end, and the stones are laid out on the ground by size. The rebuild starts with the largest stones set in a shallow trench, and each course is laid so its joints break over the stones below. The two faces lean slightly toward each other, and long stones are set across the wall at intervals to tie the faces together. Hearting, the small stone in the core, is packed tight rather than left as loose fill.",
+    "Where stones have gone missing, matching fieldstone is found to fill the gap, chosen for color and weathering so the repair does not show as a bright patch. The [stone wall service page](/services/stone-walls) compares dry-laid and mortared walls in more detail."
+   ]
+  },
+  {
+   "heading": "Wet ground and the Conservation Commission",
+   "paragraphs": [
+    "Hudson receives about 48 inches of precipitation a year, and old field walls often run down to low, wet ground. Under the Wetlands Protection Act, work within 100 feet of a wetland or 200 feet of a perennial stream falls under the local Conservation Commission, so a wall near a swale or a brook should be checked before the first stone is moved. On wet ground a drained gravel bed under the first course keeps the base from sinking."
+   ]
+  },
+  {
+   "heading": "Walls beside the older houses",
+   "paragraphs": [
+    "Near the centre, where Queen Anne, Italianate and Greek Revival houses are common on the inventory, front walls were often mortared granite or fieldstone with a cap. Repointing those calls for a soft, lime-rich mortar so the joint wears before the stone does. A cement patch on an old mortared wall tends to crack along its edge after a few winters."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our wall has soil piled against one side. Is it still a stone wall or a retaining wall?",
+   "a": "Once it holds back soil, it behaves like a retaining wall and needs drainage behind it. Either the soil is removed so the wall stands free again, or the section is rebuilt as a retaining wall; see [retaining walls in Hudson](/hudson/retaining-walls)."
+  },
+  {
+   "q": "Can we open a gap in an old wall for a path?",
+   "a": "Yes. The wall is taken down to a clean end on each side, and each end is rebuilt with larger squared stones so it does not unravel. Keep the removed stone; it can fill gaps elsewhere in the run."
+  },
+  {
+   "q": "Do you work on walls in Bolton and Berlin as well?",
+   "a": "Yes. Bolton and Berlin are each about 4 miles from Hudson; see [stone walls in Bolton](/bolton/stone-walls). The [Hudson page](/hudson) covers other work in town."
+  }
+ ],
+ "sources": "Inventory dates and styles: MHC MACRIS via MassGIS. Decade built: Census ACS 2020-24 (B25034). Precipitation: NOAA PRISM 1991-2020. Wetlands: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

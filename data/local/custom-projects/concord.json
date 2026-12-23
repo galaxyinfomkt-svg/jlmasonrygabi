@@ -1,0 +1,42 @@
+{
+ "meta": "Custom stonework in Concord, MA: outdoor fireplaces and kitchens, entry piers for Colonial Revival and Four-square houses, fieldstone seat walls.",
+ "answer": "Concord has 412 Colonial Revival houses in the state inventory and 67 Four-squares, and a one-off piece of stonework here usually has to look as if it came with one of them. A [custom project](/services/custom-projects) in Concord, whether an outdoor fireplace, a pair of entry piers or a fieldstone seat wall, is designed around the house's brick or stone first and the feature second.",
+ "sections": [
+  {
+   "heading": "Outdoor fireplaces and wood fires",
+   "paragraphs": [
+    "Wood is the main heat in 43 Concord homes, and an outdoor fireplace follows the same rules as a good indoor one: a firebox lined with firebrick, a smoke chamber that narrows evenly to the flue, and a chimney tall enough to draw without blowing smoke across the terrace. We size the flue to the firebox opening and set the hearth on a footing taken to the 48-inch frost depth, since a fireplace that tips even slightly cracks at the throat.",
+    "Where a wood fire is not wanted, a gas fire feature or a grill island fits a house on one of the 3,477 gas accounts, with the line run by a gas fitter through sleeves we leave in the block."
+   ]
+  },
+  {
+   "heading": "Piers and gates in front of an old house",
+   "paragraphs": [
+    "Brick entry piers on a Colonial Revival lot usually repeat the house's own brick and are topped with a cut granite or cast cap. For a Four-square, plainer square piers in brick or split fieldstone suit the boxy lines of the house. If the address is in one of Concord's ten local historic district listings, such as American Mile or Hubbardville, piers at the street are a visible change and the district commission sees the design first.",
+    "Any light on a pier is fed by the Concord Municipal Light Plant, and the conduit is set in the core as the masonry rises so nothing is surface-mounted later."
+   ]
+  },
+  {
+   "heading": "Seat walls from local stone",
+   "paragraphs": [
+    "If a Concord yard has fieldstone in an old boundary wall or in a pile left from clearing, a seat wall built from that stone, with a flat bluestone or granite cap, ties a new terrace to the lot. Concord averages 48 inches of precipitation and 133 frost nights, so even a low wall stands on crushed stone and drains at its base. The [Concord stone wall page](/concord/stone-walls) covers repairs to the older walls themselves."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the outdoor fireplace share a chimney with the house?",
+   "a": "No. Each fireplace needs its own flue, and an outdoor unit is usually freestanding so it can move with the ground independently of the house."
+  },
+  {
+   "q": "Do we need a permit for an outdoor fireplace?",
+   "a": "Ask the building department; a masonry fireplace with a chimney is often treated as a structure. Our other services in town are on the [Concord page](/concord)."
+  },
+  {
+   "q": "We live in Lincoln. Is that in your area?",
+   "a": "Yes. [Lincoln](/lincoln/custom-projects) is 3 miles southeast of Concord, and Concord is 10 miles west of our Woburn shop."
+  }
+ ],
+ "sources": "Heating fuel counts: ACS 2020-2024 5-year, B25040. Styles and local districts: MHC MACRIS. Utility: MassGIS provider layers. Rainfall and frost nights: NOAA ACIS, 1991-2020.",
+ "updated": "December 23, 2026"
+}

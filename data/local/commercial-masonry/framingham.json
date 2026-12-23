@@ -1,0 +1,46 @@
+{
+ "meta": "Commercial masonry in Framingham, MA: 1960s and 1970s apartment complexes, parapets on Concord and Irving Squares, work around tenants. JL Masonry.",
+ "answer": "Framingham has 8,845 homes in buildings of five or more units, about 32 percent of its housing, so commercial masonry in Framingham is as much about apartment complexes as about storefronts. The older commercial brick sits in two National Register districts, Concord Square and Irving Square, where parapets, lintels and copings take the worst of the weather.",
+ "sections": [
+  {
+   "heading": "Garden apartments from the 1960s and 1970s",
+   "paragraphs": [
+    "Those two decades built 33 percent of Framingham's homes, and the multi-unit buildings from that period share a set of details: brick veneer over block or frame, steel angles over every window, concrete entry stairs with pipe railings, and block site walls at the edge of the parking lot. The most common failure is quiet. Railing posts set straight into concrete rust, swell and split the stair nosing around them. Steel lintels rust the same way, pushing up the brick course above and cracking it at the corners of the opening.",
+    "Repairs follow the steel: cut it free, clean or replace it, flash it, and relay the brick or recast the concrete around a sleeve that keeps water off the new post. Patching the concrete over rusted steel lasts one winter."
+   ]
+  },
+  {
+   "heading": "Parapets on the squares",
+   "paragraphs": [
+    "On an older downtown block the parapet is the wall that is exposed on both faces and on top. Its coping joints open, water runs down inside the wall, and spalled brick or loose mortar appears just under the roof edge. The code sets Framingham's flat-roof snow load at 35 psf, and snow drifted against a parapet melts into it all winter. With 25 days a year that never climb above freezing and 119 mph design wind, a parapet in Concord Square or Irving Square is worth checking at the coping before anything else.",
+    "The [commercial masonry guide](/services/commercial-masonry) explains copings, lintels and site walls in more depth."
+   ]
+  },
+  {
+   "heading": "Occupied buildings and the people in them",
+   "paragraphs": [
+    "Only 55 percent of homes in [Framingham](/framingham) are owner-occupied, so much of this work is for a manager, an owner who lives elsewhere or a condominium board. We plan the job by entrance: which door stays open, where tenants walk while a stair is out, where the debris chute and the mixer go, and when notices go up. On a mixed-use block, the storefront hours set the schedule as much as the weather."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The concrete around the railing posts on our entry stairs is breaking off. What is the repair?",
+   "a": "The posts are rusting inside the concrete and splitting it. The broken concrete is cut back, the posts are cut free and replaced or cleaned and coated, and the nosing is rebuilt with the new posts set in sleeves and sealed at the top so water cannot follow them down."
+  },
+  {
+   "q": "Our building is in Irving Square. Is exterior work reviewed?",
+   "a": "Irving Square and Concord Square are National Register districts. Neither is on the state list of Framingham local historic districts, which is where exterior review usually comes from, but confirm with the town before work begins. Either way, old brick gets a soft mortar matched to the original."
+  },
+  {
+   "q": "Do you work on commercial properties in Natick?",
+   "a": "Yes. Natick is about three miles east; see [commercial masonry in Natick](/natick/commercial-masonry)."
+  }
+ ],
+ "sources": "Units in structure, decade built, tenure: Census ACS 2020-2024 (B25024, B25034, B25003). Snow and wind: 780 CMR Table 301.2(2). Districts: MACRIS via MassGIS. Ice days: NOAA normals.",
+ "derived": {
+  "32": "8845/27918*100",
+  "33": "18+15"
+ },
+ "updated": "December 23, 2026"
+}

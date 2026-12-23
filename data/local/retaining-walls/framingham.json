@@ -1,0 +1,50 @@
+{
+ "meta": "Retaining walls in Framingham, MA: postwar poured concrete walls, dry fieldstone older than 1800, drainage for 48 inches of rain, wetland review. JL Masonry.",
+ "answer": "Framingham's oldest dated building goes back to 1662, and on the oldest lots a retaining wall in Framingham can be dry fieldstone laid long before anyone poured concrete. Most, though, were built between the 1950s and the 1970s, the three decades that put up 52 percent of the town's homes, and those are the poured concrete and early block walls now leaning at driveways and front yards.",
+ "sections": [
+  {
+   "heading": "Concrete walls poured with the house",
+   "paragraphs": [
+    "Builders of that period often formed a short concrete wall where the driveway cut into the slope or where the front yard met the sidewalk. Many were poured thin, with little steel and no drain behind them. After six or seven decades they show it: a vertical crack that has opened into a step, a top that has rotated toward the street, weep holes plugged solid, efflorescence streaking the face.",
+    "A cracked wall that has not moved can sometimes be kept: new weeps drilled, drainage dug in behind, a cap to keep water out of the top. One that has tipped is replaced. Segmental block, mortared stone over a concrete core, or granite are all workable, and the right pick depends on height and what sits above. The [retaining wall guide](/services/retaining-walls) sets out each one."
+   ]
+  },
+  {
+   "heading": "Fieldstone from before 1800",
+   "paragraphs": [
+    "The state inventory lists 56 Framingham buildings older than 1800, and stone walls on lots of that age were usually laid dry, without mortar, wider at the bottom and leaning back into the bank. When a section bellies or drops stones, it is taken down to sound courses and relaid by hand with the original stone, keeping that backward lean. Adding mortar to a dry wall to stop it moving backfires; it seals in the water the open joints used to let out."
+   ]
+  },
+  {
+   "heading": "Forty-eight inches of water behind the wall",
+   "paragraphs": [
+    "Framingham gets about 48 inches of precipitation a year, and every wall has to give that water a way out. Clean crushed stone fills the zone right behind the wall, a perforated pipe at the base carries water to a point where it daylights on your own property, and a layer of filter fabric keeps the soil from clogging the stone. Sending the outlet toward a neighbor's yard or onto the sidewalk is a conversation nobody wants later."
+   ]
+  },
+  {
+   "heading": "Close to a wetland",
+   "paragraphs": [
+    "Under the Wetlands Protection Act, work within 100 feet of a wetland or 200 feet of a perennial stream goes to the Framingham Conservation Commission before digging. If your yard backs onto water, raise that at the first visit to [Framingham](/framingham) so the timing is planned around it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our poured concrete wall along the driveway has a crack top to bottom. Is it failing?",
+   "a": "Not necessarily. Lay a level on each side of the crack. If both halves are still plumb and the crack is not widening, drainage and sealing may be enough. If one side leans or sits lower, the wall is moving and should be rebuilt."
+  },
+  {
+   "q": "Can mortar be added to a dry fieldstone wall to stop it moving?",
+   "a": "We advise against it. A dry wall stands because water drains through it and the stones can shift a little and settle. Mortar makes it rigid and wet, and it cracks in the first hard winter."
+  },
+  {
+   "q": "Do you build retaining walls in Holliston?",
+   "a": "Yes. Holliston is about five miles south; see [retaining walls in Holliston](/holliston/retaining-walls)."
+  }
+ ],
+ "sources": "Dated buildings: Massachusetts Historical Commission MACRIS via MassGIS. Decade built: Census ACS 2020-2024 (B25034). Rain: NOAA RCC-ACIS 1991-2020. Wetlands: M.G.L. c.131 s.40.",
+ "derived": {
+  "52": "19+18+15"
+ },
+ "updated": "December 23, 2026"
+}

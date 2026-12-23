@@ -1,0 +1,43 @@
+{
+ "meta": "Hardscape in Hopkinton, MA: replanning 1970s and 1980s yards, sloped lots, snow piles, buried lines and phased work across patio, walls and steps.",
+ "answer": "The 1970s and 1980s built 26 percent of Hopkinton's homes, 12 and 14 percent, and those yards are now on their second round of outdoor work. Hardscape in Hopkinton on such a lot is a redesign: deciding which of the original steps, walls and paved areas stay, which move, and how water and snow will travel across the finished yard.",
+ "sections": [
+  {
+   "heading": "An inventory of what is out there",
+   "paragraphs": [
+    "Walk the yard with a sketch and mark every hard surface and every grade change: the front stoop, the path to the drive, the back patio or deck footing, any timber or block wall, the edge of the driveway. Note which ones are level, which have tipped, and where water stands after a storm. On a forty- or fifty-year-old lot, the answer is often that the layout still works and only one or two pieces are failing; sometimes the whole flow of the yard is wrong for how the family uses it now.",
+    "That sketch is the base for a plan. Heights get fixed first, from the door thresholds down, then drainage, then materials. Picking stone before the levels are settled is how yards end up with a step too many or a patio that drains toward the house."
+   ]
+  },
+  {
+   "heading": "Where the snow goes",
+   "paragraphs": [
+    "Hopkinton's design ground snow load is 40 psf, and the town averages 135 frost nights. A plan that ignores winter tends to put a seat wall exactly where the shovel used to throw snow, or a lamp post in the plow's path. Leave a clear strip of lawn or gravel beside the drive and the main walk for piling, keep caps and lights back from it, and make sure the melt from those piles drains away from the new paving instead of across it."
+   ]
+  },
+  {
+   "heading": "Buried lines and phased work",
+   "paragraphs": [
+    "Massachusetts law requires a call to Dig Safe at 811 at least 72 hours before digging, weekends and holidays excluded. On an older lot, the private lines matter too: a sprinkler system, a feed to a garage or a lamp post, an old oil fill pipe. Owners know some of these; the rest show up when the ground is opened, so the plan should allow for small changes.",
+    "Many owners split the work over two or three seasons. That is fine if the order is right: walls and drainage first, because they set the grades; then the main paving; then lighting and planting beds. Lighting conduit should go under the paving in the first phase, even if the fixtures come later. The approach is laid out on the [hardscape service page](/services/hardscape); retaining work on its own is on the [Hopkinton retaining walls page](/hopkinton/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our yard slopes toward the house. Can hardscape fix that?",
+   "a": "Yes, and it should be the first thing addressed. Regrading, a low wall or a drain line can turn the water before any patio or walk goes in."
+  },
+  {
+   "q": "Can the old concrete stoop stay if we redo everything else?",
+   "a": "If it is level, sound and at the right height, it can stay, and new work can be set to meet it. A stoop that has dropped away from the door is better replaced in the same phase."
+  },
+  {
+   "q": "Do you also do hardscape in Ashland?",
+   "a": "Yes, see [hardscape in Ashland](/ashland/hardscape), 4 miles away. The [Hopkinton page](/hopkinton) covers the town as a whole; call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Snow load: 780 CMR, Table 301.2(2). Frost nights: NOAA PRISM. Dig Safe: M.G.L. c.82 s.40.",
+ "derived": {"26": "12+14"},
+ "updated": "December 23, 2026"
+}

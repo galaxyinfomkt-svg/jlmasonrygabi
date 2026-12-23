@@ -1,0 +1,42 @@
+{
+ "meta": "Chimneys in Hudson, MA: flues left idle by electric heat, gas appliances on old clay liners, Queen Anne chimney tops and snow at the roof line.",
+ "answer": "Electricity heats 1,811 occupied homes in Hudson, 22 percent, a share fed by the town's own Hudson Light and Power Department. Many Hudson chimneys on those houses no longer vent anything, and an idle chimney still takes on rain and frost, so the real choice is whether to reline it, cap it or take it down.",
+ "sections": [
+  {
+   "heading": "A chimney with nothing to do",
+   "paragraphs": [
+    "When a house switches from an oil or gas boiler to electric heat, the chimney goes cold. Without warm exhaust drying it out, the brick and the clay liner stay damp after every storm, and a crown that was already cracked lets water straight down the flue. Owners notice it as a musty smell in the basement, a stain on a ceiling near the stack, or flakes of tile at the cleanout.",
+    "There are three honest options. Keep it working by relining it for a future stove or fireplace. Cap it with a metal or stone cover that sheds rain but leaves an opening for air, and repoint what shows above the roof. Or take it down below the roofline, with the roof patched over, when nothing will ever use it again. Leaving it open and untended is the one choice that costs more later."
+   ]
+  },
+  {
+   "heading": "Gas on an old clay flue",
+   "paragraphs": [
+    "Gas is still the largest fuel in town at 62 percent of occupied homes, 5,216 of them. Gas exhaust is cooler and wetter than oil, and in an oversized clay flue it condenses before it reaches the top, wetting the mortar joints from inside. When a newer high-efficiency furnace vents through the wall, the water heater may be left alone on a flue far too big for it. A stainless liner sized to the appliance, installed to NFPA 211, fixes both problems."
+   ]
+  },
+  {
+   "heading": "Queen Anne tops and heavy snow",
+   "paragraphs": [
+    "The state inventory lists 48 Queen Anne buildings in Hudson, the most of any style, along with 33 Victorian Eclectic. Their chimneys are often tall, with corbelled or patterned brick at the top, and those projecting courses hold water and break first. Rebuilding them means copying the pattern course by course, from photos taken before demolition, in a brick and mortar that match.",
+    "Hudson's design ground snow load is 50 psf. Snow drifts against the uphill side of a chimney and melts slowly into the flashing there. A wide chimney should have a cricket, a small peaked roof behind it, so water is split around the stack. Step and counter flashing are cut into the mortar joints, not glued to the brick face. The [chimneys service page](/services/chimneys) covers crowns, liners and flashing in detail."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We converted to heat pumps. Do we still need to maintain the chimney?",
+   "a": "Yes, unless it is removed. A cold chimney takes in rain and frost without exhaust to dry it out, so the crown, cap and top courses still need upkeep."
+  },
+  {
+   "q": "Can a chimney be removed only above the roof?",
+   "a": "Yes. The stack is taken down below the roof deck and the roof is framed and shingled over. The part inside the house can stay if it is sound."
+  },
+  {
+   "q": "Do you work on chimneys in Stow?",
+   "a": "Yes, see [chimneys in Stow](/stow/chimneys), 4 miles northeast. The [Hudson page](/hudson) covers the rest of the town; call (617) 913-9845."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Utility: MassGIS provider layers. Styles: MACRIS. Snow load: 780 CMR Table 301.2(2).",
+ "updated": "December 23, 2026"
+}

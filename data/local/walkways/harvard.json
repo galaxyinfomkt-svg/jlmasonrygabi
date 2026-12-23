@@ -1,0 +1,44 @@
+{
+ "meta": "Harvard walkways: replacing the thin concrete front walk of a 1960s to 1980s house, matching brick or granite to older homes, built for long freezes.",
+ "answer": "Close to half of the houses in [Harvard](/harvard), 49 percent, went up in the 1960s, 1970s and 1980s, and the front walk that came with them was usually a thin concrete pour or a row of precast slabs dropped into the lawn. A Harvard walkway that replaces one of those has to ride through 31 days a year when the air stays below freezing all day, so the work we propose starts underground.",
+ "sections": [
+  {
+   "heading": "What sits under a forty-year-old walk",
+   "paragraphs": [
+    "Lift a panel of the original concrete and you rarely find much under it: a few inches of sand, sometimes just topsoil. Water collects in that layer, freezes, and pushes one panel above its neighbor. The result is the familiar lip at the bottom of the stoop that catches a toe every winter.",
+    "A new walk is dug out to firm ground, filled with crushed stone compacted in thin lifts, and held at the edges so the surface cannot creep sideways into the grass. It is also tipped slightly to one side. Snowmelt then drains off before evening instead of lying on the surface and turning to a sheet of ice by morning, which matters in a town that averages 133 frost nights and has recorded as many as 156."
+   ]
+  },
+  {
+   "heading": "Material that suits the front of the house",
+   "paragraphs": [
+    "Harvard's inventoried buildings lean colonial. The state survey lists 87 Colonial Revival properties and 39 each of Federal and Greek Revival, with the oldest dated 1668. A brick walk in a herringbone or basket weave pattern sits well in front of a Colonial Revival facade. Thick bluestone or split granite suits the plainer lines of a Federal or Greek Revival house. On a 1970s ranch or garrison, concrete pavers or a broom-finished concrete walk with a cut-stone border are both honest choices.",
+    "If the lot is inside the Harvard Common, Shaker Village or Fort Devens district, the walk you can see from the road is part of the streetscape. We bring samples and a simple plan so the district commission can look at the actual stone before anything is ordered."
+   ]
+  },
+  {
+   "heading": "Shovels, salt and the long cold",
+   "paragraphs": [
+    "Five nights in an average Harvard winter reach zero or colder, and the town takes in about 47 inches of precipitation a year. That combination is hard on any joint. Rock salt speeds the damage on brick faces and older concrete, so for a new brick or stone walk we suggest sand for traction and a plastic shovel blade rather than steel.",
+    "Joints between pavers can be filled with stone dust or a polymeric sand. The second resists washout and weeds better but needs a dry day to cure, so it is a fall or spring job rather than a late November one."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our walk runs to the driveway, not the road. Can we change the route?",
+   "a": "Yes. Most walks follow the path people actually take from the car. We can curve the walk to meet the driveway and still keep a short spur to the front steps, which matters for deliveries."
+  },
+  {
+   "q": "The old brick walk is heaving. Can the same bricks go back down?",
+   "a": "Usually most of them can. We lift the brick, set the sound pieces aside, rebuild the base and relay them. Broken or spalled bricks are replaced with a close match."
+  },
+  {
+   "q": "How far is Harvard from your shop?",
+   "a": "About 22 miles west of Woburn. Call (617) 913-9845 for a free look at the walk. Our [walkway service page](/services/walkways) explains materials in detail, the [Harvard page](/harvard) covers the town, and owners just south can read about [walkways in Bolton](/bolton/walkways). For the old walls along a lot line, see [stone walls in Harvard](/harvard/stone-walls)."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Styles, oldest date, local districts: MACRIS via MassGIS. Frost, ice days, zero nights, precipitation: NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {"49": "15+18+16"},
+ "updated": "December 23, 2026"
+}

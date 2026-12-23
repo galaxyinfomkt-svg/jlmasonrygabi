@@ -1,0 +1,43 @@
+{
+ "meta": "Holliston stone walls: dry-laid fieldstone boundaries from a town recorded back to 1660, how a slumped section is rebuilt, and when wetland rules apply.",
+ "answer": "Stone walls in [Holliston](/holliston) belong to a town whose state inventory begins in 1660, and many of them were stacked by hand as field boundaries long before the houses beside them were built. Repairing a Holliston stone wall usually means rebuilding a fallen run of dry-laid fieldstone with the same stones, the same width and the same lack of mortar.",
+ "sections": [
+  {
+   "heading": "How a dry wall stands",
+   "paragraphs": [
+    "A good dry-laid wall stands on balance and friction. Each stone sits on two below it, the faces lean in slightly toward the center, and long stones laid across the wall, called through stones, tie the two faces together. The small stones packed in the middle keep the faces from shifting. Nothing glues it, so water drains straight through.",
+    "Walls fall for a few reasons: a tree root pushes a face out, frost lifts the bottom course, or stones were carried off one at a time for other uses. Once a face bulges, the stones above lose their bearing and the wall slumps."
+   ]
+  },
+  {
+   "heading": "Rebuilding a fallen section",
+   "paragraphs": [
+    "We take the wall down to sound stone on each side of the collapse and sort the stones by size. The base is cleared and set on firm ground, sometimes with a bed of crushed stone where the soil holds water. Then the wall goes back up with the largest stones low, joints broken over each other, through stones at intervals and a cap course of flat stones on top.",
+    "Mortar should not be added to an old dry wall. It blocks the drainage and tends to crack off in the first winter, and in Holliston, which averages 139 frost nights, that crack comes quickly. If the wall has to be stiffer, for example beside a driveway, a new mortared wall with its own footing is the better choice."
+   ]
+  },
+  {
+   "heading": "Walls on the record and near water",
+   "paragraphs": [
+    "Holliston has 29 inventoried properties dated before 1800. Walls along those lots, and in the East Holliston and Thomas Hollis National Register districts, are often part of how the property is described. Keeping the original line and stone matters there.",
+    "Many old walls run along brooks and wet ground. Disturbing land within 100 feet of a wetland comes under the Massachusetts Wetlands Protection Act, and the Holliston Conservation Commission should hear about the work before stones are moved."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can stone from the collapsed section be reused?",
+   "a": "Almost always. Old fieldstone is weathered to match the rest of the wall, so we reuse it and add only what is missing."
+  },
+  {
+   "q": "Can you build a new wall that looks old?",
+   "a": "Yes, using weathered fieldstone and the same dry-laid method. Lichen and weather do the rest over the seasons that follow."
+  },
+  {
+   "q": "Do you work in Holliston?",
+   "a": "Yes, 24 miles from the Woburn shop. Call (617) 913-9845 for a free look at the wall. See the [stone walls page](/services/stone-walls), the [Holliston page](/holliston), and [stone walls in Medfield](/medfield/stone-walls) for the town to the east."
+  }
+ ],
+ "sources": "Oldest dated year, pre-1800 records, National Register districts: MACRIS via MassGIS. Frost nights: NOAA RCC-ACIS, PRISM 1991-2020. Wetlands: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

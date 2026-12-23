@@ -1,0 +1,43 @@
+{
+ "meta": "Concrete walks in Brookline, MA: shared walks for multi-unit buildings, aprons on 26-foot ground, and a mix chosen for 112 frost nights and 49 inches of rain.",
+ "answer": "Concrete walks in [Brookline](/brookline) take heavy daily use, since 26 percent of homes are in two- to four-unit buildings and 14,668 are in buildings of five or more units. A walk to a triple-decker or an apartment entry takes several households of traffic, deliveries and bins every day, and it is usually shared property.",
+ "sections": [
+  {
+   "heading": "Shared walks and who decides",
+   "paragraphs": [
+    "Just under half of Brookline homes, 47 percent, are owner-occupied, so the person who walks on the concrete is often not the person who pays for it. For a condominium, the walk between the building and the street is normally a common element, and the board signs the contract. For a rental, the owner does. It helps to sort that out first, along with whether the strip nearest the street belongs to the town, which sets its own rules and permit for work there.",
+    "On a shared walk, sequencing matters. Pouring half the width at a time, or building a temporary plank path, keeps an entrance open while the new concrete cures."
+   ]
+  },
+  {
+   "heading": "Low ground and water",
+   "paragraphs": [
+    "The town centre sits at 26 feet and averages 49 inches of precipitation a year. On low, level ground the hard part of a concrete walk is getting water off it. A walk pitched slightly toward the lawn, rather than toward the building, keeps meltwater from running to the foundation and from freezing at the door. At a garage apron, the slope runs toward the street, and a trench drain is worth considering where the drive dips toward the garage.",
+    "Older walks sometimes sit on cinders or loose fill. Where they do, we dig that out and replace it with compacted crushed stone so the new slab has an even, drained base under it."
+   ]
+  },
+  {
+   "heading": "The mix and the first winter",
+   "paragraphs": [
+    "Brookline averages 112 frost nights and 25 days that never get above freezing. Air-entrained concrete is the standard answer, with control joints cut at even spacing so cracks fall in the joints. In a local or National Register historic district, such as the Cottage Farm or Fisher Hill areas, a plain broom-finished concrete walk is usually the least controversial choice, though a change of material visible from the street may need review in a local district.",
+    "New concrete should stay free of deicing salt through its first winter. Sand gives traction without scaling the surface."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a cracked walk be patched instead of replaced?",
+   "a": "Individual panels can be cut out and replaced if the rest is sound. Patches troweled over a scaled surface tend to peel the next winter."
+  },
+  {
+   "q": "Is brick or bluestone an option instead of concrete?",
+   "a": "Yes, and on many older Brookline houses it is the original material. The [Brookline walkway page](/brookline/walkways) covers brick, bluestone and pavers."
+  },
+  {
+   "q": "How do we get an estimate?",
+   "a": "Call (617) 913-9845 for a free on-site estimate. The [sidewalk service page](/services/sidewalks) explains how a pour is built, and [Watertown sidewalks](/watertown/sidewalks), 4 miles northwest, has its own page."
+  }
+ ],
+ "sources": "Building size and tenure: Census ACS 2020-2024 (B25024, B25003). Elevation, rain, frost nights and freezing days: PRISM grid via NOAA RCC-ACIS, 1991-2020. Districts: MACRIS.",
+ "updated": "December 23, 2026"
+}

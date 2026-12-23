@@ -1,0 +1,51 @@
+{
+ "meta": "Residential masonry in Cambridge, MA: lime repointing and granite steps on pre-1940 houses, middle-decade concrete, and brick veneer on newer infill.",
+ "answer": "Residential masonry in [Cambridge](/cambridge) covers three very different kinds of house: the 47 percent built before 1940, a thin middle layer from the 1940s through the 1990s, and a newer wave in which 18 percent of homes date from the 2000s and 2010s. Each was built with its own mortar and its own details, so the repair method follows the age of the wall rather than the street it stands on.",
+ "sections": [
+  {
+   "heading": "Soft brick and granite trim on the older houses",
+   "paragraphs": [
+    "The state inventory records 677 Cambridge properties from the 1800s and 37 from before 1800, with 152 Greek Revival and 99 Italianate entries among its styles. Houses of that kind tend to carry granite steps, stone sills and lintels, and a brick or stone foundation laid in lime. The usual repairs are steps that have tipped toward the street, cracked sills that let water into the wall below, and foundation joints washed out where a downspout has emptied against them.",
+    "On a lime-laid wall the new mortar should be softer than the brick and stone around it. A tipped granite step is lifted, the support under it rebuilt, and the same stone set back level with a slight fall toward the front edge. Swapping old granite for poured concrete rarely looks right on these fronts."
+   ]
+  },
+  {
+   "heading": "The middle decades",
+   "paragraphs": [
+    "Building slowed after the war. The 1940s, 1950s and 1960s together added about 12 percent of today's homes, and the 1970s and 1980s another 16. Much of that stock is brick or block apartment construction with concrete stairs poured along with the building. Typical trouble on it includes spalled treads, railing posts that rusted and split the concrete around them, and block foundations whose parging has let go near grade."
+   ]
+  },
+  {
+   "heading": "Veneer on 2000s and 2010s buildings",
+   "paragraphs": [
+    "Brick on a recent house is often a veneer: a single layer tied to a framed wall with an air space behind it. That wall relies on flashing and weep openings at its base and above each window to let water back out. When veneer stains, cracks at a corner or shows damp inside, the cause is often a blocked weep or a flashing without end dams, and the fix is to open a few courses, correct the flashing and relay the brick. A clear coating on the face does not solve it."
+   ]
+  },
+  {
+   "heading": "Wet winters on a front stoop",
+   "paragraphs": [
+    "Cambridge sees about 25 days a year that never climb above freezing and only around 2 nights at or below zero, with 48 inches of precipitation. Saturated masonry freezing near the melting point, plus salt from the sidewalk, does most of the harm to steps and stoops here. Pitch every tread and landing so it sheds water, and keep downspouts from emptying beside the stairs."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "One granite tread on our front steps rocks. Is that a full rebuild?",
+   "a": "Usually not. The tread is lifted, the base under it is rebuilt and the stone is reset. Only a cracked or badly worn tread needs replacing, ideally with granite of a similar color and finish."
+  },
+  {
+   "q": "Can the brick on our newer building just be sealed to stop a leak?",
+   "a": "A sealer can trap water inside a veneer wall. Trace the path first through the weeps, the flashing and the joints around the windows. The [residential masonry service page](/services/residential-masonry) explains how a veneer wall drains."
+  },
+  {
+   "q": "What about the chimney on the same house?",
+   "a": "Shared stacks are covered on [Cambridge chimneys](/cambridge/chimneys), and [residential masonry in Somerville](/somerville/residential-masonry) covers the city 1 mile north. For an estimate at the house, call (617) 913-9845."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Styles and record dates: Massachusetts Historical Commission, MACRIS. Freezing days and precipitation: NOAA normals 1991-2020.",
+ "derived": {
+  "18": "8+10",
+  "16": "9+7"
+ },
+ "updated": "December 23, 2026"
+}

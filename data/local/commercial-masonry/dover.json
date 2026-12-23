@@ -1,0 +1,49 @@
+{
+ "meta": "Commercial masonry in Dover: a small stock of multi-unit and institutional buildings, Register grounds at Elm Bank, parapets under 120 mph design wind.",
+ "answer": "[Dover](/dover) has very little commercial building stock in the usual sense: 96 percent of its homes are single-family, and only 27 homes sit in buildings of five or more units. Commercial masonry in Dover means a short list of properties, such as the few multi-unit and attached buildings, the National Register grounds at Elm Bank and the Medfield State Hospital, and any shop or institutional building whose owner needs the work scheduled around the people using it.",
+ "sections": [
+  {
+   "heading": "Listed grounds and their masonry",
+   "paragraphs": [
+    "Elm Bank and the Medfield State Hospital are both National Register entries in the Dover records. Masonry on listed property, whether a brick wall, a granite stair or a retaining wall along a drive, is normally repaired to match: the same brick size and colour, a mortar matched in strength and tint to the original, and joints tooled the same way. If public money or a state permit is part of the project, the owner should confirm early whether any historical review applies."
+   ]
+  },
+  {
+   "heading": "Wind and snow on a flat roof",
+   "paragraphs": [
+    "The code gives Dover a design wind of 120 mph and a flat-roof snow load of 35 psf. On a commercial building, both land on the parapets and the chimney stack. A loose cap or an open coping joint lets water into the wall below every time snow melts against it. We check copings and caps first, reset them on a full mortar bed with through-wall flashing where it is missing, and anchor any metal cap so wind cannot lift it."
+   ]
+  },
+  {
+   "heading": "Oil boilers in larger buildings",
+   "paragraphs": [
+    "Oil heats 71 percent of occupied homes in Dover and utility gas only 8 percent. A larger building on an oil boiler sends wet, slightly acidic exhaust up a masonry stack, which needs a sound liner and a crown that sheds water. Brick flaking near the top of such a stack usually comes from that pairing, and the repair starts at the crown and liner rather than the face. The [commercial masonry page](/services/commercial-masonry) covers stacks, parapets and storefront brick."
+   ]
+  },
+  {
+   "heading": "Working around the people inside",
+   "paragraphs": [
+    "Dover counts 47 attached homes and 37 in buildings of three units or more. In occupied buildings, at least one entrance stays open throughout, debris is contained, and the masonry is staged in sections agreed with the owner before starting. Precipitation here averages 48 inches a year, so open wall sections are covered at the end of each day."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does repointing on National Register property need permission?",
+   "a": "A Register listing alone does not create local review, and the state inventory shows no local historic district in Dover. Matching the original mortar and brick is still the standard we follow on listed buildings."
+  },
+  {
+   "q": "Our parapet coping stones have shifted. Can they be reset instead of replaced?",
+   "a": "Usually. Sound copings are lifted, the bed is cleaned, flashing is added underneath, and the stones are relaid with tight, tooled joints. Cracked pieces are replaced in matching stone."
+  },
+  {
+   "q": "Do you take commercial work in Needham as well?",
+   "a": "Yes. Call (617) 913-9845 for a free on-site assessment. The [Dover page](/dover) covers the town, and [commercial masonry in Needham](/needham/commercial-masonry) covers the town 4 miles northeast."
+  }
+ ],
+ "sources": "Units and housing type: ACS 2020-2024 (B25024). Heating: B25040. Register listings: MACRIS via MassGIS. Wind and roof snow: 780 CMR Table 301.2(2). Precipitation: PRISM, 1991-2020.",
+ "derived": {
+  "37": "10+27"
+ },
+ "updated": "December 23, 2026"
+}

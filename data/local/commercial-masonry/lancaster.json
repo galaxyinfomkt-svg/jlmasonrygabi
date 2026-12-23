@@ -1,0 +1,42 @@
+{
+ "meta": "Commercial masonry in Lancaster, MA: small apartment buildings, village properties, Register-listed campuses, parapets under 35 psf roof snow.",
+ "answer": "Lancaster is a town of houses: 82 percent of its homes are single-family and only 83 sit in buildings of five or more units. Commercial masonry in Lancaster is therefore small and specific, from a three-unit building's front steps to brick repairs on a property inside one of the town's five National Register listings, and JL Masonry handles it from Woburn, 27 miles east.",
+ "sections": [
+  {
+   "heading": "Who owns the buildings",
+   "paragraphs": [
+    "The census counts 138 Lancaster homes in three- and four-unit buildings and 81 in two-unit houses. Many of those are older houses split into apartments, and their owners usually manage the property themselves. The masonry work on them is a mix of the residential and the commercial: front stairs and landings that several households use, foundation walls under an addition, and brick chimneys that may serve more than one unit.",
+    "For a rental, the order of work matters more than on a single home. Anything that affects a way out of the building, such as entry steps or a landing, should be done first and kept usable while it is being repaired. A written list of each item by priority lets an owner spread the rest over more than one season."
+   ]
+  },
+  {
+   "heading": "Campuses and listed properties",
+   "paragraphs": [
+    "Lancaster's National Register list includes the Center Village and North Village historic districts, Eastwood Cemetery, the Lancaster Industrial School for Girls and the Shirley Shaker Village. Properties of that kind are often run by a board or an institution, and the masonry on them can include brick buildings, granite foundations, boundary walls and gateposts. The state inventory dates 295 Lancaster properties to the 1800s, and brick from that century is softer than modern brick.",
+    "On those buildings the repair should match the original in brick size, color and joint shape, and the mortar should be softer than the brick so that the joint, not the face of the brick, takes the wear. A National Register listing does not by itself bring a local review, but owners of listed property usually want repairs that keep the record of the building intact. The [commercial masonry service page](/services/commercial-masonry) explains parapets, lintels and site work in more depth."
+   ]
+  },
+  {
+   "heading": "Flat roofs and parapets",
+   "paragraphs": [
+    "The state code gives Lancaster a flat-roof snow load of 35 psf, and snow on a flat roof piles against parapet walls and melts into their caps. With 29 days a year that never get above freezing, that water can stay frozen inside a loose coping joint for long stretches. Parapet caps, their joints and the flashing under them are the first place to look on any flat-roofed building in town, followed by the brick directly below, where staining and loose units show that water has been getting in."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a three-unit house a commercial job or a residential one?",
+   "a": "The masonry is the same either way. What changes is planning: tenants need safe access throughout, and the owner usually wants the work broken into a schedule. For work on the house itself, see [residential masonry in Lancaster](/lancaster/residential-masonry)."
+  },
+  {
+   "q": "Can you survey a whole property and give us a written list?",
+   "a": "Yes. The free on-site estimate can cover every masonry element on the property, marked by condition, so a board or an owner can decide what comes first."
+  },
+  {
+   "q": "Do you take commercial work in Clinton too?",
+   "a": "Yes. Clinton is 3 miles south of Lancaster and is served from the same Woburn shop. The [Lancaster page](/lancaster) covers the rest of the town."
+  }
+ ],
+ "sources": "Units per building: Census ACS 2020-24 (B25024). National Register listings and inventory dates: MHC MACRIS via MassGIS. Roof snow: 780 CMR Table 301.2(2). Freezing days: NOAA PRISM 1991-2020.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,43 @@
+{
+ "meta": "Retaining walls in Burlington, MA: replacing 1950s timber and block walls, segmental walls on 2010s lots, and drainage for 48 inches of yearly precipitation.",
+ "answer": "Retaining walls in [Burlington](/burlington) tend to come in two generations. The 1950s alone built 23 percent of the town's homes, and many of those yards still have their first timber or concrete block wall, while the 2010s added another 14 percent, on lots where a segmental block wall is the more likely kind.",
+ "sections": [
+  {
+   "heading": "The original wall behind a 1950s house",
+   "paragraphs": [
+    "Walls from the first building wave were commonly treated timbers stacked on the soil, or a few courses of hollow block without a footing or a drain. Timber rots from the bottom; the first sign is a soft, crumbling lower course and a wall that leans out at the base. Hollow block cracks along its mortar joints and pushes forward in one piece. Neither can be repaired well. The useful decision is what to replace it with and whether the yard can be regraded so the new wall is lower.",
+    "Replacing a timber wall in kind is rarely worth it. A segmental block wall, or a dry-stacked granite or fieldstone wall on a gravel base, will outlive several timber walls on the same spot."
+   ]
+  },
+  {
+   "heading": "Newer lots and the drain behind them",
+   "paragraphs": [
+    "Houses from the 2000s and 2010s, 23 percent of the stock combined, were often built on sites cut and filled to make room for a flat yard. Their walls fail for one main reason: water. Burlington's town centre averages 48 inches of precipitation a year and 130 frost nights, and saturated soil behind a wall weighs far more than dry soil, then expands when it freezes. A correctly built wall has a column of clean crushed stone right behind the block, a perforated pipe at the base with a real outlet, and fabric to keep the soil out of the stone.",
+    "If a newer wall is bowing, look at the outlet first. A buried or crushed pipe end is a common cause and sometimes the only one."
+   ]
+  },
+  {
+   "heading": "Height, driveways and the permit",
+   "paragraphs": [
+    "Under 780 CMR, a wall up to 4 feet tall measured from the bottom of the footing does not need a building permit unless it holds up a surcharge, such as a driveway, a parking area or a steep slope above it; anything taller needs a permit and usually an engineered design. Where a driveway runs along the top of a slope, the wall below it carries exactly that load. The code sets the ground snow load here at 50 psf, and plowed snow piled at the top of a wall adds weight and meltwater in the same spot."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a leaning wall be pushed back and braced?",
+   "a": "Not reliably. Bracing hides the movement for a while, but the pressure that moved it is still there. Rebuilding with drainage behind it is the repair that lasts."
+  },
+  {
+   "q": "Can a new wall reuse our old fieldstone?",
+   "a": "Often, if the stones are large and flat-bedded. Smaller round stone works for a garden edge but not for a wall that holds a bank."
+  },
+  {
+   "q": "How do we start?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; the Woburn shop is 3 miles away. The [retaining wall service page](/services/retaining-walls) covers design and drainage, and [Lexington retaining walls](/lexington/retaining-walls), 4 miles south, has its own page."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Precipitation and frost nights: PRISM grid via NOAA RCC-ACIS, 1991-2020. Permit height and snow load: 780 CMR, Table 301.2(2).",
+ "derived": {"23": "9+14"},
+ "updated": "December 23, 2026"
+}

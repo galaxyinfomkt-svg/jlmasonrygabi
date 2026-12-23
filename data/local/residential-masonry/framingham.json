@@ -1,0 +1,47 @@
+{
+ "meta": "Residential masonry in Framingham, MA: 1950s block foundations, granite and soft brick on 1800s houses, coal-era flues, two-family stoops. JL Masonry.",
+ "answer": "Residential masonry in Framingham splits into two eras. On one side stand the 457 Framingham buildings the Massachusetts Historical Commission dates to the 1800s, Italianate and Greek Revival among them; on the other are the block foundations, concrete stoops and brick veneer of the 1950s, the single decade that built 19 percent of the town's homes.",
+ "sections": [
+  {
+   "heading": "Cinder block and poured walls from the 1950s",
+   "paragraphs": [
+    "Postwar foundations in town are mostly hollow concrete block or poured concrete, and both tell you what they are doing if you read the cracks. A thin vertical crack in a poured wall is usually shrinkage and needs sealing, not alarm. A stair-step crack following the block joints points to settlement at one corner. A long horizontal crack partway up a block wall, especially with the wall leaning in, means soil pressure from outside, and that one calls for a structural look before any mortar is mixed.",
+    "Much of the cure is outside the wall: downspouts carried away, the grade rebuilt to fall from the house, and only then the repointing or parging. The [residential masonry guide](/services/residential-masonry) walks through foundations, veneer and stoops in more detail."
+   ]
+  },
+  {
+   "heading": "Granite and soft brick on the older houses",
+   "paragraphs": [
+    "Fifty-six Framingham buildings predate 1800 and 57 are recorded as Federal. Houses of that age and the Greek Revival and Italianate houses after them often sit on fieldstone below ground with dressed granite where the foundation shows. The granite lasts. The joints fail, and the fix is lime mortar packed deep and tooled to the old profile, never a smear of hard cement that traps water in the stone."
+   ]
+  },
+  {
+   "heading": "Thirty-three homes still on coal",
+   "paragraphs": [
+    "Census counts show 33 occupied Framingham homes heating with coal, alongside 5,678 on oil. Coal and oil both leave acidic deposits that eat the mortar in a flue from the inside, and the damage often shows first at the chimney base in the cellar: crumbling joints, a stained cleanout, loose brick at the smoke pipe. That part is house masonry. The roof end of the stack is on the [Framingham chimney page](/framingham/chimneys)."
+   ]
+  },
+  {
+   "heading": "Two-families and the Centre Common",
+   "paragraphs": [
+    "Framingham has 1,154 homes in two-unit buildings and 2,016 in three- and four-unit buildings. A shared front stoop or a porch pier under two households needs both owners to agree on the scope before work starts. Inside the Framingham Centre Common Historic District, one of the local districts in [Framingham](/framingham), changes to visible masonry go to the district commission first."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our block foundation has a horizontal crack about halfway up. Should we worry?",
+   "a": "Yes, enough to have it looked at. That pattern usually means the wall is being pushed from outside. Measure whether it leans and whether the crack is widening, and fix the water around the house first."
+  },
+  {
+   "q": "We live in the Saxonville district. Can we repoint without approval?",
+   "a": "Saxonville is a National Register district, and it is not on the state list of local historic districts, where exterior review normally comes from. Check with the town before work, and use a soft mortar matched to the old joints either way."
+  },
+  {
+   "q": "Do you take house masonry jobs in Sherborn?",
+   "a": "Yes. Sherborn is about four miles southeast; see [residential masonry in Sherborn](/sherborn/residential-masonry)."
+  }
+ ],
+ "sources": "Dated buildings, styles and districts: MACRIS via MassGIS. Decade built, units in structure, heating fuel: Census ACS 2020-2024 (B25034, B25024, B25040).",
+ "updated": "December 23, 2026"
+}

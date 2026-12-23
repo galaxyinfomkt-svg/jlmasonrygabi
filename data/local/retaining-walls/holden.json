@@ -1,0 +1,44 @@
+{
+ "meta": "Holden retaining walls: old fieldstone on farm-era lots, block and timber from the 1950s and 1960s, and drainage for 50 inches of yearly rain and snow.",
+ "answer": "Retaining walls in [Holden](/holden) hold back hill ground that takes about 50 inches of precipitation a year, and water pressure behind the wall, not the weight of soil alone, is what pushes most of them over. The town's state inventory reaches back to 1733, so a Holden retaining wall can be farm-era fieldstone on one lot and 1950s concrete block on the next.",
+ "sections": [
+  {
+   "heading": "Why walls lean",
+   "paragraphs": [
+    "A retaining wall fails from behind. Rain and snowmelt soak the soil it holds, and wet soil weighs more and pushes harder. In winter that water freezes and expands against the back of the wall. As the winters add up, the wall tips forward, the top row opens up, or a bulge appears near the bottom.",
+    "The cure is drainage. Behind a rebuilt wall we place a zone of clean crushed stone, a perforated pipe at the base that runs out to daylight, and a fabric between the stone and the soil so fines do not clog it. Taller walls also get layers of grid reinforcement laid back into the slope."
+   ]
+  },
+  {
+   "heading": "Fieldstone from the farm years",
+   "paragraphs": [
+    "The inventory lists 36 Holden buildings dated before 1800 and 199 from the 1800s. Around those older properties, walls were often built by stacking fieldstone against a bank without mortar. Dry-laid walls drain on their own through the gaps, which is why many still stand. When one slumps, it can usually be taken apart, given a stable base of crushed stone, and rebuilt with the same stones and a slight lean back into the hill.",
+    "Mortaring an old dry wall to stop it moving usually backfires. The mortar seals the drainage, water builds up behind it, and the wall cracks the next winter."
+   ]
+  },
+  {
+   "heading": "Block and timber from the subdivisions",
+   "paragraphs": [
+    "Houses from the 1950s, 1960s and 1970s make up 45 percent of Holden's homes, and many of those lots were graded with a short timber or block wall at the driveway or the back yard. Timber rots at the ground line. Block walls of that era were often laid without drainage stone or a footing below frost. Both are common replacements now, either with segmental concrete block on a compacted base or with stone.",
+    "Where a wall is near a stream, pond or wetland, work within 100 feet of the resource area comes under the Massachusetts Wetlands Protection Act and needs a filing with the Holden Conservation Commission before digging."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our timber wall is leaning. Can it be braced?",
+   "a": "Bracing a rotting timber wall buys little time. Once the posts and ties go soft at the ground line, replacing the wall with stone or block is the lasting fix."
+  },
+  {
+   "q": "Do we need an engineer?",
+   "a": "Taller walls and walls holding up a driveway, parking area or structure usually need an engineered design and a building permit. We tell you at the first visit if yours falls in that group."
+  },
+  {
+   "q": "How do we start?",
+   "a": "Call (617) 913-9845 for a free estimate; we drive out from Woburn, 37 miles east. See the [retaining walls page](/services/retaining-walls) for wall types, the [Holden page](/holden) for the town, and [retaining walls in Princeton](/princeton/retaining-walls) for the town to the north."
+  }
+ ],
+ "sources": "Precipitation: NOAA RCC-ACIS, PRISM 1991-2020. Oldest date and pre-1800 records: MACRIS via MassGIS. Decade built: Census ACS 2020-2024 (B25034). Wetlands: M.G.L. c.131 s.40.",
+ "derived": {"45": "20+13+12"},
+ "updated": "December 23, 2026"
+}

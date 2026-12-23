@@ -1,0 +1,44 @@
+{
+ "meta": "Concrete sidewalks in Framingham, MA: replacing postwar walks and aprons, shared walks at attached homes, concrete built for salt and ice days. JL Masonry.",
+ "answer": "Concrete in Framingham sees 25 days a year that never get above freezing and about four nights at or below zero, and nearly every one of them is a salt day. A new sidewalk or driveway apron in Framingham is poured for that: air-entrained concrete, joints cut where cracks would otherwise choose, and a proper cure before de-icer ever touches it.",
+ "sections": [
+  {
+   "heading": "Walks poured with the first houses",
+   "paragraphs": [
+    "The 1950s and 1960s built 37 percent of the town's homes, and many of their front walks are original. Age shows in a few ways. The surface scales, peeling in thin flakes where salt worked into concrete that had no entrained air. Small craters appear where stones near the top burst out. A panel next to the stoop drops because the soil dug out for the foundation and pushed back in was never compacted. Tree roots lift a panel at one end.",
+    "One sunken or lifted panel can often be cut out and replaced alone, doweled to its neighbors. When most of the walk is scaling, replacing the whole run gives a single finish and a single grade, which is the better result."
+   ]
+  },
+  {
+   "heading": "Aprons at the street",
+   "paragraphs": [
+    "The apron where a driveway meets the road takes the plow blade, the salt brine and the weight of every delivery truck. It wants a thicker slab than a walk, a solid compacted base, and a clean joint where it meets the street. Before planning one, ask the town whether the strip between the sidewalk and the road is public, since that can change who approves the work. The [sidewalk guide](/services/sidewalks) covers mix, finishing and curing in detail."
+   ]
+  },
+  {
+   "heading": "One walk, several doors",
+   "paragraphs": [
+    "Framingham has 1,369 attached homes and 2,016 in three- and four-unit buildings, where one walk often serves several entrances. The pitch has to carry water toward the lawn, not toward the next door, and the pour has to be staged so every household keeps a way in. A plank route or a pour done in halves usually solves it. On an association property, the board signs off on the layout and the finish before anything is formed."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What can go on a new walk in its first winter instead of salt?",
+   "a": "Plain sand for grip, and shovel early so snow is not packed into ice. Rock salt and other chlorides are hardest on young concrete, so hold off on them for the first season if you can."
+  },
+  {
+   "q": "Our walk has small craters where stones popped out. Can it be resurfaced?",
+   "a": "A thin topping over old concrete tends to delaminate in this climate. If the walk is otherwise sound and well pitched, the pops can be filled. If it is also scaling or sunk, a new pour lasts longer than a coat on top."
+  },
+  {
+   "q": "Can the front steps be replaced when the walk is?",
+   "a": "Yes, and it is a good moment, since the walk and steps then share one grade. See the [Framingham walkway page](/framingham/walkways), and the town overview at [Framingham](/framingham)."
+  }
+ ],
+ "sources": "Ice days and zero nights: NOAA RCC-ACIS, PRISM 1991-2020. Decade built and units in structure: Census ACS 2020-2024 (B25034, B25024).",
+ "derived": {
+  "37": "19+18"
+ },
+ "updated": "December 23, 2026"
+}

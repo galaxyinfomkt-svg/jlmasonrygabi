@@ -1,0 +1,43 @@
+{
+ "meta": "Concrete walks in Harvard, MA: driveway aprons, a 50 psf ground snow load, 5 nights a year at zero, and walks at district and multi-unit buildings.",
+ "answer": "With 86 percent of [Harvard](/harvard) homes single-family, most concrete [sidewalks](/services/sidewalks) in Harvard are private: the walk from the drive to the door and the apron where the drive meets the road. They have to stand up to a 50 psf ground snow load, plowing, and about 5 nights a year at zero or below.",
+ "sections": [
+  {
+   "heading": "Aprons and walks that meet the drive",
+   "paragraphs": [
+    "An apron takes car weight and plow strikes, so it is built thicker than a foot walk, about 6 inches with reinforcing, on compacted gravel. A walk carries only people and is usually about 4 inches. Where the two meet, an isolation joint lets each move on its own, and the surfaces meet flush so a shovel or blade does not catch an edge.",
+    "Plowed snow piled along a walk melts and refreezes across it for weeks. A slight cross slope toward the lawn side, away from the pile, keeps that meltwater off the surface."
+   ]
+  },
+  {
+   "heading": "Pouring for Harvard's cold",
+   "paragraphs": [
+    "The frost season here runs from 110 to 156 nights a year. Concrete is air-entrained so it can freeze wet without scaling, broom-finished for grip, and kept moist while it cures. A late-season pour needs insulated blankets on cold nights. New concrete should see sand, not salt, through its first winter; after that, a de-icer labeled for concrete is easier on the surface than rock salt.",
+    "Control joints are cut at regular spacing, roughly as far apart in feet as the slab is wide, so the cracks that concrete always makes as it shrinks fall in the joints instead of across the middle of a panel. A walk that curves gets extra joints at the bends, where stress gathers."
+   ]
+  },
+  {
+   "heading": "Multi-unit and district properties",
+   "paragraphs": [
+    "Harvard counts 168 homes in buildings of five or more units and 61 in three- and four-unit buildings. Walks there carry everyone's traffic, so the work is sectioned and each entrance keeps a usable route. In the Fort Devens, Harvard Common and Shaker Village districts, a walk that changes material or route where it can be seen from the road should be discussed with the commission.",
+    "Before an old walk is broken out, Dig Safe at 811 marks the gas, water and electric lines that may cross under it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a cracked apron be fixed without replacing the walk?",
+   "a": "Yes, if the walk is sound. The apron is sawcut at a joint, removed and repoured thicker, with a new isolation joint between it and the walk."
+  },
+  {
+   "q": "Would a stone walk suit an older Harvard house better than concrete?",
+   "a": "On many pre-1940 houses, bluestone or granite fits the period better. A stone front walk is built on the same drained base as a patio; see [patios in Harvard](/harvard/patios)."
+  },
+  {
+   "q": "Do you pour walks in Bolton and Boxborough?",
+   "a": "Yes. Bolton is 5 miles south and Boxborough 3 miles east; see [Boxborough sidewalks](/boxborough/sidewalks)."
+  }
+ ],
+ "sources": "Housing types: ACS 2020-2024 (B25024). Snow load: 780 CMR Table 301.2(2). Frost range and zero-degree nights: NOAA RCC-ACIS, PRISM grid.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,42 @@
+{
+ "meta": "Commercial masonry in Danvers, MA: apartment and condo brick 4 miles from the coast, salt on parking-lot walls, and work inside the Salem Village district.",
+ "answer": "Danvers has 2,759 homes in buildings of five or more units, about 24 percent of its housing, so commercial masonry in Danvers often means apartment and condominium buildings as much as storefronts. Those buildings stand 4 miles from salt water at 23 feet of elevation, which puts salt, wet brick and corroding steel at the top of every inspection.",
+ "sections": [
+  {
+   "heading": "Salt from two directions",
+   "paragraphs": [
+    "Sea air carries salt inland on wet days, and plows and salt spreaders add far more at ground level every winter. On a brick apartment block the result shows in two places: white bloom and spalling brick at the base of the walls along the parking lot, and rust stains below balcony rails and window lintels higher up. Repointing alone does not stop either. At grade, the fix is to lower the soil or paving below the first brick course, add a splash band of granite or concrete if needed, and rebuild the damaged brick with units that match.",
+    "Above the windows, steel lintels on older buildings rust and expand, cracking the brick at their ends. They should be exposed, cleaned or replaced with galvanized steel, flashed and rebuilt. The [commercial masonry guide](/services/commercial-masonry) covers that work step by step."
+   ]
+  },
+  {
+   "heading": "Snow and wind on flat roofs",
+   "paragraphs": [
+    "Under 780 CMR, the flat-roof snow load in Danvers is 30 psf and the design wind speed is 118 mph. Parapet walls on a flat roof get both: snow drifts against them and melts into the coping joints, and wind works loose any coping that was only set in mortar. We check that copings are anchored, that the through-wall flashing under them is intact and lapped, and that roof drains near the parapet still work before repointing the face below."
+   ]
+  },
+  {
+   "heading": "Older property in the districts",
+   "paragraphs": [
+    "Danvers has three local historic districts, the Salem Village Historic District, Glen Magna Estate and Holten House, and the State Lunatic Hospital at Danvers is on the National Register. Commercial or institutional buildings inside a local district need commission review for visible masonry changes. Electric work tied to the masonry, such as lighting or sign power, goes through the Danvers Electric Division, the town's own utility, and is coordinated by the owner's electrician."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our condo board wants a long-range facade plan. Can you help with that?",
+   "a": "Yes. We walk each building, note brick, joint, lintel and coping condition by elevation, and list the repairs in order of urgency so the board can plan them across several budgets."
+  },
+  {
+   "q": "Should we seal the brick after repointing near the coast?",
+   "a": "Only with a breathable water repellent, and only after the new mortar has cured. A film-forming sealer traps moisture and salt inside the brick and can make spalling worse. Our other services in town are on the [Danvers page](/danvers)."
+  },
+  {
+   "q": "Do you work on commercial buildings in Peabody?",
+   "a": "Yes. Peabody is 3 miles south of Danvers, and [Peabody commercial masonry](/peabody/commercial-masonry) has its own page."
+  }
+ ],
+ "sources": "Five-plus unit homes: Census ACS 2020-2024 (B25024). Coast distance and elevation: town fact sheet. Snow and wind: 780 CMR Table 301.2(2). Districts: MACRIS. Electric utility: MassGIS.",
+ "derived": {"24": "2759*100/11536"},
+ "updated": "December 23, 2026"
+}
