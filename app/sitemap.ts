@@ -3,7 +3,6 @@ import { cities } from "@/lib/cities";
 import { blogPosts } from "@/lib/blog";
 import { cityServiceMeta, serviceMeta } from "@/lib/service-meta";
 import { site } from "@/lib/site";
-import { isKeptCityService } from "@/lib/indexacao";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -81,7 +80,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // City × Service combos (the programmatic SEO bulk)
   for (const c of cities) {
     for (const s of cityServiceMeta) {
-      if (!isKeptCityService(c.slug, s.slug)) continue;
       entries.push({
         url: `${base}/${c.slug}/${s.slug}`,
         lastModified: now,
