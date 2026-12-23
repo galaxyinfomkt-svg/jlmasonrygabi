@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Newton, MA: stone bases on Shingle Style and Queen Anne houses, postwar ranch foundations, two-family entries and district review.",
+ "answer": "Newton's inventory lists 367 Shingle Style buildings and 798 Queen Anne, two styles that often set the house on a visible base of fieldstone or brick. Residential masonry in Newton therefore starts with the part of the foundation people can see, and with knowing whether the house sits in one of the city's six local historic districts.",
+ "sections": [
+  {
+   "heading": "Stone bases above grade",
+   "paragraphs": [
+    "On a Shingle Style or Queen Anne house the foundation frequently rises a few feet out of the ground in rubble stone or brick, sometimes carried up as porch piers. That exposed base takes rain off the roof, splash from the beds and frost from both sides. Typical faults are open joints on the weather side, a stone that has slipped near a downspout, and old cement patches that have cracked off and taken stone faces with them. We rake out the failing joints, reset loose stones and repoint with a lime-rich mix tinted to the original, so the base keeps its look and can still dry.",
+    "In Auburndale, Newtonville, Newton Upper Falls and the other local districts, visible changes to a foundation, porch or steps usually need the district commission's review, so the owner checks with the city first. We match stone, mortar color and joint profile in any case."
+   ]
+  },
+  {
+   "heading": "Ranch and postwar block",
+   "paragraphs": [
+    "The city's other large group is younger. Postwar Traditional (704) and Ranch (522) are the third and fourth styles in the inventory, and the 1950s alone built 12 percent of today's homes. Those houses sit on block or poured concrete, and the work changes: cracked block at a garage corner, a basement window well that collects water, a concrete stoop that has dropped. With 127 frost nights a year, water that gets into a block core freezes there, so drainage and grading come before mortar. The [residential masonry service page](/services/residential-masonry) shows how we judge whether a crack is still moving."
+   ]
+  },
+  {
+   "heading": "Two-families and new work",
+   "paragraphs": [
+    "Newton has 5277 homes in two-unit buildings and 1703 in three- and four-unit buildings, often with a shared front stair and a foundation that serves both owners. Repairs there are agreed between owners before work begins. Since January 2024 the city has followed the specialized energy code, so brick or stone veneer on an addition is detailed with air space, ties and flashing that suit the newer wall.",
+    "More about the city is on the [Newton page](/newton), and the town to the south is on [Needham residential masonry](/needham/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Old cement patches are falling off our stone foundation. Should all of them come off?",
+   "a": "The loose ones, yes. Cement that still holds tight can stay until it fails, because forcing it off may take the stone face. The joints behind are repointed with a softer lime mix."
+  },
+  {
+   "q": "Does a foundation repair in a Newton local historic district need approval?",
+   "a": "If the change is visible, usually yes. Ask the city what review applies before the work is scheduled, and bring photos of the existing masonry."
+  },
+  {
+   "q": "Our ranch has a crack at the garage corner. Is it structural?",
+   "a": "Corners crack when soil settles or gets wet under one footing. Mark the ends, date them and watch through a winter. Growth, or one side shifting past the other, calls for a closer look."
+  }
+ ],
+ "sources": "Styles and local districts: MACRIS via MassGIS. Decade and unit counts: Census ACS 2020-2024 (B25034, B25024). Frost: NOAA RCC-ACIS 1991-2020. Code: Mass. DOER adoption list.",
+ "updated": "December 23, 2026"
+}

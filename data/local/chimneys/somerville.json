@@ -1,0 +1,48 @@
+{
+ "meta": "Somerville chimney repair for two- and three-family stacks, Second Empire and Queen Anne brick, condo decisions and its local historic districts.",
+ "answer": "Only 10 percent of Somerville homes are single-family houses, so most chimneys in the city rise from a two-family or a three-decker and serve more than one household. JL Masonry repairs Somerville chimneys with that in mind: one stack, several flues, often several owners, and brick that in 59 percent of homes was laid before 1940.",
+ "sections": [
+  {
+   "heading": "Who decides about a shared stack",
+   "paragraphs": [
+    "With 34 percent of homes owner-occupied, many Somerville chimneys belong to a condo association or a landlord rather than the person who notices the leak. A cracked crown on a two-family is a common-area repair in most condo documents, and the quote has to make sense to every unit. We write it flue by flue: which unit each flue serves, what is connected to it, and whether it needs a liner, then the crown, cap and flashing that everyone shares. That way the association can see what is a shared cost and what belongs to one unit.",
+    "Electric heat in 6,905 homes and gas in 70 percent of them means that on a typical older building one flue is live, one has been abandoned and one may connect to a basement water heater. The abandoned flue still needs a cap."
+   ]
+  },
+  {
+   "heading": "Mansards, brackets and tall stacks",
+   "paragraphs": [
+    "MACRIS lists 168 Queen Anne, 155 Second Empire and 150 Italianate properties in Somerville. Second Empire chimneys often climb through the slate face of a mansard roof, which makes the flashing long and awkward, with a steep lower slope and a nearly flat upper deck. Queen Anne stacks can carry corbelled bands and panels. On both, the brick is usually soft, and repointing should use a lime-rich mortar softer than the brick so the joint takes the wear.",
+    "On tight lots, staging has to stay within the owner's lot or have the neighbor's consent; we plan the setup before the job is scheduled."
+   ]
+  },
+  {
+   "heading": "Mild cold, wet brick",
+   "paragraphs": [
+    "Somerville averages 99 frost nights a year and 1 night at or below zero, milder than the towns farther inland. Frost still does damage, but here moisture is the bigger story: 49 inches of precipitation a year and condensate from gas appliances venting into big unlined flues. That condensate is acidic and eats tile joints and mortar from inside, so the face of the stack can look sound while the core is failing. A camera inspection settles the question. The [chimney guide](/services/chimneys) explains liners and inspection levels."
+   ]
+  },
+  {
+   "heading": "Local districts",
+   "paragraphs": [
+    "The state list names local historic districts across Somerville, Bow Street and East Somerville among them, and the National Register adds Spring Hill and Mount Vernon Street. Inside a local district, a visible chimney change goes to the historic commission first."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our condo association wants one quote for the chimney. Can you split it by unit?",
+   "a": "Yes. The quote lists each flue and the unit it serves, then the shared items: crown, cap, flashing and brick above the roof. The [Somerville page](/somerville) covers stoops and walks on the same buildings."
+  },
+  {
+   "q": "Our chimney goes through a mansard roof. Is that harder to flash?",
+   "a": "It takes more care. The flashing has to follow the steep lower slope and turn onto the upper deck, and the slate around it is fragile. Counterflashing let into the mortar joint is the durable fix."
+  },
+  {
+   "q": "Do you work in the neighbouring cities?",
+   "a": "Yes. [Cambridge chimneys](/cambridge/chimneys) are 1 mile south, with the same mix of old brick and shared buildings."
+  }
+ ],
+ "sources": "ACS 2020-2024 B25024 (units in structure), B25003 (tenure), B25040 (fuel); MACRIS styles and district lists via MassGIS; NOAA RCC-ACIS normals 1991-2020.",
+ "updated": "December 23, 2026"
+}

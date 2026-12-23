@@ -1,0 +1,44 @@
+{
+ "meta": "Concrete sidewalks in Milford, MA: about 114 nights a year that freeze then thaw, attached homes with one shared walk, and older frontage near Prospect Heights.",
+ "answer": "Milford's town centre records about 137 frost nights a year but only 23 days that stay below freezing, so a concrete walk there goes through roughly 114 freeze-and-thaw swings each winter. JL Masonry builds [concrete sidewalks](/services/sidewalks) in Milford with an air-entrained mix and a finish chosen to survive them.",
+ "sections": [
+  {
+   "heading": "What 114 swings do to a slab",
+   "paragraphs": [
+    "Each swing pulls water into the top of the concrete and then freezes it there. Over a few seasons a weak surface lifts off in thin scales, beginning where salt brine sits longest: at the bottom of the steps, along the shoveled edge and in any low spot that holds a puddle. The base for a new walk is graded so there is no low spot, the concrete carries entrained air, and the surface gets a light broom finish rather than a hard steel trowel that seals water into a thin, weak skin.",
+    "Milford's frost range runs from 120 to 158 nights, with about 4 nights at zero or below. Those numbers favor a slab that is cured slowly under a cover and kept away from deicing salt through its first winter."
+   ]
+  },
+  {
+   "heading": "Attached homes and the shared walk",
+   "paragraphs": [
+    "Census counts put 1,005 Milford homes in attached buildings such as townhouses and side-by-side duplexes, and 1,628 in buildings of five or more units. On those properties one walk often leads to two or three doors, and it may belong to a condo association rather than to the people who walk on it. Repairs come out cleaner when the association decides the full scope at once, so the new panels match in color and finish instead of a patchwork replaced one door at a time.",
+    "On a duplex lot the walk often splits at a Y toward two entries. The joint layout follows that split, with a joint at each branch, so the corner where the walks meet does not crack diagonally."
+   ]
+  },
+  {
+   "heading": "Older frontage on the Register streets",
+   "paragraphs": [
+    "The National Register lists the Prospect Heights Historic District in Milford, and the state inventory counts 548 Milford properties. Walks in front of older houses are often a mix of concrete panels, granite curb and a stone step at the door. A new concrete walk can meet a granite step cleanly if the concrete is held a little below the stone and separated from it by a joint.",
+    "Walls and banks beside these walks are on [Milford retaining walls](/milford/retaining-walls), the town overview is on the [Milford page](/milford), and the next town over is covered on [Hopedale sidewalks](/hopedale/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The top of our two-year-old walk is flaking. Can it be fixed?",
+   "a": "Light scaling can be cleaned and sealed to slow it. A resurfacing product can cover a shallow, widespread loss, but if the scaling is deep or keeps spreading, replacing the affected panels lasts longer."
+  },
+  {
+   "q": "Should the walk be reinforced?",
+   "a": "A walk for foot traffic on a good base does well with or without wire. Any section a car crosses, such as a driveway apron, should be thicker and reinforced."
+  },
+  {
+   "q": "What deicer is gentlest on concrete?",
+   "a": "Sand for traction is gentlest of all. Among melting products, calcium magnesium acetate is easier on concrete than rock salt. Products with ammonium compounds are hard on it and are worth avoiding."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS frost nights and freezing days, 1991-2020; Census ACS 2020-2024 building types; MACRIS and National Register lists via MassGIS.",
+ "derived": {"114": "137-23"},
+ "updated": "December 23, 2026"
+}

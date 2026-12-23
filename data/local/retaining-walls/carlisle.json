@@ -1,0 +1,43 @@
+{
+ "meta": "Retaining walls in Carlisle: walk-out basements from the 1960s to 1980s, dry fieldstone from the farm era, and Conservation Commission filings near wet ground.",
+ "answer": "Carlisle has 60 inventoried properties dated before 1800 out of 428, and Postwar Traditional is the single style recorded most, with 44, so its retaining walls range from dry farm fieldstone to the cuts beside houses from the 1960s, 1970s and 1980s. JL Masonry builds and repairs [retaining walls](/services/retaining-walls) in Carlisle on large owner-occupied lots, often within reach of wet ground.",
+ "sections": [
+  {
+   "heading": "The walk-out cut",
+   "paragraphs": [
+    "Those three decades built 60 percent of Carlisle's present homes, and on sloping lots the builder often dug the house into the hill so the basement opens onto the back yard. That leaves the ground stepping down beside the house, held by a pair of walls running out from the foundation corners. They are usually poured concrete or mortared stone, and they share their water with the foundation: rain off the roof, a downspout and the slope above all end up behind them.",
+    "When one of these wing walls cracks or rotates, check the house side as well. Damp foundation walls or a wet corner in the basement usually mean the same water is the cause, and fixing the retaining wall alone does not solve it. A drain run along the foot of both, discharging downhill, often settles the two problems together."
+   ]
+  },
+  {
+   "heading": "Farm stone and the historic district",
+   "paragraphs": [
+    "The oldest dated Carlisle record is from 1685. Stone that was cleared from fields in that era still holds yards and roadside banks, laid dry with the larger pieces at the bottom. In the Carlisle Historic District a wall facing the road may need the district commission's review, and rebuilding in the same stone keeps the street as it was. Relaying an old dry wall means dismantling the moving section, cutting a firm base, and setting each stone back with a tilt toward the bank."
+   ]
+  },
+  {
+   "heading": "Wet ground and the commission",
+   "paragraphs": [
+    "Under the state Wetlands Protection Act, work within 100 feet of a wetland or 200 feet of a perennial stream is reviewed by the local Conservation Commission. On a Carlisle lot that edges a brook or a swamp, a retaining wall rebuild is filed before work starts, and the commission's conditions shape how the site is protected while soil is open.",
+    "Boundary walls without a bank behind them are on [stone walls in Carlisle](/carlisle/stone-walls). The [Carlisle page](/carlisle) covers the town, and five miles north is [Chelmsford retaining walls](/chelmsford/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our basement is damp near the wing wall. Is that related?",
+   "a": "Very often. The wall and the foundation sit in the same soil and take the same water. Look at both together and plan one drain that serves them, rather than treating each on its own."
+  },
+  {
+   "q": "Is there a wetland near my wall if I cannot see water?",
+   "a": "Possibly. Wetlands include ground that is wet for part of the year, not only open water. The Conservation Commission or the town's maps can tell you whether your lot is affected."
+  },
+  {
+   "q": "Can fieldstone from an old wall be used in a new retaining wall?",
+   "a": "Yes, if the stones are large and sound. Flat, heavy pieces make a good dry face. Small or round stones are better used in the drainage zone or along the top."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (dated records, styles, local district); ACS 2020-2024 B25034; M.G.L. c.131 s.40 wetlands rule.",
+ "derived": {"60": "19+17+24"},
+ "updated": "December 23, 2026"
+}

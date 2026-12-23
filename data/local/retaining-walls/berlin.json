@@ -1,0 +1,43 @@
+{
+ "meta": "Retaining walls in Berlin: walls on lots built since 2000, fill that is still settling, and dry stone banks around the Federal and Greek Revival farmhouses.",
+ "answer": "In Berlin, 42 percent of homes went up in 2000 or later, and 6 percent in the 2020s alone, so many retaining walls in town are young and some sit on fill that is still finding its level. JL Masonry plans, builds and corrects [retaining walls](/services/retaining-walls) in Berlin for those new lots and for the dry stone banks of the older farmhouses.",
+ "sections": [
+  {
+   "heading": "The first ten years of a new wall",
+   "paragraphs": [
+    "A wall built with a house from the 2000s or 2010s, which together account for 36 percent of Berlin's homes, often went in before the lawn, the irrigation and the plantings. Each of those can work against it. Sprinkler heads aimed at the bed above a wall keep its backfill wet all summer. Mulch and topsoil spread later can bury the drain outlet. A planting bed built up against the back of the top course adds weight the design never counted.",
+    "Movement in the first decade is usually about the ground, not the block. Fill placed during site work keeps compacting under its own weight and with each wet season, and a wall founded on it can drop at one end. If you are buying or have just bought a newer house, a walk along the wall after a soaking rain is worth the time: look for a dry outlet, a dip in the cap line and soil that has slumped toward the face."
+   ]
+  },
+  {
+   "heading": "Building on a lot that is still being finished",
+   "paragraphs": [
+    "When the wall is part of new work, the order of operations decides how it ages. The base goes on undisturbed ground or on fill compacted in thin layers, never on loose material pushed into place by the excavator. The outlet is set to daylight somewhere it will stay visible, and the final grade above the wall is shaped to send surface water around the ends instead of over the top. Berlin's centre sits at 322 feet and averages 48 inches of precipitation, with 29 days that never rise above freezing, so a wall that cannot shed water will be standing in frozen ground for part of every winter."
+   ]
+  },
+  {
+   "heading": "The older Berlin, in stone",
+   "paragraphs": [
+    "The inventory counts 42 Greek Revival and 40 Federal properties and 21 records from before 1800, back to 1740. Farmhouses of that period often step down to the road or the barnyard on a bank of dry-laid stone. When such a bank bulges, it is taken down to the stable courses and relaid with the same stone, each piece set to lean into the hill, with crushed stone behind it so water can leave.",
+    "Steps, terraces and fire pits that sit on these walls are covered under [hardscape in Berlin](/berlin/hardscape). The [Berlin page](/berlin) has the town overview, and four miles north is [Bolton retaining walls](/bolton/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "My new house came with a block wall. Who should look at it if it moves?",
+   "a": "Start with the builder's paperwork to see whether the wall was engineered. Then have a mason or engineer look at the base and drain. A wall that drops at one end in its first years usually points to the fill under it."
+  },
+  {
+   "q": "Can I add a raised garden bed on top of my wall?",
+   "a": "Only if the wall was designed for that weight. A bed set right behind the top course adds soil and water load. Keep it back from the wall or ask for the design to be checked first."
+  },
+  {
+   "q": "Should an old farm bank be rebuilt in block?",
+   "a": "Usually not. The original stone can almost always be reused, and a dry wall flexes with frost instead of cracking. Block is a reasonable choice where a new wall is needed and nothing old is being replaced."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 B25034 year built; MACRIS via MassGIS styles and dated records; NOAA 1991-2020 normals, town centre.",
+ "derived": {"36": "19+17", "42": "19+17+6"},
+ "updated": "December 23, 2026"
+}

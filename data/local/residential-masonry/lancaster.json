@@ -1,0 +1,43 @@
+{
+ "meta": "Residential masonry in Lancaster, MA: Federal-era brick and granite, stone veneer on 2000s houses, and foundations that ride out 137 frost nights.",
+ "answer": "Lancaster's houses come in two strong layers. Federal is the style the state inventory records most often in town, 46 entries, and at the other end the 2000s built 19 percent of today's homes. Residential masonry in Lancaster means caring for soft brick and granite on the first group and correcting veneer and foundation details on the second.",
+ "sections": [
+  {
+   "heading": "Federal houses: brick ends and granite underpinning",
+   "paragraphs": [
+    "A Federal house often has brick end walls or brick chimneys built into the frame, set on a granite or fieldstone foundation, all laid in lime mortar. The brick of that period was fired at lower temperatures than modern brick and is softer. That is why the mortar matters so much here: a modern cement mortar is harder than the brick, so when the wall moves with frost, the brick cracks and spalls instead of the joint. Repointing with a lime-rich mix lets the joint give way first, and the joint is what we can renew.",
+    "Around the Center Village Historic District and the North Village Historic District, an exterior repair is also a question of appearance. We match joint width, color and tooling to the original work, cut out old mortar by hand where a grinder would widen the joints, and leave sound historic mortar in place. The full method is on our [residential masonry page](/services/residential-masonry)."
+   ]
+  },
+  {
+   "heading": "Houses from the 2000s",
+   "paragraphs": [
+    "Nearly one Lancaster home in five went up during the 2000s. These houses sit on poured foundations and many have a stone or brick veneer across the front or around the garage. After twenty winters the problems we see are rarely in the stone. They are at the base: veneer run down into the soil, weep openings covered, and flashing missing above a window, so water that gets behind the stone stays there.",
+    "The town averages 137 frost nights, from 114 in a mild winter to 159 in a hard one, with about 5 nights at or below zero. Veneer that holds water through that many freezes loosens and stains from the bottom up. Clearing the base, restoring drainage and resetting loose pieces usually solves it without stripping the whole wall."
+   ]
+  },
+  {
+   "heading": "Owners who stay",
+   "paragraphs": [
+    "Lancaster is a town of owners: 85 percent of homes are owner-occupied and 82 percent are single-family. That changes what we recommend. A family planning to stay can do the slower repair, repointing an old foundation properly or rebuilding a stoop on a real footing, instead of a patch that buys a season. More on the town is on our [Lancaster page](/lancaster), and stoops and steps around the house are also covered under our [Lancaster walkway work](/lancaster/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our Federal house was repointed years ago with gray cement. Should it be redone?",
+   "a": "If the brick next to those joints is cracking or losing its face, yes, the hard mortar is likely the cause. We cut it out carefully and repoint with a lime-based mortar. If the brick is still sound, the work can be phased, starting with the most exposed walls."
+  },
+  {
+   "q": "The stone on the front of our 2000s house is stained near the ground. Why?",
+   "a": "Usually the veneer runs too close to or into the soil and has no clear drainage at the base. Water wicks up, freezes and leaves mineral stains. Lowering the grade or mulch and opening the weeps typically stops it."
+  },
+  {
+   "q": "Do you work in Lancaster and the towns around it?",
+   "a": "Yes. Lancaster is 27 miles west of our Woburn shop, and we also take residential work in Clinton, Bolton and Harvard. The estimate is free and done at your house."
+  }
+ ],
+ "sources": "Styles and districts: Massachusetts Historical Commission MACRIS. Decades, tenure and single-family share: Census ACS 2020-2024. Frost nights: NOAA RCC-ACIS, PRISM grid, 1991-2020.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

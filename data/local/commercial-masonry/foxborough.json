@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Foxborough: entrance signs and screen walls in 122 mph design wind, aging brick veneer on condo buildings, Baker Street review.",
+ "answer": "Foxborough's building code numbers are unusual for commercial masonry: the design wind speed is 122 mph, and ground and flat-roof snow loads are both 35 psf. In [Foxborough](/foxborough) that puts freestanding masonry, such as entrance signs and screen walls, at the top of the list alongside the brick veneer on the town's 1,500 homes in buildings of five or more units.",
+ "sections": [
+  {
+   "heading": "Freestanding masonry has nothing to lean on",
+   "paragraphs": [
+    "A brick wall that is part of a building is braced by floors and roof. A monument sign at a complex entrance, a screen wall around a transformer or a trash area, or a tall pier carrying a light has only its footing. Wind pushes on the broad face, and the force concentrates where the masonry meets the foundation. That is where the first crack appears, usually a horizontal joint that opens on one side and closes on the other.",
+    "On a new or rebuilt piece, the footing goes to 48 inches for frost, and block cores are reinforced and grouted to the engineer's drawing rather than left hollow. On an existing sign that has started to tip, check the base joint and the soil at the footing before anyone repoints the face; fresh mortar on a moving wall cracks again at the same line."
+   ]
+  },
+  {
+   "heading": "Brick veneer from the 1980s and 1990s",
+   "paragraphs": [
+    "About 27 percent of Foxborough homes were built in the 1980s and 1990s. Where an attached or multi-unit building from those decades wears brick veneer over a frame wall, that brick is only a skin. It is tied back to the frame with metal ties, and it relies on weep openings at its base and over every window to let water out of the cavity behind it.",
+    "At this age the problems tend to repeat: weeps clogged with mortar or caulked shut by a painter, rusted ties at the corners, cracked brick under window sills where the sealant failed. A walk around each building with a list of those three items gives an association board a clear picture before anything is opened. The [commercial masonry service page](/services/commercial-masonry) explains how wall repairs are scoped and phased."
+   ]
+  },
+  {
+   "heading": "Baker Street and the hospital district",
+   "paragraphs": [
+    "The Baker Street Local Historic District is Foxborough's local district on the state list, so visible changes to masonry there are reviewed before work starts. The Foxborough State Hospital is listed on the National Register. Across town the inventory holds 308 properties, 200 of them dated to the 1800s and 49 recorded as Greek Revival, and brick of that age was laid in lime mortar that a hard modern mix will damage."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our entrance sign leans a little more each spring. Can it be straightened?",
+   "a": "Sometimes it can be reset on a new footing using the same stone or brick; sometimes the base has to be rebuilt. A sign that moves after each thaw usually sits on a footing that is too shallow, so the fix starts below grade."
+  },
+  {
+   "q": "What are the small gaps along the bottom of our brick walls?",
+   "a": "Weep openings. They drain water from behind the veneer and should stay open. If they have been filled with mortar or caulk, the water has no way out and the damage shows up inside."
+  },
+  {
+   "q": "Do you cover Foxborough?",
+   "a": "Yes. Foxborough is 29 miles south of the Woburn shop. The [Foxborough page](/foxborough) has the rest of the work we take there, and concrete walks and aprons are under [Foxborough sidewalks](/foxborough/sidewalks). Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Wind and snow loads: 780 CMR Table 301.2(2). Units in structure and decade built: Census ACS 2020-2024 (B25024, B25034). District and inventory: MACRIS via MassGIS.",
+ "derived": {
+  "27": "14+13"
+ },
+ "updated": "December 23, 2026"
+}

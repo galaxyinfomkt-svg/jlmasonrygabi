@@ -1,0 +1,47 @@
+{
+ "meta": "Grafton chimney work: wide, low stacks on 185 recorded ranches, wood-stove flues, Greek Revival chimneys, and review on Grafton Common.",
+ "answer": "In Grafton the state inventory records more Ranch houses, 185, than any other style, and a ranch chimney is a broad, short stack that clears a low roof by only a few feet. JL Masonry repairs those in Grafton, along with the Greek Revival chimneys around the Common and the flues behind the town's wood stoves.",
+ "sections": [
+  {
+   "heading": "The ranch chimney, up close",
+   "paragraphs": [
+    "A ranch chimney usually carries a boiler or furnace flue and a fireplace flue in one wide block of brick. Because the roof is low, the stack is short, and that can cause draft trouble. The rule masons work to is the 3-2-10 rule: a chimney should rise at least 3 feet above where it leaves the roof and 2 feet higher than any part of the building within 10 feet. A stack that was cut down during a reroof, or one beside a later addition, may no longer meet it, and the fix is to add courses on a sound base.",
+    "That broad, low stack also catches snow. The code puts Grafton's ground snow load at 50 psf, and on a shallow roof the snow sits against the uphill face for weeks. Step flashing woven into the shingles and counterflashing set into the joints keep the meltwater out; a cricket behind a wide stack sends it around."
+   ]
+  },
+  {
+   "heading": "Wood heat and creosote",
+   "paragraphs": [
+    "Wood is the main fuel in 192 Grafton homes, and many more burn it on cold weekends. A stove choked down overnight builds a glazed creosote that a brush barely touches, and that is what burns in a chimney fire. Yearly inspection and sweeping as needed are the standard in NFPA 211. When a fire has happened, or an insert is going into an old fireplace, a camera inspection shows whether the tile is cracked and a stainless liner is needed."
+   ]
+  },
+  {
+   "heading": "Townhouses and newer homes",
+   "paragraphs": [
+    "Grafton has 1,178 attached homes, and 16 percent of all its housing dates from the 2000s. Where a newer unit vents through metal pipe in a framed chase, the repair is roofing and sheet metal, and we will tell you so. Where the chimney is brick or has a stone veneer over block, the crown, flashing and joints get the same care as an older stack."
+   ]
+  },
+  {
+   "heading": "Around the Common",
+   "paragraphs": [
+    "Greek Revival is the second most recorded style, with 161 properties. Grafton Common is a local historic district, so changing the brick, height or cap of a visible chimney there goes to review first; Fisherville and Farnumsville are on the National Register. On early brick we repoint with lime-rich mortar. The [chimney service page](/services/chimneys) covers caps, crowns and liners, and the [Grafton page](/grafton) covers walls and patios."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our ranch fireplace smokes when the furnace runs. Why?",
+   "a": "The two flues may be leaking into each other through a cracked divider, or the house may be pulling air down the fireplace flue. A camera inspection checks the divider; a stack that is too short for the 3-2-10 rule can make it worse."
+  },
+  {
+   "q": "Is a brick chimney worth keeping on a ranch that heats with a heat pump now?",
+   "a": "If you use the fireplace, yes, with a sound crown and cap. If not, it can be capped and left dry, or taken down below the roof. Fieldstone walls on the same lot are on [Grafton stone walls](/grafton/stone-walls)."
+  },
+  {
+   "q": "Do you work on chimneys in the next town over?",
+   "a": "Yes. [Upton chimney work](/upton/chimneys) is 5 miles away, and the town overview for Grafton is on the [Grafton page](/grafton)."
+  }
+ ],
+ "sources": "MACRIS styles, local and Register districts via MassGIS; ACS 2020-2024 B25024 attached homes, B25034 decade built, B25040 wood heat; 780 CMR Table 301.2(2) snow load; NFPA 211.",
+ "updated": "December 23, 2026"
+}

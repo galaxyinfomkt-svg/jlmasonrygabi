@@ -1,0 +1,44 @@
+{
+ "meta": "Concrete sidewalks in Fitchburg, MA: 35 days a year that never thaw, walks shared by three-decker tenants, snowbank meltwater and Monument Park.",
+ "answer": "Fitchburg has about 35 days a year when the temperature never gets above freezing, and 5,519 of its homes are in two-, three- and four-family buildings. [Sidewalk](/services/sidewalks) work in Fitchburg is mostly about ice, drainage and walks that many people use.",
+ "sections": [
+  {
+   "heading": "A walk that several households share",
+   "paragraphs": [
+    "Census counts place 2,314 Fitchburg homes in two-family buildings and 3,205 in three- and four-family buildings, and 54 percent of homes are owner-occupied. On those lots one concrete walk runs from the street to a porch or a side entry that serves every unit. It carries trash barrels, bicycles, strollers and the shovel of whoever cleared it last, so a walk that is too narrow, heaved at a joint or pitched toward the building gets noticed fast.",
+    "When we rebuild a shared walk the width is set for two people passing with a barrel, the joints are tooled and sealed, and the landing at the porch steps is poured as its own slab with an isolation joint, so the steps and the walk can move separately in a hard freeze."
+   ]
+  },
+  {
+   "heading": "Snowbanks and the meltwater line",
+   "paragraphs": [
+    "The town centre sits at 452 feet and averages 140 frost nights, with 6 nights at zero or below. Shoveled snow piles up along the edge of the walk and melts a little every sunny afternoon. If the walk is pitched toward the pile, the meltwater runs across the concrete and refreezes as a sheet of ice by evening. A cross-slope that sends water away from the side where snow is stacked, and a lawn edge set just below the slab, keeps that from happening.",
+    "Long cold also means heavy use of deicer. Plain rock salt is hard on concrete that is less than a year old, and a new slab is better treated with sand for traction during its first winter."
+   ]
+  },
+  {
+   "heading": "Inside Monument Park",
+   "paragraphs": [
+    "Monument Park is Fitchburg's local historic district on the state list. A front walk there faces the street, so a change of material or layout may need the commission's review; replacing concrete with concrete in the same footprint is usually the simplest case to present. The state inventory counts 836 Fitchburg properties, 493 of them from the 1800s.",
+    "Stairs, stoops and the masonry of the houses themselves are on [residential masonry in Fitchburg](/fitchburg/residential-masonry), the city overview is the [Fitchburg page](/fitchburg), and five miles east is [Leominster sidewalks](/leominster/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a heaved panel be lifted back into place?",
+   "a": "Sometimes. A panel that is sound but has dropped can be raised by injecting material beneath it. A panel that is cracked through, or was lifted by a tree root, is better cut out and poured new."
+  },
+  {
+   "q": "Why does my walk crack straight across every winter?",
+   "a": "Usually the joints are too far apart or were never cut deep enough, so the slab picks its own crack line. A replacement with properly spaced, deep joints controls where it breaks."
+  },
+  {
+   "q": "Is the walk at the street mine to replace?",
+   "a": "The panel in the public way usually belongs to the city, and work there needs its approval. The walk from your property line to the door is yours."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 building types and tenure; NOAA RCC-ACIS 1991-2020; MACRIS inventory and local district list via MassGIS; town centre elevation.",
+ "derived": {"5519": "2314+3205"},
+ "updated": "December 23, 2026"
+}

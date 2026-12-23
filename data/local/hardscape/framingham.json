@@ -1,0 +1,47 @@
+{
+ "meta": "Framingham hardscape that plans for heat pump units and gas lines: pads, defrost meltwater, buried utilities, and review in four local historic districts.",
+ "answer": "Electricity heats 29 percent of occupied Framingham homes, more than the 21 percent on oil, and gas serves 46 percent. In a Framingham hardscape plan that mix shows up on the ground: the outdoor unit of an air-source heat pump needs its own pad and somewhere for its meltwater to go, and buried gas and electric lines cross the yard where a new patio or wall will be dug.",
+ "sections": [
+  {
+   "heading": "Make room for the outdoor unit",
+   "paragraphs": [
+    "If your electric heat comes from an air-source heat pump, its outdoor unit should sit on a stand or a raised pad high enough to stay above drifting snow, with open space on every side for air to move. Boxing it in with a tight stone wall to hide it starves it of air. A low screen set back a few feet does the job without choking the coil.",
+    "In winter the unit runs defrost cycles and sheds water, which refreezes as soon as it lands. Never put the main walk or the patio step right below it. Give the unit a bed of crushed stone that drains away from the house and from paving, and route the walk so nobody has to cross that patch on a January morning."
+   ]
+  },
+  {
+   "heading": "Lines under the yard",
+   "paragraphs": [
+    "Gas reaches nearly half the homes in town, which means a service line runs from the street to many meters, along with buried electric, cable and sometimes an old oil line. A patio base is often dug 10 to 12 inches down, and footings for steps or a wall go deeper. Before any of that, the law requires notice to Dig Safe by calling 811, at least 72 hours ahead not counting weekends and holidays. Private lines the utility does not mark, such as a feed to a garage or a lamp post, need their own locating."
+   ]
+  },
+  {
+   "heading": "Four local districts",
+   "paragraphs": [
+    "Framingham has four local historic districts: Framingham Centre Common, the H. H. Richardson Depot district the Col. David Brewer House and one more named for an early resident. Inside them, front walks, steps and walls seen from a public way go to the district commission before they change. Elsewhere the town's 953 inventoried properties, the oldest dated 1662, are a good reason to match old foundation stone when a new wall stands near it."
+   ]
+  },
+  {
+   "heading": "Frost on a long winter",
+   "paragraphs": [
+    "Framingham averages 137 frost nights, from 117 in a mild year to 157 in a cold one, with 25 days that stay below freezing. Steps sit on footings to the 48-inch frost line, and patio bases drain freely so water does not sit and lift them. The [hardscape guide](/services/hardscape) shows how drainage and build order fit together."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How close can a patio be to a heat pump?",
+   "a": "Follow the clearances printed in the unit's installation manual, and keep the paving out of the zone where defrost water drips. A gravel bed around the unit with the patio starting beyond it is the usual answer."
+  },
+  {
+   "q": "Can a heat pump pad be part of the masonry work?",
+   "a": "Yes. A small concrete pad or stone base set on compacted gravel can be poured or built with the patio, at the height your installer asks for, so the unit stays level through freeze and thaw."
+  },
+  {
+   "q": "Do you work in Framingham?",
+   "a": "Yes. Framingham is 19 miles southwest of Woburn and the estimate is free and on site; call (617) 913-9845. The [Framingham page](/framingham) has the town overview, [custom projects in Framingham](/framingham/custom-projects) covers fire features, and [Natick](/natick/hardscape), 3 miles east, has its own page."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Local districts and inventory: MACRIS via MassGIS. Frost nights and ice days: NOAA RCC-ACIS, PRISM, 1991-2020. Dig Safe: M.G.L. c.82 s.40.",
+ "updated": "December 23, 2026"
+}

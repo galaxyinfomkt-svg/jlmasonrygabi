@@ -1,0 +1,44 @@
+{
+ "meta": "Residential masonry in Shirley, MA: fieldstone under Federal and Greek Revival houses, stoops built for deep cold, and parging on 1980s and 2000s homes.",
+ "answer": "In [Shirley](/shirley), residential masonry splits between two kinds of house: 39 properties in the state inventory date from before 1800, the oldest to 1720, while the 2000s alone added 18 percent of today's homes. JL Masonry works on both, and the cold here, about 32 days a year that never climb above freezing, decides how each stoop and foundation repair is built.",
+ "sections": [
+  {
+   "heading": "Federal and Greek Revival houses sit on stone that was meant to flex",
+   "paragraphs": [
+    "Greek Revival (57 entries) and Federal (44) are among the styles the Massachusetts Historical Commission records most often in Shirley. Houses of that period usually rest on dry fieldstone or split granite, sometimes with a course of brick at the sill. Nothing in those walls is rigid. When one starts letting in water, the cause is usually a joint that has washed out or a gutter emptying straight down the face.",
+    "The repair follows the original logic. Loose material is raked out by hand, never ground out with a blade that chips the stone edges, and the joints are packed with a soft, lime-rich mortar. A hard cement patch would outlast the stone and shift the next movement into the masonry itself. Where a section has bulged, I photograph and number the stones, take that part down to firm bearing and relay it in the same order, leaving the sound wall around it alone.",
+    "Shirley Center is a local historic district, and the Shirley Shaker Village and Shirley Village areas are on the National Register. If the house stands in one of them, ask the town what review applies before changing masonry that shows from the street."
+   ]
+  },
+  {
+   "heading": "Stoops and steps through a long freeze",
+   "paragraphs": [
+    "The town centre averages 136 frost nights, anywhere from 114 to 159 in the record, and about 5 nights a year at zero or below. A brick or concrete stoop set on a shallow pad rises and drops with that cycle until it pulls away from the sill or tips toward the door, and the gap it opens sends meltwater straight at the foundation. Caulking the crack does nothing while the base keeps moving.",
+    "A stoop with a landing tied to the house gets a footing below the 48-inch frost depth in the state code. A freestanding set of granite steps can instead sit on a deep, compacted and drained gravel base that lets water out before it freezes. For winter traction on brick treads, sand is kinder than rock salt, whose brine soaks into the face and spalls it in the next hard freeze."
+   ]
+  },
+  {
+   "heading": "The 1980s and 2000s houses",
+   "paragraphs": [
+    "The 1980s built 17 percent of Shirley's housing and the 2000s 18 percent, mostly detached houses on poured concrete. Those foundations rarely have structural trouble. What wears is the parging, the thin cement coat on the exposed band above grade, which flakes wherever a sprinkler or downspout keeps it wet. It is scraped back to sound concrete and reapplied once the water source is fixed. Brick or stone veneer added to the front of these houses needs a clear gap above soil and mulch so its bottom edge can drain.",
+    "With 77 percent of homes owner-occupied, the scope is usually settled with one household at a free on-site estimate. The [residential masonry guide](/services/residential-masonry) explains veneer and foundation work in general, and [Shirley chimneys](/shirley/chimneys) covers the flues serving the 49 percent of homes that heat with oil."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our fieldstone foundation leaves sand on the basement floor every spring. What does that mean?",
+   "a": "The mortar or packed clay between the stones is washing out, almost always because water is reaching the wall from outside. Fix the gutter and the grade first, then repoint with a lime-rich mortar. A stone that moves when you push it means that part needs resetting."
+  },
+  {
+   "q": "Should an old Shirley house get Type S mortar so the repair holds up?",
+   "a": "No. Type S is hard and belongs below grade on newer block or in retaining work. On pre-1900 brick or stone a lime-rich mix is used so the joint, not the old masonry, is the part that wears."
+  },
+  {
+   "q": "Can the flaking coating on our 2000s foundation just be painted over?",
+   "a": "Paint traps the moisture that caused the flaking, and it peels with the loose parging underneath. Remove the loose coat, find out what keeps that band wet, and reparge it."
+  }
+ ],
+ "sources": "Decades built and tenure: Census ACS 2020-2024. Styles, pre-1800 count and districts: MACRIS via MassGIS. Frost nights and cold days: NOAA RCC-ACIS normals 1991-2020.",
+ "updated": "December 23, 2026"
+}

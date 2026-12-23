@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Stoneham: concrete slab edges and balconies on condo buildings, unused chimneys on electric heat, Central Square storefronts.",
+ "answer": "About 30 percent of [Stoneham](/stoneham) homes, 3,055 of them, are in buildings of five or more units. Commercial masonry in Stoneham is mostly condominium and apartment work, and the questions it raises come from how those buildings were put together and how they are heated.",
+ "sections": [
+  {
+   "heading": "Slab edges and balconies",
+   "paragraphs": [
+    "Census figures put 12 percent of Stoneham homes in the 1960s, 12 percent in the 1970s and 12 percent in the 1980s. Brick apartment buildings of that period were often built with each concrete floor slab running straight out to the face of the wall, and sometimes past it to form a balcony. Concrete and brick expand differently with heat and moisture, and the reinforcing steel near the slab edge rusts once water reaches it.",
+    "The signs are horizontal cracks in the brick at each floor line, brick that bows outward just below a slab, and concrete at a balcony edge that has spalled to show rusty bars. Repairs combine a mason and a concrete restoration crew: the loose concrete is cut back past the corrosion, the steel cleaned and coated, the edge rebuilt, and the brick at the floor line relaid with a soft joint that lets the two materials move. An engineer should look at any balcony with exposed steel before anyone stands on it."
+   ]
+  },
+  {
+   "heading": "Chimneys nobody uses",
+   "paragraphs": [
+    "Electricity heats 21 percent of occupied homes in Stoneham, 2,057 of them, and on an electrically heated building the brick chimney may carry nothing at all. A brick chimney that no longer carries warm exhaust stays cold and damp all winter, and its crown and top courses decay faster than on a stack that is still in use. Because no one is paying attention to it, the first sign is often a brick on the roof or a stain in a top-floor ceiling.",
+    "An association has three honest choices for a dead chimney: repair and cap it so it stays dry, take it down below the roofline and roof over it, or keep it for a future flue and maintain it like a working one. The choice belongs in the budget, not in an emergency call after a storm."
+   ]
+  },
+  {
+   "heading": "Central Square and Nobility Hill",
+   "paragraphs": [
+    "Central Square and Nobility Hill are among Stoneham's National Register districts; there is no local district on the state list. The inventory records 42 Italianate, 36 Queen Anne and 17 Second Empire properties, and storefront brick of those styles was laid in lime mortar that should be matched, not replaced with a hard mix. The [commercial masonry service page](/services/commercial-masonry) covers storefront lintels and piers."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There are cracks along every floor line on our condo building. Is it settling?",
+   "a": "Rarely. Cracks that follow each slab usually come from the concrete floors and the brick moving differently, or from rusting steel at the slab edge. A close look at a couple of the cracks shows which."
+  },
+  {
+   "q": "Should we remove a chimney that no longer vents anything?",
+   "a": "It depends on the building's plans. Removing it below the roof ends the maintenance; capping and repairing it keeps the option of using it again. Either is better than leaving it open to weather."
+  },
+  {
+   "q": "Is Stoneham close to you?",
+   "a": "Very. Stoneham is 3 miles east of the Woburn shop. The [Stoneham page](/stoneham) lists our other services there, and [commercial masonry in Winchester](/winchester/commercial-masonry) covers the next town. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Units in structure, decade built and heating fuel: Census ACS 2020-2024 (B25024, B25034, B25040). Districts and styles: MACRIS via MassGIS.",
+ "derived": {
+  "30": "3055/10196*100"
+ },
+ "updated": "December 23, 2026"
+}

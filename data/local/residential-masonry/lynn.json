@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Lynn, MA: brick foundations under two-families and three-deckers, rear porch piers and shared front steps 2 miles from the sea.",
+ "answer": "In Lynn, 5873 homes are in two-unit buildings and 6453 in buildings of three or four units, so residential masonry here is mostly the brick and stone under a house that several households share. The foundation, the front steps and the rear porch piers belong to everyone in the building, and that changes how a repair is planned.",
+ "sections": [
+  {
+   "heading": "Brick under the multi-family frame",
+   "paragraphs": [
+    "Lynn's housing is old: 46 percent predates 1940, and the state inventory dates 664 buildings to the 1800s. A two-family or three-decker of that era often stands on a brick foundation over a stone footing, or on brick laid on top of rubble at grade. Brick below ground stays wet, and with the coast 2 miles from the centre, salt carried in the air and off the sidewalks ends up in the lower courses. The early sign is soft, sandy mortar you can scrape out with a key, and brick faces crumbling along the line where soil meets wall.",
+    "The repair follows how deep the damage goes. Joints that are only eroded get raked and repointed with a mortar weaker than the brick. Units that have lost their faces are cut out and replaced a few at a time, so the wall never loses support under the sill. Where a long run has failed, the wall is rebuilt in sections while the frame above is held up."
+   ]
+  },
+  {
+   "heading": "Back porches stand on piers",
+   "paragraphs": [
+    "The tall rear porches on Lynn's three-deckers sit on brick or concrete piers, and each pier carries a lot of weight on a small footing. A pier that leans, cracks across the middle or has sunk at one corner shows upstairs as a porch floor that slopes or a post that is no longer plumb. We check whether the footing moved or the pier itself broke. Either way the new pier goes on a footing below frost depth, and the carpenter resets the porch to meet it."
+   ]
+  },
+  {
+   "heading": "Shared steps, shared decisions",
+   "paragraphs": [
+    "Only 48 percent of Lynn homes are owner-occupied, and 10728 are in buildings of five or more units. A brick or granite front stair often serves two or three entrances, and the owner who calls may not be the only one who has to agree. It helps to write down the condition, the options and the scope so every owner, or the condo association, decides from the same page.",
+    "Colonial Revival (205 entries), Queen Anne (113) and Second Empire (55) lead the inventory, and on those fronts we match brick size, color and joint profile. The city has seven National Register listings, among them the Diamond, Lynn Common and Munroe Street historic districts. Foundations in general are covered on the [residential masonry service page](/services/residential-masonry), the rest of the city on the [Lynn page](/lynn), and the town to the north on [Danvers residential masonry](/danvers/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The rear porch on our three-decker slopes toward the yard. Is that a masonry problem?",
+   "a": "Often it is. Look at the piers first. A pier that has sunk or cracked lets the porch tip, and the fix starts below ground with a new footing."
+  },
+  {
+   "q": "Can a crumbling brick foundation be repaired without lifting the house?",
+   "a": "In most cases, yes. Damaged brick is replaced in short sections so the rest of the wall keeps carrying the frame. Only a long failed run needs temporary support above it."
+  },
+  {
+   "q": "Who has to approve a repair to the front steps of a two-family?",
+   "a": "Whoever owns the steps. In a condo that is usually the association; in a two-family held by one person, that owner alone. Settle it before work starts, since the steps change the look of the whole front."
+  }
+ ],
+ "sources": "Unit counts, tenure and decade: Census ACS 2020-2024 (B25024, B25003, B25034). Styles and National Register districts: MACRIS via MassGIS. Coast distance: measured at the town centre.",
+ "updated": "December 23, 2026"
+}

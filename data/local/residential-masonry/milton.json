@@ -1,0 +1,45 @@
+{
+ "meta": "Residential masonry in Milton, MA: brick front steps on Colonial Revival and Garrison houses, postwar foundations, and veneer on additions.",
+ "answer": "Milton's state inventory records 1583 Colonial Revival houses and 430 Garrison Colonials, and many carry brick where the street can see it: a front stoop, a brick-faced first floor, an entry with a granite sill. Residential masonry in Milton is mostly keeping that brick, and the foundations behind it, sound in a town that gets 51 inches of precipitation a year.",
+ "sections": [
+  {
+   "heading": "Brick front steps on the interwar houses",
+   "paragraphs": [
+    "The inventory dates 2836 Milton buildings to the first half of the twentieth century. Their front steps are often brick on a concrete or rubble core, capped with bluestone or granite treads. The brick on the risers and cheek walls takes splash from the walk and salt in winter, and the joints just below the tread open first. Once water reaches the core, a freeze lifts the treads and the side walls begin to lean outward.",
+    "We take down the failing face, repair the core, relay the brick in a mortar softer than the units and reset the treads with a slight forward pitch. Brick size and joint width have to match on a Colonial Revival front, where the steps line up with brick on the house itself."
+   ]
+  },
+  {
+   "heading": "Postwar foundations and overflowing gutters",
+   "paragraphs": [
+    "Postwar Traditional is third in the inventory with 371 entries, and the 1940s and 1950s built 23 percent of Milton's homes between them. Those houses stand on poured concrete or block. A gutter that overflows in a heavy rain soaks the same stretch of wall time after time, and the result is efflorescence, a damp corner or a step crack through the block. We trace the water before touching the wall. The [residential masonry service page](/services/residential-masonry) describes how a crack is watched and measured."
+   ]
+  },
+  {
+   "heading": "Additions under the specialized code",
+   "paragraphs": [
+    "Milton adopted the state's specialized energy code effective January 2025. An addition clad in brick or stone has to fit a wall built to that standard, so the air space, ties, flashing and weeps are worked out with the designer before any brick is ordered. The town also has 1070 homes in two-unit buildings, where a new entry or a rebuilt foundation wall changes property both owners share.",
+    "National Register listings include the Milton Hill, Brush Hill and Railway Village historic districts, and on houses there we match existing brick and stone. The town as a whole is on the [Milton page](/milton), and flue and crown work is on [Milton chimneys](/milton/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The treads on our brick front steps have lifted. Can they be reset without rebuilding everything?",
+   "a": "If the core is sound, yes. Often only the face brick and the top course need relaying before the treads go back. If the core is broken, the steps are rebuilt from the base."
+  },
+  {
+   "q": "Why does one corner of our 1950s basement stay damp?",
+   "a": "Most often a gutter or downspout dumps water at that corner. Fix the roof water first, then repoint or seal the wall once it has dried out."
+  },
+  {
+   "q": "We plan a brick-faced addition. When should a mason be involved?",
+   "a": "Before the plans are final. Brick needs a footing ledge, flashing and a drainage gap, and those are easiest to draw in early."
+  }
+ ],
+ "sources": "Styles, dates and National Register listings: MACRIS via MassGIS. Decade and unit tables: ACS 2020-2024. Precipitation: NOAA RCC-ACIS 1991-2020. Code adoption: Mass. DOER list.",
+ "derived": {
+  "23": "9+14"
+ },
+ "updated": "December 23, 2026"
+}

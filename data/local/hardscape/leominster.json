@@ -1,0 +1,40 @@
+{
+ "meta": "Leominster hardscape for a 60 psf snow load and 33 frozen days a year: where the snow pile goes, steps that shed melt, and yards shared by several units.",
+ "answer": "The state building code gives Leominster a ground snow load of 60 psf, and the town averages 33 days a year that stay below freezing from morning to night. A hardscape plan in Leominster therefore starts with two questions many plans skip: where the winter's snow will be stacked, and how steps and walks stay usable while that snow melts by day and refreezes after dark.",
+ "sections": [
+  {
+   "heading": "Decide where the snow lives",
+   "paragraphs": [
+    "Every driveway and walk ends up feeding a pile somewhere, and in a frozen stretch that pile sits for a long time. Put it on the uphill side of a new patio and its meltwater crosses the paving every sunny afternoon, then turns to a sheet of ice at night. A sound layout marks a storage strip of lawn or gravel downhill of the walks, keeps seat walls, lamp posts and pillars out of the plow's swing, and grades that strip so melt drains to the lawn or a dry well rather than back across the stone. With 46 inches of precipitation a year, some of it rain falling on old snow, that strip needs its own way out for water."
+   ]
+  },
+  {
+   "heading": "Steps that shed meltwater",
+   "paragraphs": [
+    "Leominster records about 5 nights a year at or below zero, and up to 161 frost nights in a cold winter. Steps suffer most, because water left on a flat tread freezes in place. Each tread is set with a slight forward pitch so melt runs off the nose, risers are kept equal so nobody misjudges a step on ice, and solid granite or a textured paver tread is picked over smooth-faced stone. Railing posts are core-drilled into the stone and set in non-shrink grout instead of being bolted to the surface, and the step base goes down to the 48-inch frost line. The [hardscape service page](/services/hardscape) explains how steps are fitted to door heights."
+   ]
+  },
+  {
+   "heading": "Yards that serve more than one door",
+   "paragraphs": [
+    "The town has 2,003 two-unit buildings and 1,934 with three or four units, and only 62 percent of homes are owner-occupied, so a lot of backyards belong to a landlord and two or three tenant households at once. Hardscape on those lots works well as a set of small, clear spaces: a landing and short path for each entrance, one common walk to the parking and the bins, and a single drainage outlet serving all of it. Pavers on a compacted base suit a shared yard, because a section dug up for a water line or pushed down by a trash cart can be lifted and relaid without a patch that never matches. For walks on their own, see [Leominster walkways](/leominster/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can we use de-icer on new steps the first winter?",
+   "a": "On poured concrete, skip chemical de-icers for that first winter and spread sand for traction, since young concrete is the most easily scaled. Granite and dense pavers tolerate de-icer better, and rinsing the residue off in spring keeps it out of the joints."
+  },
+  {
+   "q": "We own a two-family. Can each unit have its own patio?",
+   "a": "Yes. Two small patios with a planted strip or a low wall between them usually work better than one large shared slab, and both can drain to the same outlet. Mark the shared routes first so neither patio blocks the way to the parking or the cellar door."
+  },
+  {
+   "q": "How far is Leominster from your shop?",
+   "a": "About 31 miles west of Woburn. The [Leominster page](/leominster) lists the other work we take there, and [Sterling hardscape](/sterling/hardscape) covers the town 6 miles south. On-site estimates are free at (617) 913-9845."
+  }
+ ],
+ "sources": "Snow load: 780 CMR 10th ed., Table 301.2(2). Frozen days, zero nights, frost nights and rain: NOAA RCC-ACIS normals 1991-2020. Units per building and tenure: ACS 2020-2024 (B25024, B25003).",
+ "updated": "December 23, 2026"
+}

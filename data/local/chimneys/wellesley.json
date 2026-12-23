@@ -1,0 +1,42 @@
+{
+ "meta": "Wellesley chimneys: interwar Colonial Revival and English Revival stacks, 1,373 homes still on oil, a 119 mph design wind and Cottage Street review.",
+ "answer": "Chimney work in Wellesley mostly means brick laid before the Second World War: 34 percent of the town's 9,400 homes predate 1940, and the state inventory records 493 Colonial Revival and 62 English Revival properties, two styles that put tall, detailed stacks on the roof. Those tops stand in a design wind of 119 mph under the state code, and that exposed upper section is where most repairs begin.",
+ "sections": [
+  {
+   "heading": "Corbels, shafts and clay pots",
+   "paragraphs": [
+    "A Colonial Revival chimney here is often a broad stack on an end wall with a corbelled band a few courses below the top, sometimes carrying two flues side by side. The English Revival houses go further: tall shafts, projecting courses and, on some, clay chimney pots set into the top. Every projecting course is a small ledge that holds rain and snow, and the joints on the upper side of each ledge open first. While the brick is still hard, those courses can be repointed and the original profile kept. Once the faces have spalled, the top comes down to sound brick and goes back up course by course, with each corbel rebuilt to its old projection so the chimney still belongs to the house.",
+    "Mortar is half of the match. Brick from the 1920s and 1930s was usually laid in a mix softer than modern Type S, so a Type N or lime-richer mix, tinted to the old joint, keeps frost damage in the mortar rather than the brick."
+   ]
+  },
+  {
+   "heading": "Mostly gas, but 1,373 oil burners",
+   "paragraphs": [
+    "Gas heats 70 percent of occupied homes, yet 1,373 Wellesley households still burn oil. An oil flue collects soot and acidic scale on the tile, and once a tile cracks, that residue and condensed water work into the mortar from the inside. It shows on the outside as stained or crumbling joints high on the stack while the crown looks fine. A flue converted from oil to a modern gas burner has the opposite trouble, cool wet exhaust in a flue sized for something hotter. Either way the flue is checked against NFPA 211 before the outside masonry is quoted, because a new crown over a failed liner does not stop the damage."
+   ]
+  },
+  {
+   "heading": "Wind and frost at the top courses",
+   "paragraphs": [
+    "The 119 mph figure is a design value, not a forecast, but it tells you how hard storm rain is pushed into the windward face of a tall stack. Add 131 frost nights in an average year and 25 days when the air never climbs above freezing, and water that soaked in on a mild afternoon freezes inside the brick that night. That is why the upper courses and the crown fail long before the brick near the roof. A crown cast with an overhang and a drip, and a cap that keeps rain out of the flue, do more for these chimneys than any coating.",
+    "Cottage Street Local Historic District is the one local district on the state list for Wellesley; a chimney there that can be seen from the street goes to the district commission before it is rebuilt, shortened or capped differently. The repair and rebuild sequence is on the [chimney service page](/services/chimneys), other masonry in town is on the [Wellesley page](/wellesley), and [Needham chimneys](/needham/chimneys) covers the town 3 miles east."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our English Revival chimney has clay pots on top. Can they stay?",
+   "a": "Usually. The pots sit in a mortar wash at the top of the stack, and the wash is what cracks. They can be lifted, the top rebuilt with a proper crown and the same pots bedded back, provided they are not cracked through. If a flue needs a liner, it is fitted up through the pot."
+  },
+  {
+   "q": "We still heat with oil. What signs say the flue is failing?",
+   "a": "Bits of tile or dark scale at the base of the flue, a brown or white stain on the chimney where it passes through the attic, and joints crumbling high on the outside of the stack. Any of those calls for a camera look inside the flue before outside work is planned."
+  },
+  {
+   "q": "How do we get a Wellesley chimney looked at?",
+   "a": "Call (617) 913-9845, Monday to Saturday between 7am and 5pm. The estimate is free and done on site; Wellesley is 15 miles southwest of the shop in Woburn."
+  }
+ ],
+ "sources": "Year built and heating fuel: Census ACS 2020-2024 (B25034, B25040). Styles and districts: MACRIS via MassGIS. Wind: 780 CMR Table 301.2(2). Frost: NOAA RCC-ACIS 1991-2020.",
+ "updated": "December 23, 2026"
+}

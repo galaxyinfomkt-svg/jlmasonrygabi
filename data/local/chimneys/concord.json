@@ -1,0 +1,42 @@
+{
+ "meta": "Concord chimney repair on center chimneys of 119 pre-1800 houses, lime mortar, district commission review, and liners for oil and gas flues.",
+ "answer": "Concord's inventory holds 119 properties dated before 1800, and a house of that age often stands around one massive center chimney that once fed several fireplaces. JL Masonry repairs Concord chimneys with lime mortar and matched brick, and plans visible changes around the review the local districts require.",
+ "sections": [
+  {
+   "heading": "The center chimney of an early house",
+   "paragraphs": [
+    "In an early New England house the chimney is the structure the frame was raised around. Its base can fill much of the cellar, while above the roof it may show as a modest stack. The masonry inside was laid in lime, and much of it was never lined: smoke from three or four fireplaces climbed separate brick passages divided by single walls of brick, called wythes. Those walls wear thin. Before anyone lights an old fireplace again or connects a boiler, we put a camera into each passage and look at the brick in the attic, where water from a failed top shows first.",
+    "Repairs on this brick stay with lime-rich mortar. Mortar heavy in portland cement is harder than soft early brick, so under frost the brick face spalls and the joint survives, which is backwards. We rake old joints by hand to avoid widening them and repoint to the original joint profile."
+   ]
+  },
+  {
+   "heading": "Working with the district commissions",
+   "paragraphs": [
+    "Concord has ten local historic district listings on the state record, among them the Main Street, Church Street and North Bridge - Monument Square districts. Inside them, a change you can see from a public way, such as a different brick, a shorter stack or a metal cap, typically needs the commission's approval before work starts. Repair in kind, with matching brick and mortar, is the shortest path through review. Photos of the existing stack and a sketch of the proposed crown and cap make that meeting easier."
+   ]
+  },
+  {
+   "heading": "Oil, gas and the later houses",
+   "paragraphs": [
+    "Most Concord homes are much younger than the early core; the typical one was built in 1969. Gas is the main fuel for 3,477 of them and oil for 1,791, which is 27 percent. An oil flue that has worked since the house was built needs its tile checked before a new boiler is connected, and a gas conversion usually calls for a smaller liner. In the 887 homes on electric heat, the chimney often serves only a fireplace lit a few times a winter, and there the crown and cap matter more than the flue.",
+    "The code sets Concord's ground snow load at 50 psf. A wide chimney that comes through a roof below the ridge collects drifts on its uphill side, and new step flashing with counterflashing cut into the joints stops most leaks there. Repair and rebuild options in general are on the [chimney service page](/services/chimneys), and the [Concord page](/concord) covers the town's walls and walks."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our eighteenth-century fireplace has no liner. Can we use it?",
+   "a": "Not before an inspection. An unlined brick flue can be serviceable when the brick and the wythes are sound and the clearances to wood are right, but many need repair or a liner first. NFPA 211 is the standard that inspection follows."
+  },
+  {
+   "q": "Can the top of a center chimney be rebuilt without touching the rest?",
+   "a": "Usually. The part above the roofline takes the weather and fails first, so it can be taken down to sound brick and relaid while the core below stays. Inside a local district, the relaid top should keep the old height, brick and cap style."
+  },
+  {
+   "q": "The firebox bricks are cracked and loose. Is that a separate job?",
+   "a": "It is part of the same visit. The back and side walls are relined with firebrick set in refractory mortar. Hearth and foundation work falls under [residential masonry in Concord](/concord/residential-masonry), and [Lincoln chimney work](/lincoln/chimneys) is 3 miles away."
+  }
+ ],
+ "sources": "MACRIS inventory and local district listings via MassGIS; ACS 2020-2024 heating fuel (B25040) and year built (B25035); 780 CMR 10th ed. Table 301.2(2); NFPA 211.",
+ "updated": "December 23, 2026"
+}

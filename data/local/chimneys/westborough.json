@@ -1,0 +1,42 @@
+{
+ "meta": "Westborough chimneys under a 50 psf ground snow load: crickets on the uphill side, idle flues in electric-heated homes, Italianate and Second Empire tops.",
+ "answer": "Westborough sits at 304 feet and the state building code gives it a ground snow load of 50 psf, so snow packs deep against the uphill side of a chimney and melts into the flashing for weeks at a time. That matters in a town where 26 percent of occupied homes now heat with electricity, leaving many Westborough flues with nothing connected to them.",
+ "sections": [
+  {
+   "heading": "Snow load and the saddle behind the stack",
+   "paragraphs": [
+    "A chimney that comes up through the slope of a roof splits the snow sliding down from the ridge. On the uphill side it builds into a pocket, the pocket melts from underneath on sunny days, and the water sits against the step flashing and the lowest courses of brick. On a wide stack that pocket can last most of the winter. The cure is a cricket, a small peaked saddle framed behind the chimney and flashed, which sends water around the stack instead of against it. The chimney sections of the residential code (R1003) call for one when a chimney is more than thirty inches wide, and many older stacks in town were built without it.",
+    "When a ceiling stain shows up under the chimney after a thaw rather than during a rainstorm, the uphill side is the first place to look."
+   ]
+  },
+  {
+   "heading": "A quarter of homes on electric heat",
+   "paragraphs": [
+    "Electricity heats 2,048 of Westborough's 7,964 occupied homes, more than the 1,601 that burn oil, while gas serves 3,904. Each move to a heat pump or baseboard leaves a furnace flue behind. A cold flue gets no drying heat from below, so rain that enters through an open top or a cracked crown stays in the brick, and it shows as flaking inside the attic or white bloom on the stack. There are three sound choices: cap the flue and keep the crown tight, reline it if a future appliance may use it, or take the stack down below the roof and close the deck. Leaving it open and idle is the one choice that lets the damage continue.",
+    "The 97 homes that heat with wood are the reverse case. Their flues work every day of the heating season, and heat, creosote and condensation wear the crown and top courses first."
+   ]
+  },
+  {
+   "heading": "Italianate pairs and mansard roofs",
+   "paragraphs": [
+    "The inventory leans toward the 1800s: 496 recorded Westborough properties fall in that century, and Italianate (153) and Second Empire (40) are among the styles listed most. Italianate houses usually carry slim interior chimneys, often in pairs, with a corbelled cap. On a Second Empire house the chimney rises through a mansard, so the flashing must turn from a steep lower slope to a nearly flat upper deck, and leaks hide in that turn. Brick of that age wants a soft, lime-rich mortar. The [chimney service page](/services/chimneys) explains repair versus rebuild, and the [Westborough page](/westborough) covers the rest of the town's masonry."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Snow sits behind our chimney until March. Is that where the leak comes from?",
+   "a": "Often. If the stain appears after a thaw, look at the uphill side and the step flashing first. A cricket and new step and counterflashing usually solve it, and the brick itself may be fine."
+  },
+  {
+   "q": "We switched to a heat pump. Should the old chimney come down?",
+   "a": "Not necessarily. If the stack is sound and suits the house, a cap and a tight crown keep it dry. If it is failing and serves nothing, removing it below the roofline is often the simpler repair. Both options can be weighed at the free on-site estimate."
+  },
+  {
+   "q": "Do you also take chimney work in Shrewsbury?",
+   "a": "Yes. [Shrewsbury chimneys](/shrewsbury/chimneys) is the page for the town 5 miles west. Westborough is 28 miles southwest of Woburn; call (617) 913-9845 to arrange a visit."
+  }
+ ],
+ "sources": "Snow load: 780 CMR Table 301.2(2). Heating fuel: ACS 2020-2024, table B25040. Elevation: USGS at the town centre. Inventory and styles: Massachusetts Historical Commission (MACRIS).",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,43 @@
+{
+ "meta": "Belmont chimney repair for two-family houses with one shared stack, gas boilers in oversized tile, and visible brick in three local districts.",
+ "answer": "In Belmont, 3,228 homes sit in two-family buildings, and in many of them a single brick chimney carries the flues for both apartments. JL Masonry repairs and relines Belmont chimneys with both households in view, because a crack in a shared stack rarely stays one unit's problem.",
+ "sections": [
+  {
+   "heading": "One chimney, two households",
+   "paragraphs": [
+    "A Belmont two-family from the early 1900s usually has a central stack with a flue for each floor's heating plant, and sometimes a third for a fireplace. The two systems have often been replaced years apart, so one flue may vent a new gas boiler while the other serves something much older. When we inspect, we label each flue by apartment, photograph each one from the top and note which are lined, so both owners read the same findings.",
+    "When the units are condominiums, the stack is normally common property under the master deed, and the work needs both owners or the association to agree. Where the owner lives downstairs and rents the upper floor, one person decides, but the tenant's flue still gets the same check, since exhaust that leaks into the wrong passage ends up in someone's kitchen."
+   ]
+  },
+  {
+   "heading": "Gas exhaust inside old tile",
+   "paragraphs": [
+    "Utility gas is the main fuel in 7,240 Belmont homes. Gas burns clean but wet: burning it makes a good deal of water vapour, and a big flue built for coal or oil lets that vapour cool and settle on the tile before it gets out. The signs we look for are white salt bloom on the brick in the attic or near the top of the stack, and upper joints that crumble to sand under a finger. A stainless liner sized to the boiler treats the cause; repointing alone only treats what shows.",
+    "Oil still heats 1,921 Belmont homes. If you are converting one of them, have the flue looked at during the switch, because tile sized for an oil burner is usually larger than a modern boiler wants."
+   ]
+  },
+  {
+   "heading": "Brick in plain view, and the districts that review it",
+   "paragraphs": [
+    "Belmont has three local historic districts on the state list: Common Street, Pleasant Street and Richardson Farm. Inside them, rebuilding a visible chimney with different brick, a new height or a new cap generally goes before the district commission first. Colonial Revival is the most recorded style in town, with 337 properties, and those houses tend to put a red brick chimney on an end wall or the ridge where the street sees it. We match brick size, colour, joint width and tooling, and keep the mortar softer than the old brick.",
+    "Belmont is 12 miles from the coast, with a design wind of 119 mph in the code. Driven rain hits the upper face of a tall stack harder than any wall of the house, so the counterflashing let into the joints matters as much as the brick. Caps, crowns and flashing are explained on the [chimney service page](/services/chimneys); the [Belmont page](/belmont) covers the town's other masonry."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The upstairs boiler is new and ours is old. Can one flue be relined and not the other?",
+   "a": "Yes. Each flue is its own passage, so a liner goes only where an appliance needs one. The shared parts, crown, cap and flashing, are better fixed once for the whole stack than twice."
+  },
+  {
+   "q": "We plan to switch to heat pumps. Should the chimney come down?",
+   "a": "There is no hurry. An unused stack can be capped, screened and kept dry, and lowering it can be decided later. If the flue still serves a water heater, it stays in service with a liner sized to that heater alone. In a local district, removing a visible chimney is likely to need review as well."
+  },
+  {
+   "q": "How do you reach a chimney between two close houses?",
+   "a": "From the roof with brackets and planks, or with staging in the side yard where there is room. On tight lots we talk with the neighbour before anything goes up. Stoops and steps on the same house fall under [residential masonry in Belmont](/belmont/residential-masonry), and [Watertown chimneys](/watertown/chimneys) are 2 miles away."
+  }
+ ],
+ "sources": "ACS 2020-2024 units in structure (B25024) and heating fuel (B25040); MACRIS styles and local districts via MassGIS; 780 CMR 10th ed. design wind; coast distance measured from the town centre.",
+ "updated": "December 23, 2026"
+}

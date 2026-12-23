@@ -1,0 +1,41 @@
+{
+ "meta": "Residential masonry in Princeton, MA: 1970s and 1980s foundations, hearths and stove pads, and granite steps on Greek Revival and Federal houses.",
+ "answer": "Four in ten Princeton homes were built in the 1970s and 1980s, and 1325 of the 1417 homes are detached houses, so residential masonry in Princeton is mostly foundations, front steps and hearths on single-family homes. Frost decides most of it: the NOAA range for the town runs from 116 to 157 frost nights a year.",
+ "sections": [
+  {
+   "heading": "Foundations from the building boom",
+   "paragraphs": [
+    "The 1980s alone account for 23 percent of homes and the 1970s for 17. Houses of that age usually stand on poured concrete, often with a long exposed wall on the downhill side of a sloping lot. That exposed face is where trouble shows: thin cracks that weep after rain, a parged coating that has let go in sheets, and a sill line where the frame meets concrete that stays wet. Peeling parging is cleaned back to sound concrete and replaced, and cracks are sealed once we know they are not moving. The [residential masonry service page](/services/residential-masonry) goes through that judgment."
+   ]
+  },
+  {
+   "heading": "Hearths, stove pads and the masonry around wood heat",
+   "paragraphs": [
+    "Wood heats 140 Princeton households, and a stove needs a noncombustible floor and wall around it. Where those are brick or stone, the common faults are cracked hearth bricks, a pad that has dropped where the floor beneath has sagged, and loose mortar behind the stove. We relay hearth brick on a firm base and repoint surrounds with a mortar that tolerates heat. The flue itself is covered on [Princeton chimneys](/princeton/chimneys)."
+   ]
+  },
+  {
+   "heading": "Granite steps and the older village houses",
+   "paragraphs": [
+    "The inventory records 43 Greek Revival and 22 Federal buildings, and 32 entries date from before 1800, the oldest from 1748. Their front steps are often single granite blocks over a dry stone base. The code sets the ground snow load here at 50 pounds for every square foot, and the town averages 45 days a year when the temperature stays below freezing all day, so a step base that holds water heaves a little more each winter. Resetting old granite on a drained base keeps the original stone in use.",
+    "Five National Register village districts, including Princeton Center and East Princeton Village, mean many of these houses are documented, and owners should check with the town before visible changes. More on the town is on the [Princeton page](/princeton)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The parging on our 1980s foundation is peeling off. Does the wall have a problem?",
+   "a": "Usually the coating failed, not the wall. Water behind it or a weak bond lets it go. It is removed back to sound concrete and replaced, and any crack under it is checked."
+  },
+  {
+   "q": "Our brick hearth has cracked bricks in front of the stove. Should we keep using it?",
+   "a": "Replace the cracked bricks before the next fire, because the hearth is part of the fire protection around the stove. If the whole pad has sunk, the floor beneath is checked first."
+  },
+  {
+   "q": "Can old granite steps be reset instead of replaced?",
+   "a": "Nearly always. The granite outlasts the base under it. Lift the blocks, rebuild a draining base below frost and set the same stone back."
+  }
+ ],
+ "sources": "Decade, structure and heating tables: Census ACS 2020-2024. Styles, dates, districts: MACRIS via MassGIS. Frost and freezing days: NOAA RCC-ACIS 1991-2020. Snow load: 780 CMR Table 301.2(2).",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,43 @@
+{
+ "meta": "Walkways in Saugus, MA: salt air 5 miles from the coast, a raised base on low ground, granite and pavers that resist scaling, and fewer hard freezes.",
+ "answer": "[Saugus](/saugus) sits at 21 feet of elevation, 5 miles from the coast, and that combination decides how a walkway is built here: the base has to stay above wet ground, and the surface has to tolerate salt, both what blows in from the sea and what goes down in winter. The material choice for a Saugus walk starts with salt resistance.",
+ "sections": [
+  {
+   "heading": "Salt, from both directions",
+   "paragraphs": [
+    "Near the coast, salt in the air settles on stone and concrete, and every winter adds ice melt on top. Salt in water that soaks into a surface and freezes is what makes concrete scale and soft stone flake. Dense granite resists it well. Good concrete pavers do too, because they are made denser than poured concrete. Bluestone is a fine choice where it drains, but a natural cleft face holds water in its layers, so thermal-finish bluestone is the safer pick for a Saugus walk near the street.",
+    "Poured concrete can still be used, but it needs air entrainment and a proper cure, and it should not see rock salt in its first winter."
+   ]
+  },
+  {
+   "heading": "Getting the base above the water",
+   "paragraphs": [
+    "On low ground the soil under a walk can stay wet into late spring. Instead of digging deeper into wet soil, the walk is often built up: a layer of crushed stone over a geotextile fabric that keeps the stone from sinking into the soil, compacted, then the bedding and surface on top. The finished walk ends slightly higher than the lawn beside it, and it pitches toward the lower side of the yard so water leaves rather than ponding at the step.",
+    "Where the yard has nowhere to drain, a gravel trench along the low edge of the walk can carry water off the property line. The general method is on the [walkway service page](/services/walkways)."
+   ]
+  },
+  {
+   "heading": "A milder winter, but not an easy one",
+   "paragraphs": [
+    "Saugus averages 99 frost nights a year, as few as 72 in a mild winter, and roughly one night at zero or below. Yet about 25 days a year stay below freezing all day. The result is frequent thawing and refreezing, so the joints of a walk get the most wear. Tight joints and a drained base matter more here than a very deep excavation."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our brick walk has gone soft and powdery on the surface. Why?",
+   "a": "That is usually salt and frost working on brick that was never made for paving, or on old soft brick. Replacing the worn bricks with clay paving brick rated for freeze and thaw, and cutting back on salt, stops it."
+  },
+  {
+   "q": "Can a walk be built next to a slope that sends water onto it?",
+   "a": "Yes, but the water is caught first, with a shallow swale or a trench drain on the uphill side. If the slope itself needs holding back, see [Saugus retaining walls](/saugus/retaining-walls)."
+  },
+  {
+   "q": "Do you build walks in Medford as well?",
+   "a": "Yes, Medford is about 6 miles away and has its own page on [walkways in Medford](/medford/walkways)."
+  }
+ ],
+ "sources": "Town-centre elevation: USGS; miles to the coast from the measured town sheet. Frost and freezing days: NOAA RCC-ACIS 1991-2020 normals for the town centre.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

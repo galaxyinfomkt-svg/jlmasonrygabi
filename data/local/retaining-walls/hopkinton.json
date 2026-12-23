@@ -1,0 +1,44 @@
+{
+ "meta": "Retaining walls in Hopkinton: block walls on graded subdivision lots, fill that settles, frost at 435 feet, and stone walls in Woodville and the Center.",
+ "answer": "In Hopkinton the 1980s and 1990s together account for 32 percent of today's houses, and most of those lots were graded by machine, with banks of moved soil held up by block walls the builder put in. JL Masonry repairs and replaces [retaining walls](/services/retaining-walls) in Hopkinton starting with a close look at what each wall was set on.",
+ "sections": [
+  {
+   "heading": "Walls standing on moved soil",
+   "paragraphs": [
+    "When a subdivision road and its house pads are cut, the soil taken from one spot is often pushed into another to flatten a yard. A wall built on that loose fill can sink unevenly as the fill compacts under its own weight and the weight of rain. The signs are a top course that dips in one place, gaps opening between blocks at the low point, and caps that rock underfoot. From the street the face may still look straight.",
+    "The fix starts below the wall. We dig to undisturbed soil, or to a depth where fill can be compacted in thin layers, set a thicker crushed-stone pad, and relay the block from the first course up. Original block can often go back in when it has not cracked; the caps usually need fresh adhesive."
+   ]
+  },
+  {
+   "heading": "Newer walls and what gets added above them",
+   "paragraphs": [
+    "The 2010s added more Hopkinton houses than any other decade. Their walls are young, and most trouble on them comes from what was added after the builder left: a patio poured tight against the back of the wall, a shed on the high side, a pool fence post augered straight through the reinforcing grid. Grid is the mesh laid between courses and run back into the yard, and a hole through it weakens the courses above. Before setting anything heavy near the top of a wall, find out from the original plan, if there is one, where the grid ends."
+   ]
+  },
+  {
+   "heading": "Cold at 435 feet, and two local districts",
+   "paragraphs": [
+    "Hopkinton's centre averages 135 frost nights and 28 days that stay below freezing. Fill that holds water through those weeks heaves, so clean stone behind the wall and a perforated pipe running to daylight matter even more on a graded lot than on undisturbed ground.",
+    "In Hopkinton Center and Woodville, the town's two local historic districts, mortared stone and granite along the street may come under the district commission, so a rebuild there starts with a call to the town before any material is picked. The state inventory records 32 buildings from before 1800, the oldest from 1670, and the walls in front of them are mostly stone.",
+    "Patios that sit at the top of these walls are covered on [patios in Hopkinton](/hopkinton/patios), the town overview is the [Hopkinton page](/hopkinton), and next door is [Southborough retaining walls](/southborough/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The builder's wall has a low spot in the middle. Is it failing?",
+   "a": "A dip in one place usually means the base or the fill under it moved, not the block itself. If the face is still plumb and the dip is not growing, it can be watched for a season. If gaps keep widening or the dip deepens after a winter, that section should come down and go back on a new base."
+  },
+  {
+   "q": "We want a patio at the top of our wall. What should be checked first?",
+   "a": "How tall the wall is, where its grid layers run, and whether the added weight was part of its design. Under the state code a load near the top counts as a surcharge, and that can take even a short wall out of the permit exemption."
+  },
+  {
+   "q": "Does a wall in Woodville need approval before it is rebuilt?",
+   "a": "If it is visible from the street inside a local historic district, it may. The town's commission decides what needs review, so check with them before the estimate turns into a material order."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 year built and tenure; MACRIS records and local districts via MassGIS; NOAA RCC-ACIS normals 1991-2020; 780 CMR surcharge rule.",
+ "derived": {"32": "14+18"},
+ "updated": "December 23, 2026"
+}

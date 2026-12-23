@@ -1,0 +1,44 @@
+{
+ "meta": "Concrete sidewalks in Danvers, MA: postwar walks reaching the end of their life, about 89 freeze-and-thaw nights a year near the coast, and district streets.",
+ "answer": "Danvers averages 116 frost nights a year but only 27 days that stay frozen all day, so on roughly 89 nights a concrete walk freezes and then thaws again by afternoon. For [concrete sidewalks](/services/sidewalks) in Danvers, those repeated cycles decide the mix, the finish and how the slab is cared for.",
+ "sections": [
+  {
+   "heading": "Freezing at night, thawing by noon",
+   "paragraphs": [
+    "Concrete is a little porous. Water from melting snow or from salt brine soaks into the top layer, freezes and swells, then thaws and soaks in again. A walk that goes through that cycle dozens of times every winter loses its surface first: small flakes, then a rough, pitted top with the stone showing. The defense is built in on the day of the pour. The mix has entrained air, tiny bubbles that give freezing water room to expand, and the finisher does not overwork the surface or sprinkle water on it to make it easier to trowel.",
+    "At 23 feet of elevation and about 4 miles from the coast, Danvers also sees wet snow and frequent salting. A new walk is kept free of deicing salt through its first winter and sealed with a penetrating sealer once it has cured and dried."
+   ]
+  },
+  {
+   "heading": "Walks poured in the 1950s and 1960s",
+   "paragraphs": [
+    "Census counts date 15 percent of Danvers homes to the 1950s and 19 percent to the 1960s. A walk from those decades has seen sixty or more winters, and many were poured thin, straight on soil, with joints far apart. Typical failures are panels that have tilted toward the lawn, cracks running between joints, and a front step that has separated from the walk as the soil under the walk settled.",
+    "A replacement starts with a compacted gravel base, forms set to a slight cross-slope so water runs off to the side instead of pooling, and control joints cut close enough that the slab cracks where it is told to. Where the walk meets the house or the steps, an isolation joint lets each piece move on its own."
+   ]
+  },
+  {
+   "heading": "Concrete inside a local district",
+   "paragraphs": [
+    "The state list shows three local historic districts in Danvers: Salem Village, Glen Magna Estate and Holten House. Inside a local district, a visible change to the front of a property can need review before work starts, and a switch of material on a front walk may be part of that. Ask the commission before the old concrete comes out.",
+    "Brick, bluestone and paver paths from the walk to the door are on [walkways in Danvers](/danvers/walkways), the rest of the town is on the [Danvers page](/danvers), and three miles south is [Peabody sidewalks](/peabody/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should a walk pitch toward the lawn or toward the house?",
+   "a": "Away from the house, always. A gentle cross-slope toward the lawn or the street drains rain and meltwater; a walk that pitches toward the foundation sends water into the basement."
+  },
+  {
+   "q": "Can concrete be poured late in the fall?",
+   "a": "It can, with care. Fresh concrete must not freeze while it gains strength, so a late-season pour is planned around the forecast and covered with insulating blankets on cold nights."
+  },
+  {
+   "q": "Why are the joints on a new walk so close together?",
+   "a": "Concrete shrinks as it cures and moves with temperature, and it will crack somewhere. Joints spaced roughly as far apart as the walk is wide put those cracks in a straight, tidy line."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 frost nights and freezing days; Census ACS 2020-2024 year built; local district list via MassGIS; coast distance from the town centre.",
+ "derived": {"89": "116-27"},
+ "updated": "December 23, 2026"
+}

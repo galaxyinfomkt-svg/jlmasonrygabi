@@ -1,0 +1,41 @@
+{
+ "meta": "Sterling chimneys: 69 buildings dated before 1800, Federal center stacks, wood inserts in 1980s fireplaces, oil flues and 116 mph wind on the cap.",
+ "answer": "Sterling has an unusually old core for a town of 3,309 homes: MACRIS dates 69 of its buildings before 1800, the oldest to 1700. JL Masonry works on Sterling chimneys at both ends of that range, from Federal center stacks laid in lime to the brick fireplaces of the 1980s and 2000s, the town's two busiest building decades.",
+ "sections": [
+  {
+   "heading": "Eighteenth-century stacks",
+   "paragraphs": [
+    "The 69 Federal houses and older Colonial entries on the inventory were mostly built with a large chimney mass that carried several fireplaces. These were laid in lime mortar, usually with no flue tile, so the brick itself is the flue. Any connection to a modern appliance needs a liner, set to NFPA 211, before it is used. Outside, the joints near the top wash out first and the cap stones or top courses shift. We take the top down to firm brick, relay it in a lime-rich mortar that matches the old color, and fit a crown that sheds water off the face.",
+    "Sterling Center Historic District is on the National Register. That listing does not by itself require local review for private work, and Sterling has no local district on the state list, so the question is matching the house, not getting a permit from a commission."
+   ]
+  },
+  {
+   "heading": "Wood inserts in newer fireplaces",
+   "paragraphs": [
+    "Fifteen percent of Sterling's homes were built in the 1980s and another 15 percent in the 2000s, and many of those have a masonry fireplace. With wood heating 179 homes and 82 percent of houses single-family on their own lots, a common change is a stove insert set into that fireplace. An insert needs a liner running the full height of the flue, connected at the insert, so smoke does not cool in an oversized masonry flue and leave heavy creosote. The [chimney service page](/services/chimneys) covers creosote and sweeping intervals."
+   ]
+  },
+  {
+   "heading": "Oil boilers and the top of the stack",
+   "paragraphs": [
+    "Oil heats 2,171 Sterling homes. A boiler flue carries moist, acidic exhaust, and the tile joints near the top, where it is coldest, are the first to fail. At 509 feet, with 136 frost nights and 34 days a year below freezing, the crown has to keep water out entirely. The state code puts Sterling's design wind at 116 mph, so caps are anchored to the crown or tile, rather than pressed on."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can I put a wood stove into my old Federal fireplace?",
+   "a": "Often, with a stainless liner sized for the stove and a check of clearances to framing around the stack. Old unlined brick flues should not carry stove smoke without one. The [Sterling page](/sterling) covers stone walls and patios too."
+  },
+  {
+   "q": "Our house is in the Sterling Center National Register district. Do we need approval for chimney work?",
+   "a": "Not from a local commission, since Sterling has none on the state list. Matching brick and mortar is still the right call on a house of that age."
+  },
+  {
+   "q": "Do you cover the towns around Sterling?",
+   "a": "Yes. [Princeton chimneys](/princeton/chimneys) are 6 miles west, with similar wood and oil heat."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS; ACS 2020-2024 B25034, B25024, B25040; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); elevation from the town sheet.",
+ "updated": "December 23, 2026"
+}

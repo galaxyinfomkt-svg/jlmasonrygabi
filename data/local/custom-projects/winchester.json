@@ -1,0 +1,46 @@
+{
+ "meta": "Custom masonry in Winchester: pillars, garden walls and grill islands matched to the house's own inventory record, from Colonial Revival to Craftsman.",
+ "answer": "Winchester's houses are thoroughly recorded: 1,642 properties sit in the state inventory, 728 of them dated to the first half of the 1900s, and Colonial Revival alone accounts for 488. For custom stonework in Winchester that record is a working tool, because the inventory form for a house often describes its foundation, chimney and trim, and new pillars, walls or an outdoor kitchen can be matched to it.",
+ "sections": [
+  {
+   "heading": "Start with the house's inventory form",
+   "paragraphs": [
+    "Before design, look up the property in MACRIS, the state's online inventory. Many forms note the foundation material, the chimney brick, the trim and sometimes photographs from the survey year. That tells you whether the original foundation is fieldstone, split granite or brick, and which color and size of brick the chimney used. A new pier or garden wall built from the same family of material reads as part of the house; one that ignores it looks added. Bring the form, or photos of the house, to the estimate. The [custom projects page](/services/custom-projects) explains the build itself."
+   ]
+  },
+  {
+   "heading": "Three styles, three kinds of pillar",
+   "paragraphs": [
+    "After Colonial Revival, the inventory lists Queen Anne (193), Craftsman (147), Italianate (86) and Garrison Colonial (70). A Colonial Revival entry suits symmetrical brick piers with a molded or granite cap and lamps at matching heights. A Queen Anne house tolerates more texture, such as a contrasting stone base under brick or a corbelled top course. A Craftsman house sits most comfortably beside low, broad piers in rough stone, often tapered, and seat walls with a thick slab top. Garrison Colonials, with their overhanging second floor, usually want restraint: one material, simple caps."
+   ]
+  },
+  {
+   "heading": "Footings on low ground",
+   "paragraphs": [
+    "Winchester's town centre stands at only 22 feet above sea level, and parts of town lie close to water. When a footing hole is dug to the 48-inch frost depth, it can meet wet soil. We dig a test hole where the piece will go, and if water shows, the footing gets a crushed stone bed and the grade is shaped so runoff leaves the base. With 49 inches of precipitation a year and 118 frost nights, a footing that sits in water will heave."
+   ]
+  },
+  {
+   "heading": "Gas is usually already there",
+   "paragraphs": [
+    "Utility gas heats 58 percent of occupied Winchester homes, 4,822 of them, so a grill island or fire table can usually be fed from the house service. A gas fitter runs and permits that line; the masonry includes the sleeve, the shutoff panel and low vents in the cabinet."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our street is in a National Register district. Do new pillars need approval?",
+   "a": "Listing alone, as with the Wedgemere or Winchester Center districts, generally adds no review to privately funded work. Local historic districts are what add review, and state records show none in Winchester. Confirm with the town before the design is final, since zoning and setback rules still apply."
+  },
+  {
+   "q": "Can old brick from the property be reused?",
+   "a": "Often, and it is the closest match there is. Clean, sound brick can face a pier or a garden wall. Brick made before 1900 is usually soft, so it is laid in lime-rich mortar and kept out of caps and countertops, where water sits and frost would break it."
+  },
+  {
+   "q": "How close are you to Winchester?",
+   "a": "Our Woburn shop is 2 miles northwest of the town centre. Estimates are free and on site; see the [Winchester page](/winchester) or call (617) 913-9845. We also build in [Arlington](/arlington/custom-projects), 3 miles south."
+  }
+ ],
+ "sources": "Inventory counts, styles and districts: Massachusetts Historical Commission (MACRIS) via MassGIS. Heating: ACS 2020-2024 B25040. Elevation and climate: PRISM, NOAA normals 1991-2020.",
+ "updated": "December 23, 2026"
+}

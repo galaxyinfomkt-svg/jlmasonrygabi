@@ -1,0 +1,43 @@
+{
+ "meta": "Residential masonry in Danvers, MA: first-period and Federal houses on fieldstone, 1960s block foundations, and brick stoops 4 miles from the sea.",
+ "answer": "Danvers holds some of the oldest house masonry we are asked to touch: 57 buildings in the state inventory are dated before 1800, the earliest to 1650, and Federal houses are recorded 33 times. Alongside them stand the 1960s homes, 19 percent of the town, so residential masonry in Danvers runs from hand-laid fieldstone cellars to poured walls and concrete block.",
+ "sections": [
+  {
+   "heading": "Cellars older than the Republic",
+   "paragraphs": [
+    "A house from the seventeenth or eighteenth century usually stands on a fieldstone foundation laid with little or no mortar, or with a clay and lime mix that has long since softened. These walls were built to breathe. They take on moisture from the ground and let it out through the joints. Trouble starts when someone parges the inside with hard cement or pours a concrete floor tight against the stones: the moisture then leaves through the stone itself, and the wall begins to shed pieces.",
+    "Our approach on these cellars is to reset loose stones, rake out failing joints and repoint with lime-rich mortar, and to fix grading and gutters outside so less water reaches the wall in the first place. The big central chimney base found in many early houses gets the same treatment. Where a sill has rotted, the carpenter and the mason have to work together, because the stone under a sill is often what let the water in."
+   ]
+  },
+  {
+   "heading": "Block and poured walls from the 1960s",
+   "paragraphs": [
+    "The postwar houses tell a different story. A 1960s split-level or ranch in Danvers sits on concrete block or a poured wall, and the common problems are a step crack at one corner, a bowing course where a downspout dumped water for years, or a front stoop whose concrete has pulled away from the house. Each one starts with a measurement, so we can tell old, finished movement from a crack that is still opening. The [residential masonry service page](/services/residential-masonry) explains how we read that."
+   ]
+  },
+  {
+   "heading": "Salt air and wet brick",
+   "paragraphs": [
+    "The town centre is 4 miles from the coast and gets 48 inches of precipitation a year. Brick steps, stoops and the lowest courses of a wall stay damp longer here, and salt from the air and from winter sidewalks moves into the brick with that moisture. When the water dries, the salt crystallizes just under the face and pushes it off. That white powder on the steps each spring is the early sign.",
+    "On a brick stoop we replace salt-damaged units with brick that is rated for severe weathering, slope the treads so they drain, and repoint with a mortar softer than the brick. Danvers also has 698 attached homes and 488 homes in three- and four-unit buildings, where one stoop or one foundation serves more than one owner, so repairs are agreed with everyone before work begins. More about the town is on our [Danvers page](/danvers)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the inside of an old fieldstone cellar be sealed with cement?",
+   "a": "We advise against a hard cement coat on a fieldstone wall. It traps moisture in the stone and the wall starts to deteriorate behind it. Repointing with lime mortar and moving water away outside is gentler and works with how the wall was built."
+  },
+  {
+   "q": "Our concrete front stoop has separated from the house. Is that dangerous?",
+   "a": "A gap at the house usually means the stoop is settling on its own footing. It needs to be checked for tilt toward the house, which sends water to the foundation, and for a step height that has changed. Small gaps can be sealed; a stoop that keeps moving is rebuilt on a footing below frost depth."
+  },
+  {
+   "q": "Do you work on houses in the Salem Village Historic District?",
+   "a": "Yes, we take residential work across Danvers, including the local historic districts. Before any visible change we suggest the owner check with the town on what review applies, and we match materials to the existing work."
+  }
+ ],
+ "sources": "Inventory dates and styles: MACRIS via MassGIS. Decade built and unit counts: Census ACS 2020-2024 (B25034, B25024). Coast distance and precipitation: NOAA RCC-ACIS 1991-2020.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

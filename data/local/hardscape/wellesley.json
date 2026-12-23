@@ -1,0 +1,41 @@
+{
+ "meta": "Wellesley hardscape for houses built on a center line and for new lots since 2010: walks on axis, terraces, gas fire features and Cottage Street review.",
+ "answer": "In Wellesley, 82 percent of homes are single-family and 84 percent are owner-occupied, and many are formal houses whose front door sits on a center line. Hardscape in Wellesley is usually designed as part of that architecture, with walk, steps and terrace following the symmetry of the facade, while the 13 percent of homes built since 2010 often need a layout drawn from nothing.",
+ "sections": [
+  {
+   "heading": "Working off the center line",
+   "paragraphs": [
+    "On a symmetrical facade, the front walk reads right when it runs straight from the door, or splits evenly around a planting bed, and the landing is wider than the door surround so the entry does not look pinched. Brick in a running or herringbone bond, or bluestone edged in granite, are the usual choices, matched to the trim and chimney rather than picked from a sample board alone. A rear or side terrace is drawn off the French doors or porch it serves, with steps placed on the same axis. The [hardscape service page](/services/hardscape) explains how heights are fixed from the door sills."
+   ]
+  },
+  {
+   "heading": "A gas line in the plan",
+   "paragraphs": [
+    "Gas heats 6,433 of Wellesley's occupied homes, 70 percent, so most lots already have a gas service at the house. That makes a gas fire table, fire pit or grill station a practical part of a terrace. The masonry is built with a sleeve or chase for the line, and the gas piping itself is run by a gas fitter under permit. Before anyone digs, state law (M.G.L. c.82 s.40) requires a Dig Safe request through 811 at least 72 hours ahead, which also marks the existing service in the yard."
+   ]
+  },
+  {
+   "heading": "New houses with blank yards",
+   "paragraphs": [
+    "Ten percent of homes were built in the 2010s and 3 percent since 2020. On those lots the builder's final grade is often the only plan, and the backfill against the new foundation keeps settling. The terrace area is dug past that fill and rebuilt in compacted layers, steps get footings at the 48-inch frost depth, and with 48 inches of precipitation a year every surface sends water away from the house. Wellesley averages 131 frost nights, up to 152 in a cold winter, so the base is built for real frost even where the design is formal."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Brick or bluestone for the front walk?",
+   "a": "Follow the house. A brick facade or chimney usually calls for brick, laid on a compacted base with a solid edge. A house with stone foundations or a slate roof often looks right with bluestone. Either can be bordered in granite."
+  },
+  {
+   "q": "Our house is in the Cottage Street district. Is hardscape reviewed?",
+   "a": "The Cottage Street Local Historic District commission reviews visible exterior changes, and a front walk or steps seen from the street can fall under that. Bring a drawing to the commission before work is scheduled; a backyard terrace is often simpler."
+  },
+  {
+   "q": "Do you take work in Wellesley?",
+   "a": "Yes. Wellesley is about 15 miles southwest of Woburn; the [Wellesley page](/wellesley) lists our other services, and [Natick hardscape](/natick/hardscape) covers the town 3 miles west. On-site estimates are free at (617) 913-9845."
+  }
+ ],
+ "sources": "Tenure, structure type, decade built and heating fuel: ACS 2020-2024. Local district: MACRIS via MassGIS. Frost and precipitation: NOAA RCC-ACIS 1991-2020. Dig Safe: M.G.L. c.82 s.40.",
+ "derived": {"13": "10+3"},
+ "updated": "December 23, 2026"
+}

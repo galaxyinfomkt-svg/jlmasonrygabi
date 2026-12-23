@@ -1,0 +1,43 @@
+{
+ "meta": "Walkways in Millbury, MA: paths to the woodpile and the oil fill, a stone base for 162 frost nights, and granite at the front of 1800s houses.",
+ "answer": "Millbury is one of the places where a walkway still serves the fuel: 201 homes in [Millbury](/millbury) heat mainly with wood and 38 percent with oil, so the path that matters is often the one to the woodpile, the back door or the fill pipe. At 418 feet, with up to 162 frost nights in a cold year, that path has to hold its shape through a long freeze.",
+ "sections": [
+  {
+   "heading": "The working path out back",
+   "paragraphs": [
+    "A walk used to carry firewood, haul ash and drag a hose to the oil fill gets a different kind of wear from a front walk. Loads are heavy, wheelbarrow tires concentrate weight on a narrow line, and the path is used in the dark and in snow. Dimensional bluestone or pavers on a compacted stone base, wide enough for a barrow, handle that better than stepping stones set in the lawn, which tip as soon as the soil under them softens.",
+    "If ash from a wood stove is used on ice, keep it to the working path. It gives grip, but it tracks indoors and stains light stone, and it should only go out once it is completely cold."
+   ]
+  },
+  {
+   "heading": "Building for a long, deep freeze",
+   "paragraphs": [
+    "The town centre averages 140 frost nights, from 119 in a mild year to 162 in a hard one, and about 30 days that never rise above freezing, with roughly 5 nights at zero or colder. Frost pushes on water in the ground, not on stone, so the defense is a base that drains: native soil dug out to firm subgrade, crushed stone compacted in thin lifts, and a surface pitched to shed water off one side. A thicker base under the stretch where snow is piled from the driveway helps, because that pile melts slowly onto the walk all spring.",
+    "How the layers go together is explained on the [walkway service page](/services/walkways)."
+   ]
+  },
+  {
+   "heading": "The front walk of an older house",
+   "paragraphs": [
+    "Twenty-six percent of Millbury homes predate 1940, and Greek Revival (84 records) and Federal (50) houses lead the state inventory. Many of those fronts had a granite step and a simple walk of brick or stone. Reusing the old granite, reset level on a new base, keeps the entrance looking like the house, and new bluestone or clay brick between granite edges is a close match where the original walk is gone."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a gravel path good enough to reach the woodpile?",
+   "a": "A well-edged gravel path works in summer, but gravel is hard to shovel without throwing stone into the lawn. If the path is used all winter, a hard surface on the same base is easier to clear."
+  },
+  {
+   "q": "Our front walk is sinking near the granite step. Is the step moving?",
+   "a": "Usually the walk is settling, not the step. The low stretch is lifted, the base rebuilt and the stone reset flush to the step. If the step itself has tipped, it is reset on its own footing at the same time."
+  },
+  {
+   "q": "Do you build walkways in Shrewsbury and Sutton?",
+   "a": "Yes. Shrewsbury is about 7 miles away and has its own page on [walkways in Shrewsbury](/shrewsbury/walkways). Flue work for the wood stove is covered under [Millbury chimneys](/millbury/chimneys)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 heating fuel (B25040) and age. NOAA RCC-ACIS 1991-2020 normals for frost, freezing days and cold nights. MACRIS styles.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

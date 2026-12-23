@@ -1,0 +1,42 @@
+{
+ "meta": "Millbury chimneys: 25 houses on record from before 1800, a 1960s building wave, 342 propane homes with idle flues, and stacks rated for 50 psf snow.",
+ "answer": "A Millbury chimney is as likely to stand on a Federal farmhouse as on a 1960s ranch: the state inventory dates 25 local buildings before 1800, and 15 percent of the town's 5,819 homes went up in the 1960s alone. JL Masonry plans each Millbury chimney job around that age gap, because a big lime-mortar centre stack and a slim exterior ranch chimney fail in different places.",
+ "sections": [
+  {
+   "heading": "Center stacks on the oldest houses",
+   "paragraphs": [
+    "The 1725 house at the top of the MACRIS list and the 50 Federal properties recorded after it were mostly built around one large masonry mass with several fireplaces opening off it. On a stack like that, the trouble is seldom one cracked brick. Soft lime joints wash out with time, the base settles a little on its footing, and the upper courses lean toward the side that dries slowest. We look in the attic and the cellar before anyone climbs to the roof, since the base tells you whether the top can be repointed or has to be taken down and relaid.",
+    "Mortar for these houses is mixed soft and lime-rich on purpose. A hard modern joint locks the old brick in place, and when the stack moves with the seasons the brick cracks instead of the joint. The 84 Greek Revival houses that followed usually have slimmer paired chimneys at the ridge, and the same rule holds for them."
+   ]
+  },
+  {
+   "heading": "Ranch chimneys from the 1960s",
+   "paragraphs": [
+    "Millbury's typical house dates from 1965. Many of that generation carry a brick chimney on an outside wall, often with a thin mortar wash where a crown should be and step flashing tucked under the shingles with no counterflashing cut into the brick. Those two details account for most of the leaks we are called about on houses of this age. A cast crown that overhangs the brick, plus counterflashing let into a joint, usually ends them without touching the rest of the stack."
+   ]
+  },
+  {
+   "heading": "Propane, wood and the flue nobody uses",
+   "paragraphs": [
+    "Oil still heats 2,122 occupied homes and wood another 201, so plenty of flues here work every winter. Propane is the quieter case: 342 homes burn bottled gas, and a newer propane boiler often vents straight out the side wall. The masonry flue it replaced is left open to the sky, takes in rain, and stains the ceiling around it a few seasons later. A flue that serves nothing should be capped and screened, or taken down below the roofline if the owner has no plans for it.",
+    "With 30 days a year that never get above freezing and 5 nights at or below zero, water that gets into a cold, unused stack freezes and works the joints apart from the inside. The [chimney service page](/services/chimneys) explains crown, liner and rebuild choices in detail."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our 1700s house has one huge chimney in the middle. Can it be saved?",
+   "a": "Usually, yes. If the base is sound, the work is repointing with lime mortar and rebuilding the top above the roof. If the base has dropped, that is fixed first. The [Millbury town page](/millbury) covers the stone walls and foundations that often go with houses of that age."
+  },
+  {
+   "q": "We switched to propane and the old chimney is empty. What should we do with it?",
+   "a": "Cap it with a screened cap so rain and animals stay out, and check the crown and flashing while someone is up there. If you never plan to use it, lowering it below the roof removes the maintenance."
+  },
+  {
+   "q": "How much snow does a Millbury chimney have to handle?",
+   "a": "The state code assigns Millbury a ground snow load of 50 psf. A wide chimney on the uphill side of a roof needs a cricket behind it so snow and meltwater go around the brick. Neighbours 4 miles east can see [Grafton chimney work](/grafton/chimneys)."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (dates, styles); Census ACS 2020-2024 B25034, B25035 and B25040; 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020 normals.",
+ "updated": "December 23, 2026"
+}

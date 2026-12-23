@@ -1,0 +1,42 @@
+{
+ "meta": "Retaining walls in Charlton: building at 885 feet with 38 days a year below freezing, frost heave in wet backfill, and footings set to the 48-inch rule.",
+ "answer": "Charlton's town centre stands at 885 feet, and it averages 38 days a year when the temperature never rises above freezing. For [retaining walls](/services/retaining-walls) in Charlton, that long hard freeze is the design condition, and JL Masonry builds each wall so the soil behind it is too dry for frost to get a grip.",
+ "sections": [
+  {
+   "heading": "How frost pushes a wall",
+   "paragraphs": [
+    "Frost does not push a wall by expanding the ground evenly. In wet, fine soil, water is drawn toward the freezing line and forms layers of ice that grow and lift. Behind a retaining wall that growth acts sideways as well as up, and it is strongest where the backfill is silty and stays damp. Clean crushed stone, with nothing fine in it, cannot draw water up that way, which is why the zone right behind the face is stone and not the soil that came out of the hole.",
+    "In Charlton the freeze has more time to work. With 135 frost nights a year on average, in a range of 113 to 152, and 49 inches of precipitation, the backfill often freezes wet in December and stays frozen into March. A wall that heaves a little each winter and settles back each spring slowly walks out of line, and the joints open a bit more every year."
+   ]
+  },
+  {
+   "heading": "Footings and bases",
+   "paragraphs": [
+    "Massachusetts code sets a 48-inch frost depth for footings, and that is the reference for any wall built rigid: poured concrete, or stone and block set in mortar. A rigid wall that sits higher than that will crack when the ground under it lifts. Segmental block and dry stone are handled differently, on a compacted stone base, because they can move slightly and recover, but only if the drainage behind them keeps the base from becoming saturated."
+   ]
+  },
+  {
+   "heading": "Newer houses, older centre",
+   "paragraphs": [
+    "The 1980s and the 2000s built 22 and 19 percent of Charlton's homes, and 82 percent of homes are single-family, so most walls here are on private lots of houses from those years. The older record runs to 1726, with Federal the style recorded most and three local Northside districts. Stone walls near Charlton Center and the Northside village are usually dry-laid, and a failed section there is relaid in its own stone.",
+    "Patios on the level ground these walls create are on [patios in Charlton](/charlton/patios). The [Charlton page](/charlton) covers the town, and seven miles southeast is [Webster retaining walls](/webster/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "My wall moves a little every winter and settles in spring. Is that normal?",
+   "a": "It is a warning. A wall that moves with the seasons has wet backfill behind it, and each cycle leaves it slightly further out of line. Opening the drain or replacing the backfill with clean stone stops the cycle."
+  },
+  {
+   "q": "Does a short block wall need a footing 48 inches deep?",
+   "a": "Not usually. Segmental walls sit on a compacted stone base and are designed to tolerate small movement. The 48-inch depth applies to rigid walls and to footings under structures."
+  },
+  {
+   "q": "Can wall work be done in winter here?",
+   "a": "Excavation and base work need unfrozen ground, and mortar needs protection from freezing while it cures. In practice that puts most wall work in the warmer months, with planning and estimates done in winter."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 normals at the town centre; 780 CMR frost depth; ACS 2020-2024 B25034, B25024; MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

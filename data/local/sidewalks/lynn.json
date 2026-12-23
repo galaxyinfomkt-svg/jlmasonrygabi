@@ -1,0 +1,44 @@
+{
+ "meta": "Concrete sidewalks in Lynn, MA: walks from the street to multi-family stoops, a mild frost count but salt everywhere, and Register streets like the Diamond.",
+ "answer": "Lynn's frost count is modest, between 68 and 113 nights a year with about 1 night at zero, yet its concrete wears out fast because 52 percent of homes are rented and walks take heavy traffic and heavy salt. JL Masonry pours and repairs [concrete sidewalks](/services/sidewalks) in Lynn built for that use.",
+ "sections": [
+  {
+   "heading": "From the curb to the stoop",
+   "paragraphs": [
+    "Census counts put 5,873 Lynn homes in two-family buildings, 6,453 in three- and four-family buildings and 10,728 in buildings of five or more units. The private walk on those lots is short and busy: it runs from the public sidewalk to a front stoop, often with a side branch to the rear stairs where the barrels live. Barrels dragged across concrete every week chip the edges, and a walk that was poured flush with the lawn soon has a soft, broken edge.",
+    "A replacement gets a firm tooled edge, a slab thick enough for a loaded hand truck, and joints placed where the walk changes direction so the inevitable crack follows the joint rather than cutting across the corner."
+   ]
+  },
+  {
+   "heading": "Where the walk meets the building",
+   "paragraphs": [
+    "Many Lynn walks run right along a foundation wall on a narrow side lot. Concrete poured tight against a foundation with no gap bonds to it, and when the walk settles or swells in a freeze it cracks at the wall. A strip of isolation material between slab and foundation lets them move apart, and the joint is sealed on top so water does not run down the face of the foundation.",
+    "That same strip of walk is where downspouts usually empty. A splash block or a short pipe that carries roof water past the walk, rather than across it, keeps the slab from icing over and spares the soil underneath."
+   ]
+  },
+  {
+   "heading": "Salt with a mild winter",
+   "paragraphs": [
+    "With the town centre 2 miles from the coast at 36 feet, salt reaches Lynn concrete from the air as well as from the road and the bag by the door. Air-entrained concrete, a broom finish that is not overworked, moist curing and a penetrating sealer once the slab is dry are what make a walk last here.",
+    "The National Register lists several Lynn districts, the Diamond, Lynn Common and Munroe Street among them. Register listing does not usually stop a private repair, but ask the city before changing the material of a front walk. Stoops, stairs and brick fronts are on [residential masonry in Lynn](/lynn/residential-masonry), the city overview is the [Lynn page](/lynn), and three miles west is [Saugus sidewalks](/saugus/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a sidewalk be widened to fit the trash barrels?",
+   "a": "Yes. A widened section is poured as its own panel with a joint at the old edge, or the whole walk is replaced at the new width, which looks cleaner and avoids a seam down the middle."
+  },
+  {
+   "q": "Is brick better than concrete this close to the ocean?",
+   "a": "Neither is immune to salt. Concrete with entrained air and a sealer holds up well; brick on a sand base is easier to repair one unit at a time. The choice is mostly about the look and the budget."
+  },
+  {
+   "q": "Who fixes the public sidewalk in front of a rental building?",
+   "a": "The panel in the public way is usually the city's to repair or permit. The owner is responsible for the private walk and for keeping both clear of snow and ice."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 building types and tenure; NOAA RCC-ACIS 1991-2020 frost range; National Register district list via MassGIS; coast distance and elevation.",
+ "derived": {"52": "100-48"},
+ "updated": "December 23, 2026"
+}

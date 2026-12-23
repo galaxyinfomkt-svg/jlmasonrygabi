@@ -1,0 +1,43 @@
+{
+ "meta": "Residential masonry in Marlborough, MA: 1980s brick veneer and stoops, Victorian stone foundations and porch piers, townhouse entries, Monument Square.",
+ "answer": "Marlborough built 16 percent of its homes in the 1980s, more than any decade except the houses older than 1940, while 179 Queen Anne buildings in the state inventory stand at the other end of its history. Residential masonry in Marlborough moves between the two: veneer and concrete stoops on houses about forty years old, and stone foundations under Victorian frames.",
+ "sections": [
+  {
+   "heading": "Veneer and stoops on the 1980s houses",
+   "paragraphs": [
+    "A house from the 1980s is old enough for its first round of masonry repair. Brick veneer across the front or around the garage is the usual trouble spot, and the cause is often hidden: weep openings at the base filled with mortar or buried by a raised flower bed, and flashing over the windows that has rusted or was cut short. Water that gets behind the brick has no way out, and the bottom courses show it first with white stains and loose joints. Opening the weeps and lowering the grade come before any repointing.",
+    "Concrete stoops from that decade are reaching the age where the surface scales and the stoop settles away from the door. With 136 frost nights in a normal Marlborough year, a tread that holds water breaks down from the top. Rebuilt steps get a footing below frost and a pitch that sheds water."
+   ]
+  },
+  {
+   "heading": "Victorian frames on stone",
+   "paragraphs": [
+    "The inventory counts 1217 Marlborough buildings, with Italianate (126) and Victorian Eclectic (89) close behind Queen Anne. Many of these houses rest on cut stone, or brick on a stone footing, and their porches sit on brick piers. The usual work is repointing with a lime-rich mix, resetting a few shifted stones at a corner and rebuilding piers that have tipped under a wraparound porch.",
+    "Inside the Monument Square local historic district, changes that can be seen from the street generally go before the local commission, so we suggest the owner ask before the work is priced. The Pleasant Street and West Main Street districts are on the National Register."
+   ]
+  },
+  {
+   "heading": "Townhouses, condos and shared entries",
+   "paragraphs": [
+    "Marlborough has 1271 attached homes and 4941 in buildings of five or more units, and 56 percent of homes are owner-occupied. On a townhouse row the brick stoops and the walls between entries are often common property, so the condo association decides rather than one owner. Matching matters across a row: one rebuilt stoop in a different brick stands out against every unit.",
+    "How we approach foundations and veneer is on the [residential masonry service page](/services/residential-masonry), the city overall is on the [Marlborough page](/marlborough), and the town to the north is on [Stow residential masonry](/stow/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The brick on our 1980s colonial has white stains along the bottom. What causes it?",
+   "a": "Water trapped behind the veneer carries salts out through the brick. Look for blocked weeps at the base or soil piled above them. Clearing a way out for the water usually stops the stains."
+  },
+  {
+   "q": "Our front stoop has pulled away from the door. Can it be patched?",
+   "a": "A small gap can be sealed if the stoop has stopped moving. If it keeps settling, it is rebuilt on a footing below frost so it no longer drops each winter."
+  },
+  {
+   "q": "Do we need approval to repoint a house in the Pleasant Street Historic District?",
+   "a": "That district is on the National Register; Monument Square is the local district in the state list. Ask the city which review applies before visible work, and we match mortar color and joint either way."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (styles, counts, districts). Census ACS 2020-2024 (B25034, B25024, B25003). NOAA RCC-ACIS 1991-2020 frost normals.",
+ "updated": "December 23, 2026"
+}

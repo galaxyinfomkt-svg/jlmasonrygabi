@@ -1,0 +1,41 @@
+{
+ "meta": "Weston chimneys: center stacks on 63 houses older than 1800, masonry cores in Contemporary, Ranch and Cape homes, oil in 741 households, Crescent Street.",
+ "answer": "Weston's chimneys cover a long span: the state inventory starts at 1650 and lists 63 properties built before 1800, and it also records 134 Contemporary houses, the mid-century style that often set a wide masonry mass in the middle of a low roof. Repairing a Weston chimney starts with knowing which of those it is, because the two fail in different places.",
+ "sections": [
+  {
+   "heading": "Center chimneys from the colonial era",
+   "paragraphs": [
+    "A house raised before 1800 was usually framed around one large central chimney feeding several fireplaces. The brick above the roof on those stacks has often been rebuilt once or twice already, sometimes with a hard cement mortar that is now cracking the older brick next to it. A careful repair takes the top down to where the original joints are still sound, relays it in a lime-rich mix softer than the brick, and keeps the stack's old width and height so the roofline reads as it always has.",
+    "Those big flues were never meant for a modern boiler. Venting one into them calls for a liner sized to the appliance under NFPA 211, run inside the old flue without disturbing the brick around it."
+   ]
+  },
+  {
+   "heading": "Contemporary, Ranch and Cape: the postwar stack",
+   "paragraphs": [
+    "The 1950s hold 16 percent of Weston's housing and the 1960s another 12 percent. Besides the 134 Contemporaries, the inventory names 79 Postwar Traditional, 62 Cape and 56 Ranch properties, so the postwar chimney is well recorded here. A Contemporary often has an oversized brick or stone chimney that is also an interior wall, and its top is usually a flat, thin cap on a shallow roof, where water ponds. A Cape or Ranch has a plainer single stack. On both, the original crown is now the weak point. A new crown cast thicker, sloped and given a drip edge, plus counterflashing cut into a mortar joint, settles most leaks without touching the rest of the chimney."
+   ]
+  },
+  {
+   "heading": "Oil in one home out of five",
+   "paragraphs": [
+    "Gas heats 2,570 occupied homes, but oil still heats 741, or 20 percent. A working oil flue leaves soot and acidic deposits on the clay tile, and a cracked tile lets them reach the mortar. Weston also averages 132 frost nights and 27 days that stay below freezing, so any water that gets into a damaged flue wall freezes there through the winter. On an oil-heated house the flue is looked at from inside before outside masonry is planned. The rebuild steps are on the [chimney service page](/services/chimneys); stone walls and terraces in town are on the [Weston page](/weston)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our Contemporary's chimney is a stone wall running through the living room. Can the outside be fixed without disturbing it?",
+   "a": "Yes. Most of the work on these happens above the roof: the cap, the top courses and the flashing. The stone face inside the house is usually dry and stays untouched; the opening is covered so crown work does not drop grit down the flue."
+  },
+  {
+   "q": "Is chimney work on Crescent Street reviewed by the town?",
+   "a": "Crescent Street Historic District is Weston's local district on the state list, so visible changes to a chimney there go to the district commission first. Weston has eight other National Register listings, Kendal Green and Silver Hill among them; ask the town whether your address carries any review."
+  },
+  {
+   "q": "Can the chimney and a stone wall be looked at on one visit?",
+   "a": "Yes. Weston is 11 miles southwest of the Woburn shop, and one free on-site estimate can cover both. [Wayland chimneys](/wayland/chimneys) is the page for the town 3 miles west. Call (617) 913-9845."
+  }
+ ],
+ "sources": "MACRIS inventory (oldest date, styles, districts); ACS 2020-24 decade built and heating fuel; NOAA RCC-ACIS frost nights and freezing days, 1991-2020.",
+ "updated": "December 23, 2026"
+}

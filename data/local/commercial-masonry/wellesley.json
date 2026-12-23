@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Wellesley: stone trim on Colonial Revival brick, stucco and brick joints on English Revival fronts, scaffolds near light plant lines.",
+ "answer": "[Wellesley](/wellesley) is a Colonial Revival town on paper: the state inventory records 493 properties in that style and 62 English Revival, far ahead of anything else in Wellesley. Commercial masonry in Wellesley, on shop blocks, offices and the 1,005 homes in apartment buildings, is mostly about keeping the stone trim and mixed materials of those two styles sound.",
+ "sections": [
+  {
+   "heading": "Stone trim on red brick",
+   "paragraphs": [
+    "Colonial Revival commercial buildings set red brick against light trim: limestone or cast stone sills and lintels, keystones over arched openings, sometimes stone quoins at the corners. The trim weathers on its own schedule. Sills that hold water crack across the middle, keystones loosen as the arch beneath them shifts, and the joints between trim pieces open long before the brick needs repointing.",
+    "Damaged trim does not always need replacing. A cracked sill can be pinned and its crack sealed with a compatible repair mortar; a broken corner can be cut back square and a new piece of matching stone, a dutchman, set into it. Where a piece has to be replaced, cast stone can be made to match the colour and profile of the original. Painting or coating trim stone traps water behind the coating and usually makes the next repair bigger."
+   ]
+  },
+  {
+   "heading": "Where stucco meets brick",
+   "paragraphs": [
+    "English Revival buildings mix materials on one front: brick at the base, stucco and timber above, stone around the door. Each junction is a place for water to get in. The line where stucco sits on a brick course needs a drip or a flashing so that rain off the upper wall falls clear rather than running into the joint, and the bottom of the stucco should stop short of the brick, not be buried in it. When those details fail, the brick just below the line stays wet and starts to spall, while the stucco above may look fine."
+   ]
+  },
+  {
+   "heading": "Scaffolds, sidewalks and the town's own lines",
+   "paragraphs": [
+    "About 11 percent of Wellesley homes are in buildings of five or more units, and work on their fronts usually means scaffolding beside a public walk. Electricity in Wellesley comes from the Wellesley Municipal Light Plant, so if the service drop or an overhead line runs close to the wall, the light plant is the utility to call before the scaffold goes up. Gas service belongs to National Grid. A plan that shows where the scaffold stands, how the walk is protected and which entrance stays open makes the permit conversation with the town shorter.",
+    "Cottage Street is Wellesley's local historic district on the state list, so visible masonry changes there are reviewed before the work starts. The [commercial masonry service page](/services/commercial-masonry) explains parapet and facade work in general."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The stone sills on our building are cracked across the middle. Do they all need replacing?",
+   "a": "Not necessarily. Sound pieces with a single crack can be pinned and sealed. Sills that have lost their slope or broken into pieces are better replaced with stone or cast stone matched to the rest."
+  },
+  {
+   "q": "Can the brick under a stucco band be repaired without touching the stucco?",
+   "a": "Often, if the stucco edge is sound. The damaged brick is cut out and replaced, and a drip or flashing is added at the line so the problem does not return."
+  },
+  {
+   "q": "Do you take commercial jobs in Wellesley?",
+   "a": "Yes. Wellesley is 15 miles southwest of Woburn. The [Wellesley page](/wellesley) lists our other services there, and [commercial masonry in Needham](/needham/commercial-masonry) covers the town 3 miles east. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Styles and local district: MACRIS via MassGIS. Units in structure: Census ACS 2020-2024 (B25024). Utilities: MassGIS provider layers.",
+ "derived": {
+  "11": "1005/9400*100"
+ },
+ "updated": "December 23, 2026"
+}

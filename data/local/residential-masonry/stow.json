@@ -1,0 +1,43 @@
+{
+ "meta": "Residential masonry in Stow, MA: Greek Revival and Federal foundations with no listed district, 1970s block basements, and veneer on new additions.",
+ "answer": "Stow has 412 properties in the state historic inventory, the oldest dated 1669, yet the state list shows no local or National Register district in town. Residential masonry in [Stow](/stow) therefore depends on each owner knowing what the house is made of before anyone repairs it, and JL Masonry starts every job there.",
+ "sections": [
+  {
+   "heading": "Old foundations and the alterations that hide them",
+   "paragraphs": [
+    "Greek Revival (50 entries) and Federal (47) lead the Stow inventory, and 30 of its buildings predate 1800. A house of either period usually stands on fieldstone or cut granite, laid dry or in lime mortar. The same inventory lists 18 buildings as altered beyond recognition, and masonry is often where alteration begins: a granite foundation hidden under a cement skim coat, an original stone stoop swapped for poured concrete, brick repointed in hard gray mortar that later pops the faces off.",
+    "Undoing those changes costs more than avoiding them. On an early foundation, loose joints are raked out by hand and repacked with a lime-rich mix, granite faces are left exposed so the wall can dry, and a shifted stone is reset on its own bed. Where a past owner has already coated the wall, I test a small patch before removing anything, because some coatings release cleanly and others pull the stone face with them."
+   ]
+  },
+  {
+   "heading": "The 1970s houses and their block basements",
+   "paragraphs": [
+    "The 1970s built 17 percent of Stow's homes, more than any decade since the pre-1940 group, and many of those houses stand on concrete block. The crack to watch runs horizontally along one course near mid-height while the wall bows inward. That shape means wet soil pushing from outside, and Stow's 49 inches of yearly precipitation and 136 frost nights keep the ground against a basement both wet and freezing for much of the year.",
+    "Grading soil away from the house and carrying downspouts well out comes first. A stair-step crack along the joints that has stopped moving can be repointed and sealed. A wall that keeps moving inward is braced or rebuilt, together with drainage outside, since a surface patch only hides the next season's movement."
+   ]
+  },
+  {
+   "heading": "Additions, veneer and the newer houses",
+   "paragraphs": [
+    "Thirteen percent of homes date from the 2000s and 12 percent from the 2010s, and Stow adopted the state's specialized energy code in January 2024, which sets stricter energy requirements for new construction. When brick or stone veneer goes on an addition, the masonry has to work with that wall assembly: an air gap, corrosion-resistant ties, flashing at the base and over each opening, and weep holes left open. The details are settled with the building plans.",
+    "Oil heats 50 percent of homes, so [chimneys in Stow](/stow/chimneys) have their own page, and work across the town line is on [Boxborough residential masonry](/boxborough/residential-masonry). The general explanation of foundations, veneer and stoops is on the [residential masonry service page](/services/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There is a gray cement coat over our granite foundation. Should it come off?",
+   "a": "Only after a test patch. If it lets go cleanly and the stone behind it is sound, removing it helps the wall dry. If it takes the stone face with it, repair the cracks in the coating instead and fix whatever water is reaching that wall."
+  },
+  {
+   "q": "Our 1970s block foundation has a long horizontal crack. How urgent is it?",
+   "a": "Mark the crack, measure any inward lean and check again after the next thaw. A crack that widens or a wall that bows needs an in-person look and usually bracing plus drainage work outside."
+  },
+  {
+   "q": "Does stone veneer on a new addition need anything special?",
+   "a": "A drainage space behind it, flashing at the bottom and over windows, and a clear gap above the soil. Because the addition is permitted, those details are drawn into the plans before the first stone goes up."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS (styles, dates, no district listed). Census ACS 2020-2024 decade and heating tables. NOAA RCC-ACIS 1991-2020. Mass. DOER energy code adoption list.",
+ "updated": "December 23, 2026"
+}

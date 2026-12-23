@@ -1,0 +1,45 @@
+{
+ "meta": "Custom stonework in Bolton: pillars and seat walls for Federal farmhouses or 1990s colonials, outdoor fireplaces with no gas main, footings for zero nights.",
+ "answer": "Custom masonry in [Bolton](/bolton) has to suit two very different houses. The state inventory dates 53 Bolton properties before 1800 and records 50 as Federal, yet 47 percent of the town's homes were built in the 1990s or later, so a pillar or seat wall that looks right beside a farmhouse can look borrowed beside a newer colonial, and the reverse.",
+ "sections": [
+  {
+   "heading": "Matching the piece to the house",
+   "paragraphs": [
+    "Federal houses and Capes, 29 of which are on the inventory, were built low and plain, and stonework beside them looks right when it follows suit: square granite posts with a simple chamfer, seat walls of split fieldstone laid with deep, shadowed joints, and caps that are a single flat stone rather than a stack of thin layers. Brick, where it is used, should be a muted, uneven red.",
+    "Houses from the 1990s, 2000s and 2010s, 18, 15 and 14 percent of the town's homes, carry more trim and larger openings, and they take a more finished piece well: cut stone veneer on the pillars, thermal bluestone caps with a crisp edge, a lantern or a house number set into the face. Bolton Center, East End and Pan are National Register districts; Bolton has no local district on the state list. The [custom projects service page](/services/custom-projects) explains how pillars, seat walls and kitchens are built."
+   ]
+  },
+  {
+   "heading": "An outdoor fireplace in a town without gas mains",
+   "paragraphs": [
+    "Only 38 of Bolton's 1,976 occupied homes heat with utility gas, so a fire feature here is almost never a matter of tapping a line at the house. The choice is between burning wood and running propane. A wood-burning outdoor fireplace needs a real firebox: firebrick laid in refractory mortar, a smoke shelf, and a chimney tall enough to draw, finished with a cap and spark screen. That chimney also carries the weight of snow on its cap and any roof it ties to, and the code puts Bolton's ground snow load at 50 psf.",
+    "A propane fire table is smaller and simpler in masonry terms, a ring or a low square of stone around a burner pan, but the gas fitter has to run and test the line from the tank, and the stone has to leave openings so leaked gas cannot pool inside."
+   ]
+  },
+  {
+   "heading": "Built for nights below zero",
+   "paragraphs": [
+    "Bolton sits at 378 feet, averages 31 days a year that never get above freezing and about 5 nights at or below zero. Every freestanding piece stands on a footing taken to 48 inches. Countertops are better in dense granite than in a porous stone that drinks water and splits. The inside of an island or fireplace base needs a way for water to leave, a weep at the bottom, because water trapped in a hollow masonry box will freeze and push the walls apart."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can stone from the old walls on our land be used for a new seat wall?",
+   "a": "Often, if there is enough of it and the stones are sound. Fieldstone from the property matches the surrounding walls better than anything bought. Sort it first by size and shape, because seat walls need flatter pieces for the top."
+  },
+  {
+   "q": "Can an outdoor fireplace be used in winter?",
+   "a": "Yes, if it was built with firebrick, refractory mortar and a proper cap. Start small fires to warm the firebox gradually on very cold days, and keep the hearth clear of standing water."
+  },
+  {
+   "q": "Do you come out to Bolton?",
+   "a": "Yes. Bolton is 23 miles west of the Woburn shop and the estimate is free. The [Bolton page](/bolton) lists the other work we take there, and a working house chimney is covered under [chimneys in Bolton](/bolton/chimneys). Call (617) 913-9845."
+  }
+ ],
+ "sources": "Inventory, styles and districts: MACRIS via MassGIS. Decade built and heating fuel: Census ACS 2020-2024 (B25034, B25040). Snow load: 780 CMR Table 301.2(2). Climate: NOAA RCC-ACIS 1991-2020.",
+ "derived": {
+  "47": "18+15+14"
+ },
+ "updated": "December 23, 2026"
+}

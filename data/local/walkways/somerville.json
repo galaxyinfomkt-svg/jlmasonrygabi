@@ -1,0 +1,42 @@
+{
+ "meta": "Somerville walkways: the joint at the bottom of the porch stair, salt from several households, granite or brick on a short run, and the twelve local districts.",
+ "answer": "A front walk in [Somerville](/somerville) is often no longer than the distance from the gate to the porch stair, and it serves several households: 10,189 homes are in three- and four-unit buildings and 10,654 in two-families. With 99 frost nights and about 1 night a year at zero, salt and heavy use wear out a [walkway](/services/walkways) here sooner than deep cold does.",
+ "sections": [
+  {
+   "heading": "Where the walk meets the porch stair",
+   "paragraphs": [
+    "On a three-decker or a two-family, the walk usually ends at a wooden or masonry stair rising to the porch. That meeting point is where most problems start. If the walk has settled, a gap opens under the bottom tread and fills with water and ice. If the walk was built too high, it buries the bottom of a wooden stringer and keeps it wet until it rots.",
+    "The fix is a small landing at the foot of the stair, set on its own compacted base and pitched away from the stair, with the walk meeting it at the same height. Against a masonry stair the two are separated by a joint so each can move. Against a wooden one, the paving stops below the wood with a little air under it."
+   ]
+  },
+  {
+   "heading": "Salt from three front doors",
+   "paragraphs": [
+    "Two out of three Somerville homes are rented, 66 percent, and a walk shared by several units tends to get salted by everyone, often heavily. Brine soaks into soft brick and into young concrete, freezes, and flakes off the surface. Dense clay paving brick, concrete pavers, and granite all stand up to it far better. Whatever the material, a walk that drains quickly holds less brine, so the pitch matters as much as the stone."
+   ]
+  },
+  {
+   "heading": "Brick and granite in the local districts",
+   "paragraphs": [
+    "Queen Anne (168 buildings) and Second Empire (155) are the styles the state inventory records most in Somerville, and 59 percent of homes predate 1940. A walk of clay brick in running bond or herringbone, or of sawn granite, sits well in front of those houses. The state list names twelve local historic districts here, among them Bow Street, East Somerville and Chester Street. Inside one, a new front walk visible from the street generally needs the commission's sign-off before work starts."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is granite worth it on a walk this short?",
+   "a": "Often, yes. On a short run the difference in total cost between granite and pavers is smaller than people expect, and granite shrugs off salt, shovels and bin wheels. Sawn granite with a flamed, slightly rough face keeps its grip in winter."
+  },
+  {
+   "q": "A street tree is lifting the end of our walk. What can be done?",
+   "a": "The walk near the tree can be rebuilt with a deeper gravel base and a gentle ramp over the root zone, or rerouted a little. Cutting large roots of a city tree is not your decision to make; ask the city. The public sidewalk is a separate matter, covered on [Somerville sidewalks](/somerville/sidewalks)."
+  },
+  {
+   "q": "Do you build walkways near Somerville?",
+   "a": "Yes. [Cambridge](/cambridge/walkways), 1 mile south, has its own walkway page. To set up a free on-site estimate in Somerville, call (617) 913-9845."
+  }
+ ],
+ "sources": "Building types, tenure and age: Census ACS 2020-2024. Frost and zero nights: NOAA RCC-ACIS 1991-2020. Styles and local districts: MACRIS via MassGIS.",
+ "derived": {"66": "100-34"},
+ "updated": "December 23, 2026"
+}

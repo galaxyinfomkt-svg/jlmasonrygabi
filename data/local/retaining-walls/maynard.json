@@ -1,0 +1,44 @@
+{
+ "meta": "Retaining walls in Maynard: early 1900s fieldstone and concrete, 1960s block beside garages, 137 frost nights and 49 inches of rain at 164 feet.",
+ "answer": "Of the 1,069 Maynard buildings on the state historic record, 656 went up between 1900 and the end of the 1940s, and walls from that stretch were usually dry fieldstone or plain poured concrete with nothing behind them to carry water away. JL Masonry builds new [retaining walls](/services/retaining-walls) in Maynard and rebuilds old ones, and the first job on any lot is deciding which of those early walls can still be saved.",
+ "sections": [
+  {
+   "heading": "Fieldstone or poured concrete: two very different repairs",
+   "paragraphs": [
+    "Dry fieldstone stacked with a lean into the slope moves slowly, a stone at a time, and nearly all of it can be taken apart and laid back up. Poured concrete from the same decades is a harder case. It was often cast with little or no steel and without weep holes, so once frost splits it through and one half tips, filling the crack changes nothing.",
+    "Four-square and Bungalow houses account for 72 and 46 entries on the inventory. If one of those lots has a low concrete wall along the sidewalk and it now leans toward the walk, plan on removal and a new wall set on compacted crushed stone, with the bottom course buried and a drain line at the heel."
+   ]
+  },
+  {
+   "heading": "What a Maynard winter does behind the face",
+   "paragraphs": [
+    "At 164 feet and 26 miles inland, the town centre averages 137 frost nights, with a range of 113 to 154 in the NOAA normals for 1991-2020. Soil that stays wet through those nights freezes into ice lenses that shove the upper courses outward a little each season, so walls here tend to lean first at the top. The remedy lives behind the block: a band of clean crushed stone about a foot wide, filter fabric against the native soil, and a perforated pipe that empties to daylight somewhere downhill. With 49 inches of rain and snow in a normal year, that outlet matters more than the pipe itself.",
+    "The code's ground snow figure for Maynard is 50 psf. A plow pile left on top of a wall all winter melts straight into the backfill in March, so push it onto the lawn side, a few feet back from the cap."
+   ]
+  },
+  {
+   "heading": "Garages tucked into the slope, and apartment lots",
+   "paragraphs": [
+    "Eighteen percent of the town's homes date from the 1960s, its largest single decade outside the prewar stock. If your house from that period has a garage below grade with a mortared block wall on each side of the drive, check those walls for stair-step cracks. Short, plumb walls with fine cracks can be repointed and given weep holes; a run bulging toward the cars should be replaced with segmental block and geogrid.",
+    "Another 828 Maynard homes are in buildings of five or more units, where walls often edge a parking lot. Under the state building code, a wall with vehicles above it loses the permit exemption granted to walls of 4 feet or less, so an engineer's section is part of the plan.",
+    "Other masonry in town is on the [Maynard page](/maynard), patios and steps are under [Maynard hardscape](/maynard/hardscape), and the next town over has [retaining walls in Lincoln](/lincoln/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The state list shows no historic district in Maynard. Does my wall still need any approval?",
+   "a": "The state record lists no local or National Register district for Maynard, so district review is unlikely. A tall wall, or one carrying a driveway, still goes through the building department, which can tell you what your address needs."
+  },
+  {
+   "q": "Can a cracked concrete wall from the early 1900s be patched?",
+   "a": "If the crack is fine and both halves still line up, sealing it and opening a path for water can buy time. If one side has dropped or tipped, the wall has moved at its footing and should be rebuilt."
+  },
+  {
+   "q": "Where can the drain go on a flat lot?",
+   "a": "To the lowest point gravity can reach: the side of the yard, a dry well, or a storm connection where the town allows one. A buried pipe with no exit only holds water against the wall."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (records, styles, districts); ACS 2020-2024 decades and building types; NOAA RCC-ACIS 1991-2020 normals; 780 CMR 10th ed. snow table and wall permit exemption.",
+ "updated": "December 23, 2026"
+}

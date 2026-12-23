@@ -1,0 +1,42 @@
+{
+ "meta": "Fitchburg chimney repair for three-deckers and Queen Anne houses: tall multi-flue stacks, landlord photo records, and Monument Park review.",
+ "answer": "Fitchburg has 3,205 homes in three- and four-unit buildings and 2,314 in two-family houses, and those older multi-family houses carry tall chimneys with a flue for each heating plant. JL Masonry repairs Fitchburg chimneys with a written record of every flue, what it serves and what was done to it.",
+ "sections": [
+  {
+   "heading": "A three-story stack",
+   "paragraphs": [
+    "A chimney on a three-decker rises past three floors of living space and a roof, and the top of it is a long way from the ground. That height shapes the job. It needs staging or a lift, so any repair is planned to do everything at once while the access is up: crown, cap, flashing, repointing and the tops of all the flues. The upper courses take the most weather, and on a tall stack they are often loose enough to lift out by hand before the lower brick shows any trouble.",
+    "Inside, each apartment's boiler or furnace may have its own flue, and each may have been replaced at a different time. Gas heats 8,392 Fitchburg homes and oil 4,300, so one stack can carry both. The flue venting gas usually needs a smaller liner; the one venting oil needs its tile checked for cracks and missing joints."
+   ]
+  },
+  {
+   "heading": "For owners who rent",
+   "paragraphs": [
+    "Fifty-four percent of Fitchburg homes are owner-occupied, so a large share of chimneys belong to landlords. For them, a dated set of photos of the crown, flashing and each flue top serves as the record of what was found and fixed, useful at a sale, a refinance or a tenant complaint. If a tenant reports smoke or a soot smell, the appliance should be shut off, the carbon monoxide alarms checked, and the flue inspected before it runs again."
+   ]
+  },
+  {
+   "heading": "Queen Anne chimneys",
+   "paragraphs": [
+    "Queen Anne is the most recorded style in the city, with 113 properties. Its chimneys were built to be looked at: corbelled tops, recessed panels, sometimes a band of molded brick. Those projections hold water and snow, and Fitchburg's ground snow load is 60 psf in the code. When the decorative courses come apart, we take them down, clean and save the brick that is sound, and relay the pattern in mortar matched to the old. Monument Park is a local historic district, and changing a visible chimney there goes to review before work starts.",
+    "The [chimney service page](/services/chimneys) covers crowns, caps and liners in detail, and the [Fitchburg page](/fitchburg) covers stoops, walls and walks around these houses."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can two apartments' boilers share one flue?",
+   "a": "Sometimes, but it is a sizing question under NFPA 211 and the code, worked out for the specific appliances. Most often each boiler keeps its own flue, which is simpler to keep safe."
+  },
+  {
+   "q": "Only one flue in our stack is still used. What about the rest?",
+   "a": "Unused flues should be capped and screened at the top so they stop taking rain and birds. Taking them out of service is cheaper than rebuilding them, and the stack keeps its look."
+  },
+  {
+   "q": "Is the stack on our Lunenburg rental any different?",
+   "a": "The approach is the same, but many Lunenburg houses still burn wood. See [Lunenburg chimneys](/lunenburg/chimneys), 4 miles away. Front steps and stoops on Fitchburg multi-families are covered under [residential masonry in Fitchburg](/fitchburg/residential-masonry)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 B25024 units in structure, B25003 tenure, B25040 fuel; MACRIS styles and local district via MassGIS; 780 CMR 10th ed. ground snow load.",
+ "updated": "December 23, 2026"
+}

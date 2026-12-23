@@ -1,0 +1,44 @@
+{
+ "meta": "Retaining walls in Natick: walls from three building waves (1950s, 1980s, 2010s), 4,455 homes in larger buildings, local historic districts.",
+ "answer": "Natick's walls come in generations: the 1950s and the 1980s each added 15 percent of today's homes and the 2010s another 10 percent, and each wave left its own kind of wall on the lot. Before quoting [retaining wall](/services/retaining-walls) work in Natick, JL Masonry works out which generation a wall belongs to, because that decides how it fails and how it should be fixed.",
+ "sections": [
+  {
+   "heading": "Three decades, three kinds of wall",
+   "paragraphs": [
+    "A 1950s wall is most often mortared stone or concrete block on a shallow footing, with no stone behind it. These crack and tip as one piece. If the face is still plumb, repointing and drilling weep holes near the bottom extend its life; once it leans, the straight answer is a rebuild.",
+    "From the 1980s you tend to find landscape timbers or early segmental block. Timbers rot from the back where nobody looks, so pressing on the top course with a boot tells you more than staring at the face. Early block walls taller than a few feet frequently went up without geogrid.",
+    "Walls from the 2010s are the youngest and usually the tallest, built with grid by a site contractor. Their trouble tends to come from what was added later: a fence post driven through the grid, a shed set at the top edge, a downspout emptied into the drainage stone. Caught early, those are corrected without tearing the wall out."
+   ]
+  },
+  {
+   "heading": "Condo boards and larger buildings",
+   "paragraphs": [
+    "The Census places 4,455 Natick homes in buildings of five or more units, plus 981 in two-unit buildings. A wall owned by an association is a board decision, and the board will want a scope it can compare line by line: the length to be rebuilt, the drainage going in, how the parking or walk above is protected during the work, and where the water will discharge. Under the state building code, a wall with parked cars above it loses the permit exemption that walls of 4 feet or less otherwise get, so plan on an engineered design."
+   ]
+  },
+  {
+   "heading": "Historic addresses and inland weather",
+   "paragraphs": [
+    "The John Eliot and Henry Wilson districts and the Clark Houses are Natick's local historic districts, so a wall facing the street at one of those addresses may need the district commission's approval for its stone and coping before any work. Hunnewell Estates and Natick Center are on the National Register as well.",
+    "The town sits at 175 feet, 20 miles from the coast, with 135 frost nights and 48 inches of precipitation in a normal year. Stone picked to suit an old house still has to drain freely behind it, or those nights will push it out of line.",
+    "More on the town is on the [Natick page](/natick), outdoor living space is on [patios in Natick](/natick/patios), and next door there is [retaining walls in Sherborn](/sherborn/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How can I tell whether my block wall has geogrid?",
+   "a": "Grid shows as a thin mesh edge between courses, most easily where a cap has come off or at an exposed end. If none appears on a wall taller than about 4 feet, have it looked at more closely."
+  },
+  {
+   "q": "Can a rotting timber wall be replaced with block in the same spot?",
+   "a": "Usually. Block walls are wider at the base, so the new face may sit a few inches further out or the bank is cut back a little. That gets settled on site."
+  },
+  {
+   "q": "Our association needs comparable bids. What should the estimate list?",
+   "a": "Length and height of each section, base and drainage details, the outlet, site protection and any engineering required. The estimate is free and done at the property."
+  }
+ ],
+ "sources": "ACS 2020-2024 decades and building types; MACRIS local and National Register districts via MassGIS; NOAA RCC-ACIS normals; 780 CMR retaining wall exemption.",
+ "updated": "December 23, 2026"
+}

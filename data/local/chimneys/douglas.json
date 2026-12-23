@@ -1,0 +1,48 @@
+{
+ "meta": "Douglas chimneys: propane flues once built for oil, 120 wood stoves, brick fireplace stacks on 1990s homes, and Greek Revival farmhouse chimneys.",
+ "answer": "In Douglas, oil heats 59 percent of homes and bottled propane another 18 percent, so the chimney on most houses is part of the heating system. JL Masonry repairs Douglas chimneys that way: the liner has to suit the fuel, and the brick outside has to keep that liner dry.",
+ "sections": [
+  {
+   "heading": "Propane in a flue laid up for oil",
+   "paragraphs": [
+    "Many Douglas houses that burn propane today burned oil before. A modern propane boiler or furnace runs efficiently, which means its exhaust leaves cool and full of water vapour. In the large clay flue an oil burner needed, that vapour condenses on the way up and soaks the upper courses from inside. The result shows up as stained brick near the top and joints that powder, even when the crown looks fine. When the appliance changes, the flue should be checked and, in most cases, fitted with a liner sized to the new unit.",
+    "The Census lists 243 Douglas homes under other fuels and 46 on solar. Whatever the main heat, if anything still vents into a masonry flue, a water heater or a backup boiler included, that flue needs the same check."
+   ]
+  },
+  {
+   "heading": "120 wood stoves",
+   "paragraphs": [
+    "Wood is the main heat in 120 Douglas homes, 4 percent of the town. A stove burned slowly overnight builds creosote fast, and creosote is what feeds a chimney fire. NFPA 211 calls for a chimney to be inspected every year and swept when deposits build up, and a stove change or a house sale calls for a closer inspection that includes a camera. We look for glazed creosote, cracked tile, and gaps where the stovepipe meets the thimble."
+   ]
+  },
+  {
+   "heading": "Brick on a 1990s house, three decades on",
+   "paragraphs": [
+    "The 1990s are the town's largest building decade, at 19 percent of homes, and the 1980s and 2000s add 14 percent each. Many houses from that period have a brick fireplace chimney on an outside wall. After this many winters the weak points are predictable: a crown cast too thin or with no overhang, sealant at the flashing that has dried and let go, and the top few courses loosened by water. A crown rebuilt with a drip edge and flashing cut properly into the joints keep the rest of the stack sound.",
+    "Douglas averages 33 days a year that stay below freezing. Mortar work waits for weather that stays above freezing while it cures, so crown and repointing jobs are usually booked for the warmer months."
+   ]
+  },
+  {
+   "heading": "Farmhouse chimneys and the Register districts",
+   "paragraphs": [
+    "Greek Revival is the most recorded style in Douglas, with 97 properties, followed by Federal at 61. Those houses often carry two chimneys, or a central stack, laid in soft brick with lime mortar, and that is the mortar their repairs should use. Old Douglas Center and Hayward Mill are on the National Register; Douglas has no local district on the state list, so routine chimney repair there does not go to a commission. The [chimney service page](/services/chimneys) covers caps, crowns and rebuilds, and the [Douglas page](/douglas) covers stone walls and walks."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a wood stove and a propane boiler share one flue?",
+   "a": "No. A solid-fuel stove should have a flue of its own, and the code and NFPA 211 treat combining it with another appliance as unsafe. A stack with two flues can serve both, one each."
+  },
+  {
+   "q": "Our fireplace chimney leans a little away from the house. What causes that?",
+   "a": "Usually the footing. An outside chimney that was set on a shallow or undersized footing can settle and tip. Massachusetts code calls for footings 48 inches deep for frost. A lean that is getting worse needs a look soon, before it pulls the flashing and the firebox apart."
+  },
+  {
+   "q": "Do you also repair the fieldstone walls on old farm lots?",
+   "a": "Yes, they are a separate job on the [Douglas stone wall page](/douglas/stone-walls). For chimneys in the next town, see [Uxbridge chimney work](/uxbridge/chimneys), 6 miles away."
+  }
+ ],
+ "sources": "ACS 2020-2024 B25040 fuel and B25034 decade built; MACRIS via MassGIS for styles and Register districts; NFPA 211; NOAA RCC-ACIS 1991-2020; 780 CMR footing depth.",
+ "updated": "December 23, 2026"
+}

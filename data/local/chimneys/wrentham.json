@@ -1,0 +1,42 @@
+{
+ "meta": "Wrentham chimneys: 47 percent of homes heat with oil, the typical 1984 house is due for its first crown and flashing, and 50 inches of rain and snow a year.",
+ "answer": "In Wrentham the oil flue is still the common case: 2,019 of 4,339 occupied homes heat with oil, 47 percent, against 32 percent on gas. Most of those flues run through chimneys built in the 1980s or later, since the typical Wrentham home dates from 1984, and at that age the first round of chimney repairs is arriving.",
+ "sections": [
+  {
+   "heading": "What forty winters do to a 1980s chimney",
+   "paragraphs": [
+    "A chimney of that decade was usually finished with a mortar crown troweled over the top course, step flashing woven into the shingles and counterflashing tucked into the joints. Around forty winters later the crown has hairline cracks, the sealant at the counterflashing has dried out, and the roof has been replaced once, sometimes with the old flashing left in place under the new shingles. Wrentham averages 133 frost nights a year, so water that enters a crack on a mild afternoon freezes in it that night. Caught now, the job is a cast crown, new flashing and repointing of the top courses, not a rebuild.",
+    "The 1980s built 16 percent of the town's housing and the 1990s another 14 percent, so this is the chimney most Wrentham owners have."
+   ]
+  },
+  {
+   "heading": "Oil residue on the inside of the flue",
+   "paragraphs": [
+    "Burning oil leaves sulfur and soot on the flue, and its condensate is acidic. Clay tile holds up to that for a long time, but a tile cracked by settling or an old chimney fire lets the residue reach the brick from inside. The outside shows it first: a brown stain near the top of the stack, white bloom or crumbling joints high up while the lower brick still looks new. When an older boiler is swapped for a smaller, more efficient model, the flue is often too big for it, the cooler exhaust condenses, and a stainless liner sized under NFPA 211 is the usual answer. Propane heats another 188 homes, and a propane conversion raises the same sizing question."
+   ]
+  },
+  {
+   "heading": "Fifty inches of water a year",
+   "paragraphs": [
+    "Wrentham's average precipitation is 50 inches, rain and melted snow together. The water that hurts a chimney arrives sideways in storms and soaks the face of the stack. A cap with a screen keeps it out of the flue, and a crown with a drip edge keeps it off the brick below. Any water repellent goes on only after repairs and must be breathable.",
+    "The older chimneys are a different job: the state inventory lists 77 Greek Revival properties, and their brick takes a lime-based mortar. The [Wrentham page](/wrentham) covers that era, and the full repair sequence is on the [chimney service page](/services/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our oil boiler is being replaced. Should the chimney be checked before the new one goes in?",
+   "a": "Yes, ideally before the new unit is ordered. The flue's size and condition decide whether the new boiler can vent into it or needs a liner, and relining is simpler while the old boiler is out."
+  },
+  {
+   "q": "The chimney on our 1990s house looks fine from the yard. What should we check?",
+   "a": "With binoculars: cracks across the crown, gaps at the flashing, a missing or rusted cap, and bricks near the top that stay darker than the rest after rain. Inside, look at the attic framing around the chimney for water stains."
+  },
+  {
+   "q": "Do you also work on chimneys in Foxborough?",
+   "a": "Yes; [Foxborough chimneys](/foxborough/chimneys) covers the town 4 miles east. Wrentham is 30 miles south of the Woburn shop. Call (617) 913-9845 to book a free on-site estimate."
+  }
+ ],
+ "sources": "Heating fuel and year built: US Census ACS 2020-2024 five-year (B25040, B25035). Precipitation and frost: PRISM grid via NOAA RCC-ACIS, 1991-2020 normals. Styles: MACRIS.",
+ "updated": "December 23, 2026"
+}

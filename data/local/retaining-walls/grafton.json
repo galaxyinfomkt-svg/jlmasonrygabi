@@ -1,0 +1,43 @@
+{
+ "meta": "Retaining walls in Grafton: Ranch-era cuts beside drives, stone banks in the mill villages, 49 inches of rain and a 474-foot town centre.",
+ "answer": "Ranch is the style the state inventory records most often in Grafton, with 185 entries, and a Ranch on a hillside usually means a bank was cut for the house, the drive or a walk-out basement and then held with a wall. JL Masonry builds and rebuilds [retaining walls](/services/retaining-walls) in Grafton for those mid-century cuts and for the older stone banks of the mill villages.",
+ "sections": [
+  {
+   "heading": "The cut behind a mid-century house",
+   "paragraphs": [
+    "Homes from the 1950s, 1960s and 1970s make up 37 percent of Grafton's housing in the Census count, and the walls that came with them were usually put in by whoever dug the foundation. The common pattern is a short run of mortared block or poured concrete along a driveway, or a stack of railroad ties at the back of the yard. Ties rot from the soil side. Block from those years was often laid on a shallow strip of concrete with no stone behind it and no pipe at its foot, so the joints open in a stair-step line and the top starts to tip toward the drive.",
+    "The first thing we settle on one of these walls is whether the face has only cracked or whether the whole section has rotated. A rotated section comes out. A cracked one that still stands plumb can sometimes keep its face, provided the soil behind it is dug out, replaced with clean crushed stone and given a drain that empties downhill."
+   ]
+  },
+  {
+   "heading": "Rain and frost on a high town",
+   "paragraphs": [
+    "Grafton's centre sits at 474 feet and averages 49 inches of precipitation a year, with 30 days on which the temperature never climbs above freezing. Water that soaks a bank in November is still there, frozen, in January. Massachusetts code sets a 48-inch frost depth for footings, and that is the reference for any mortared or poured wall. A segmental block wall, which can flex, sits instead on a compacted crushed-stone pad and relies on the drainage zone behind it to stay dry enough that frost has little to grip."
+   ]
+  },
+  {
+   "heading": "Stone banks in the mill villages",
+   "paragraphs": [
+    "The inventory dates 603 Grafton records to the 1800s and 38 to the century before, back to 1664. National Register districts such as Farnumsville and Fisherville follow its mill and canal history, and Grafton Common is a local district. Old granite and fieldstone banks near those places were usually laid dry, each stone leaning back into the hill. When one bulges, the section is taken down to sound stone, the pieces are sorted by size, and the bank is relaid on a firm base with the same lean and a layer of crushed stone behind it. Swapping in block changes the look of the street in front of a Federal or Greek Revival house.",
+    "Freestanding stone along a property line is covered under [stone walls in Grafton](/grafton/stone-walls). The rest of the town's masonry is on the [Grafton page](/grafton), and six miles southwest the same questions come up for [Sutton retaining walls](/sutton/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How can I tell whether my block wall has rotated or only cracked?",
+   "a": "Hold a long level or a straight board against the face. A wall that has only cracked is still plumb above and below the crack. One that has rotated leans out at the top along its whole height, and the ground just behind the top course often shows a gap or a sunken line."
+  },
+  {
+   "q": "Our wall belongs to a condominium. Does anything change?",
+   "a": "Grafton has 930 homes in buildings of five or more units, and their walls usually belong to an association. The estimate is the same, but the decision and the schedule go through the board, so it helps to have the property manager at the walk-through."
+  },
+  {
+   "q": "Is old granite from a wall that has to come down worth saving?",
+   "a": "Usually. Sound granite and large fieldstone can be laid again, and reusing them keeps the rebuilt wall in character with the house. Broken or small pieces can go into the drainage zone or be hauled away."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS (styles, dated records, districts); Census ACS 2020-2024 B25034, B25024; NOAA RCC-ACIS 1991-2020 at the town centre; 780 CMR frost depth.",
+ "derived": {"37": "12+11+14"},
+ "updated": "December 23, 2026"
+}

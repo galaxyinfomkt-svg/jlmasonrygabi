@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Leicester, MA: Greek Revival granite steps, 1950s block cellars, and stoops and porch piers that carry 50 psf of snow.",
+ "answer": "Residential masonry in Leicester has to get through a hill-town winter: the state building code sets a ground snow load of 50 pounds for each square foot of ground here, and NOAA counts 4 nights a year at or below zero. JL Masonry treats every foundation, stoop and step in [Leicester](/leicester) as something that will sit under snow and frozen soil for much of the season.",
+ "sections": [
+  {
+   "heading": "Greek Revival houses and the granite under them",
+   "paragraphs": [
+    "The state inventory lists 285 Leicester buildings, and Greek Revival is the style it records most, 83 times, ahead of Federal at 30. Houses of that age were set on split granite or fieldstone, and the oldest dated record goes back to 1719. On these foundations the first task is finding where water gets in. Usually it is a downspout emptying beside the wall or a grade tipped toward the house, and on a sloping lot the uphill side of the cellar takes most of it. Once the water is sent elsewhere, loose stones are reset and open joints are packed with a lime mortar that stays softer than the stone.",
+    "Granite front steps on these houses often rest on a rubble base. After many freeze and thaw cycles one tread tips toward the door or a riser opens a gap. We lift the treads, rebuild the base so it drains, and set the same granite back. A sound piece of old granite is worth keeping over any replacement."
+   ]
+  },
+  {
+   "heading": "Block cellars from the 1950s",
+   "paragraphs": [
+    "Seventeen percent of Leicester homes were built in the 1950s, the busiest single decade after the houses older than 1940. Most stand on concrete block. Block cores hold water, and with 124 frost nights in an average year that water freezes inside the wall over and over. The signs are a damp band along the bottom courses, a white crust on the inside face and block faces flaking near the floor. Repointing helps only after the outside is handled: grading, gutters and, where the wall stays wet, drainage at the footing. The [residential masonry service page](/services/residential-masonry) explains how a moving crack is told apart from a settled one."
+   ]
+  },
+  {
+   "heading": "Stoops and porch piers under snow",
+   "paragraphs": [
+    "With 85 percent of homes single-family and 89 percent owner-occupied, most repairs here are one household's call. The parts that suffer are the ones snow sits on: the concrete stoop, the brick piers under a porch, the cap of a low wall by the drive. A stoop that pitches toward the house sends meltwater against the foundation at every thaw. When we rebuild one it gets a footing below frost, a slight fall away from the door and a surface that stands up to deicing salt.",
+    "Leicester also has 241 homes in buildings of five or more units, where one entry stair serves several households and the repair is settled with the association first. Oil heats 59 percent of homes, so crowns and flues have their own page at [Leicester chimneys](/leicester/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is it worth saving the original granite steps on our Greek Revival house?",
+   "a": "Usually it is. Old granite rarely wears out; the base under it does. Resetting the treads on a new, draining base keeps the look of the house and corrects the tilt."
+  },
+  {
+   "q": "Why do the bottom blocks of our 1950s basement keep flaking?",
+   "a": "Water held in the block freezes and pushes the face off. Keep water away on the outside first, then replace or parge the damaged units with a mix suited to block."
+  },
+  {
+   "q": "Our house is in the Washburn Square - Leicester Common district. Does that change a stoop repair?",
+   "a": "It is a National Register district. Ask the town what review applies before changing anything visible, and expect us to match the existing brick or stone either way."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (styles, oldest date, district). Census ACS 2020-2024 decade, tenure, structure and heating tables. NOAA RCC-ACIS 1991-2020. 780 CMR Table 301.2(2) snow load.",
+ "updated": "December 23, 2026"
+}

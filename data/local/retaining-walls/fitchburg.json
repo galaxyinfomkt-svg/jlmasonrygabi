@@ -1,0 +1,44 @@
+{
+ "meta": "Retaining walls in Fitchburg: stone and concrete walls on multi-family lots, snow piled on wall tops, and repairs for owners who rent out units.",
+ "answer": "Fitchburg has 5,519 homes in two-, three- and four-unit buildings, and where one of those lots sits above its neighbour, a stone or concrete wall usually holds the yard, the parking and the back stairs above the next lot down. JL Masonry repairs and rebuilds [retaining walls](/services/retaining-walls) in Fitchburg for owner-occupants and for landlords, who own a large part of the city's housing.",
+ "sections": [
+  {
+   "heading": "Where the shovel puts the snow",
+   "paragraphs": [
+    "The state code gives Fitchburg a 60 psf ground snow load, and the city averages 35 days that never rise above freezing. On a crowded multi-family lot, the snow cleared from the driveway and parking usually ends up on the one open strip of ground, which is often the top of a retaining wall. That pile is weight the wall was not built for, and when it melts the water goes straight into the backfill.",
+    "That kind of load has a name in the code. Walls 4 feet tall or less are exempt from a building permit only when they hold up no surcharge, and a driveway or parking area at the top is one. A wall holding up parking is therefore treated as a permitted, engineered job whatever its height. Changing where the snow goes is often the cheapest part of the fix."
+   ]
+  },
+  {
+   "heading": "Old walls behind old houses",
+   "paragraphs": [
+    "Forty-three percent of Fitchburg homes were standing before 1940, and the inventory lists 113 Queen Anne and 109 Greek Revival properties. The walls behind and between those houses are often granite or fieldstone, some laid dry and some mortared later, with concrete patches from whoever owned the house next. A wall with three or four kinds of repair in it needs to be read section by section: the dry stretch may only need relaying, while a mortared stretch with a crack through it may need a footing.",
+    "Around Monument Park, the city's local historic district, a wall seen from the street may be reviewed before it is changed."
+   ]
+  },
+  {
+   "heading": "Planning for a rental",
+   "paragraphs": [
+    "Just over half of Fitchburg homes, 54 percent, are owner-occupied. For a landlord, the practical questions are tenant access, parking during the work, and which section is a safety issue now. We mark each length of wall by condition so the work can be phased, and so tenants keep a way in and out.",
+    "The walks and stairs that run along these walls are covered on [sidewalks in Fitchburg](/fitchburg/sidewalks). The [Fitchburg page](/fitchburg) covers the city, and five miles southeast is [Leominster retaining walls](/leominster/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our wall bulges where we pile the snow. Is that a coincidence?",
+   "a": "Probably not. Snow adds weight, and its meltwater soaks the soil right behind the wall. Moving the pile and opening the wall's drainage often slows the bulge while a repair is planned."
+  },
+  {
+   "q": "The wall between our lot and the neighbour's is failing. Whose is it?",
+   "a": "A survey or the deeds answer that. If it is shared, both owners usually need to agree on the repair, and a written description of each section helps that conversation."
+  },
+  {
+   "q": "Do tenants need to move out during the work?",
+   "a": "Usually not. The work is planned so tenants keep access to doors and stairs, with temporary limits on parking or a yard while a section is open."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2) snow load and permit rule; ACS 2020-2024 B25024, B25003, B25034; MACRIS via MassGIS; NOAA normals.",
+ "derived": {"5519": "2314+3205"},
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,41 @@
+{
+ "meta": "Commercial masonry in Shrewsbury: lot walls that store plowed snow, 50 psf ground load, light pole bases on the town utility, district review.",
+ "answer": "Commercial properties in [Shrewsbury](/shrewsbury) sit in long, hard cold: the town averages 33 days a year that never climb above freezing, and the code sets its ground snow load at 50 psf. With 3,152 homes in buildings of five or more units and 1,213 attached units, much of the commercial masonry here is the walls, bases and steps around parking.",
+ "sections": [
+  {
+   "heading": "Where the plowed snow ends up",
+   "paragraphs": [
+    "On a busy lot the plow pushes snow to the edges, and the edge is often a block retaining wall, a brick screen wall or the curb in front of a building. Few of those walls were designed to carry a stacked pile. The pile adds weight at the top of the wall, it holds salt against the face for weeks, and when it melts the water soaks the soil behind the wall just as the ground is still frozen below and cannot drain.",
+    "The damage shows in spring: caps knocked loose by the plow blade, a bulge partway up a block wall, white salt crust along the lowest courses. A property manager can prevent most of it by marking a snow storage area away from the walls, by having caps pinned or set in adhesive, and by keeping the drain outlets at the base of each retaining wall clear before the first storm."
+   ]
+  },
+  {
+   "heading": "Light pole bases and the town's own utility",
+   "paragraphs": [
+    "Concrete pole bases and the masonry around meters and service entrances crack like anything else in a frozen lot, and repairing them means digging near live wires. Shrewsbury's electricity comes from a municipal plant, Shrewsbury Electric and Cable Operations, so that is the utility to call about any service or conduit, while gas belongs to Eversource. Call Dig Safe at 811 before any excavation, and leave conduit and wiring to the electrician. The mason rebuilds the base, the pier or the wall around it once the electrical work is made safe."
+   ]
+  },
+  {
+   "heading": "Inside the Shrewsbury Historic District",
+   "paragraphs": [
+    "The Shrewsbury Historic District is both a local district and a National Register district, so visible masonry changes inside it are reviewed before work begins. The state inventory is small here, 71 properties, with 13 dated before 1800 and 14 recorded as Federal. Walls and foundations from that era are often fieldstone or early brick in lime mortar. They need a soft, breathable repair mortar, and the joints should be finished to match what is already there. The [commercial masonry service page](/services/commercial-masonry) covers older facades and parapets."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "A wall at the edge of our lot bulged after a snowy winter. Can it be rebuilt in place?",
+   "a": "Usually, once the cause is fixed. The section is taken down, the drainage behind it is rebuilt with stone and a working outlet, and the wall goes back on a sound base. Moving snow storage away from it keeps the repair from repeating."
+  },
+  {
+   "q": "Who handles the wiring when you rebuild a light pole base?",
+   "a": "An electrician, coordinated with the town's light plant where the service is involved. We build the masonry or concrete base around the conduit they set."
+  },
+  {
+   "q": "Is Shrewsbury too far for an estimate?",
+   "a": "No. It is 31 miles southwest of Woburn, and the estimate is free. The [Shrewsbury page](/shrewsbury) lists the rest of the work we take there, and lot walls on their own are under [retaining walls in Shrewsbury](/shrewsbury/retaining-walls). Call (617) 913-9845."
+  }
+ ],
+ "sources": "Freezing days: NOAA RCC-ACIS 1991-2020. Snow load: 780 CMR Table 301.2(2). Units in structure: Census ACS 2020-2024 (B25024). Utility: MassGIS provider layers. District and inventory: MACRIS.",
+ "updated": "December 23, 2026"
+}

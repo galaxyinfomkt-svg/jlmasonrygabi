@@ -1,0 +1,41 @@
+{
+ "meta": "Residential masonry in Randolph, MA: brick-faced lower levels on raised ranches, Contemporary houses, townhouse entries and veneer under the 2026 code.",
+ "answer": "Randolph's state inventory is led by Contemporary houses (253 entries) and split-level raised ranches (162), and the town has no historic district in the state list. Residential masonry in Randolph is therefore about mid-century and later houses: the brick facing the lower level of a raised ranch, the poured foundation behind it, and the entries of 1272 attached homes.",
+ "sections": [
+  {
+   "heading": "The brick-faced lower level",
+   "paragraphs": [
+    "A raised ranch puts half of its lower floor above the ground, and builders often faced that front strip with brick or stone veneer while the rest of the foundation stayed bare concrete. The brick sits on a ledge of the foundation, close to soil and mulch, with 51 inches of precipitation a year running off the roof above it. When the beds are built up over the weep holes or the base flashing, water collects behind the veneer. The signs are white salt on the bottom courses, mortar that sands out under a finger and brick spalling right at grade. Lowering the soil, clearing the weeps and replacing the damaged units usually fixes it; caulking the joints shut makes it worse."
+   ]
+  },
+  {
+   "heading": "Contemporaries, 1980s houses and newer builds",
+   "paragraphs": [
+    "The 1960s built 19 percent of Randolph's homes and the 1980s 15 percent, and Contemporary houses from those years often use masonry as a feature: a tall brick chimney mass, a stone wall that runs from outside to inside past a window, a raised brick planter at the entry. Those features crack where they meet the wood frame, since the frame moves with the seasons and the masonry hardly does. The fix keeps a flexible joint at that seam in place of mortar.",
+    "The 2010s added 9 percent of homes, and Randolph's stretch energy code took effect in January 2026. Veneer on an addition now goes on a wall detailed to that code, with air space, ties and flashing agreed in the plans. The [residential masonry service page](/services/residential-masonry) covers veneer in more depth."
+   ]
+  },
+  {
+   "heading": "Townhouse rows and shared entries",
+   "paragraphs": [
+    "Randolph counts 2481 homes in buildings of five or more units, and 71 percent of homes are owner-occupied. On a townhouse row the front steps, stoops and brick between entries are usually common property, decided by the association, and a repair on one unit is matched in brick and mortar to the rest of the row. The town's 117 frost nights a year are hard on any step that holds water, so rebuilt stoops get a footing below frost and a tread that drains. More about the town is on the [Randolph page](/randolph)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The brick on the front of our raised ranch is crumbling at the bottom. What is happening?",
+   "a": "Water is staying behind the veneer, often because soil or mulch covers the weep holes. Pull the grade down, open the weeps and replace the damaged brick."
+  },
+  {
+   "q": "Why does the joint between our brick chimney and the siding keep cracking?",
+   "a": "Wood framing moves with moisture and temperature, while masonry barely moves. That seam should be a flexible sealant with flashing behind it, not mortar."
+  },
+  {
+   "q": "Is house masonry in Randolph subject to historic review?",
+   "a": "The state list shows no local or National Register district in Randolph, so that review rarely comes up. Structural work such as a new footing still goes through the town building department."
+  }
+ ],
+ "sources": "Styles and the absence of districts: MACRIS via MassGIS. Decade, structure and tenure: Census ACS 2020-2024. Precipitation and frost: NOAA RCC-ACIS 1991-2020. Code: Mass. DOER list.",
+ "updated": "December 23, 2026"
+}

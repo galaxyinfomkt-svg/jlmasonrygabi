@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Dedham: apartment boiler flues on a gas-heated town, Franklin Square - Court Street district fronts, salt 13 miles from the sea.",
+ "answer": "In [Dedham](/dedham), commercial masonry usually means apartment buildings and older brick fronts. About 18 percent of the town's 10,828 homes, 2,002 of them, are in buildings of five or more units, and 68 percent of occupied homes heat with utility gas, so the boiler chimney on a mid-size apartment block is one of the most frequent repair calls.",
+ "sections": [
+  {
+   "heading": "The boiler flue on a gas-heated apartment block",
+   "paragraphs": [
+    "Most Dedham apartment buildings predate the high-efficiency boiler. Their chimneys were sized for oil or for older gas equipment that sent hot, dry exhaust up a big flue. When a building converts to a modern boiler the exhaust runs cooler and wetter, water condenses inside a tall cold flue, and the mortar joints and tile liner start to break down from the inside. The first signs are white staining on the brick near the top, damp patches on an inside wall beside the stack, and mortar crumbs at the cleanout.",
+    "Before relining or rebuilding, the owner needs to know what each flue still serves. A stack that once carried one oil burner may now carry a gas boiler, a water heater, or nothing at all. The heating contractor decides what venting the new equipment needs; the mason repairs the brick, the crown and the flashing around it. Sorting that division out first keeps two trades from pricing the same work."
+   ]
+  },
+  {
+   "heading": "Shop fronts in the Franklin Square - Court Street district",
+   "paragraphs": [
+    "Franklin Square - Court Street is one of Dedham's three local historic districts, and visible changes there go before the district commission. Owners of brick fronts inside it should expect the commission to care about the brick colour, the joint profile and the shape of any stone sill or lintel that gets replaced. Matching those from the start, and bringing a sample panel of the proposed mortar, is the shortest route through review. The town's inventory dates 45 properties before 1800 and records 67 Federal buildings, so some of the masonry near the square is far older than the shops it frames."
+   ]
+  },
+  {
+   "heading": "Thirteen miles from salt water",
+   "paragraphs": [
+    "Dedham's centre is 13 miles from the coast, close enough for some salt in the air and well inside the zone of heavy road salting. On a commercial property the salt comes mostly from the lot and the sidewalk: plow spray against the base of a block wall, de-icer tracked onto entry steps, slush thrown against storefront piers. The lowest courses go first. Keeping downspouts from emptying onto walks, and choosing a de-icer that is gentler on concrete for the steps, does more than any sealer.",
+    "The code gives Dedham a design wind speed of 120 mph and a flat-roof snow load of 35 psf, both relevant for the parapet on a flat-roofed building. The [commercial masonry service page](/services/commercial-masonry) covers parapet and lintel repair in detail."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our apartment building switched boilers and the chimney is staining. Is that connected?",
+   "a": "Very often. Cooler exhaust from a newer boiler condenses in a flue that was built for hotter gases, and the moisture works out through the brick. Have the heating contractor confirm the venting, then have the stack inspected for liner and crown damage."
+  },
+  {
+   "q": "Do repairs in a Dedham local district take longer to start?",
+   "a": "They start after the district commission has reviewed the visible change, so build that step into the plan. Repairs that match the existing brick and mortar exactly are usually the easiest to present."
+  },
+  {
+   "q": "Is Dedham in your service area?",
+   "a": "Yes. Dedham is 16 miles south of Woburn. The [Dedham page](/dedham) lists the other work we take there, and [commercial masonry in Needham](/needham/commercial-masonry) covers the town next door. Estimates are free; call (617) 913-9845."
+  }
+ ],
+ "sources": "Units in structure and heating fuel: Census ACS 2020-2024 (B25024, B25040). Local districts and inventory: MACRIS via MassGIS. Wind and roof snow: 780 CMR Table 301.2(2). Coast distance: town fact sheet.",
+ "derived": {
+  "18": "2002/10828*100"
+ },
+ "updated": "December 23, 2026"
+}

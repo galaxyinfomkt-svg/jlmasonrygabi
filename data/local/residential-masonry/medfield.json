@@ -1,0 +1,45 @@
+{
+ "meta": "Residential masonry in Medfield, MA: bulkhead stairs, stoops and poured walls on 1960s and 1970s homes, and stone under houses in local districts.",
+ "answer": "In Medfield, 38 percent of today's homes went up in the 1960s and 1970s, so most residential masonry calls concern poured concrete and block that is now around half a century old. JL Masonry looks first at the parts of those houses that sit at grade, where 49 inches of yearly precipitation and 129 frost nights do their work.",
+ "sections": [
+  {
+   "heading": "Bulkheads, stoops and the edge of the slab",
+   "paragraphs": [
+    "The concrete bulkhead stair into the cellar is one of the most frequent repairs on a Medfield ranch or garrison of that era. Its side walls crack where they meet the foundation, the steel door rusts at the frame, and water runs down the steps into the basement each spring. The repair seals the joint to the house, rebuilds cracked cheek walls and shapes the ground and the frame so water is shed away from the opening.",
+    "Front stoops of the same age have often been patched once already. Thin toppings over old concrete pop loose after a few freeze and thaw seasons, and Medfield averages 25 days a year when the air never rises above freezing. Where the stoop underneath is sound, we resurface it with a new overlay that grips the old concrete; where it has settled or cracked through, it is replaced on a new footing."
+   ]
+  },
+  {
+   "heading": "Poured walls and the garage foundation",
+   "paragraphs": [
+    "Poured foundations from the 1960s rarely fail outright, but they develop hairline vertical cracks that let water in, and a garage set lower than the house often has a frost wall that heaves at the door. We mark and date a crack and compare it over a winter before choosing between sealing and structural work. The [residential masonry service page](/services/residential-masonry) describes that test."
+   ]
+  },
+  {
+   "heading": "Older houses in the local districts",
+   "paragraphs": [
+    "Medfield keeps five local historic districts in the state list, from the Town Center to the Clark - Kingsbury Farm and John Metcalf districts. The inventory records 27 Federal buildings and dates the oldest to 1650. Under those houses the masonry is fieldstone or split granite, and the right mortar is soft and lime-based, so a repair does not trap moisture in the stone. Visible changes inside a local district usually need the district commission's sign-off, so owners should check with the town before scope is fixed.",
+    "With 86 percent of homes owner-occupied and 81 percent single-family, most of this work is one family's decision. The [Medfield page](/medfield) covers the town as a whole."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water comes down our bulkhead steps every spring. What fixes it?",
+   "a": "Usually several things together: the joint where the bulkhead meets the house, the slope of the ground around it and the seal at the door frame. Cracked side walls are rebuilt so the stair stays tight."
+  },
+  {
+   "q": "Our stoop was resurfaced and the top layer is coming off. Why?",
+   "a": "A thin topping over old concrete loses its bond when water freezes between the layers. If the base is sound it can be cleaned and resurfaced with a new overlay that grips the old concrete; if not, the stoop is replaced."
+  },
+  {
+   "q": "Is a hairline crack in a 1960s poured foundation a problem?",
+   "a": "Most are shrinkage and only need sealing against water. Mark the ends and date them. A crack that grows, or whose sides shift out of line, needs a closer look."
+  }
+ ],
+ "sources": "Decade built and tenure: Census ACS 2020-2024 (B25034, B25003, B25024). Local districts, styles, oldest date: MACRIS via MassGIS. Precipitation and frost: NOAA RCC-ACIS 1991-2020.",
+ "derived": {
+  "38": "23+15"
+ },
+ "updated": "December 23, 2026"
+}

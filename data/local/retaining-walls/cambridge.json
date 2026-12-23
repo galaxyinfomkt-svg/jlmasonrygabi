@@ -1,0 +1,44 @@
+{
+ "meta": "Retaining walls in Cambridge: short walls on the sidewalk line, front yards raised a few feet, shared ownership in two- and three-family buildings.",
+ "answer": "Only 10 percent of Cambridge homes are single-family houses, and 15,937 sit in two-, three- or four-unit buildings, so the typical retaining wall here is short, sits right on the sidewalk line and belongs to more than one owner. JL Masonry rebuilds and repairs [retaining walls](/services/retaining-walls) in Cambridge with that tight space and shared ownership in mind.",
+ "sections": [
+  {
+   "heading": "Small walls, no room to work",
+   "paragraphs": [
+    "On a Cambridge lot the front yard is often a few feet above the sidewalk, held by a low wall of brick, granite blocks or old concrete. Nobody calls these walls engineering, but they carry a lot: the yard, the front steps that run down through them, and often a street tree whose roots have grown under the footing and lifted one end.",
+    "Space is the constraint. There is usually no machine access, the house is a few steps back, and the sidewalk in front is public. Material is staged and soil is moved by hand, and the excavation behind the wall is kept as narrow as the repair allows. Where the wall leans because of a root, the root is first looked at with the owner; cutting a major root can harm the tree and may need permission, so the wall is sometimes reset to bridge over it instead."
+   ]
+  },
+  {
+   "heading": "Who decides",
+   "paragraphs": [
+    "One third of Cambridge homes are owner-occupied, and a wall in front of a triple-decker or a two-family usually falls under a condominium association or a landlord. The estimate has to make sense to people who may never have looked at the wall closely, so it describes each length separately: which part is pushing toward the sidewalk, which part has only lost mortar, and what each repair involves.",
+    "In the city's local historic districts, such as Old Cambridge, Fort Washington or Berkeley Street, a street-facing wall can fall under review, so a rebuild in matching brick or granite is the simpler path."
+   ]
+  },
+  {
+   "heading": "Low ground, mild frost",
+   "paragraphs": [
+    "Cambridge sits at 22 feet and averages 109 frost nights, from 84 to 126, and just 2 nights a year at or below zero. Even so, 48 inches of precipitation still reaches the narrow strip of soil behind these walls, and with downspouts often emptying right into the front yard, that soil stays wet. Moving a downspout away from the wall is the cheapest repair there is.",
+    "The sidewalk in front of the wall is its own job; see [sidewalks in Cambridge](/cambridge/sidewalks). The city overview is the [Cambridge page](/cambridge), and three miles south is [Brookline retaining walls](/brookline/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The wall in front of our two-family is cracked. Who has to pay?",
+   "a": "Your condominium documents or the deed answer that. What we provide is a written description of each section and its repair, so all owners can see the same information before they decide."
+  },
+  {
+   "q": "Can a short wall on the sidewalk be rebuilt without a permit?",
+   "a": "A wall that small usually stays outside the building permit rule, but working on or blocking the public sidewalk is a separate question. We confirm that with the city before scheduling."
+  },
+  {
+   "q": "A tree root lifted our wall. Can it be fixed without killing the tree?",
+   "a": "Often, yes. The wall can be reset on a footing that spans the root instead of cutting it. For a street tree, the city decides what can be done to its roots."
+  }
+ ],
+ "sources": "ACS 2020-2024 B25024 building types and B25003 tenure; MACRIS local districts via MassGIS; NOAA RCC-ACIS 1991-2020.",
+ "derived": {"15937": "6590+9347"},
+ "updated": "December 23, 2026"
+}

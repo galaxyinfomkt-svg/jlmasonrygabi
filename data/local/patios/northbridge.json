@@ -1,0 +1,44 @@
+{
+ "meta": "Northbridge patios beside old foundations and cellar windows: a quarter of homes predate 1940, 1,213 sit in two- to four-unit buildings, 137 frost nights.",
+ "answer": "A quarter of Northbridge homes, 25 percent, were built before 1940, and many stand on fieldstone or brick foundations that were never meant to keep water out. A [patio in Northbridge](/services/patios) behind one of those houses is first a question of where the water goes, then of stone, because the patio sits right against the cellar wall.",
+ "sections": [
+  {
+   "heading": "Against an old foundation",
+   "paragraphs": [
+    "A foundation laid before 1940 often has no footing drain and no waterproofing, and its mortar joints may be little more than lime and sand. A patio that slopes even slightly toward it sends every rainstorm into the cellar. The surface must fall away from the house, and the strip where stone meets foundation is better left as a narrow band of clean gravel, so water that reaches the wall can drop straight down instead of being trapped behind a tight paver joint.",
+    "Never let the new grade bury the sill. On many older houses the wood sill sits only a few inches above the soil already, and raising the yard with a patio base can put it in contact with damp stone. If the patio has to be higher, the ground next to the house is lowered first."
+   ]
+  },
+  {
+   "heading": "Cellar windows and the bulkhead",
+   "paragraphs": [
+    "The back of an older Northbridge house usually carries a cellar window or two and a bulkhead door, all close to grade. A patio that runs past them needs window wells raised above the new surface with drainage at the bottom of each well, and a bulkhead that sits higher than the stone around it, with the patio pitched to carry water around the opening. These details cost little to settle at the estimate and a great deal to fix after a wet spring."
+   ]
+  },
+  {
+   "heading": "Two-family and multi-family yards",
+   "paragraphs": [
+    "Northbridge has 706 homes in two-unit buildings and 507 in buildings of three or four, 1,213 in all. Behind those houses the yard serves more than one household and often more than one back door. Rather than one large terrace, two small landings at the doors linked by a path can suit everyone better and keep each surface short enough to drain. The [Northbridge town page](/northbridge) covers the brick and chimneys of the same buildings."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We live in the Whitinsville district. Who has to approve a patio?",
+   "a": "Northbridge has one local historic district, Whitinsville - Downtown Crossroads. Under M.G.L. c.40C a local district commission reviews exterior work that can be seen from a public way. A backyard patio hidden by the house is often outside that review, but a front or side terrace may not be, so check with the commission first."
+  },
+  {
+   "q": "Is granite a sensible choice behind a Greek Revival or Queen Anne house?",
+   "a": "Yes. Greek Revival, with 76 buildings, and Queen Anne, with 58, are the styles the state inventory records most in Northbridge, and both pair well with granite steps and a bluestone or brick field. Granite does not mind frost or salt; the joints around it are what need care."
+  },
+  {
+   "q": "Do you build patios in the next towns over?",
+   "a": "Yes, including [Uxbridge](/uxbridge/patios), 5 miles south. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "sources": "Year built and units per building: US Census ACS 2020-2024. Inventory styles and district: MACRIS via MassGIS. Climate: NOAA 1991-2020.",
+ "derived": {
+  "1213": "706+507"
+ },
+ "updated": "December 23, 2026"
+}
