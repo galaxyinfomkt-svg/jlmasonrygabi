@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { cityServiceHref } from "@/lib/indexacao";
 import { notFound } from "next/navigation";
 import { ArrowRight, Award, BadgeCheck, MapPin, Phone, ShieldCheck, Star } from "lucide-react";
 import { cities, citiesBySlug } from "@/lib/cities";
@@ -315,7 +316,7 @@ export default async function CityPage({
             {cityServiceMeta.map((s) => (
               <li key={s.slug}>
                 <Link
-                  href={`/${city.slug}/${s.slug}`}
+                  href={cityServiceHref(city.slug, s.slug, `/services/${s.slug}`)}
                   className="group block p-6 bg-brand-stone border border-white/10 hover:border-brand-gold rounded-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-warm h-full"
                 >
                   <h3 className="font-display text-xl text-brand-light group-hover:text-brand-gold transition-colors">

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { cityServiceHref, isKeptCityService } from "@/lib/indexacao";
 import {
   ArrowRight,
   BadgeCheck,
@@ -34,7 +35,7 @@ export function generateStaticParams() {
   // set, not grow it with every new service.
   for (const c of cities) {
     for (const s of cityServiceMeta) {
-      params.push({ city: c.slug, service: s.slug });
+      if (isKeptCityService(c.slug, s.slug)) params.push({ city: c.slug, service: s.slug });
     }
   }
   return params;
@@ -87,6 +88,8 @@ export default async function CityServicePage({
   const svc = serviceMetaBySlug.get(serviceSlug);
   // A service without city pages has no /[city]/[service] URL at all.
   if (!city || !svc || svc.cityPages === false) notFound();
+  // Joined pages (fase 1, 22/12): permanent redirect to the town page.
+  if (!isKeptCityService(city.slug, svc.slug)) permanentRedirect(`/${city.slug}`);
 
   const c = generateCityService(city, svc);
   const photos = getServicePhotos(svc.slug);
@@ -430,7 +433,7 @@ export default async function CityServicePage({
                 {relatedServices.map((rs) => (
                   <li key={rs.slug}>
                     <Link
-                      href={`/${city.slug}/${rs.slug}`}
+                      href={cityServiceHref(city.slug, rs.slug, `/services/${rs.slug}`)}
                       className="flex items-center justify-between gap-3 py-2 text-sm text-brand-light/80 hover:text-brand-gold transition group"
                     >
                       <span>{rs.shortLabel} in {city.name}</span>
@@ -450,7 +453,7 @@ export default async function CityServicePage({
                   {nearbyCities.map((nc) => (
                     <li key={nc.slug}>
                       <Link
-                        href={`/${nc.slug}/${svc.slug}`}
+                        href={cityServiceHref(nc.slug, svc.slug, `/${nc.slug}`)}
                         className="flex items-center justify-between gap-3 py-2 text-sm text-brand-light/80 hover:text-brand-gold transition group"
                       >
                         <span>{svc.shortLabel} in {nc.name}</span>

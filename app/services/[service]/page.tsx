@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { cityServiceHref } from "@/lib/indexacao";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import {
@@ -463,7 +464,7 @@ export default async function ServicePage({
                     {/* Services without city pages link to the town hub, so
                         the sidebar never points at a URL that 404s. */}
                     <Link
-                      href={hasCityPages ? `/${c.slug}/${svc.slug}` : `/${c.slug}`}
+                      href={hasCityPages ? cityServiceHref(c.slug, svc.slug, `/${c.slug}`) : `/${c.slug}`}
                       className="flex items-center justify-between gap-3 py-1.5 text-brand-light/75 hover:text-brand-red transition group"
                     >
                       <span>

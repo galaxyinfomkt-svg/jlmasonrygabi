@@ -7,6 +7,8 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Page Not Found | JL Masonry",
   robots: { index: false, follow: true },
+  // No canonical: the layout default (home page) must not leak onto the 404.
+  alternates: { canonical: null },
 };
 
 export default function NotFound() {
