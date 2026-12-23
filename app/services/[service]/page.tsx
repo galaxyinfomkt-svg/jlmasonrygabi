@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { cityServiceHref } from "@/lib/indexacao";
+import { cityServiceHref, isKeptCityService } from "@/lib/indexacao";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import {
@@ -88,8 +88,12 @@ export default async function ServicePage({
   const baseService = servicesData.find((s) => s.slug === svc.slug);
   const photos = getServicePhotos(svc.slug);
 
-  const topCities = cities.slice(0, 12);
   const hasCityPages = svc.cityPages !== false;
+  // Every town whose page for this service stays is listed here (fase 1, 22/12).
+  const keptTowns = hasCityPages ? cities.filter((c) => isKeptCityService(c.slug, svc.slug)) : [];
+  const topCities = keptTowns.length >= 12
+    ? keptTowns
+    : [...keptTowns, ...cities.filter((c) => !keptTowns.includes(c))].slice(0, 12);
 
   const faqSchema = svc.faqs.length > 0 && {
     "@context": "https://schema.org",

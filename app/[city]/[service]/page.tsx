@@ -96,10 +96,15 @@ export default async function CityServicePage({
   const url = `${site.website}/${city.slug}/${svc.slug}`;
 
   // Related services in same city
-  const relatedServices = cityServiceMeta.filter((s) => s.slug !== svc.slug).slice(0, 5);
+  // Pages that stay come first, so each of them gets more links in (fase 1, 22/12).
+  const relatedServices = cityServiceMeta
+    .filter((s) => s.slug !== svc.slug)
+    .sort((a, b) => Number(isKeptCityService(city.slug, b.slug)) - Number(isKeptCityService(city.slug, a.slug)))
+    .slice(0, 5);
   // Same service in nearby cities
   const nearbyCities = cities
     .filter((cc) => cc.region === city.region && cc.slug !== city.slug)
+    .sort((a, b) => Number(isKeptCityService(b.slug, svc.slug)) - Number(isKeptCityService(a.slug, svc.slug)))
     .slice(0, 6);
 
   return (
