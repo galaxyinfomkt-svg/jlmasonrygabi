@@ -1,0 +1,53 @@
+{
+ "meta": "Charlton, MA sits at 885 feet with 38 days a year below freezing and 58% of homes on oil. Chimney, stone wall and patio advice for the cold.",
+ "answer": "Yes, JL Masonry travels the 48 miles southwest from Woburn to Charlton, and the jobs here are shaped by altitude and fuel. At 885 feet the town center averages 38 days a year that never get above freezing, and 58 percent of homes burn oil, with no gas utility listed for the town, so chimneys and frost-resistant outdoor masonry come first.",
+ "sections": [
+  {
+   "heading": "At 885 feet, the cold writes the specification",
+   "paragraphs": [
+    "Charlton's town center stands at 885 feet, and its winters show it. NOAA normals put the town center at 135 frost nights a year, swinging between 113 in a mild year and 152 in a hard one, plus 5 nights that fall to zero or below. Precipitation runs 49 inches, and the residential code assigns 50 psf of ground snow and a 118 mph design wind.",
+    "For masonry that means every detail that lets water in gets punished. Mortar joints on a patio wall, a cracked chimney crown, a walk with no pitch: each holds water that freezes and pries the material apart dozens of times a season. Outdoor work in Charlton should be specified for that: a compacted gravel base deep enough to drain, air-entrained concrete, caps with a drip edge, and joints that shed water rather than catch it. Planning several pieces at once, patio, steps and walls together, is the idea behind [hardscape in Charlton](/charlton/hardscape)."
+   ]
+  },
+  {
+   "heading": "Oil, wood and a lot of flues",
+   "paragraphs": [
+    "Of 5007 occupied homes, 2926 heat mainly with oil, 555 with bottled propane and 226 with wood. Natural gas reaches only 174. The utility map lists no gas provider for Charlton at all, which explains the numbers: almost every house here runs a fuel that needs a chimney.",
+    "That makes chimney upkeep a routine part of owning a Charlton home. Wood smoke leaves creosote; oil leaves soot and acidic condensate. Both eat at flue tiles and the mortar between them, and the damage is invisible from the yard. Ask for the crown, flashing and upper joints to be checked from the roof, and for the flue itself to be inspected, with a liner fitted to NFPA 211 where tiles are cracked. The [Charlton chimney page](/charlton/chimneys) walks through crown rebuilds and partial rebuilds above the roofline."
+   ]
+  },
+  {
+   "heading": "The three Northside districts",
+   "paragraphs": [
+    "The state inventory records 171 Charlton properties, 35 of them dated before 1800, and the earliest dated year is 1726. Federal is the style recorded most, followed by Colonial Revival and Greek Revival. Charlton has three local historic districts on file, Northside Historic District Central, East and South, and two National Register districts, Charlton Center and Northside Village.",
+    "Inside a local district, exterior changes visible from a public way generally go before the historic district commission, so check with the commission before repointing a street-facing chimney or rebuilding a front wall. Old brick there wants lime-rich mortar and the original joint profile."
+   ]
+  },
+  {
+   "heading": "Newer houses and the walls around them",
+   "paragraphs": [
+    "Most of Charlton's housing is younger than its history: 56 percent was built across the 1980s, 1990s and 2000s, and 82 percent of homes are single-family. If a lot has an old fieldstone boundary or a block wall holding back a driveway cut, the two are separate jobs. Freestanding fieldstone belongs on the [stone walls page](/charlton/stone-walls); walls that hold soil, with drainage stone and a pipe behind them, are covered under [retaining walls in Charlton](/charlton/retaining-walls).",
+    "Closer neighbours on the served list include [Oxford](/oxford), 6 miles east, and [Spencer](/spencer), 8 miles north."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How deep does the base under a patio or step need to go in Charlton?",
+   "a": "Footings for steps, piers and mortared walls go below frost, which the state sets at 48 inches. A dry-laid patio floats instead, on compacted gravel thick enough to drain fast, with the subgrade sloped so water cannot pool underneath. In a town this cold, a thin base is the most common cause of heaving."
+  },
+  {
+   "q": "We heat with a wood stove. How often should the chimney be looked at?",
+   "a": "NFPA 211 calls for chimneys, fireplaces and vents to be inspected every year, and more often when creosote builds quickly. Masonry repairs follow what the inspection finds: a cracked crown, loose upper joints or broken flue tiles."
+  },
+  {
+   "q": "Our house is in a Northside district. What needs approval?",
+   "a": "Check with the Charlton historic district commission before changing masonry that can be seen from the street, such as a chimney, front steps or a stone wall at the road. The commission decides what it reviews, so ask first and keep its answer in writing."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals; Census ACS 2020-24 heating fuel and housing; MACRIS (Mass. Historical Commission); MassGIS utility layer; 780 CMR.",
+ "derived": {
+  "56": "22+15+19"
+ },
+ "updated": "December 22, 2026"
+}

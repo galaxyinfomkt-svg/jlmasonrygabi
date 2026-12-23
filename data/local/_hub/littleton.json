@@ -1,0 +1,55 @@
+{
+ "meta": "Littleton, MA masonry for 1676-era farmhouses and post-1990 subdivisions: aging paver patios, block walls, and chimneys over oil and propane boilers.",
+ "answer": "Yes. JL Masonry drives 18 miles west from its Woburn shop to work in Littleton, a town where 84 percent of homes are single-family and the same 84 percent are lived in by their owners. That profile points most masonry needs at an owner's own yard and roof: patios and block walls laid when a subdivision house went up, and chimneys that still vent oil or propane boilers.",
+ "sections": [
+  {
+   "heading": "Farmhouses and subdivisions on the same road",
+   "paragraphs": [
+    "Littleton's housing splits almost evenly by age. Roughly half the homes, 52 percent, predate 1980, and 16 percent go back before 1940. The other half is recent: about 39 percent were built from 1990 on, spread across the 1990s, 2000s and 2010s. A Federal-era farmhouse on a rubble foundation and a 2000s colonial with a paver walk can share a road and need opposite repairs.",
+    "The state historic inventory lists 353 Littleton properties, 43 of them dated before 1800, and the earliest recorded date is 1676. Colonial Revival, Victorian Eclectic, Greek Revival and Federal are the styles catalogued most. Houses of that age were laid in soft brick with lime mortar, so a repair calls for a lime-rich mix that yields before the brick does; hard modern mortar packed into old joints is what makes brick faces pop off. [Brick repointing](/services/brick-repointing) explains how joints are cut out and refilled, and if the lot keeps an old fieldstone boundary, the [stone wall page for Littleton](/littleton/stone-walls) covers resetting fallen stones and rebuilding a collapsed run.",
+    "No local historic district is on record for Littleton, so no district commission reviews exterior masonry here. Keeping old joints faithful is the owner's call, and worth making."
+   ]
+  },
+  {
+   "heading": "Patios and block walls reaching middle age",
+   "paragraphs": [
+    "A patio or segmental wall installed with a 1990s house has now lived through thousands of freezing nights. NOAA normals give the town center 139 frost nights a year and about 29 days that never climb above freezing, on top of 48 inches of precipitation.",
+    "What gives out first is underneath. Pavers set on a thin or poorly compacted base hold water, the water heaves in January and settles in April, leaving low spots and rocking edges near downspouts. A lasting repair lifts the pavers, rebuilds the gravel in compacted lifts and restores a pitch that carries water away from the foundation; the original pavers can often go back down. The [Littleton patio page](/littleton/patios) goes into base depth and edge restraint.",
+    "Block walls from the same years usually fail for one reason: nothing drains the soil behind them. Watch for a bulge, a top course leaning out, or soil washing from the base. A rebuild adds clean crushed stone behind the blocks and a perforated pipe with an outlet. Once a wall exceeds 4 feet from the bottom of its footing, it needs a building permit and normally an engineer, which is why many Littleton owners terrace in two shorter tiers instead. See [retaining walls in Littleton](/littleton/retaining-walls)."
+   ]
+  },
+  {
+   "heading": "Chimneys still carrying oil and propane exhaust",
+   "paragraphs": [
+    "Natural gas heats 43 percent of occupied homes, yet oil still runs 1184 houses, about 31 percent, and bottled propane serves another 473. Wood is the main fuel in 87 homes. Every one of those systems depends on a sound flue.",
+    "From the ground with binoculars, check the concrete crown for cracks, the joints just above the roofline and the metal flashing where the stack meets shingles. The code sets Littleton's ground snow load at 50 psf, and drifts that pile on the uphill side of a chimney keep that flashing wet long after a storm. The [chimney page for Littleton](/littleton/chimneys) lists the repairs from crown to full rebuild above the roof."
+   ]
+  },
+  {
+   "heading": "Getting ready for the visit",
+   "paragraphs": [
+    "Littleton is 18 miles west of Woburn, with [Westford](/westford) 4 miles to the northeast and [Acton](/acton) 5 miles to the southeast. The on-site estimate is free. Before it, note the year the house was built, the fuel your heating system burns and where water stands after a heavy rain; those three facts decide most of the scope.",
+    "Sealing a sunken patio only locks in a failing base, and capping a cracked crown without fixing the joints below it hides the leak rather than stopping it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "My Littleton house dates from the 1800s. Is matching the mortar color enough?",
+   "a": "Color is only half of it. The mix should be lime-rich, or at most a soft Type N, so the joint stays weaker than the old brick, and the joint profile should copy the original tooling. A sample panel in an inconspicuous spot lets you approve both before the whole wall is done."
+  },
+  {
+   "q": "Our patio from the 1990s has sunk by the downspout. Repair or replace?",
+   "a": "Usually repair. If the pavers themselves are sound, the section can be lifted, the base rebuilt and compacted, and the same pavers relaid with the downspout piped away from the patio. Full replacement makes sense when the pavers are cracked or the layout no longer fits how the yard is used."
+  },
+  {
+   "q": "We switched from oil to gas. Does the old chimney still need attention?",
+   "a": "Yes. Gas appliances send cooler, wetter exhaust up the stack, and in an old unlined or oversized flue that moisture condenses and attacks mortar from inside. A liner sized to the new appliance, installed to NFPA 211, is the usual answer, along with a crown repair if the top is cracked."
+  }
+ ],
+ "sources": "Housing and heating: Census ACS 2020-24. Historic inventory: MACRIS via MassGIS. Climate: NOAA 1991-2020 normals. Snow load: 780 CMR.",
+ "derived": {
+  "39": "11+13+12+3"
+ },
+ "updated": "December 22, 2026"
+}

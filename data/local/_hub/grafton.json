@@ -1,0 +1,52 @@
+{
+ "meta": "Grafton, MA masonry where a third of homes burn oil or wood: chimney crowns and liners, paver patios and segmental walls from the 1990s and 2000s.",
+ "answer": "Yes. Grafton is 33 miles southwest of the JL Masonry shop in Woburn, and what sets it apart is fuel: 30 percent of occupied homes heat with oil and another 192 burn wood, so a large share of masonry chimneys in town are working flues rather than idle ones. Alongside them sit thousands of 1990s and 2000s houses whose first patios and block walls are now reaching middle age.",
+ "sections": [
+  {
+   "heading": "A town that still sends heat up a masonry flue",
+   "paragraphs": [
+    "Of 7,656 occupied Grafton homes, 2,303 heat with fuel oil, 192 with wood and 3,672 with utility gas. Oil and wood both leave deposits that are hard on a chimney: oil soot is acidic and softens mortar and clay flue tiles from the inside, and wood creosote needs a continuous, intact liner. A chimney that runs all winter also cycles between hot and cold far more than an idle one.",
+    "A useful inspection covers four things in one trip: the crown (cracks and overhang), the flashing where the stack meets the roof, the condition of the liner, and the top courses of brick, which take the worst of the weather. Ask what the liner is made of and whether it matches the appliance now connected to it. Repairs follow NFPA 211; the specifics are on the [Grafton chimneys page](/grafton/chimneys)."
+   ]
+  },
+  {
+   "heading": "1990s and 2000s yards: pavers and block walls at mid-life",
+   "paragraphs": [
+    "Grafton's largest building decade was the 2000s (16 percent of homes), and the 1990s added another 14 percent, so nearly a third of the housing stock was built in those twenty years. Those houses typically came with concrete paver patios and segmental block retaining walls. Both last well when the base and drainage were built right, and both show it quickly when they were not: sunken pavers along the house, joints washing out, a wall leaning outward at the top.",
+    "Before replacing a whole patio, ask whether lifting and relaying the pavers on a corrected base is enough; often the pavers themselves are reusable. For walls, check for drainage stone and an outlet behind the block, since water pressure is the usual cause of the lean. Read more on [patios in Grafton](/grafton/patios) and [Grafton retaining walls](/grafton/retaining-walls)."
+   ]
+  },
+  {
+   "heading": "Cold at 474 feet",
+   "paragraphs": [
+    "The town centre sits around 474 feet up and 38 miles from the ocean. NOAA normals give Grafton about 136 frost nights a year, 30 days that stay below freezing and five nights at or below zero, with 49 inches of precipitation. Footings for steps, piers and walls belong below the 48-inch frost line, and patios and walks need a well-drained, compacted base so water does not sit and lift them."
+   ]
+  },
+  {
+   "heading": "The Common, the ranches and the fieldstone",
+   "paragraphs": [
+    "The state inventory holds 1,310 Grafton records, the oldest dated 1664, and the style recorded most often is the Ranch (185 entries), followed by Greek Revival and Colonial Revival. Older properties around the Grafton Common Historic District, the town's local district, often have fieldstone walls and granite steps; changes to masonry there that can be seen from a public way should be checked with the local historic district commission first.",
+    "For an old boundary or garden wall, the choice between resetting it dry-laid and rebuilding it with mortar depends on how it was built and how much has fallen; that is covered on [stone walls in Grafton](/grafton/stone-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched from oil to gas. Does our Grafton chimney need anything?",
+   "a": "Often yes. A gas appliance vented into a flue sized for oil produces cooler exhaust that can condense inside, so ask whether the flue should be relined to suit the new appliance and have the crown checked while someone is on the roof."
+  },
+  {
+   "q": "Can sunken pavers be fixed without tearing out the whole patio?",
+   "a": "In many cases, yes. If the pavers are intact, the affected area can be lifted, the base corrected and compacted, and the same pavers relaid. A full rebuild makes sense when the base failed everywhere or the pavers are cracked."
+  },
+  {
+   "q": "Do you cover Shrewsbury and Millbury too?",
+   "a": "Yes. [Shrewsbury](/shrewsbury) lies 6 miles north of Grafton and [Millbury](/millbury) 4 miles west, both reached from the same Woburn base."
+  }
+ ],
+ "sources": "Heating fuel and housing decades: Census ACS 2020-24. Historic records: MACRIS (Mass. Historical Commission). Climate: NOAA 1991-2020.",
+ "derived": {
+  "30": "16+14"
+ },
+ "updated": "December 22, 2026"
+}

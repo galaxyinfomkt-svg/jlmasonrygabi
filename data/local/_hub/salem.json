@@ -1,0 +1,49 @@
+{
+ "meta": "Salem, MA masonry for an old, recorded building stock: Federal brick, local historic districts, salt air 2 miles from the coast.",
+ "answer": "JL Masonry takes masonry work in Salem, 13 miles east of its Woburn shop. Salem is a different job from almost anywhere else on the service list: half of its 21,492 homes were built before 1940, the state inventory records 4,251 historic properties, and the town centre sits only 2 miles from the coast at 14 feet of elevation, so old brick and salt air meet on nearly every street.",
+ "sections": [
+  {
+   "heading": "Federal brick and the 212 houses before 1800",
+   "paragraphs": [
+    "Of the 4,251 Salem properties in the Massachusetts Historical Commission inventory, 212 are dated before 1800 and 2,197 to the 1800s; the oldest dated entry is from 1637. Colonial Revival is the most recorded style with 698 entries, but Federal comes second with 518, ahead of Victorian Eclectic, Italianate and Greek Revival. Federal buildings were often brick, laid in thin joints of soft lime mortar, with granite or brownstone steps and sills.",
+    "That brick is softer than anything made today, and it was designed to shed water through its joints. Repointing it with a hard Portland mortar locks moisture in the brick and the faces spall off in a few freeze cycles. [Residential masonry in Salem](/salem/residential-masonry) on a building of this age should begin with a sample of the original joint, matched in color, sand and hardness, and the old mortar should be cut out by hand so the brick edges stay intact."
+   ]
+  },
+  {
+   "heading": "Local historic districts",
+   "paragraphs": [
+    "Salem has more local historic districts than any other town in this part of the service area, among them the McIntire, Derby Street, Lafayette Street and Washington Square districts, the Salem Common district and the House of Seven Gables district. In a local district, masonry changes visible from a public way, such as new steps, a rebuilt chimney top or a different brick, may need the historical commission's review before work starts. Check with the commission first and bring photos of the existing work.",
+    "Many more streets fall inside National Register districts, including Chestnut Street, Federal Street and the Derby Waterfront. That listing records history; ask the city whether it affects your project."
+   ]
+  },
+  {
+   "heading": "Two miles from the sea",
+   "paragraphs": [
+    "Salt arrives in Salem from storm spray and from winter de-icing, and both soak into brick, stone and concrete. When the salt crystallizes inside the surface it breaks the face off; the white crust on a basement wall or a front step is the sign. A [Salem chimney](/salem/chimneys) on the side of the house facing the water also takes wind-driven rain, and the code tables give the city a design wind speed of 119 mph. Crowns, flashing and the top few courses of brick go first.",
+    "For walks and front paths, brick and granite are the traditional materials in the older neighbourhoods. A [walkway in Salem](/salem/walkways) laid on a well-drained gravel base, with sand joints rather than mortar where possible, can be lifted and relaid when roots or frost move it."
+   ]
+  },
+  {
+   "heading": "A city of multi-family buildings",
+   "paragraphs": [
+    "Only 24 percent of Salem homes are single-family houses; 38 percent are in buildings with two to four units, and half of homes are rented. Front steps, party walls and chimneys are often shared, so the estimate should name who owns which part. Larger mixed-use buildings and storefronts fall under [commercial masonry in Salem](/salem/commercial-masonry), where sidewalks and entrances stay in use during the work."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our Salem house is in a local historic district. Can the chimney be rebuilt?",
+   "a": "Usually it can, but the visible part of the work may need the historical commission's approval first. Plan on matching the original brick, mortar color and chimney cap profile, and bring photos when you apply."
+  },
+  {
+   "q": "Why is there a white crust on the bricks of our basement and front steps?",
+   "a": "That is salt and minerals carried out of the masonry by water. Near the coast it is common. Find and stop the water source first, then repair the damaged faces with mortar soft enough for the old brick."
+  },
+  {
+   "q": "Which towns near Salem do you serve?",
+   "a": "[Peabody](/peabody) and [Beverly](/beverly) are the nearest, with Danvers, Lynn and Saugus close by. The full list is on the [locations page](/locations)."
+  }
+ ],
+ "sources": "MACRIS (Mass. Historical Commission) via MassGIS; Census ACS 5-year, 2020-2024; NOAA normals; 780 CMR design wind.",
+ "updated": "December 22, 2026"
+}

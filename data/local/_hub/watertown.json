@@ -1,0 +1,43 @@
+{
+ "meta": "Watertown, MA masonry for two-family houses: shared stoops and chimneys, early 1900s brick, gas-converted flues. Advice for owners and co-owners.",
+ "answer": "JL Masonry works in Watertown, 8 miles south of its Woburn shop. Watertown is a two-family town more than a single-family one: 43 percent of its 17,206 homes sit in buildings with two to four units, and only 17 percent are detached single-family houses, so most masonry jobs here involve a stoop, a chimney or a foundation that two households share.",
+ "sections": [
+  {
+   "heading": "One building, two owners",
+   "paragraphs": [
+    "The census counts 5,969 Watertown homes in two-unit buildings alone, more than any other building type in the city. Owners occupy 48 percent of homes. On a typical two-family, the front stoop, the brick or block foundation and the chimney belong to the whole building even when the units are condos with separate owners.",
+    "That shapes how repairs should be planned. One owner patching half a chimney crown or repointing one side of a foundation leaves a visible seam and a weak point. It works better when both owners, or the association, agree on one scope and one mortar. For [residential masonry in Watertown](/watertown/residential-masonry), ask the mason to write the estimate for the whole element, with clear notes on access to each unit and to the basement."
+   ]
+  },
+  {
+   "heading": "Gas heat and the old flue",
+   "paragraphs": [
+    "Sixty-seven percent of occupied Watertown homes heat with gas, the highest share among the towns near it, and about 13 percent still use oil. Many of these buildings were built with chimneys for coal or oil, and the boilers have since been changed, sometimes twice. A modern gas appliance vented into an old, oversized flue runs cool, and its exhaust condenses inside the masonry. The water dissolves mortar from within, and the first signs are loose brick near the top, staining on the outside or debris at the cleanout.",
+    "A [chimney check in Watertown](/watertown/chimneys) should confirm the liner suits the appliance, as NFPA 211 requires, and look at the crown and flashing at the same time. On a two-family, one chimney often serves two boilers through separate flues; both need to be checked."
+   ]
+  },
+  {
+   "heading": "Early twentieth-century brick and walls",
+   "paragraphs": [
+    "Forty-four percent of Watertown housing predates 1940, and the state inventory shows a building boom early in the century: of 1,375 recorded properties, 657 are dated to the first half of the 1900s and 555 to the 1800s. Colonial Revival leads with 237 entries, followed by Queen Anne and Craftsman. The Watertown Historic District is a local historic district, so visible exterior work there should be checked with the commission first.",
+    "Small front yards in Watertown are often edged with low stone or brick walls along the sidewalk. A leaning [stone wall in Watertown](/watertown/stone-walls) usually fails from frost and roots at the base; resetting it on a proper footing and relaying the face stone keeps the look. A [Watertown walkway](/watertown/walkways) between the sidewalk and a shared stoop takes heavy foot traffic and salt, so a well-compacted base and a slight pitch toward the street matter more than the stone chosen. Before any digging near a sidewalk or shared driveway, the contractor has to notify Dig Safe through 811 at least 72 hours ahead, weekends and holidays not counted, since gas and water lines often run right under these narrow front yards."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We own one condo in a two-family. Can we fix only our side of the front steps?",
+   "a": "It is possible, but steps are one structure. If the footing under the whole stoop is failing, a half repair will crack again along the seam. Talk with your co-owner and get one estimate for the whole stoop."
+  },
+  {
+   "q": "Our gas boiler is new, but bricks are falling from the chimney top. Why?",
+   "a": "A new efficient appliance vented into an old flue can cause condensation inside the chimney. The flue may need a liner sized for the boiler, and the top of the chimney rebuilt."
+  },
+  {
+   "q": "Do you work in Belmont and Newton as well?",
+   "a": "Yes. [Belmont](/belmont) and [Newton](/newton) border Watertown, and Waltham, Arlington and Cambridge are nearby. All towns are on the [locations page](/locations)."
+  }
+ ],
+ "sources": "Census Bureau ACS 2020-24 (units in structure, heating fuel); MACRIS via MassGIS; NOAA 1991-2020; NFPA 211.",
+ "updated": "December 22, 2026"
+}

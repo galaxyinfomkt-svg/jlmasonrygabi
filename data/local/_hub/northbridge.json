@@ -1,0 +1,52 @@
+{
+ "meta": "Northbridge masonry: Whitinsville local historic district, pre-1940 brick, two- to four-family houses, oil and wood flues. (617) 913-9845.",
+ "answer": "Yes. Northbridge is 34 miles southwest of Woburn, and we take on masonry work there. Northbridge has a local historic district, the Whitinsville - Downtown Crossroads Historic District, and a quarter of its homes were built before 1940, so a Northbridge job often begins with old brick, granite and lime mortar that has to be matched rather than replaced.",
+ "sections": [
+  {
+   "heading": "Working inside the Whitinsville local district",
+   "paragraphs": [
+    "A local historic district is different from a National Register listing. In the Whitinsville - Downtown Crossroads Historic District, changes to the outside of a building that can be seen from a public way generally go before the town's historic district commission. Rebuilding a chimney top, replacing front steps, or swapping a granite curb or wall for another material can all fall under that, so check with the commission before work is scheduled.",
+    "The National Register list for the town adds the Whitinsville Historic District, the Linwood Historic District and the Rockdale Common Housing District. On any of those properties, the safe approach is the same: document the existing brick, stone and joint profile with photos, and plan the repair around matching them."
+   ]
+  },
+  {
+   "heading": "Greek Revival and Queen Anne brick",
+   "paragraphs": [
+    "Northbridge has 452 buildings on the state inventory, 204 of them dated to the nineteenth century, and the oldest to 1775. Greek Revival (76) and Queen Anne (58) are recorded most, with a few Stick Style houses. Their foundations, chimneys and steps were laid in lime mortar, which is meant to be the weak link: it cracks and washes out so the brick and stone survive.",
+    "Repointing that masonry with a hard cement mortar reverses the arrangement and pushes frost damage into the brick face. Ask for a lime-rich mix, joints raked to a consistent depth and tooled to the original shape. The [Northbridge residential masonry](/northbridge/residential-masonry) page covers foundations, stoops and veneer on houses of this age."
+   ]
+  },
+  {
+   "heading": "Two- to four-family houses",
+   "paragraphs": [
+    "Seventeen percent of Northbridge homes are in buildings of two to four units, 706 in two-family houses and 507 in three- and four-unit buildings, and 30 percent of households rent. Those buildings carry shared front steps, rear stairs on masonry piers and walks used by several households. Steps that have pulled away from the building, or a walk tilted toward the foundation, are the first things to address. For pours and slabs, see [Northbridge sidewalks](/northbridge/sidewalks)."
+   ]
+  },
+  {
+   "heading": "Oil, wood and a cold inland climate",
+   "paragraphs": [
+    "Oil heats 49 percent of occupied homes, 3,260 houses, and the Census counts 113 homes heated mainly with wood. Both keep a masonry flue in hard use. At 309 feet and 38 miles from the coast, the town averages 137 frost nights, 29 days that never get above freezing and about 5 nights at or below zero. That is a lot of freeze-thaw on a chimney crown, so crowns, caps and flashing are the parts to check every fall; the [Northbridge chimney page](/northbridge/chimneys) explains repair and rebuild options.",
+    "Neighbouring [Upton](/upton) and [Uxbridge](/uxbridge) share Northbridge's winters and much of its older housing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is my Northbridge house in a historic district that reviews masonry?",
+   "a": "If it is within the Whitinsville - Downtown Crossroads Historic District, visible exterior changes generally go to the historic district commission. Check with the town for the exact boundary."
+  },
+  {
+   "q": "Our wood stove chimney has white stains on the brick. What does that mean?",
+   "a": "White staining is usually salts carried out by water moving through the brick. It points to a leak at the crown, cap or flashing, or to failed joints, and those should be fixed before the brick starts to flake."
+  },
+  {
+   "q": "Can rear stairs on a three-family be rebuilt on the old piers?",
+   "a": "Only if the piers are sound and sit on footings below frost. Piers that have tilted or lost their mortar are usually rebuilt first."
+  }
+ ],
+ "sources": "Local and National Register districts from MACRIS via MassGIS; housing units and heating fuel from ACS 2020-24; climate from NOAA PRISM 1991-2020.",
+ "derived": {
+  "30": "100-70"
+ },
+ "updated": "December 22, 2026"
+}

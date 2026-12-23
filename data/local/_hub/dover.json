@@ -1,0 +1,50 @@
+{
+ "meta": "Dover, MA masonry: 96% single-family homes, a 1960s building peak and 71% oil heat. Chimneys, stone walls, patios, steps. (617) 913-9845.",
+ "answer": "Yes. Dover is 17 miles south of Woburn and part of our service area. It is almost entirely owner-occupied single-family houses, 98 percent owned by their occupants, and 71 percent of them are heated with oil, so most Dover masonry work concerns a working chimney and the stone around a private lot.",
+ "sections": [
+  {
+   "heading": "The 1960s house and its masonry",
+   "paragraphs": [
+    "More of Dover's housing was built in the 1960s than in any other decade, 27 percent of the total, and the typical home dates from 1970. Sixty-one percent were built before 1980. A house of that period usually has a poured foundation, a large brick chimney carrying an oil boiler flue and often a fireplace flue beside it, brick or bluestone front steps and a walk, and a terrace that was laid on whatever base was common at the time.",
+    "At this age the brick itself is usually fine and the joints and caps are not. Crowns crack, flashing loosens, and step treads settle as the base under them washes out. The [Dover walkways](/dover/walkways) page explains how a walk or path is rebuilt on a proper base. Front steps deserve a close look too: a stoop or set of stone steps that has dropped away from the door sill usually sits on a shallow base, and resetting it on a footing below frost keeps it from moving again."
+   ]
+  },
+  {
+   "heading": "Oil heat keeps the chimney in service",
+   "paragraphs": [
+    "Oil heats 1,367 of the occupied homes in Dover, while gas reaches only 8 percent. Oil exhaust is wet and mildly acidic, and when it cools near the top of a tall chimney it condenses into the mortar and the liner joints. Spalled brick in the top few courses and a white stain below the crown are the usual signs.",
+    "Ask for the liner, crown and flashing to be inspected together, and for an unused fireplace flue to be capped so rain does not run down it. Repointing above the roofline, a new crown or a rebuild of the top section are covered on the [Dover chimneys](/dover/chimneys) page."
+   ]
+  },
+  {
+   "heading": "Stone walls and older houses",
+   "paragraphs": [
+    "The state inventory holds 160 Dover buildings, 32 dated before 1800 and the oldest to 1685, with Colonial Revival (33), Greek Revival (17) and Federal (14) recorded most. Elm Bank and part of the Medfield State Hospital grounds are National Register listings in the town records. Houses and outbuildings of that age come with fieldstone foundations and boundary walls that have slumped over many winters.",
+    "Those walls are usually relaid with their own stone, keeping the original batter and face. Where a wall holds back a slope taller than 4 feet, a building permit and an engineered design come into play. The [Dover stone walls](/dover/stone-walls) page covers dry-laid and mortared work."
+   ]
+  },
+  {
+   "heading": "Weather to plan around",
+   "paragraphs": [
+    "Dover averages 132 frost nights a year at 170 feet of elevation, with about 24 days that stay below freezing and 48 inches of precipitation. The design wind here is 120 mph, a good reason to make sure a chimney cap is fastened down rather than simply set in place. Patios and terraces here need a compacted gravel base and a pitch away from the house; the [Dover patios](/dover/patios) page describes both. Neighbouring [Needham](/needham) and [Medfield](/medfield) face the same winters."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our chimney has two flues and we only use the oil boiler. What about the fireplace flue?",
+   "a": "If it is unused, a cap or a top seal keeps water and animals out. The boiler flue still needs a sound liner and crown."
+  },
+  {
+   "q": "Can a 1960s bluestone terrace be relaid instead of replaced?",
+   "a": "Often yes. Sound stones can be lifted, the base rebuilt and compacted, and the same stone relaid with new joints."
+  },
+  {
+   "q": "A fieldstone wall along our property line has fallen in places. Is it worth repairing?",
+   "a": "Usually. Fallen sections can be relaid with the original stones, which keeps the wall's weathered look; new stone is added only where pieces are missing."
+  }
+ ],
+ "sources": "Census ACS 2020-24 tenure, year built and fuel; MACRIS through MassGIS; NOAA 1991-2020 town-centre normals.",
+ "derived": {},
+ "updated": "December 22, 2026"
+}

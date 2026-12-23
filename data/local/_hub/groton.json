@@ -1,0 +1,46 @@
+{
+ "meta": "Groton, MA masonry where over half of homes burn oil and roofs carry 60 psf of snow: chimneys, fieldstone walls, granite steps. Four local districts.",
+ "answer": "Yes. JL Masonry covers Groton, 23 miles northwest of its Woburn base, and no fact shapes masonry here more than heating oil: 53 percent of occupied homes burn it, compared with 25 percent on gas. In Groton, then, the brick chimney is usually a working flue, and its crown, liner and flashing take a heavy winter load.",
+ "sections": [
+  {
+   "heading": "An oil town's chimneys",
+   "paragraphs": [
+    "The census counts 1,982 Groton homes on fuel oil, 386 on bottled gas and 47 on wood, out of 3,705 occupied. Oil combustion leaves sulfur-bearing soot that attacks mortar joints and clay tile from the inside, and a flue that runs from October to April heats and cools every day. Spalled brick near the top, white staining on the outside of the stack and loose flue tiles are the warning signs. Ask to see photos of the flue and the top of the stack, since most owners never get a look at either from the ground.",
+    "The state code assigns Groton a design ground snow load of 60 psf, and snow that sits against the uphill side of a chimney feeds water into failed flashing for weeks at a time. A cricket on the uphill side of wide chimneys, sound step and counter flashing, and a crown that sheds water past the brick face are the details to ask about. Read more on [Groton chimney repair](/groton/chimneys)."
+   ]
+  },
+  {
+   "heading": "Early houses and four local districts",
+   "paragraphs": [
+    "Groton's historic inventory reaches far back: 591 recorded properties, 66 of them dated before 1800 and the earliest to 1660. Federal (83) and Greek Revival (81) houses are recorded nearly as often as Victorian Eclectic. Brick and stone from those periods was laid in lime, and any repointing should use a lime-rich mortar that stays softer than the brick.",
+    "The inventory lists four local historic districts: three numbered Groton Historic Districts and the Groton Inn. Inside them, check with the local historic district commission before altering chimneys, steps or walls that can be seen from a public way. Granite steps and stoops on these houses can usually be reset rather than replaced; see [granite and stone steps](/services/steps)."
+   ]
+  },
+  {
+   "heading": "The 1990s build-out and its yards",
+   "paragraphs": [
+    "Most Groton homes are not that old. The 1990s produced 27 percent of the current stock and the 1980s another 17 percent, and the typical house dates to 1988. Those lots tend to have block retaining walls, fieldstone that was pushed aside during clearing and later stacked into walls, and paver or bluestone walks.",
+    "With 144 frost nights, 31 days a year that stay below freezing and six nights at or below zero, frost is the main enemy of those features. Old fieldstone walls usually hold up longer when reset dry in their original line, because a dry wall flexes with frost where a mortared one cracks (see [stone walls in Groton](/groton/stone-walls)). A block wall that leans needs its drainage rebuilt along with its face; the approach is on [Groton retaining walls](/groton/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should an oil-fired chimney in Groton have a liner?",
+   "a": "Yes. NFPA 211 and the chimney sections of the residential code expect a sound liner sized to the appliance. Old clay tile that is cracked or missing sections exposes the brick to acidic deposits, so ask for the liner to be inspected along with the crown."
+  },
+  {
+   "q": "Our Federal-era house has a crumbling chimney top. Can it be rebuilt in the historic district?",
+   "a": "A rebuild above the roofline is common on houses of that age, using brick and mortar that match the original. Because the house is inside a local district, check with the commission about materials and appearance before the work is scheduled."
+  },
+  {
+   "q": "Do you also go to Westford and Ayer?",
+   "a": "Yes. [Westford](/westford) lies 7 miles east and [Ayer](/ayer) 4 miles south of Groton, both on the way from Woburn."
+  }
+ ],
+ "sources": "Fuel and housing: ACS 2020-24 five-year estimates. Snow load: 780 CMR Table 301.2(2). Inventory: MACRIS. Climate: NOAA PRISM.",
+ "derived": {
+  "44": "27+17"
+ },
+ "updated": "December 22, 2026"
+}

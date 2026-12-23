@@ -1,0 +1,52 @@
+{
+ "meta": "Bellingham, MA homes are largely 1960s and 1970s builds: original concrete walks, block foundations, aging steps and chimneys over oil boilers.",
+ "answer": "Yes. JL Masonry serves Bellingham from Woburn, 32 miles to the northeast, and the work here follows the postwar building boom: 37 percent of the town's homes went up in the 1960s and 1970s alone. Those houses have reached the age when the first concrete walk cracks, the block foundation needs pointing and the chimney over the oil burner wants a new crown.",
+ "sections": [
+  {
+   "heading": "Ranches and split-levels with their original concrete",
+   "paragraphs": [
+    "The typical Bellingham home was built in 1973, and 62 percent were standing before 1980. Seventy-four percent are single-family. Houses of that generation came with poured front walks, a concrete or precast stoop and a driveway apron, most of it placed in one go by the builder and rarely touched since.",
+    "Half a century of winters shows. Bellingham averages 133 frost nights and 50 inches of precipitation, and road salt tracked onto walks every January eats at concrete that was never sealed. Typical symptoms are surface scaling, a slab tilted toward the house, and cracks that open wider each spring. A walk that only scales can sometimes be resurfaced; one that has heaved or tilts toward the foundation should be broken out and replaced on a compacted base, with control joints and a pitch away from the house. The [Bellingham sidewalk page](/bellingham/sidewalks) covers concrete, and if you would rather replace it with pavers, brick or bluestone, see [walkways in Bellingham](/bellingham/walkways)."
+   ]
+  },
+  {
+   "heading": "Block foundations and the steps that meet them",
+   "paragraphs": [
+    "Concrete block foundations were standard in the 1960s and 1970s. Common issues are a stair-step crack following the mortar joints, white efflorescence where water moves through the wall, and joints that have eroded at grade where splash and snow sit. Repointing eroded joints below or near grade calls for a Type S mortar; a crack that keeps widening is a structural question first and a masonry question second.",
+    "Front steps of the same age often settle away from the house because they sit on shallow fill, while the foundation sits on a real footing. Resetting them properly means a new footing below frost and a tie to the house wall. The [residential masonry page for Bellingham](/bellingham/residential-masonry) covers foundation pointing and stoop work, and [steps](/services/steps) explains granite and stone replacements."
+   ]
+  },
+  {
+   "heading": "Oil heat and the stack above it",
+   "paragraphs": [
+    "More Bellingham homes heat with oil, 2713 or 43 percent, than with gas, at 37 percent. Every oil boiler needs a working flue, and the masonry around it is now as old as the house. Cracked crowns let water into the top courses; that water freezes, pushes bricks loose and eventually reaches the attic. The code's 121 mph design wind for the town is another reason to secure caps and check flashing after a storm. See [chimneys in Bellingham](/bellingham/chimneys) for crowns, flashing and rebuilds above the roofline."
+   ]
+  },
+  {
+   "heading": "The older layer",
+   "paragraphs": [
+    "Bellingham is not only postwar. The state inventory lists 124 properties, 15 dated before 1800 and the earliest from 1702, mostly Colonial Revival, Greek Revival and Federal. About 12 percent of homes predate 1940. No local historic district is on record. On those older houses, brick and stone should be repointed with soft, lime-rich mortar that matches the original joint.",
+    "Nearby served towns include [Franklin](/franklin), 4 miles east, and [Milford](/milford), 4 miles northwest."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Patch or replace the original concrete walk at our 1970s Bellingham house?",
+   "a": "Patch only if the slab is still level and the damage is on the surface. If sections have heaved, tilt toward the foundation or rock underfoot, the base has failed, and new concrete on a rebuilt base is the repair that lasts."
+  },
+  {
+   "q": "Our block foundation has a stair-step crack. Is that a masonry job?",
+   "a": "It can be. Mark the ends of the crack and date them, then watch it through a season. A crack that does not grow can be cleaned out and repointed. One that keeps opening, or a wall that bows inward, needs an engineer's look before any mortar goes in."
+  },
+  {
+   "q": "Do we need to call anyone before digging for new front steps?",
+   "a": "Yes. Massachusetts requires a Dig Safe notice through 811 at least 72 hours ahead, not counting weekends and holidays, before any excavation for footings. The utilities then mark their lines at the house."
+  }
+ ],
+ "sources": "Census ACS 2020-24 year-built, structure and fuel tables; MHC MACRIS inventory; NOAA PRISM normals 1991-2020; 780 CMR wind table.",
+ "derived": {
+  "37": "20+17"
+ },
+ "updated": "December 22, 2026"
+}

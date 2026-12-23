@@ -1,0 +1,52 @@
+{
+ "meta": "Westford, MA masonry for 1980s and 1990s single-family yards: segmental retaining walls, paver patios, walkways and fieldstone walls. 16 miles from Woburn.",
+ "answer": "Yes. Westford is 16 miles northwest of JL Masonry in Woburn, and its housing is fairly young and uniform: 79 percent of homes are single-family and the busiest building decade was the 1990s. Most masonry calls here concern the yard (retaining walls, patios, walks and old fieldstone walls) rather than the house itself.",
+ "sections": [
+  {
+   "heading": "Subdivision lots from the 1980s and 1990s",
+   "paragraphs": [
+    "Census data dates 15 percent of Westford homes to the 1980s and 19 percent to the 1990s, so about a third were built in those two decades, and the typical construction year is 1983. With 86 percent of homes owner-occupied and 7,317 detached houses out of 9,241, the person calling usually owns the whole lot, slope and wall included.",
+    "Many of those lots were graded with a cut behind the house or a terrace beside the driveway, held by segmental concrete block. After thirty-odd winters, the walls that were built with too little gravel behind them or no drain at the base start to lean, bulge or drop a cap. Repairing a section without fixing drainage tends to buy only a few seasons. A rebuild that exceeds 4 feet from footing to top needs a permit, and usually an engineered design. See [Westford retaining walls](/westford/retaining-walls) for what a sound rebuild includes."
+   ]
+  },
+  {
+   "heading": "Patios and walks under 144 frost nights",
+   "paragraphs": [
+    "At roughly 394 feet and 28 miles inland, Westford averages 144 nights at or below freezing, about 30 days that never thaw and six nights at or below zero. Pavers and bluestone laid on thin or poorly compacted base heave and settle in that climate; the joints open, weeds take hold and edges drift.",
+    "When pricing a new patio or a replacement, compare the base depth and the edge restraint, not only the surface material. Ask how runoff from the roof and the lawn will leave the patio, and make sure the finished surface pitches away from the house. Details are on [patios in Westford](/westford/patios) and [Westford walkways](/westford/walkways)."
+   ]
+  },
+  {
+   "heading": "Granite villages and fieldstone boundaries",
+   "paragraphs": [
+    "The older side of town is still well represented. The state inventory records 726 Westford properties, the oldest dated 1700, with Victorian Eclectic houses (166) and Colonial Revival (96) most frequent. Five National Register districts are listed: Brookside, Forge Village, Graniteville, Parker Village and Westford Center. No local historic district appears in the inventory for Westford, so National Register listing on its own does not add a local review of private masonry; if in doubt, ask the town.",
+    "Older properties often carry fieldstone boundary walls. Resetting fallen stones dry, in the original pattern, generally reads better and moves with frost better than adding mortar to a wall that was never mortared. That choice is explained on [stone walls in Westford](/westford/stone-walls)."
+   ]
+  },
+  {
+   "heading": "Chimneys on the oil-heated minority",
+   "paragraphs": [
+    "Gas heats 70 percent of occupied homes, but 1,417 still burn oil. On those houses the masonry chimney is in daily use through the cold months, and an annual look at the crown and flashing costs far less than tracing a roof leak after the ceiling stains. On gas-converted houses, ask whether the old flue was relined for the new appliance."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Part of our block retaining wall is leaning. Can just that section be rebuilt?",
+   "a": "Often, if the rest of the wall is plumb and the cause is local, such as a blocked drain or a downspout dumping behind it. The section is taken down, the base and drainage corrected and the block relaid. If the whole wall shows the same lean, a partial fix will not hold."
+  },
+  {
+   "q": "Is a patio near wetlands in Westford treated differently?",
+   "a": "It can be. Work within 100 feet of a wetland falls under the Conservation Commission, so check with the town before digging if your yard backs onto wet ground."
+  },
+  {
+   "q": "Do you also work in Chelmsford and Littleton?",
+   "a": "Yes. [Chelmsford](/chelmsford) is 4 miles east and [Littleton](/littleton) 4 miles southwest of Westford, and both are served from Woburn."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (housing age, tenure, fuel); MACRIS inventory via MassGIS; NOAA PRISM climate averages, 1991-2020.",
+ "derived": {
+  "34": "15+19"
+ },
+ "updated": "December 22, 2026"
+}

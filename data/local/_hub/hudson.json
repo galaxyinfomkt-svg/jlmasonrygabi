@@ -1,0 +1,52 @@
+{
+ "meta": "Hudson, MA masonry for 1960s and 1970s homes: block foundations, worn concrete walks, retaining walls and oil-era chimneys. JL Masonry, 22 miles west of Woburn.",
+ "answer": "Yes. JL Masonry travels 22 miles west from Woburn to Hudson, where the decade that built the most homes still standing is the 1960s, at 19 percent. That puts a large share of Hudson houses on poured or block foundations with concrete walks, steps and patios that are now well past their first life.",
+ "sections": [
+  {
+   "heading": "The 1960s and 1970s house: what is wearing out now",
+   "paragraphs": [
+    "Census figures put Hudson's typical year built at 1970, with 29 percent of today's 8,858 homes dating from the 1960s and 1970s together and 60 percent built before 1980. Most are detached houses (4,769 of them), and 73 percent are owner-occupied, so the repair decisions usually rest with one household rather than a board.",
+    "Homes of that era share a predictable list of masonry wear. Concrete block foundations show stair-step cracks and efflorescence where water sits against them. First-generation broom-finished walks and steps have heaved, settled toward the house or scaled from years of salt. Railroad-tie or dry-stacked garden walls from the same period are leaning. A good first visit looks at grading and downspouts before blaming the masonry itself, because many of these failures start with water.",
+    "If a slope behind the house is held by an old wall that has started to bow, a rebuild with drainage stone and a perforated pipe behind it is the lasting fix; walls over 4 feet measured from the footing need a building permit. That work is described on [retaining walls in Hudson](/hudson/retaining-walls)."
+   ]
+  },
+  {
+   "heading": "Concrete that has to live through 137 frost nights",
+   "paragraphs": [
+    "Hudson sits at about 210 feet, 31 miles inland, and averages 137 nights at or below freezing, with around 29 days that never get above it and about five nights at or below zero. Concrete laid with too little air entrainment, too thin a slab or no compacted base breaks up quickly in that cycle.",
+    "When replacing a front walk or a driveway apron, ask about base depth and compaction, control-joint spacing, slope away from the house and how the new concrete will be cured in cold or hot weather. Those choices decide how a Hudson slab looks after ten winters, and they are covered on the [Hudson sidewalks page](/hudson/sidewalks). For a backyard surface, the same base discipline applies to [patios in Hudson](/hudson/patios), whether the finish is pavers, bluestone or poured concrete."
+   ]
+  },
+  {
+   "heading": "Oil, wood and the chimneys still in use",
+   "paragraphs": [
+    "Gas heats 62 percent of occupied Hudson homes, but 918 homes still burn oil and 79 report wood as their main fuel. Those flues work every winter. An oil flue collects acidic soot that eats at mortar and clay liners, and a wood flue needs a sound liner and crown more than any other. Ask for the crown, flashing, liner condition and the top courses of brick to be inspected together, since a leak blamed on flashing is often a cracked crown. See [Hudson chimney work](/hudson/chimneys)."
+   ]
+  },
+  {
+   "heading": "The older core and the Silas Felton district",
+   "paragraphs": [
+    "Not everything in town is mid-century. The state inventory records 386 Hudson properties, the earliest dated 1693, with Queen Anne and Victorian Eclectic the most common styles. The local historic district listed for Hudson is the Silas Felton Historic District; if your property is inside it, check with the local historic district commission before altering masonry visible from the street. On houses from the 1800s, repointing calls for softer mortar matched to the original brick."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our 1960s block foundation has a horizontal crack along one wall. Is that a masonry repair?",
+   "a": "A horizontal crack or an inward bow in block usually means soil pressure, and it should be looked at by an engineer before anyone patches it. Vertical or stair-step hairline cracks with no movement are more often repointing and water management. Bring photos and any past repair records to the estimate."
+  },
+  {
+   "q": "Can the old concrete steps be resurfaced instead of replaced?",
+   "a": "Only if the body of the steps is sound and has not pulled away from the house. A thin topping over steps that are cracking through or settling will fail in a few freeze cycles, so the honest answer depends on what the steps sit on, which is checked at the visit."
+  },
+  {
+   "q": "Do you also work in Marlborough and Stow?",
+   "a": "Yes. [Marlborough](/marlborough) is 3 miles south of Hudson and [Stow](/stow) 4 miles northeast, and both are covered from the same Woburn base."
+  }
+ ],
+ "sources": "Housing age, tenure and heating fuel from Census ACS 2020-24; inventory from MHC MACRIS (MassGIS); climate from NOAA PRISM 1991-2020.",
+ "derived": {
+  "29": "19+10"
+ },
+ "updated": "December 22, 2026"
+}

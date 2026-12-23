@@ -1,0 +1,53 @@
+{
+ "meta": "Berlin, MA masonry for a town where 42% of homes are new since 2000: patios, segmental walls, custom stonework and care for 1800s farmhouses.",
+ "answer": "Yes. JL Masonry works in Berlin, 26 miles west of Woburn, and its housing is young: the typical home dates from 1992, and 42 percent of its 1,495 homes went up in 2000 or later. Most masonry questions here start with a new lot and what to build on it.",
+ "sections": [
+  {
+   "heading": "Building outdoors on new lots",
+   "paragraphs": [
+    "Census figures show 19 percent of Berlin homes built in the 2000s, 17 percent in the 2010s and 6 percent since 2020. New houses often come with little more than a driveway and a few stepping stones, which leaves the patio, walls and walks to the owner.",
+    "New lots have their own soil story: fill brought in during construction, graded slopes and disturbed ground that has not fully settled. A [patio in Berlin](/berlin/patios) on such ground needs the loose fill dug out, a compacted stone base built back up in layers, and a pitch away from the house. Skipping that step is the most common reason a new patio dips in its second or third winter."
+   ]
+  },
+  {
+   "heading": "Walls on graded ground",
+   "paragraphs": [
+    "Where a builder cut a lot into a slope, a [retaining wall in Berlin](/berlin/retaining-walls) usually holds the cut. A segmental block or stone wall needs a level, compacted base, clean drainage stone behind it, and a perforated pipe at the bottom that carries water out to daylight. Grid reinforcement ties taller walls into the soil behind them.",
+    "Height is the line that matters for paperwork: a wall taller than 4 feet from the bottom of its footing needs a building permit and usually an engineered design. Many owners split a tall grade into two shorter terraced walls instead."
+   ]
+  },
+  {
+   "heading": "Custom stonework",
+   "paragraphs": [
+    "Owners finishing a new property often want something beyond a basic patio: a seat wall, stone pillars at the drive, an outdoor kitchen base or a fire feature. Those belong under [custom projects in Berlin](/berlin/custom-projects), and they come out right when designed together with the patio and walls as one [hardscape plan](/berlin/hardscape), so footings, drainage and gas or electric lines are worked out before the first stone is set."
+   ]
+  },
+  {
+   "heading": "The older Berlin underneath",
+   "paragraphs": [
+    "Twenty-two percent of Berlin homes still predate 1940. The state inventory lists 110 historic buildings, 83 dated to the 1800s and 21 before 1800, the earliest in 1740, but only 4 from the first half of the 1900s. Greek Revival (42) and Federal (40) are the styles most recorded, and the Wachusett Aqueduct Linear District is on the National Register.",
+    "Those farmhouses carry fieldstone foundations, granite steps and brick chimneys laid in lime mortar. Oil heats 47 percent of occupied homes in town, so many of those chimneys still vent a boiler. Repointing old brick with a soft lime-rich mix, rebuilding a cracked crown and checking the liner are the usual priorities.",
+    "Berlin's centre sits at 322 feet, with 136 frost nights a year in the NOAA normals and a ground snow load of 50 psf. Neighbouring [Hudson](/hudson) and Clinton are each within a few miles. Before any digging on a new or old lot, Dig Safe needs notice by calling 811, at least 72 hours ahead not counting weekends and holidays."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We just built in Berlin. How soon can a patio go in?",
+   "a": "The ground needs to be stable first. Fill placed during construction should be dug out or compacted before the base goes down. Ask the mason to check the subgrade and explain what will be removed."
+  },
+  {
+   "q": "Should a tall slope behind our new house be one wall or two?",
+   "a": "Two terraced walls, each under 4 feet, are often simpler than one tall wall, which needs a permit and engineering. The right answer depends on the space, the slope and drainage."
+  },
+  {
+   "q": "Does JL Masonry come out to Berlin?",
+   "a": "Yes. Berlin is part of the [service area](/locations). Call (617) 913-9845; the on-site estimate is free."
+  }
+ ],
+ "sources": "ACS 2020-24 year-built and fuel tables; MACRIS (MHC) through MassGIS; NOAA PRISM normals; 780 CMR snow load.",
+ "derived": {
+  "42": "19+17+6"
+ },
+ "updated": "December 22, 2026"
+}

@@ -1,0 +1,50 @@
+{
+ "meta": "Rutland, MA masonry at 1,122 feet: chimneys on oil, wood and propane homes, deep bases for 45 days below freezing, drained walls on sloped lots.",
+ "answer": "Yes. Rutland lies about 41 miles west of our Woburn shop, and its town centre sits at 1122 feet, 50 miles from the sea. At that height winter is hard on masonry, and with 70% of homes on heating oil, the chimney carries a real load every season.",
+ "sections": [
+  {
+   "heading": "Hill-town cold, in numbers",
+   "paragraphs": [
+    "NOAA normals for the Rutland town centre show 143 frost nights a year, 45 days when the temperature never rises above freezing, and 7 nights at or below zero. That is a long stretch of frozen ground, then repeated thaw at the edges of each cold spell. Every one of those cycles works on water held in a mortar joint, under a slab or behind a wall.",
+    "For anything built on the ground here, the base is the work. A patio or walk needs a thick layer of compacted crushed stone that drains, not a thin bed of sand on native soil. A footing for steps or a mortared wall belongs below frost; the state code puts that line at 48 inches. See [patios in Rutland](/rutland/patios) for how the base is built."
+   ]
+  },
+  {
+   "heading": "Oil, propane and wood: chimneys that never rest",
+   "paragraphs": [
+    "Census figures count 2222 Rutland households on fuel oil, 408 on bottled gas and 140 burning wood, while utility gas reaches only 77 homes. That mix means most chimneys in town are in active use. A wood stove or insert flue collects creosote and runs hot; an oil flue deals with acidic condensate. Both put stress on the liner, and the crown on top takes the full force of the hill-town winter.",
+    "Have the flue cleaned and inspected each year, look for cracks or gaps in the crown and around the flashing, and replace a broken cap before snow and ice get into the flue. Our [Rutland chimney](/rutland/chimneys) page describes repair and relining, which follow NFPA 211."
+   ]
+  },
+  {
+   "heading": "Newer homes on sloped, stony lots",
+   "paragraphs": [
+    "Rutland's housing is young: the typical home dates to 1990, 18% were built in the 1990s and 17% in the 2000s, and 81% are single-family. Owners occupy 89% of homes. The masonry questions therefore lean toward the yard: terracing a slope, holding back a driveway cut, or building steps from the house down to a lower lawn.",
+    "On a sloped lot, a [retaining wall](/rutland/retaining-walls) holds back both soil and the water moving through it. Clean drainage stone behind the wall and an outlet at its base are what keep frost from pushing it over. A wall over 4 feet from footing to top needs a building permit. Fieldstone turned up during excavation can often go back into a dry-laid [stone wall](/rutland/stone-walls), a material that suits these lots."
+   ]
+  },
+  {
+   "heading": "A short historic record",
+   "paragraphs": [
+    "The state inventory lists only 23 Rutland properties, the oldest dated 1717, with Federal and Colonial Revival among the styles recorded. No local or National Register district appears. Owners of those few early houses should still ask for lime-rich mortar on old brick and stone, but for most of the town the newer housing stock drives the work. The building code also sets a 50 psf ground snow load here, so plan where plowed and shoveled snow will pile before placing a low wall or a patio edge beside the driveway."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why do patios in Rutland heave so often?",
+   "a": "The town is higher and colder, with 143 frost nights and 45 days that stay below freezing. Water under a shallow base freezes and lifts pavers. A deep, drained crushed-stone base is the answer."
+  },
+  {
+   "q": "We heat with a wood stove. What should we check on the chimney?",
+   "a": "Creosote buildup in the liner, the condition of the crown and cap, and the flashing at the roof. Clean and inspect the flue each year before the burning season."
+  },
+  {
+   "q": "Do you work in Holden and Paxton too?",
+   "a": "Yes. Both border Rutland; see the [Holden](/holden) and [Paxton](/paxton) pages, or call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "sources": "PRISM grid normals (NOAA RCC-ACIS, 1991-2020); USGS elevation; Census ACS 2020-24 on fuel and housing age; MACRIS inventory.",
+ "derived": {},
+ "updated": "December 22, 2026"
+}

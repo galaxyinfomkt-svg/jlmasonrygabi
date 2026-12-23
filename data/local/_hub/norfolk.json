@@ -1,0 +1,52 @@
+{
+ "meta": "Norfolk, MA masonry: 40% of homes built in the 1970s or 1980s, 63% heated by oil, 95% owner-occupied. Patios, retaining walls, chimneys. (617) 913-9845.",
+ "answer": "Yes, Norfolk is in our service area, 26 miles south of Woburn. It is a town of owner-occupied single houses, 95 percent owned by the people who live in them, and 40 percent of them were built in the 1970s and 1980s. That generation of house is now old enough that its first patio, its block walls and its oil-burning chimney all want attention around the same time.",
+ "sections": [
+  {
+   "heading": "The 1970s and 1980s houses",
+   "paragraphs": [
+    "The typical Norfolk home dates from 1984. The Census puts 17 percent of the housing in the 1970s and 23 percent in the 1980s, and 91 percent of homes are single-family. Those lots were usually finished with a poured or block foundation, a front walk in concrete or early pavers, a set of precast or brick steps and, on sloped lots, a short timber or block wall.",
+    "Forty-year-old hardscape tends to fail from underneath. Pavers sink where the base was thin, poured walks crack at the transition to the steps, and walls lean once their backfill stays wet. A good repair begins by lifting the surface and fixing the base and drainage, which is what our [Norfolk patio page](/norfolk/patios) and [Norfolk retaining wall page](/norfolk/retaining-walls) walk through."
+   ]
+  },
+  {
+   "heading": "Oil heat, and a few wood stoves",
+   "paragraphs": [
+    "Oil heats 63 percent of occupied Norfolk homes, 2,177 houses, while gas reaches only 19 percent. The Census also counts 22 homes heated mainly with wood. Oil and wood both put a masonry chimney to work every heating day, and wood adds creosote and much hotter flue gases. That makes the crown, the cap and the liner the items to check each fall, and spalling or loose brick at the top a warning to act on.",
+    "If a house has an unused second flue, a cap keeps water out of it. When a chimney top has lost enough mortar that bricks move by hand, the sound fix is to rebuild down to solid work. The [Norfolk chimneys](/norfolk/chimneys) page explains the options."
+   ]
+  },
+  {
+   "heading": "Older farm-era buildings",
+   "paragraphs": [
+    "Norfolk's share of pre-1940 housing is small at 8 percent, yet the state inventory lists 319 buildings, the oldest dated 1680 and 65 dated before 1800. Victorian Eclectic (26), Colonial Revival (24) and Greek Revival (20) are the styles recorded most. Older houses and outbuildings like these often have fieldstone foundations and dry-laid stone walls at the property line. Where one has slumped, ask whether the original stones are still on site before buying new ones, since weathered fieldstone is hard to match. Those walls can be relaid stone by stone with the original material, a job described on the [Norfolk stone walls](/norfolk/stone-walls) page."
+   ]
+  },
+  {
+   "heading": "Digging on a Norfolk lot",
+   "paragraphs": [
+    "Any project that excavates, from a wall footing to a patio base, starts with a call to Dig Safe at 811 at least 72 business hours ahead. Beyond utilities, the ground itself matters: Norfolk sees 134 frost nights a year and 49 inches of precipitation, so bases are built thicker and pitched to drain, and walls get a gravel backfill with a pipe that daylights.",
+    "Design wind here is 121 mph, which matters for a tall chimney top with a loose cap. Nearby [Wrentham](/wrentham) and [Franklin](/franklin) have similar houses and similar winters."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our 1980s paver patio has dips and weeds. Does it need to be replaced?",
+   "a": "Not always. If the pavers are sound, they can be lifted, the base rebuilt and compacted, and the same pavers relaid with fresh joint sand."
+  },
+  {
+   "q": "We heat with oil and also burn wood. Is one chimney enough?",
+   "a": "Each appliance normally needs its own flue. Ask for both flues to be checked, along with the crown and flashing, since wood and oil each wear on the masonry."
+  },
+  {
+   "q": "Can an old fieldstone wall at the road be repaired instead of replaced?",
+   "a": "Usually. Fallen sections can be relaid with the original stones, adding matching stone only where pieces are missing."
+  }
+ ],
+ "sources": "ACS 2020-24 five-year estimates for housing and fuel; MACRIS (MassGIS); NOAA RCC-ACIS 1991-2020.",
+ "derived": {
+  "40": "17+23"
+ },
+ "updated": "December 22, 2026"
+}

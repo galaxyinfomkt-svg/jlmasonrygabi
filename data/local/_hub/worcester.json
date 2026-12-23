@@ -1,0 +1,51 @@
+{
+ "meta": "Worcester masonry for triple-deckers and pre-1940 homes: shared chimneys, stone and brick foundations, front steps, walks and multi-unit sites.",
+ "answer": "Yes. Worcester sits 36 miles southwest of the JL Masonry shop in Woburn, and its housing asks for a specific kind of mason: about a third of the city's 85,876 homes are in two-to-four-family buildings, and 41 percent went up before 1940. That means stacked porches on stone or brick foundations, one chimney venting several apartments, and front steps carrying every tenant's traffic.",
+ "sections": [
+  {
+   "heading": "Three households, one chimney stack",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory records 437 triple-deckers in Worcester, second only to Colonial Revival houses (472) among the styles it lists. Census counts place 21,346 homes in three- and four-unit buildings and 7,433 in two-family houses. On a building like that the masonry is shared: a single stack may vent the boiler or water heater of every floor, and one foundation carries three porches.",
+    "Only 43 percent of Worcester homes are owner-occupied, so many of these buildings belong to landlords who see the brick only when something fails. A [chimney check on a Worcester multi-family](/worcester/chimneys) should cover the crown, the flashing where the stack meets the roof, and whether each flue still suits the appliance connected to it today. Gas heats 51 percent of occupied homes here, and when an old oil or coal boiler gave way to gas, the original flue often stayed as it was. Liners fall under NFPA 211, so ask what any replacement liner is sized for."
+   ]
+  },
+  {
+   "heading": "Fieldstone and brick under the porches",
+   "paragraphs": [
+    "The inventory holds 1,278 Worcester buildings dated to the 1800s and 23 older still, the earliest recorded in 1717. Foundations from those decades are commonly fieldstone or brick bedded in lime mortar. Pointing them with a hard modern mix traps water in the old units and pushes the damage into the stone or brick itself. [Residential masonry](/worcester/residential-masonry) on these houses starts by identifying what the foundation is built of, then matching mortar strength, color and joint shape to it.",
+    "Front steps take the heaviest wear on a multi-unit lot. Granite treads that have tipped, concrete steps with crumbling noses and brick stoops with open joints all let water into the base, and the city averages 138 frost nights a year at its centre. Resetting a granite step on a drained base is usually a sounder fix than patching the face of a failed one; the [steps page](/services/steps) explains the options."
+   ]
+  },
+  {
+   "heading": "Walks and aprons at 484 feet",
+   "paragraphs": [
+    "The city centre stands at 484 feet. The state building code assigns Worcester a ground snow load of 50 psf, and NOAA normals show about 33 days a year when the thermometer never gets above freezing. Snow piled along walks and driveway aprons melts, refreezes and gets salted again, which is exactly the cycle that scales the top of weak concrete.",
+    "For a [Worcester sidewalk or apron](/worcester/sidewalks), the details that decide its life are a compacted gravel base, control joints cut at a regular spacing, a slight cross-slope so meltwater leaves the slab, and air-entrained concrete that resists salt. Ask how the pour will be cured and when cars may drive on it. A rushed cure is the usual reason a new walk flakes in its first winter."
+   ]
+  },
+  {
+   "heading": "Apartment blocks, storefronts and historic streets",
+   "paragraphs": [
+    "Another 24,573 homes are in buildings of five or more units. Larger properties and storefronts with apartments above bring their own questions: keeping an entry open for tenants during work, protecting doorways, and scheduling around occupied units. [Commercial masonry](/worcester/commercial-masonry) covers brick facades, parapets, entry steps and site walls on these buildings.",
+    "Worcester has six local historic districts, among them Crown Hill, Montvale and the Elm Park neighborhood district. Inside one of them, exterior changes visible from a public way go before the local historic district commission, so check with the commission before replacing brick, steps or walls."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "My triple-decker has one chimney serving three boilers. What should I ask?",
+   "a": "Ask which appliance vents into each flue, whether every flue is lined and what the liner is sized for, and what shape the crown and flashing are in. A stack that serves several apartments deserves a closer look than a single-family chimney, because one blocked or failing flue affects every floor."
+  },
+  {
+   "q": "Can an old fieldstone foundation be repointed with ordinary mortar?",
+   "a": "A soft, lime-rich mortar is the usual choice for stone and brick laid before 1900, so the joint wears away instead of the stone. Harder Type S belongs below grade on new block and in retaining work, not in a century-old foundation."
+  },
+  {
+   "q": "Does JL Masonry travel to Worcester from Woburn?",
+   "a": "Yes. Worcester is on the [list of areas served](/locations), along with neighbours such as [Shrewsbury](/shrewsbury) and Auburn, each about 5 miles from the city. Call (617) 913-9845 to arrange a visit; the estimate at the property costs nothing."
+  }
+ ],
+ "sources": "Housing and fuel: Census ACS 2020-24. Inventory and districts: MACRIS via MassGIS. Frost and cold days: NOAA 1991-2020 normals. Snow load: 780 CMR.",
+ "derived": {},
+ "updated": "December 22, 2026"
+}

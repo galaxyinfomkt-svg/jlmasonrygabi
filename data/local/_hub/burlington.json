@@ -1,0 +1,52 @@
+{
+ "meta": "Burlington, MA masonry 3 miles from our Woburn shop: postwar houses, first-generation concrete, chimneys, patios. (617) 913-9845.",
+ "answer": "Yes. Burlington borders Woburn and sits about 3 miles northwest of our shop, a short drive from the yard. Most Burlington houses came out of one building surge: 40 percent were built in the 1950s and 1960s, which means original concrete steps, block foundations and chimneys that are now well past their first life.",
+ "sections": [
+  {
+   "heading": "One postwar wave built most of the town",
+   "paragraphs": [
+    "Only 6 percent of Burlington homes predate 1940. Then the 1950s added 23 percent of today's housing and the 1960s another 17 percent, and the typical home dates from 1972. Houses of that period were built quickly and simply: a block or poured foundation, a concrete stoop or precast steps, a poured walk to the driveway, and a single brick chimney for an oil furnace and sometimes a fireplace.",
+    "Six decades on, the concrete pieces are usually the first to go. Steps settle and separate from the house, walks crack and tilt toward the foundation, and stoops lose their surface to salt. Replacing a stoop with granite or brick steps on a proper footing, and re-pouring the walk with a pitch away from the house, solves the cause rather than the symptom. See [Burlington walkways](/burlington/walkways) and [Burlington sidewalks](/burlington/sidewalks) for how each is built."
+   ]
+  },
+  {
+   "heading": "Chimneys built for oil",
+   "paragraphs": [
+    "Gas now heats 52 percent of occupied Burlington homes and oil 32 percent, or 3,176 houses. Many of the gas homes are former oil homes. Either way, a chimney from the 1950s or 1960s has typically never had its crown rebuilt, and its flashing has been patched with tar more than once. An oil flue still in use needs a sound liner; a converted one may need a smaller liner sized to the gas appliance.",
+    "Check the crown for cracks, the top courses for loose or spalled brick, and the flashing for gaps at the roof. The [Burlington chimney page](/burlington/chimneys) explains what repointing, a new crown or a rebuild above the roofline involves."
+   ]
+  },
+  {
+   "heading": "Heavier snow, colder days",
+   "paragraphs": [
+    "The residential code assigns Burlington a ground snow load of 50 psf. The climate record shows 28 days a year that never rise above freezing and 130 frost nights. Snow piled against a stone wall or a patio edge melts slowly and refreezes, which is hard on mortar joints and on the base under pavers.",
+    "For a new patio, ask how deep the gravel base will be, where the meltwater will go, and whether the edge restraint will hold against plows and shovels. Ask too where the snow from the driveway will be piled, and keep that spot off the new stone if possible. The [Burlington patios](/burlington/patios) page covers base, slope and drainage."
+   ]
+  },
+  {
+   "heading": "The older houses, too",
+   "paragraphs": [
+    "Burlington's state inventory is short at 98 buildings, but it reaches back to 1640, and 21 are dated before 1800, including Georgian and Federal houses and 21 in the Greek Revival style. On those, fieldstone foundations and lime-laid brick call for soft mortar and careful matching. Neighbouring [Lexington](/lexington) and [Woburn](/woburn) have similar postwar houses with a handful of much older ones among them."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our 1950s concrete steps have pulled away from the house. Can they be reattached?",
+   "a": "Rarely for long. Steps that moved usually lack a footing below frost. Rebuilding them on a proper footing, in concrete, brick or granite, stops the movement."
+  },
+  {
+   "q": "Is Burlington close enough for a quick look at a small repair?",
+   "a": "Yes. Burlington is next to Woburn, so small repairs such as a loose step, a cracked crown or a few joints are worth calling about. Call (617) 913-9845 to set up a visit."
+  },
+  {
+   "q": "Should we repair or replace the walk that runs to our driveway?",
+   "a": "If it is cracked through, tilted toward the house or scaled by salt, replacement with a gravel base and control joints usually outlasts patching."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2) for snow load; ACS 2020-24 housing and fuel tables; MACRIS via MassGIS; NOAA 1991-2020 normals.",
+ "derived": {
+  "40": "23+17"
+ },
+ "updated": "December 22, 2026"
+}

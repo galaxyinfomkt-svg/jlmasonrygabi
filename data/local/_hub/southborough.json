@@ -1,0 +1,53 @@
+{
+ "meta": "Southborough masonry: oil still heats 52% of homes, so flues and crowns come first, then 1980s-90s walls, walks and patios. Call (617) 913-9845.",
+ "answer": "Yes. Southborough is 22 miles southwest of our Woburn shop, and it is a town where oil still heats the majority of houses, 52 percent of occupied homes in the latest Census count. That puts the chimney at the top of the list on most Southborough properties, with the walls, walks and patios of the 1980s and 1990s building wave close behind.",
+ "sections": [
+  {
+   "heading": "An oil town means working masonry flues",
+   "paragraphs": [
+    "The Census counts 1,963 Southborough homes burning fuel oil, against 1,131 on utility gas and 332 on bottled gas. Every one of those oil burners sends warm, wet exhaust up a flue through the whole heating season. When that exhaust cools near the top of a cold chimney it condenses, and the acidic water works on the mortar joints inside the flue, on the crown and on the last few courses of brick above the roof.",
+    "So the useful questions on a Southborough house are specific: is the crown cracked or crazed, is the flashing pulling away, are bricks near the top flaking, and is the clay tile liner intact at every joint. A liner and the flue details are governed by NFPA 211, so a cracked tile is a code question as well as a repair. Our [Southborough chimney page](/southborough/chimneys) goes into crowns, caps and rebuilds above the roofline."
+   ]
+  },
+  {
+   "heading": "Most houses date from the 1980s or later",
+   "paragraphs": [
+    "The typical Southborough home was built in 1981, and 34 percent of the housing went up in the 1980s and 1990s alone. Those houses sit on poured concrete or block foundations, and their original hardscape is now reaching middle age: segmental block walls whose drainage stone has silted up, paver patios that have settled where the base was thin, poured walks with heaved slabs at the front step.",
+    "When a block wall leans or bulges, the cause is almost always water trapped behind it. Before any rebuild, ask how the drainage aggregate and the outlet pipe will be handled; the [retaining wall page for Southborough](/southborough/retaining-walls) explains what a sound rebuild includes. For a sunken or rocking patio, the fix starts below the pavers, with the base depth and slope, which is the subject of our [Southborough patios](/southborough/patios) page."
+   ]
+  },
+  {
+   "heading": "Greek Revival brick and fieldstone, going back to 1710",
+   "paragraphs": [
+    "The state inventory records 770 Southborough buildings, with the oldest dated to 1710. Of those, 20 are dated before 1800 and 391 to the nineteenth century, and Greek Revival leads the styles with 107 entries, ahead of Colonial Revival with 90. Houses of that age often stand on rubble or granite foundations with granite steps, and any brick in them was laid in soft lime mortar.",
+    "Repointing that work with a hard modern mix traps moisture in the brick and makes the face spall. Ask for a lime-rich mortar matched in colour and in joint profile to the original. The Southborough Center Historic District is a National Register listing; the inventory shows no local historic district in town, but it is still worth asking the town before changing masonry that faces the street."
+   ]
+  },
+  {
+   "heading": "What a 295-foot hilltop climate does to stone",
+   "paragraphs": [
+    "At 295 feet above sea level and 29 miles inland, Southborough averages 137 frost nights a year, with 27 days that never get above freezing and about 5 nights at or below zero. Rain and snow add up to 48 inches. Every thaw lets water into a joint and every freeze pries it open, which is why crowns, step treads and mortared caps fail here before the wall below them does.",
+    "Under a patio or walk, the answer is depth and drainage: enough compacted gravel that water leaves the base before it freezes, and a pitch that sends runoff away from the foundation. Neighbours [Marlborough](/marlborough) and [Ashland](/ashland) share much of the same weather."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We converted from oil to gas. Does the old chimney still need attention?",
+   "a": "Yes. A gas appliance usually needs a smaller, lined flue, and an oversized unlined flue left over from oil can collect condensation. Have the liner checked and ask whether a properly sized liner or a cap on an unused flue makes sense."
+  },
+  {
+   "q": "Our 1990s block wall in the backyard is tipping. Can it be reset?",
+   "a": "Often it can, if the block is sound. The wall is taken down to the problem course, the clogged drainage stone is replaced, a drain outlet is restored and the block is reset on a level base."
+  },
+  {
+   "q": "What mortar should go into an antique Southborough house?",
+   "a": "For brick laid before about 1900, a lime-rich mortar that is softer than the brick, so the joint wears instead of the face. Type N suits later soft brick; Type S belongs below grade and in retaining work, not in old facades."
+  }
+ ],
+ "sources": "Housing and heating fuel from the Census ACS 2020-24 five-year tables; historic buildings from MACRIS via MassGIS; frost and precipitation from NOAA 1991-2020 normals.",
+ "derived": {
+  "34": "17+17"
+ },
+ "updated": "December 22, 2026"
+}

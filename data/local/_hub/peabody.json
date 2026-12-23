@@ -1,0 +1,52 @@
+{
+ "meta": "Peabody, MA masonry for 1950s and 1960s ranches and two-families near the coast: block foundations, concrete steps, walks and chimney crowns.",
+ "answer": "Yes. Peabody is 12 miles east of JL Masonry's Woburn base, and most of its homes belong to the postwar build-out: 31 percent date from the 1950s and 1960s, and only 22 percent predate 1940. Block foundations, poured front steps, first-generation concrete walks and single-flue chimneys are what an estimate here usually looks at.",
+ "sections": [
+  {
+   "heading": "Postwar Peabody and the masonry it left behind",
+   "paragraphs": [
+    "The census counts 23,081 homes in Peabody: 11,700 detached houses, 2,055 homes in two-unit buildings, 1,135 in three- and four-unit buildings and 6,526 in larger buildings, plus 545 mobile homes. The 1960s alone account for 18 percent of the stock, and the typical construction year is 1966.",
+    "Masonry from that period follows a pattern. Foundations are concrete block or poured concrete, with hairline cracks, damp spots and white efflorescence where gutters overflow. Front steps were poured as a single block against the house and are now pulling away or settling. Walks and aprons were poured thin, without much base. Chimneys are usually a single brick stack carrying one flue, with a mortar-wash crown that has cracked. Repairs on the house itself are covered on [residential masonry in Peabody](/peabody/residential-masonry)."
+   ]
+  },
+  {
+   "heading": "Two-family houses and shared repairs",
+   "paragraphs": [
+    "Two-to-four-unit buildings hold 14 percent of Peabody homes, and a third of all homes are rented. On a two-family, the front steps, the walk and the chimney often serve both units, and an owner who lives upstairs may be paying for work the tenant below sees every day. Ask for the estimate to list each piece separately so you can phase the work: steps and walk first if they are a tripping hazard, chimney before the next heating season.",
+    "Concrete steps that have dropped away from the threshold create a gap that funnels water against the foundation; replacing them on a footing below frost, with the top landing sized to the door swing, solves both problems at once."
+   ]
+  },
+  {
+   "heading": "Three miles from salt water",
+   "paragraphs": [
+    "At about 26 feet above sea level and 3 miles from the coast, Peabody gets salt both from the road and on the wind. The town averages about 110 frost nights and 26 days that never reach freezing, with only a couple of nights at or below zero; the damage comes from repeated thawing more than from extreme cold. New concrete for a walk or apron should be air-entrained, properly cured and kept free of rock salt for its first season. See [sidewalks in Peabody](/peabody/sidewalks) and [Peabody walkways](/peabody/walkways).",
+    "Where a lot slopes toward the house or a driveway was cut into a grade, a retaining wall that lets water out at the base matters as much as the wall face; this is explained on [retaining walls in Peabody](/peabody/retaining-walls)."
+   ]
+  },
+  {
+   "heading": "The older town and its fuel",
+   "paragraphs": [
+    "Peabody's historic inventory holds 334 properties, the oldest dated 1644, with Greek Revival (67) and Italianate (50) recorded most. National Register listings include the Washington Street Historic District and Peabody Civic Center; no local historic district appears. Heating is 51 percent gas and 24 percent oil, so roughly one home in four still runs a working oil flue that needs its liner and crown watched."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our concrete front steps are tilting toward the house. Can they be jacked back up?",
+   "a": "Sometimes they can be lifted, but steps that tilt usually sit on soil that washed out, and the problem tends to return. Rebuilding them on a proper footing, or replacing them with granite or brick, is the longer-lasting fix."
+  },
+  {
+   "q": "Is efflorescence on a 1960s block foundation a sign of failure?",
+   "a": "Not by itself. The white deposit is salt left by water passing through the block. It is a sign to fix the water source, such as gutters, grading or a cracked walk draining toward the wall, before patching the block."
+  },
+  {
+   "q": "Do you also work in Danvers and Beverly?",
+   "a": "Yes. [Danvers](/danvers) is 3 miles north and [Beverly](/beverly) 3 miles northeast of Peabody, both served from Woburn."
+  }
+ ],
+ "sources": "ACS 2020-24 (units in structure, year built, fuel); MACRIS through MassGIS; NOAA 1991-2020 averages at the town centre.",
+ "derived": {
+  "31": "13+18"
+ },
+ "updated": "December 22, 2026"
+}

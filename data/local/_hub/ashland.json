@@ -1,0 +1,52 @@
+{
+ "meta": "Ashland masonry for single homes, condos and multi-family lots: shared walks, steps, walls and chimneys. 22 miles from Woburn. (617) 913-9845.",
+ "answer": "Yes. Ashland is 22 miles southwest of Woburn and within our regular area. What sets it apart is how mixed the housing is: only 56 percent of Ashland homes are single-family, and a large share sits in townhouse rows, multi-family buildings and complexes, so many masonry jobs here are for an association or a landlord as much as for one homeowner.",
+ "sections": [
+  {
+   "heading": "Shared walks and steps on multi-unit property",
+   "paragraphs": [
+    "The Census counts 1,204 attached homes in Ashland, 847 in buildings of three or four units and 1,331 in buildings of five or more. A quarter of households rent. On property like that, the masonry is used hard by many people: entry steps, concrete walks between buildings, curbing at the parking area, retaining walls along the drive. A heaved slab or a loose step tread is a trip hazard first and a looks problem second.",
+    "For an association or owner of rental buildings, ask for repairs to be scoped building by building, with the worst hazards first, and for concrete to be poured with control joints and a slope that drains away from doors. The [Ashland commercial masonry](/ashland/commercial-masonry) page covers multi-family and common-area work, and [Ashland sidewalks](/ashland/sidewalks) covers pours, aprons and curing."
+   ]
+  },
+  {
+   "heading": "A town that grew from 1980 to 2010",
+   "paragraphs": [
+    "Nearly half of Ashland's housing, 48 percent, was built in the 1980s, 1990s and 2000s, and the typical home dates from 1984. That generation brought segmental block retaining walls, paver walks and patios, and poured foundations. Many of those walls were built in the era's usual way, with thin drainage behind them, and at this age they start to lean or shed caps.",
+    "A wall that holds back more than 4 feet of soil needs a building permit and, in most cases, an engineered design, so a tall failing wall becomes a design question before it becomes a masonry job. The [retaining walls page for Ashland](/ashland/retaining-walls) goes through drainage, footing and block choice."
+   ]
+  },
+  {
+   "heading": "Gas heat, and some wood",
+   "paragraphs": [
+    "Gas heats 65 percent of occupied Ashland homes, oil 20 percent, and 52 homes are heated mainly with wood. Where an older chimney has been converted to gas, ask whether the flue was relined for the new appliance; an oversized flue collects moisture that softens mortar near the top. Wood-heated homes need their crown and liner checked often, because a wood flue runs hotter and dirtier than any other."
+   ]
+  },
+  {
+   "heading": "Ashland's older buildings",
+   "paragraphs": [
+    "Thirteen percent of Ashland homes predate 1940. The state inventory lists 220 buildings, the oldest dated 1740, with Colonial Revival (34), Greek Revival (25) and Victorian Eclectic (21) recorded most often, and 14 Second Empire houses. The inventory shows no historic districts here, and 11 entries are marked altered beyond recognition, a reminder that original masonry details are easy to lose in a remodel. On any of these older houses, brick and stone laid in lime should be repointed with a soft mortar matched to the old joint.",
+    "Ashland averages 138 frost nights a year at 181 feet of elevation, so crowns, step treads and joints face repeated freezing. Neighbours [Framingham](/framingham) and [Hopkinton](/hopkinton) share that climate."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can you work with a condo association in Ashland?",
+   "a": "Yes. Associations usually need a written scope per building and per item, so the board can compare and approve. Ask for hazards such as loose steps and raised slabs to be listed separately."
+  },
+  {
+   "q": "Our segmental block wall from the 1990s is leaning. What causes that?",
+   "a": "Usually water. If the drainage stone behind the wall has clogged or there is no outlet for the pipe, soil pressure rises every wet season and pushes the wall forward."
+  },
+  {
+   "q": "Do townhouse entry steps need a footing?",
+   "a": "Steps attached to a building should sit on a footing below frost, or they move independently of the house each winter and pull away from the door."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (units in structure, tenure, year built, fuel); MHC inventory via MassGIS; NOAA PRISM normals 1991-2020.",
+ "derived": {
+  "48": "20+13+15"
+ },
+ "updated": "December 22, 2026"
+}

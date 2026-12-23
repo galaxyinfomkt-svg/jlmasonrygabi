@@ -1,0 +1,51 @@
+{
+ "meta": "Dedham, MA masonry with records back to 1637: three local historic districts, lime-mortar repointing, gas-converted flues and 1950s front walks.",
+ "answer": "Yes. JL Masonry works in Dedham, 16 miles south of its Woburn shop, in a town whose state historic inventory reaches back to 1637 and holds 732 properties. Three local historic districts, Connecticut Corner, Federal Hill and Franklin Square - Court Street, mean visible brick and stone work there should begin with a call to the district commission.",
+ "sections": [
+  {
+   "heading": "Masonry inside Dedham's local districts",
+   "paragraphs": [
+    "A local historic district works differently from a National Register listing. In Dedham's three local districts, the commission generally reviews exterior changes that can be seen from a public way, which can include a chimney rebuild, new front steps, a brick walk or a wall along the sidewalk. The commission sets its own process, so check with it before scheduling, and bring photographs of the existing work.",
+    "What usually helps an application is evidence that the repair copies what is there: the same brick size and color, a mortar that matches in tone and texture, the original joint profile, and granite or bluestone where granite or bluestone already exists. Dedham also has three National Register districts on record, Dedham Village, Mother Brook Lower Mill Pond and the Stony Brook Reservation Parkways."
+   ]
+  },
+  {
+   "heading": "Four centuries of brick, one rule for mortar",
+   "paragraphs": [
+    "Of the 732 inventoried properties, 45 are dated before 1800, 350 to the 1800s and 261 to the first half of the 1900s. Colonial Revival leads the styles with 179 entries, then Greek Revival with 106 and Federal with 67. Roughly 30 percent of all Dedham homes predate 1940.",
+    "Across that range, the principle for repointing stays the same: the mortar must be softer than the brick. On pre-1900 work that means a lime-rich mix; on early 1900s brick a Type N is usually right. Joints should be cut out by hand or with care so the brick edges are not chipped wider, then packed in layers and tooled to the old profile. The [Dedham residential masonry page](/dedham/residential-masonry) covers foundations, stoops and veneer on houses like these, and [brick repointing](/services/brick-repointing) details the process."
+   ]
+  },
+  {
+   "heading": "A gas town with old chimneys",
+   "paragraphs": [
+    "Gas heats 68 percent of occupied homes in Dedham, 7184 of them, and oil only 13 percent. In an older house, a gas boiler often vents into a chimney built for much hotter, drier exhaust. Gas flue gas is cooler and full of water vapor; in a large unlined flue it condenses, soaks the mortar from inside and shows up as stained ceilings, flaking tile or bricks pushing out near the top.",
+    "The fix is a liner sized for the appliance, installed to NFPA 211, together with repairs to the crown and upper joints. Inside a local district, the part above the roof is the visible part, so ask the commission before changing its shape or cap. More on the [Dedham chimney page](/dedham/chimneys)."
+   ]
+  },
+  {
+   "heading": "The 1950s house and its front walk",
+   "paragraphs": [
+    "Dedham's typical home was built in 1956, and the 1950s alone account for 20 percent of the stock. Those houses tend to have concrete or brick front walks and short runs of steps that are now heaving or crumbling. The town center sits 13 miles from the coast and sees 125 frost nights a year, and salted walks scale fastest. Rebuilding on a compacted base with real pitch, in brick, bluestone or pavers, is covered under [walkways in Dedham](/dedham/walkways).",
+    "Neighbouring served towns include [Norwood](/norwood), 4 miles southwest, and [Needham](/needham), 4 miles northwest."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does repointing a chimney in a Dedham local district need approval?",
+   "a": "It may. Repointing with matching mortar is often treated differently from changing materials or shape, but the commission decides. Check with it before work begins, and describe the mortar, color and joint profile you plan to use."
+  },
+  {
+   "q": "Our heating switched to gas and the chimney smells damp inside. Why?",
+   "a": "Condensation. Gas exhaust carries a lot of water vapor, and an oversized, unlined flue lets it cool and drip down the inside. A correctly sized liner usually ends it, along with repairs to any mortar the water has already softened."
+  },
+  {
+   "q": "Brick or bluestone for the front walk of a 1950s Dedham house?",
+   "a": "Either works if the base is right. Brick suits a house that already has brick at the steps or foundation; bluestone gives a flatter surface for shoveling. In a local district, choose what matches the street and ask the commission first."
+  }
+ ],
+ "sources": "MACRIS inventory and district lists via MassGIS; Census ACS 2020-24; NOAA 1991-2020 frost normals.",
+ "derived": {},
+ "updated": "December 22, 2026"
+}

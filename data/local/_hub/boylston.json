@@ -1,0 +1,52 @@
+{
+ "meta": "Boylston, MA masonry: a historic record weighted to the 1700s, the Boylston Historic District, oil and wood chimneys, and fieldstone walls on country lots.",
+ "answer": "Yes. Boylston lies about 29 miles west of JL Masonry's Woburn shop. It is a small town of 1998 homes, but its historic inventory reaches far back: 23 of the 66 recorded properties date before 1800, so early chimneys, fieldstone and lime mortar come up often in its older houses.",
+ "sections": [
+  {
+   "heading": "A record weighted toward the 1700s",
+   "paragraphs": [
+    "The Massachusetts Historical Commission records 66 Boylston properties. About 35% of them predate 1800, and the oldest is dated 1630. Federal is the most recorded style with 15 entries, ahead of Greek Revival with 7. One local historic district is on file, the Boylston Historic District.",
+    "Houses from that era were built with large central or end chimneys, fieldstone foundations and soft lime mortar. The repair rule for all three is the same: new material must be weaker and more breathable than the old, or the old material breaks first. Portland cement patches on a fieldstone foundation or an eighteenth-century chimney trap water behind them. If your house is in the district and the work is visible from the road, check with the local historic district commission before choosing materials. See [residential masonry in Boylston](/boylston/residential-masonry)."
+   ]
+  },
+  {
+   "heading": "Oil and wood keep the flues busy",
+   "paragraphs": [
+    "Oil heats 61% of Boylston homes, 1196 households in all, and 57 more burn wood. Utility gas reaches 19%. With most homes depending on a masonry flue all winter, the chimney is the part of the house that deserves the closest yearly look.",
+    "On an old central chimney, look for loose brick above the roofline, a cracked or missing crown and gaps at the flashing. Inside, an oil or wood flue should have a liner in good condition; an unlined flue in an early chimney is a risk for any appliance. Our [Boylston chimney](/boylston/chimneys) page covers rebuilding the top, relining and repointing in lime-rich mortar."
+   ]
+  },
+  {
+   "heading": "Country lots and their stone",
+   "paragraphs": [
+    "Boylston is a single-family town: 1700 of its homes, 85%, are detached houses, and 79% are owner-occupied. The 1970s added 19% of the current housing, the largest single decade. On lots with an old fieldstone boundary wall, or stone that came out of the ground when a newer house was built, that stone is usually the right material for new work too, and reusing it keeps the wall in character with the road.",
+    "A dry-laid fieldstone wall moves a little every winter and can usually be reset in place: lift the fallen section, rebuild from a firm footing course, and chink the gaps. Mortared walls need a cap that sheds water. See [stone walls in Boylston](/boylston/stone-walls). For a front path to an older house, granite or fieldstone usually suits it better than pavers; see [walkways in Boylston](/boylston/walkways)."
+   ]
+  },
+  {
+   "heading": "Inland weather on the walls and walks",
+   "paragraphs": [
+    "Boylston sits at 385 feet and 38 miles from the coast. NOAA normals give it 136 frost nights a year, 31 days when the air stays below freezing and 5 nights at or below zero; the code assigns a 50 psf ground snow load. Any slab, walk or step needs a drained crushed-stone base and a pitch away from the house so meltwater cannot sit and refreeze. When comparing proposals, ask each one to state the base depth and where the water will drain; if those lines are missing, the price is not comparable."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our Boylston house has a fieldstone foundation. Can it be repointed with regular mortar?",
+   "a": "Use a soft, lime-rich mortar instead. A hard cement mortar traps water in the stone and can push the face of the wall apart over several winters."
+  },
+  {
+   "q": "Is the Boylston Historic District a local district?",
+   "a": "Yes, MACRIS lists it as a local historic district. For visible exterior masonry work inside it, check with the commission first."
+  },
+  {
+   "q": "Do you serve Shrewsbury and Clinton too?",
+   "a": "Yes, both are next to Boylston. See [Shrewsbury](/shrewsbury) and [Clinton](/clinton), or call (617) 913-9845 to book a free on-site estimate."
+  }
+ ],
+ "sources": "MACRIS records via MassGIS; Census ACS 5-year estimates (2020-24); 780 CMR snow load table; NOAA normals at the town centre.",
+ "derived": {
+  "35": "23/66*100"
+ },
+ "updated": "December 22, 2026"
+}

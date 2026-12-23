@@ -1,0 +1,53 @@
+{
+ "meta": "Sudbury masonry with five local historic districts, houses dated to 1647 and a large postwar stock. Chimneys, walls, walks. (617) 913-9845.",
+ "answer": "Yes. Sudbury lies 15 miles southwest of Woburn, and it carries five local historic districts on the state list, along with a building inventory that reaches back to 1647. A masonry job here can mean a Federal-era foundation inside a district or a 1960s chimney on a cul-de-sac, and each one is handled differently.",
+ "sections": [
+  {
+   "heading": "Five districts where the street view is reviewed",
+   "paragraphs": [
+    "The state inventory names the George Pitts Tavern Historic District, the Goodnow Library, the King Philip Historic District, the Old Sudbury Historic District and The Wayside Inn Local Historic District as local districts. Inside a local historic district, exterior changes visible from a public way generally come before the town's historic district commission. Rebuilding a chimney top, replacing granite steps or resetting a front wall can fall into that group, so check with the commission before the work is scheduled and bring photos of the existing masonry.",
+    "A good plan for district work is written around matching: the same stone, the same brick size and colour, and a mortar joint tooled to the profile already on the house. Replacing a fieldstone or granite wall with block, or a brick chimney with a different brick, is exactly the kind of change a reviewer will ask about."
+   ]
+  },
+  {
+   "heading": "Old Sudbury in numbers",
+   "paragraphs": [
+    "Sudbury has 524 inventoried buildings. Of those, 68 are dated before 1800, and Federal style shows up 45 times next to 55 Greek Revival and 61 Colonial Revival entries. Houses from that era were laid with lime mortar on brick or stone that is softer than anything made today.",
+    "When those joints are repointed, the new mortar must stay weaker than the masonry it sits in, so that frost and movement crack the joint and spare the brick. Ask the mason how deep the old joints will be raked and what the mix is before anyone starts grinding. The [Sudbury residential masonry](/sudbury/residential-masonry) page covers foundations, stoops and veneer on older houses."
+   ]
+  },
+  {
+   "heading": "The postwar half of town",
+   "paragraphs": [
+    "Most Sudbury houses are much younger. The typical home dates from 1977, and 35 percent were built in the 1950s and 1960s. Gas now heats 62 percent of occupied homes, or 3,897 houses, with oil down to 22 percent. Many chimneys from that period were built for an oil furnace and later switched to gas without a new liner, which leaves a flue too large for the appliance and prone to condensation at the top.",
+    "On those houses, look at the crown, the flashing and the liner before the brick. Our [chimney page for Sudbury](/sudbury/chimneys) describes what an inspection should cover. The same houses usually have first-generation concrete walks and front steps that have settled or scaled, which the [Sudbury walkways](/sudbury/walkways) page addresses."
+   ]
+  },
+  {
+   "heading": "Low ground and long winters",
+   "paragraphs": [
+    "Town centre elevation is only 185 feet, and the climate record shows 135 frost nights a year with 26 days that stay below freezing. Precipitation is 48 inches. Wet ground plus repeated freezing is hard on patio bases and on the footing of any wall that holds soil, so drainage gets designed first and the stone chosen second.",
+    "Neighbouring [Wayland](/wayland) and [Concord](/concord) have similar housing ages and similar winters."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does my Sudbury house need approval for chimney or step work?",
+   "a": "If it stands in one of the five local historic districts and the work is visible from a public way, check with the historic district commission first. Outside those districts, ordinary repair in matching materials rarely raises questions."
+  },
+  {
+   "q": "Our 1960s house switched to gas. What should we check on the chimney?",
+   "a": "Ask whether the flue was relined for the gas appliance. An old oversized flue can hold condensation that eats the mortar near the top. Check the crown and flashing at the same visit."
+  },
+  {
+   "q": "Can a Federal-era stone foundation be repointed with regular mortar?",
+   "a": "It should not be. Old stone and lime-laid brick need a soft lime-rich mortar so the joint gives way first. A hard Portland-heavy mix can push the damage into the stone."
+  }
+ ],
+ "sources": "MACRIS inventory and district list via MassGIS; Census ACS 2020-24 for housing age and heating fuel; NOAA 1991-2020 climate normals at the town centre.",
+ "derived": {
+  "35": "17+18"
+ },
+ "updated": "December 22, 2026"
+}

@@ -1,0 +1,51 @@
+{
+ "meta": "Norwood, MA masonry for 1950s houses, two- to four-family buildings and concrete walks 15 miles from the coast: steps, sidewalks, chimneys, repointing.",
+ "answer": "Yes. JL Masonry works in Norwood, 20 miles south of Woburn, where 49 percent of homes were built before 1960 and the 1950s alone produced 20 percent of today's housing. In Norwood that usually means original concrete steps and walks, foundations and chimneys of the same age, and shared entries on the town's many two- to four-family buildings.",
+ "sections": [
+  {
+   "heading": "Seventy-year-old concrete",
+   "paragraphs": [
+    "The typical Norwood home dates from 1960. A house from that decade came with a poured walk, a few concrete or block steps at the door, and often a cast-in-place stoop, and much of it has never been replaced. After decades of salt and frost, look for surface scaling, exposed stone in the concrete, steps that have dropped away from the threshold and handrails loose in their sockets.",
+    "Patching works on concrete that is level and sound underneath. Once a slab has tipped or a step has separated from the house, the base under it has failed and new concrete on a compacted base, with control joints and a pitch away from the door, is the repair that lasts. Air-entrained concrete, cured properly before the first winter salt, is built to resist that scaling. See [Norwood sidewalks](/norwood/sidewalks) for pours and [residential masonry in Norwood](/norwood/residential-masonry) for steps, stoops and foundation pointing."
+   ]
+  },
+  {
+   "heading": "Two- to four-family buildings",
+   "paragraphs": [
+    "Nineteen percent of Norwood homes sit in buildings with two to four units: 1199 in two-unit buildings and 1461 in three- and four-unit ones. Another 3710 are in buildings of five or more. Owner occupancy is 54 percent, so many buildings have a landlord who must keep entries safe for tenants all winter.",
+    "Shared walks and steps are where liability lives. A rocking tread, a heaved walk at the front door or a crumbling rear stair should be repaired before the first ice, not after a fall. Paver, brick or bluestone walks to side and rear doors are covered on the [Norwood walkway page](/norwood/walkways)."
+   ]
+  },
+  {
+   "heading": "Chimneys after the switch to gas",
+   "paragraphs": [
+    "Gas heats 62 percent of Norwood homes, 8215 of them, with oil and electric each near 17 percent. A masonry chimney built for an oil burner and later connected to a gas appliance can suffer from condensation in an oversized flue: damp patches, flaking flue tile and mortar washing out near the top. A liner sized for the appliance under NFPA 211, plus crown and flashing repair, is the usual answer. For homes still on oil, 2299 of them, the crown and the top courses are where water gets in first. More on [Norwood chimneys](/norwood/chimneys)."
+   ]
+  },
+  {
+   "heading": "Weather and the older layer",
+   "paragraphs": [
+    "Norwood's town center is 15 miles from the coast at 126 feet, with 129 frost nights and 49 inches of precipitation a year, and the building code assigns a 121 mph design wind. Coastal storms bring wind-driven rain that finds open joints on the windward side of a chimney or wall.",
+    "The state inventory lists 303 Norwood properties, 194 dated to the 1800s and the oldest to 1680. Colonial Revival and Italianate lead the styles. No local historic district is on record. On houses of that age, repoint with soft mortar that matches the original joint.",
+    "Served neighbours include [Dedham](/dedham), 4 miles northeast, and [Walpole](/walpole), 4 miles southwest."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The concrete steps at our 1950s Norwood house have pulled away from the door. Fix or replace?",
+   "a": "Replace in most cases. A gap at the threshold means the steps have settled on their base while the house stayed put. New steps on a proper footing, tied to the foundation, stop the movement; patching the gap only hides it."
+  },
+  {
+   "q": "We own a three-family. What masonry should be checked every fall?",
+   "a": "Walk the front and rear steps for rocking treads and loose rails, look at the walks for heaved edges, and check the chimney crown and flashing from the ground. Fixing those before ice season protects tenants and the building."
+  },
+  {
+   "q": "Is sealing concrete worth it this close to the coast?",
+   "a": "On new concrete, a breathable penetrating sealer applied after curing helps keep salt and water out of the surface. It will not save concrete that is already scaling deeply; that surface needs repair or replacement first."
+  }
+ ],
+ "sources": "ACS 2020-24 housing age, tenure and heating; MACRIS via MassGIS; NOAA normals 1991-2020; 780 CMR design wind.",
+ "derived": {},
+ "updated": "December 22, 2026"
+}
