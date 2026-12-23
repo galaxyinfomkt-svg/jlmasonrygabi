@@ -1,0 +1,42 @@
+{
+ "meta": "Patios in Fitchburg built for up to 163 frost nights and 6 nights at zero: deeper bases, rear stairs of multi-unit houses, paver brick and 46 inches of rain.",
+ "answer": "Fitchburg's town centre averages 140 frost nights a year, a cold winter has reached 163, and about 6 nights a year drop to zero or below. A [patio in Fitchburg](/services/patios) has to be built for that cold from the bottom up, and in a city where 31 percent of homes are in two- to four-family buildings, it usually has to work around the stairs and doors of more than one apartment.",
+ "sections": [
+  {
+   "heading": "A base for a deep freeze",
+   "paragraphs": [
+    "Frost lifts a patio by freezing the water held in the soil and gravel under it. The defense is a base that holds very little water: angular crushed stone with no silt, compacted in thin lifts with a plate compactor, and laid deeper than a patio in a milder spot would need. On wet or clayey ground a geotextile goes down first so the stone does not sink into the soil. The bedding layer comes last, thin and screeded flat, and the finished surface falls at least a quarter inch per foot toward an edge where water can escape.",
+    "With 46 inches of precipitation a year and a code ground snow load of 60 psf, a Fitchburg patio spends much of the winter under snow that melts at midday and refreezes after dark. Edge restraints spiked deep into the base keep the border from creeping, and a pitch toward lawn instead of the foundation keeps that meltwater out of the cellar."
+   ]
+  },
+  {
+   "heading": "Working around the rear stairs",
+   "paragraphs": [
+    "The back stair of a multi-unit house often comes down to the yard on posts or small piers. A patio built tight around those posts will lift them with it on a hard frost and leave the stair racked in spring. We stop the stone a couple of inches short of every post, fill the gap with loose crushed stone, and never pour concrete around a stair support to anchor it to the patio.",
+    "Just over half of Fitchburg homes, 54 percent, are lived in by their owners, so many patio jobs here are for a landlord. That favors concrete pavers on a solid base: a sunken or cracked unit can be lifted out and reset without cutting into its neighbours."
+   ]
+  },
+  {
+   "heading": "Material for a cold city",
+   "paragraphs": [
+    "Full-thickness bluestone holds up well when it is dry-laid on a drained base. Brick should be paver brick made for ground contact; ordinary wall brick laid flat in a patio soaks up water and spalls in a place with this many frost nights. Salt shortens the life of all of them, so a shovel and a bag of sand do most of the winter work on a Fitchburg patio."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do buried lines need marking before patio work?",
+   "a": "Yes. Massachusetts law (M.G.L. c.82 s.40) requires calling Dig Safe at 811 at least 72 hours before digging, weekends and holidays excluded. In Fitchburg both gas and electric service come from Unitil, and the marks show where its lines cross the yard."
+  },
+  {
+   "q": "Our patio heaved this spring. Does it have to be replaced?",
+   "a": "Not always. If the stone is sound, the raised area is lifted, the base under it is dug out, regraded and recompacted, and the same stone goes back down. If the whole base holds water, rebuilding it is the lasting fix."
+  },
+  {
+   "q": "Do you build patios in Leominster or Lunenburg?",
+   "a": "Both are close: [Leominster](/leominster/patios) is 5 miles from Fitchburg and Lunenburg 4. Fitchburg itself is 34 miles west of our Woburn shop, and the [Fitchburg page](/fitchburg) covers our other masonry there."
+  }
+ ],
+ "sources": "Frost nights, zero nights, precipitation: NOAA RCC-ACIS, PRISM 1991-2020. Housing mix and tenure: Census ACS 2020-2024 (B25024, B25003). Snow load: 780 CMR Table 301.2(2). Utility: MassGIS.",
+ "updated": "December 23, 2026"
+}

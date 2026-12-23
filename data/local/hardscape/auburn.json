@@ -1,0 +1,49 @@
+{
+ "meta": "Hardscape in Auburn: yard layouts at 610 feet with 49 inches of precipitation, frost from 114 to 164 nights, room for the plow pile, and a woodpile path.",
+ "answer": "An Auburn hardscape plan has to work in an inland climate: the town centre is at 610 feet and 46 miles from the coast, with 114 frost nights in a mild year and 164 in a hard one. Every patio, step and wall in an Auburn layout has to be built for that, and for about 49 inches of precipitation a year running across it.",
+ "sections": [
+  {
+   "heading": "One owner, one lot, one plan",
+   "paragraphs": [
+    "Auburn is 73 percent single-family, with 5,149 detached homes, so most hardscape here is planned for one owner on one lot with a drive, a front walk and a back yard. Fifty-six percent of homes were built from the 1950s through the 1980s, and the yard pieces of that era, a poured stoop, a narrow walk, a slab off the back door, are what a new layout usually replaces."
+   ]
+  },
+  {
+   "heading": "Spot heights before stone",
+   "paragraphs": [
+    "A layout drawing should carry spot heights at each door, across the patio, on every tread and along the drive. With those in hand, trace where rain and snowmelt will run at each level and give the water somewhere to go: a swale along the lot line, a dry well, or a pipe behind a wall that runs out to daylight. Materials are chosen last. The [hardscape service page](/services/hardscape) covers how to pick them so they work together."
+   ]
+  },
+  {
+   "heading": "Built for 164 frost nights",
+   "paragraphs": [
+    "In Auburn's coldest years frost comes on 164 nights, and about 6 nights a winter reach zero or below. Steps and mortared walls need footings below the 48-inch frost depth; patios and walks need a deep compacted base and edges that will not creep. Dry-laid walls and paver surfaces tolerate a little movement better than rigid mortared work, one reason they suit this climate."
+   ]
+  },
+  {
+   "heading": "Plan the plow pile",
+   "paragraphs": [
+    "Auburn's design ground snow figure is 50 psf, and a winter here leaves a lot to push aside. A pile parked on a seat wall or the edge of a new patio cracks caps and shoves pavers out of line. Leave a lawn strip or a bed beside the drive for it, downhill of the walk so the melt does not cross the path and refreeze."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does fieldstone belong in an Auburn hardscape?",
+   "a": "It often does, especially where an old boundary wall already runs along the lot. Dry-laid fieldstone rides out frost well and ties new work to what is there. See [Auburn stone walls](/auburn/stone-walls)."
+  },
+  {
+   "q": "We heat with wood. Where should the woodpile path go?",
+   "a": "Wood heats 62 Auburn homes. A gravel or stone path from the pile to the door saves the lawn in mud season, and keeping the pile off the patio and away from the house wall keeps moisture and insects out of the masonry."
+  },
+  {
+   "q": "Can we build the patio now and the walls later?",
+   "a": "It is better the other way round, since a wall footing dug later cuts through the patio base. Drainage and walls first, then steps, then surfaces. See [Auburn patios](/auburn/patios) and the [Auburn page](/auburn) for everything else in town."
+  }
+ ],
+ "sources": "Housing type and decade built: ACS 2020-2024. Frost range, nights at zero, precipitation: NOAA PRISM 1991-2020. Ground snow: 780 CMR Table 301.2(2). Elevation: USGS.",
+ "derived": {
+  "56": "21+9+14+12"
+ },
+ "updated": "December 23, 2026"
+}

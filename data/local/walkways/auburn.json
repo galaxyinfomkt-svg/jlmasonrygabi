@@ -1,0 +1,43 @@
+{
+ "meta": "Walkways in Auburn, MA: brick for Victorian Eclectic houses, bluestone or pavers for 1960s homes, resetting 1990s paver walks, and ice on north sides.",
+ "answer": "The front walk in [Auburn](/auburn) should follow the house. Victorian Eclectic is the style the state inventory records most often in Auburn, with 40 entries, while the typical home dates from 1963, and a walk that suits one rarely suits the other. We choose the material and layout from the house first, then build the base for Auburn's winters.",
+ "sections": [
+  {
+   "heading": "Material by house",
+   "paragraphs": [
+    "On a Victorian Eclectic house, or one of the 8 Queen Anne houses on the same list, brick laid in herringbone or running bond fits the trim and the porch, and a granite or brick soldier course along each side holds the edge. Greek Revival and Federal houses, 19 and 17 records, look right with long granite slabs or wide bluestone set in a simple straight line to the door.",
+    "A house from the 1960s is a different case. Its walk was usually poured concrete running from the driveway to a low stoop. Bluestone in a rectangular pattern or a plain concrete paver in a muted color keeps the scale modest. A heavily patterned paver can look busier than the house itself."
+   ]
+  },
+  {
+   "heading": "Paver walks from the 1990s and 2000s",
+   "paragraphs": [
+    "Those two decades built 14 percent of Auburn's homes, and many of those houses came with a paver walk set on a thin base with plastic edging. The common faults show up now: a sunken strip along one edge where the edging let go, joints washed empty of sand, and weeds in every seam. Pavers are reusable. The walk can be lifted, the base dug out and rebuilt with compacted gravel to the right depth, a solid edge restraint spiked in, and the same pavers relaid and swept with polymeric sand."
+   ]
+  },
+  {
+   "heading": "Ice on the north side",
+   "paragraphs": [
+    "Auburn averages 33 days a year that never get above freezing. A walk on the north side of a house, or one shaded by a garage, can stay iced through that whole stretch. Three choices help. Pitch the walk across its width so melt runs off instead of pooling and refreezing. Pick a textured surface, such as thermal-finished bluestone or a tumbled paver, over a smooth one. Keep downspouts from discharging onto or beside the walk, because roof meltwater is what turns a shoveled path into a sheet of ice overnight.",
+    "Snow removal shapes the build as well. A walk that will be cleared with a snowblower needs a flush surface and edges set so the auger does not catch a raised stone. The [walkway service page](/services/walkways) explains the base layers."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which surface holds the least ice: brick, bluestone or pavers?",
+   "a": "Texture matters more than material. Thermal bluestone and tumbled pavers give good grip; old smooth brick and honed stone get slick. Drainage across the walk matters most of all."
+  },
+  {
+   "q": "Our 1990s paver walk sank along one edge. Must it be replaced?",
+   "a": "Usually not. The edge restraint failed and the base was thin. Lift that run, rebuild the base, add a solid edge and relay the same pavers."
+  },
+  {
+   "q": "Do you pour concrete walks as well?",
+   "a": "Yes. Poured concrete is covered on our [Auburn sidewalk page](/auburn/sidewalks)."
+  }
+ ],
+ "sources": "Styles recorded: MACRIS via MassGIS. Typical year built and decade shares: Census ACS 2020-2024 (B25034, B25035). Freezing days: NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {"14": "9+5"},
+ "updated": "December 23, 2026"
+}

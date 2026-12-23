@@ -1,0 +1,43 @@
+{
+ "meta": "Residential masonry in Bedford, MA: granite foundations under Greek Revival and Federal houses, and water behind veneer on homes from the 1990s and 2000s.",
+ "answer": "Residential masonry in [Bedford](/bedford) covers two very different houses. The state inventory records 53 Greek Revival and 33 Federal properties, many of them standing on cut granite, while the 1990s and 2000s built 26 percent of the town's homes, a period when brick and stone veneer were common on new fronts. Each has its own way of failing.",
+ "sections": [
+  {
+   "heading": "Granite under the older houses",
+   "paragraphs": [
+    "Houses from the first half of the 1800s usually rest on long blocks of split granite above grade, with fieldstone rubble below it in the cellar. The granite itself rarely fails. What fails is the mortar in its joints, the rubble wall beneath, and the wood sill on top where water has run down the siding storm after storm. A block that has dropped or rolled outward is usually a sign that the rubble under it has lost stones.",
+    "The repair works from the bottom up. Loose rubble is reset and repointed with lime mortar, the granite block is jacked back to level and reset on a firm bed, and the joints are pointed to match the old ones in color and profile. Granite steps at the front door get the same treatment: lifted, given a sound footing and set back with a slight pitch so water runs off the tread."
+   ]
+  },
+  {
+   "heading": "Veneer on the newer houses",
+   "paragraphs": [
+    "Brick veneer and adhered stone veneer look solid, but both are thin skins that rely on what is behind them to stay dry. Brick veneer needs an air gap, flashing at the base and open weep holes; when mulch or a raised garden bed covers the weeps, water stays in the wall. Adhered stone has no air gap at all. It depends on a drainage layer behind the mortar bed, a screed at the bottom with clearance above the soil, and flashing at every window and deck ledger.",
+    "The warning signs are dark stains below windows, white deposits on the face, soft sheathing at the bottom of the wall and stones that sound hollow when tapped. Repair means removing the veneer where it failed, fixing the flashing and drainage behind it, and relaying with the clearances the original job skipped."
+   ]
+  },
+  {
+   "heading": "The National Register and the local districts",
+   "paragraphs": [
+    "Bedford has seven districts on the National Register, including Old Bedford Center and Old Billerica Road. A Register listing by itself does not require review for private work; the town's local districts are a different matter, and exterior masonry changes inside them go to the commission. The [residential masonry service page](/services/residential-masonry) covers foundation and veneer work in general."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our stone veneer has dark streaks under the windows. What does that mean?",
+   "a": "Usually missing or failed flashing at the window. Water is getting behind the stone, and the sheathing there should be checked before more damage is done."
+  },
+  {
+   "q": "Can a granite foundation block that rolled outward be put back?",
+   "a": "Yes. The framing is supported, the rubble beneath is rebuilt, and the block is reset in its place."
+  },
+  {
+   "q": "Do you work on houses in Concord?",
+   "a": "Yes. See [Concord residential masonry](/concord/residential-masonry)."
+  }
+ ],
+ "sources": "Styles and districts: Massachusetts Historical Commission MACRIS via MassGIS. Homes by decade: Census ACS 2020-2024 (B25034).",
+ "derived": {"26": "13+13"},
+ "updated": "December 23, 2026"
+}

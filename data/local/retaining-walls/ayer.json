@@ -1,0 +1,42 @@
+{
+ "meta": "Retaining walls in Ayer, MA: repairing block walls built with 2000s and 2010s homes, drainage for 47 inches a year, and walls owned by associations.",
+ "answer": "The 2000s and 2010s built 22 percent of the homes in [Ayer](/ayer), and house lots of that era were often graded with a segmental block retaining wall at the back or along the driveway. Those walls are now old enough to show how they were built, and a common retaining wall job in Ayer starts with finding out why a fairly new wall has begun to move.",
+ "sections": [
+  {
+   "heading": "How a newer block wall gives way",
+   "paragraphs": [
+    "Segmental block walls fail in a few recognizable ways. A bulge in the middle third of the height usually means water: the wall was backfilled with the soil that came out of the hole instead of clean stone, or its drain pipe never had an outlet. A wall that leans forward as a whole often lacked geogrid, the reinforcing layers that tie a taller wall back into the soil behind it. Caps that slide off point to failed adhesive, which is the simplest fix. Blocks that have cracked or shifted at one end often sit over a base that was never compacted.",
+    "Most block can be reused. The wall is taken down in the failed section, the soil behind it dug out, the base rebuilt and compacted, and the wall relaid with drainage stone, a working pipe and, if the height calls for it, geogrid at the spacing the design specifies."
+   ]
+  },
+  {
+   "heading": "Where the water has to go",
+   "paragraphs": [
+    "Ayer's centre sits at 236 feet and receives about 47 inches of precipitation a year. On a graded lot, the wall is usually at the low edge of a lawn that slopes toward it, so it collects the runoff of the whole yard above. A swale or a shallow gravel trench along the top of the wall can catch surface water before it soaks in behind the face. The drain at the base needs a free outlet, and with 31 days a year that never rise above freezing, that outlet should end on open ground where it will not ice over."
+   ]
+  },
+  {
+   "heading": "Walls on shared land",
+   "paragraphs": [
+    "Sixty-nine percent of Ayer homes are owner-occupied, and many of the rest are in condominiums and rental buildings. A wall that runs behind several units, or along a shared drive, often belongs to the association rather than to any one owner. The repair is then a board decision, and an engineer's design is usually required for a tall wall or one holding up a parking area. We price the masonry for whoever owns the wall and work to the stamped plan when there is one. The [retaining wall service page](/services/retaining-walls) explains drainage and reinforcement."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our block wall from the 2000s bulges in the middle. Can the same blocks go back?",
+   "a": "Usually yes. Undamaged blocks are cleaned and reused; what changes is the base, the drainage stone and the pipe behind them."
+  },
+  {
+   "q": "How tall can a wall be before it needs geogrid?",
+   "a": "It depends on the block, the soil and what sits above the wall. Each block maker publishes limits, and taller or loaded walls follow an engineer's design."
+  },
+  {
+   "q": "Do you build retaining walls in Littleton?",
+   "a": "Yes. See [Littleton retaining walls](/littleton/retaining-walls), or our [Ayer patio page](/ayer/patios) if the wall is part of a patio."
+  }
+ ],
+ "sources": "Decade built and owner occupancy: Census ACS 2020-2024 (B25034, B25003). Precipitation and freezing days: NOAA RCC-ACIS, PRISM grid, 1991-2020 normals.",
+ "derived": {"22": "11+11"},
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,48 @@
+{
+ "meta": "Residential masonry in Norfolk, MA: poured foundations from the 1970s and 1980s, brick veneer fronts, stoops that pull away, and lime work on older houses.",
+ "answer": "The typical house in Norfolk was built in 1984, and 3,231 of the town's 3,557 homes are detached. Residential masonry in [Norfolk](/norfolk) is mostly the concrete and brick of that generation, poured foundation walls, a brick-faced front and a concrete stoop, each now reaching its first real repair.",
+ "sections": [
+  {
+   "heading": "Poured walls and the cracks in them",
+   "paragraphs": [
+    "Foundations of the 1970s and 1980s were usually poured concrete, formed with steel ties that leave a grid of small plugged holes. Those holes, and the vertical shrinkage cracks every poured wall develops, are where water gets in. A hairline crack that stays dry is cosmetic. One that leaks, one wider at the top than the bottom, or one with a side pushed in tells a different story, and it is read from the outside grade before anything is sealed. Often the cure is outdoors: regrading, extending a downspout, rebuilding a stoop that drains toward the wall.",
+    "Where a crack does need repair, it is injected from inside or opened and patched from outside, and the parging on the exposed concrete above grade is renewed so the freeze stops flaking it."
+   ]
+  },
+  {
+   "heading": "Brick fronts on the colonials",
+   "paragraphs": [
+    "Many Norfolk houses of that era have brick veneer across the lower front: a single wythe of brick tied to the wood frame with an air space behind it. It works only if water that gets behind the brick can leave through weep holes in the bottom course. When those are mortared shut or buried under a raised garden bed, the sheathing behind can rot while the brick still looks fine. The [residential masonry service page](/services/residential-masonry) explains how veneer differs from solid brick; on a Norfolk colonial the first thing checked is that bottom course."
+   ]
+  },
+  {
+   "heading": "Stoops and the front step",
+   "paragraphs": [
+    "A concrete stoop poured against the foundation without a footing of its own settles away from the house, opens a gap at the threshold and lets water in at the sill. Rebuilding it on footings taken to 48 inches, the frost depth the state code sets for footings, stops that movement. Granite treads, or brick over a new concrete core, are both common finishes, and a rail post is set into the masonry rather than bolted to its edge."
+   ]
+  },
+  {
+   "heading": "The older houses in town",
+   "paragraphs": [
+    "Only 8 percent of Norfolk homes predate 1940, yet the state inventory lists 26 Victorian Eclectic, 24 Colonial Revival and 20 Greek Revival properties. Their foundations are often fieldstone or soft brick, and they are repointed with a lime-rich mortar so the joint, not the old brick, takes the wear."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a crack in a poured foundation a structural problem?",
+   "a": "Most are shrinkage cracks and are not. The ones to look at closely keep widening, run horizontally, are wider at the top, or come with a wall bowing inward. Those are photographed and measured before a repair is chosen."
+  },
+  {
+   "q": "Can brick veneer be fixed without stripping the whole front?",
+   "a": "Usually. Damaged brick is cut out and replaced, open joints are repointed and blocked weeps are cleared. If the sheathing behind has rotted, a section is opened so it can be replaced before the brick goes back."
+  },
+  {
+   "q": "Do you work on houses in the towns beside Norfolk?",
+   "a": "Yes. [Residential masonry in Walpole](/walpole/residential-masonry), about 4 miles east, has a page of its own, and outdoor stonework at home is covered under [Norfolk hardscape](/norfolk/hardscape)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 median year built, year built and units in structure (B25035, B25034, B25024). MACRIS styles. 780 CMR frost depth for footings.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

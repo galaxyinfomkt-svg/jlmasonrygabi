@@ -1,0 +1,50 @@
+{
+ "meta": "Arlington hardscape plans: grading first on lots where 86% of homes predate 1980, room for 40 psf of snow, and an order of work that follows the water.",
+ "answer": "A hardscape plan in Arlington nearly always starts from what an older yard already has: 86 percent of the town's homes were built before 1980, so there is usually a settled walk, a tired back stoop and a patch of old concrete to keep, reset or remove. The useful plan fixes the finished height of every surface first and only then decides which pieces stay.",
+ "sections": [
+  {
+   "heading": "Take stock of the old pieces",
+   "paragraphs": [
+    "Walk the property and list each built piece with its condition: the front walk, the stoop, any wall, the edge of the drive, the slab at the back door. On houses from the 1950s, 1960s and 1970s, which together make up 32 percent of Arlington's housing, the original concrete is often still in place, broken into plates that tilt toward the foundation. Some pieces earn a reset. Others hold water against the house and have to go.",
+    "Deciding that before design starts keeps a new patio from being built level with a step that is itself sinking, and stops a fresh walk from meeting a wall that will be rebuilt next year."
+   ]
+  },
+  {
+   "heading": "Heights, then water, then materials",
+   "paragraphs": [
+    "Arlington's town centre is only 70 feet above sea level and gets about 48 inches of precipitation in a normal year, so on a flat lot the water has no obvious place to go. Put the door sill, the patio surface and the drive edge on one drawing, give each a fall away from the house, and choose a low point: a planted bed, a drywell or a trench drain at the garage. Downspouts belong on that drawing too. Brick, bluestone or pavers get chosen once the elevations work, and the [hardscape service page](/services/hardscape) covers how they sit together."
+   ]
+  },
+  {
+   "heading": "Snow is part of the layout",
+   "paragraphs": [
+    "The building code assigns Arlington a ground snow load of 40 psf. That is a design number for roofs, but it is also a reminder of how much snow a shovel and a plow have to move. Every cleared surface sends it somewhere. Keep a strip of lawn or bed free for the pile, away from the patio edge and the cap of any seat wall, and never on ground that drains back across the walk. Arlington averages 26 days that never rise above freezing, and on those days meltwater from a badly placed bank refreezes across the path."
+   ]
+  },
+  {
+   "heading": "Phases that do not undo each other",
+   "paragraphs": [
+    "With 62 percent of homes owner-occupied and many two-family houses shared between two owners, an Arlington hardscape is often built over more than one season. That works if the order follows the water: drainage and walls first, then steps, then the patio and walks that tie into them. A patio laid before the wall behind it will be cut open when the wall footing is dug."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Arlington has National Register districts. Do they affect a back yard plan?",
+   "a": "The town has five, among them Mystic Valley Parkway and Orvis Road, plus seven local historic districts. Commission review in the local districts covers what is visible from a public way, so a rear yard is usually less affected than a front walk. Ask the town before work starts if the lot is in one."
+  },
+  {
+   "q": "Can broken-up old concrete stay in the ground as fill?",
+   "a": "Under a patio or a walk the base should be clean crushed stone, compacted in thin lifts. Slab pieces left in the ground create soft spots and act as dams that trap water under the new surface."
+  },
+  {
+   "q": "Does Arlington's cold change which stone we should pick?",
+   "a": "Arlington reaches zero or below on about 3 nights a winter and has 120 frost nights. Granite and dense bluestone handle that well; wall brick used as paving can spall where water soaks in and freezes. For the front path, see [Arlington walkways](/arlington/walkways), and the [Arlington page](/arlington) for other work in town."
+  }
+ ],
+ "sources": "Year built and tenure: Census ACS 2020-2024. Ground snow load: 780 CMR Table 301.2(2). Precipitation and freezing days: NOAA PRISM 1991-2020. Districts: MACRIS.",
+ "derived": {
+  "32": "12+10+10"
+ },
+ "updated": "December 23, 2026"
+}

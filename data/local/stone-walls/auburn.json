@@ -1,0 +1,47 @@
+{
+ "meta": "Stone walls in Auburn, MA: rebuilding dry-laid farm walls from the 1700s, matching Federal and Greek Revival houses, and footings for mortared walls.",
+ "answer": "The state inventory lists 25 Auburn properties dated before 1800, the oldest from 1729, and the fieldstone walls that bounded those farms are often older than any house now standing beside them. Most stone wall work in Auburn is rebuilding one of those dry-laid walls, or adding a new length that has to look like it belongs.",
+ "sections": [
+  {
+   "heading": "How an old farm wall comes apart",
+   "paragraphs": [
+    "A field wall was built from stone cleared off the land, stacked without mortar, usually two faces with smaller rubble packed between them. It survives because it can move a little. Frost lifts it in winter and lets it settle in spring, and a well built wall settles back into place. The ones that fall usually lost a key stone, had a tree grow through them, or were pulled apart for a driveway cut decades ago, and once a gap opens, each winter widens it.",
+    "Auburn's winters are hard on a wall with a gap. The town averages 140 frost nights, and the count has gone as low as 114 in a mild year, but even a mild year is a long stretch of freezing and thawing at the base of a leaning section."
+   ]
+  },
+  {
+   "heading": "Rebuilding course by course",
+   "paragraphs": [
+    "A collapsed run is taken down to stones that have not moved. The fallen stone is sorted on the ground by size and shape, with the flattest pieces kept for the top. The new base is dug into firm soil, and the wall is rebuilt with each face leaning slightly inward, a batter of roughly an inch for each foot of height, so the two faces press against each other. Long tie stones are set across the full width at intervals, the core is packed tight with smaller stone, and every joint is crossed by the stone above it. Done that way, a dry wall needs no mortar and can be reset later if frost shifts it."
+   ]
+  },
+  {
+   "heading": "Walls in front of the older houses",
+   "paragraphs": [
+    "Among Auburn's 207 inventoried properties, Greek Revival appears 19 times and Federal 17. Those houses often stood behind a front wall with more finish than a field wall: squared fieldstone, a granite cap or granite posts at the gate. A rebuild there keeps the original stone and its pattern, and new stone is chosen to match in color and weathering rather than bought by the pallet. The state inventory shows no local historic district in Auburn, but if your road has been designated a scenic road, removing or rebuilding a roadside wall there may need town approval first."
+   ]
+  },
+  {
+   "heading": "When a wall should be mortared",
+   "paragraphs": [
+    "A mortared wall looks tighter and suits a formal entry, but it cannot flex. It needs a concrete footing below the 48-inch frost depth, or frost will crack it along its length. The [stone wall service page](/services/stone-walls) compares the two methods."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the stones that fell be put back where they were?",
+   "a": "Mostly yes. Fallen stone stays near where it came from, and an experienced mason can read the old faces to place most of it back. Some new stone usually fills the gaps."
+  },
+  {
+   "q": "Should we mortar our dry wall so it stops falling?",
+   "a": "No. Mortar on top of a dry wall without a footing cracks in the first hard winter and holds water in the core. Rebuild the failed section dry instead."
+  },
+  {
+   "q": "Do you rebuild stone walls in Sutton?",
+   "a": "Yes. See [Sutton stone walls](/sutton/stone-walls), or the [Auburn page](/auburn) for other work here."
+  }
+ ],
+ "sources": "Dated properties and styles: Massachusetts Historical Commission MACRIS via MassGIS. Frost nights: NOAA RCC-ACIS, PRISM 1991-2020.",
+ "updated": "December 23, 2026"
+}

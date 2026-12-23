@@ -1,0 +1,42 @@
+{
+ "meta": "Commercial masonry in Arlington: brick apartment blocks, storefronts with flats above, sills and lintels, and work in the Arlington Center district.",
+ "answer": "In [Arlington](/arlington), 5,170 homes are in buildings of five or more units and 38 percent of households rent, so commercial masonry in Arlington is largely apartment blocks and mixed-use buildings with shops at street level. Two homes in three in town were built before 1960, and the repairs that come up are the ones older brick buildings need: sills, lintels, steps and repointing.",
+ "sections": [
+  {
+   "heading": "Sills, lintels and the openings",
+   "paragraphs": [
+    "On an older brick apartment building, the masonry around the windows fails before the plain wall does. Cast stone or brownstone sills hold water on their top surface and crack across the middle; steel lintels over the openings rust, swell and lift the brick above them into a stepped crack. Left alone, a rusting lintel can push a course of brick loose over a sidewalk.",
+    "The repair is to remove the brick over the opening, clean or replace the steel, prime it, add flashing with end dams so water drains out instead of in, and relay the brick in matching mortar. Cracked sills are replaced or recast with a slope and a drip under the front edge. On a building with dozens of windows, a survey that marks every opening by condition lets the owner plan the work by elevation."
+   ]
+  },
+  {
+   "heading": "Street-level fronts",
+   "paragraphs": [
+    "Mixed-use buildings with storefronts below and apartments above put the busiest masonry at the sidewalk. Brick piers between shop windows, the granite or concrete step at each door, and the base course where snow and salt pile up all take wear. Repairs there are planned around business hours and the tenants upstairs, with the entry kept open and the sidewalk protected while the work goes on."
+   ]
+  },
+  {
+   "heading": "The listed districts",
+   "paragraphs": [
+    "The Arlington Center Historic District is on the National Register, along with Kensington Park, Orvis Road and Peirce Farm. The state inventory holds 1,222 Arlington records, and 506 of them date from 1900 to the end of the 1940s. Brick of that age is usually softer than modern brick. Matching brick size, color and the joint profile on those buildings keeps a repair from showing, and a soft mortar keeps the original brick from cracking around it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you work on three- and four-unit buildings too?",
+   "a": "Yes. Arlington has 1,151 homes in three- and four-unit buildings. Their front steps, porch piers and foundation walls are a regular part of this work."
+  },
+  {
+   "q": "Does snow on a flat roof affect the masonry below it?",
+   "a": "The state code sets Arlington's flat-roof snow load at 30 psf. On a flat roof, snow sits against any parapet and melts into its cap, so caps and their joints should be checked every few winters."
+  },
+  {
+   "q": "How do we schedule an estimate?",
+   "a": "The shop is in Woburn, about 4 miles north. Call (617) 913-9845 for a free on-site estimate. The [Arlington page](/arlington) covers the town, the [commercial masonry service page](/services/commercial-masonry) lists the work, and [commercial masonry in Watertown](/watertown/commercial-masonry) covers the neighboring town."
+  }
+ ],
+ "sources": "Units per building and renter share: ACS 2020-2024 (B25024, B25003). Inventory and National Register districts: MACRIS via MassGIS. Roof snow: 780 CMR Table 301.2(2).",
+ "derived": {"38": "100-62"},
+ "updated": "December 23, 2026"
+}

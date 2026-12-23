@@ -1,0 +1,48 @@
+{
+ "meta": "Chimney repair in Boylston, MA: liners for gas boilers in old flues, exterior chimneys on Bungalows and Craftsman houses, and crowns built for a 117 mph wind.",
+ "answer": "In [Boylston](/boylston), 374 homes heat with utility gas and 119 with bottled gas, and a gas appliance venting into an old masonry flue needs different care from an oil boiler or a wood stove. JL Masonry repairs [chimneys](/services/chimneys) in Boylston from the crown down to the roofline and settles the liner question by the fuel each house actually burns.",
+ "sections": [
+  {
+   "heading": "Gas exhaust in an oversized flue",
+   "paragraphs": [
+    "Gas exhaust is cooler and wetter than oil smoke. Sent up a large flue built for wood, it cools before it reaches the top and condenses, and that water soaks the mortar and brick from the inside. The signs are a white crust on the outside of the stack, flaking brick in the top courses and rust at the base of the flue.",
+    "A liner sized to the appliance, often stainless steel, keeps the gases warm all the way out. NFPA 211 and the chimney sections of the code (R1001 to R1003) set the rules for liners and clearances. When a gas boiler replaces an oil one, check the liner at the same visit."
+   ]
+  },
+  {
+   "heading": "Bungalows, Craftsman houses and Georgian stacks",
+   "paragraphs": [
+    "The Boylston inventory records 4 Bungalow and 4 Craftsman houses and 3 Georgian ones among its 66 properties. Bungalows and Craftsman houses usually have an exterior chimney on a gable end, exposed on three sides, so it freezes harder than an interior stack and can lean away from the wall as its footing settles. Ties back to the framing and a rebuilt top often save it.",
+    "A Georgian house typically has a massive center chimney laid in lime mortar. It is repointed with lime, never hard cement, so the joints give way before the old brick does."
+   ]
+  },
+  {
+   "heading": "Crown, cap and wind",
+   "paragraphs": [
+    "Boylston sits at 385 feet, and the state code gives it a 117 mph design wind speed and a 50 psf ground snow load. The top of the chimney takes the brunt: the crown should be poured with an overhang and a drip edge, the cap fastened down against wind, and the flashing stepped into the brick joints instead of smeared with sealant. A cracked crown is usually the first failure and the simplest repair if it is caught early."
+   ]
+  },
+  {
+   "heading": "Electric homes and new houses",
+   "paragraphs": [
+    "Electricity heats 220 Boylston homes, and 4 percent of the housing went up in the 2020s, much of it with no masonry chimney at all. In an electric house an old chimney may stand idle. It still needs a sound crown and a cap, or it can be taken down below the roofline and the roof closed over."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched from oil to a gas boiler. Is the old liner still fine?",
+   "a": "Not necessarily. Oil and gas vents are sized differently, and a liner sized for oil can be too large for a modern gas boiler. Have it checked before the heating season."
+  },
+  {
+   "q": "Our wood stove and fireplace share one chimney. Is that a problem?",
+   "a": "Each appliance needs its own flue. Two connected to one flue can push smoke back into the house. Wood is the main fuel in 57 Boylston homes."
+  },
+  {
+   "q": "Do you repair chimneys in Clinton?",
+   "a": "Yes, Clinton is 2 miles northeast of Boylston; see [Clinton chimneys](/clinton/chimneys)."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Styles: MACRIS via MassGIS. Wind and snow: 780 CMR Table 301.2(2). Liners: NFPA 211.",
+ "updated": "December 23, 2026"
+}

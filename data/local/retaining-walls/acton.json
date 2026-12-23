@@ -1,0 +1,43 @@
+{
+ "meta": "Acton retaining walls: rebuilding fieldstone and timber-era walls on sloped lots, drainage for 48 inches of rain, and the wetland filing near streams and ponds.",
+ "answer": "Acton has building records going back to 1650 and 73 inventoried properties older than 1800, so some retaining walls in [Acton](/acton) are old fieldstone laid by farmers, while most are block or timber walls from the 1960s and 1970s subdivisions. Acton retaining wall work starts by finding out which kind of wall you have and why it is moving.",
+ "sections": [
+  {
+   "heading": "Old fieldstone along the old lots",
+   "paragraphs": [
+    "Farm-era walls were built of stone cleared from the fields, laid dry and wide at the base. Where one holds back a few feet of a front yard or a lane edge, it can stand a very long time, because water drains straight through the gaps. Trouble comes when someone fills those gaps: a later owner mortars the face, backfills with clay, or plants a hedge whose roots pry the stones apart. The wall then starts to hold water, and frost pushes it out.",
+    "Resetting a wall like that means taking down the bulged section, sorting the stone, rebuilding with the long faces running into the bank and clean crushed stone behind, and leaving the face unmortared so it keeps draining."
+   ]
+  },
+  {
+   "heading": "Subdivision walls that reached their end",
+   "paragraphs": [
+    "Thirty-seven percent of Acton's homes date from the 1960s and 1970s. Lots of that era were often leveled with a short wall of landscape timbers, railroad ties or early concrete block. Timber walls rot from the soil side and fail all at once. Block walls laid without drainage stone or a base pipe lean slowly, then crack.",
+    "A replacement in segmental block or stone needs a compacted base below frost, a perforated drain at the heel that exits to daylight, clean stone in the zone behind the wall and filter fabric between that stone and the soil. With 48 inches of precipitation in an average year, the drainage is what decides whether the new wall lasts."
+   ]
+  },
+  {
+   "heading": "Near a wetland or a stream",
+   "paragraphs": [
+    "Where an Acton lot backs onto low ground, the rules change. Under the state Wetlands Protection Act, work within 100 feet of a wetland or a bank needs a filing with the town's conservation commission before it starts, and a retaining wall usually counts. We note on site whether a wall falls inside that area, so the filing can be made early and the schedule set around it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our timber wall is leaning. Can it be braced?",
+   "a": "Bracing buys little time, because the wood keeps rotting. Rebuilding in block or stone with drainage is the lasting fix."
+  },
+  {
+   "q": "Can the old fieldstone be reused?",
+   "a": "Almost always. Old fieldstone is part of what makes the yard look right, and a rebuilt dry wall can use nearly all of it."
+  },
+  {
+   "q": "How do we get started?",
+   "a": "Call (617) 913-9845. The estimate is free and done on site; the shop is in Woburn, 14 miles east. The [Acton page](/acton) covers the town, the [retaining wall service page](/services/retaining-walls) covers design, and [retaining walls in Concord](/concord/retaining-walls) covers the next town east."
+  }
+ ],
+ "sources": "Inventory dates: MACRIS via MassGIS. Decade built: Census ACS 2020-2024 (B25034). Precipitation: NOAA 1991-2020 normals. Buffer zone rule: Mass. Wetlands Protection Act.",
+ "derived": {"37": "18+19"},
+ "updated": "December 23, 2026"
+}

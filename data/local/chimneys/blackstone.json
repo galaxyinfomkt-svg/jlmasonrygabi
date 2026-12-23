@@ -1,0 +1,48 @@
+{
+ "meta": "Chimneys in Blackstone: oil-burner flues in 2,077 homes, liners when the boiler changes, two-family stacks, and crowns for 144 frost nights in a hard year.",
+ "answer": "Over half of [Blackstone](/blackstone) homes, 2,077 of them, still heat with oil, so most chimneys here vent an oil boiler or furnace, and many do it for two households, since 583 homes are in two-family buildings. Chimney work in Blackstone is about the flue inside as much as the brick outside.",
+ "sections": [
+  {
+   "heading": "What oil does to a flue",
+   "paragraphs": [
+    "Oil exhaust carries soot and sulfur, and in a cold chimney it condenses into a weak acid that eats the joints between clay tile liners and leaves scale at the base. A clean-out door full of flaky tile pieces, or a brown stain bleeding through the chimney brick in the attic, are the usual signs.",
+    "The flue is cleaned and inspected with a camera before anyone chooses between repairing the tile and installing a stainless liner sized to the boiler."
+   ]
+  },
+  {
+   "heading": "When the boiler changes",
+   "paragraphs": [
+    "Owners who switch from oil to gas, which 1,213 homes already use, or to a heat pump change what the chimney has to do. A high-efficiency gas boiler usually vents through the wall and leaves the chimney empty; a standard gas boiler needs a liner sized for it, because gas exhaust condenses readily in an oversized flue. An empty chimney gets a cap that keeps water out. Liner sizing follows NFPA 211 and the chimney sections of the residential code."
+   ]
+  },
+  {
+   "heading": "Two heaters, one stack",
+   "paragraphs": [
+    "In a two-family house the chimney often carries a flue for each unit's heater, sometimes with a water heater sharing one of them. When one owner replaces equipment, the other unit's flue should be checked too, because the masonry, the crown and the flashing are shared. We plan the top of the chimney as one job for both owners."
+   ]
+  },
+  {
+   "heading": "Cold, wind and wood smoke",
+   "paragraphs": [
+    "Blackstone averages 127 frost nights, 144 in a hard year, with 3 nights at or below zero, and the code designs for 121 mph winds. A Greek Revival town, with 172 such buildings recorded and 339 dated to the 1800s, has many older chimneys of soft brick that were never built for that exposure. Crowns crack first: a thin mortar wash breaks, water gets in, and the top courses loosen. We cast a new crown with an overhang and drip edge and set step flashing cut into the joints.",
+    "The 69 homes that burn wood need a separate lined flue and a yearly sweep for creosote. See the [chimney service page](/services/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do we need a liner if we stay on oil?",
+   "a": "Not always. If the clay tile is intact and sized right, cleaning and repairing its joints may be enough; the camera inspection decides."
+  },
+  {
+   "q": "Can a wood stove share the oil boiler's flue?",
+   "a": "No. A wood stove needs its own flue, separate from any oil or gas appliance."
+  },
+  {
+   "q": "Do you serve Blackstone?",
+   "a": "Yes, 38 miles southwest of Woburn. See the [Blackstone page](/blackstone) and [chimneys in Uxbridge](/uxbridge/chimneys), 6 miles northwest."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Two-unit buildings: ACS (B25024). Frost and zero nights: NOAA PRISM 1991-2020. Wind: 780 CMR Table 301.2(2).",
+ "updated": "December 23, 2026"
+}

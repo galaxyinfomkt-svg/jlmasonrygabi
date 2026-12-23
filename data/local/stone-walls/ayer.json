@@ -1,0 +1,48 @@
+{
+ "meta": "Stone walls in Ayer, MA: old boundary walls running through newer lots, matching weathered fieldstone, and walls inside the Fort Devens district.",
+ "answer": "The homes in [Ayer](/ayer) are young compared with its stone walls: 34 percent of houses were built in the 1990s, 2000s and 2010s, while the state inventory dates its oldest Ayer property to 1729. So a lot of stone wall work here is on an old boundary wall that now runs between two modern yards, or on a new wall meant to blend with one.",
+ "sections": [
+  {
+   "heading": "A boundary wall with two owners",
+   "paragraphs": [
+    "When farmland was divided into house lots, the old field walls often became property lines. Today one wall can separate two backyards, and each owner holds part of it, or the line may run down its center. Before rebuilding, it is worth a look at the plot plan and a word with the neighbor. Rebuilding only your face of a two-faced wall is possible, but the core and the far face move too, so the cleanest job takes the failed section down across its full width and rebuilds it as one."
+   ]
+  },
+  {
+   "heading": "Matching stone that has weathered",
+   "paragraphs": [
+    "A wall that has stood since the 1800s, and the inventory dates 114 Ayer properties to that century, is covered in lichen and stained gray on every exposed face. New quarried stone is bright and sharp. When adding to an old wall, we first use every stone the old wall dropped, then look for weathered fieldstone of the same type, turning the most weathered face outward and saving fresh faces for the hidden core. The new length will still read slightly cleaner for a few seasons, then it catches up.",
+    "The work itself follows the old method: a base dug to firm soil, faces battered in toward each other, long tie stones across the width, a packed core and a top course of the flattest, heaviest stones."
+   ]
+  },
+  {
+   "heading": "Water and frost at the base",
+   "paragraphs": [
+    "Ayer receives about 47 inches of precipitation a year and averages 136 frost nights, between 115 and 158 depending on the winter. A dry wall drains through itself, which is why it lasts; the weak point is the ground under it. Where a wall runs across a slope or along a low edge, water pools at its foot, and frost pushes up the bottom course. Raising the base on a layer of crushed stone, or giving the water a path around the wall, keeps the rebuild from repeating the old failure."
+   ]
+  },
+  {
+   "heading": "Inside the Fort Devens district",
+   "paragraphs": [
+    "Fort Devens is Ayer's local historic district. Rebuilding or removing a wall visible from a public way inside it can need the district commission's review first. The [stone wall service page](/services/stone-walls) compares dry and mortared walls."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our neighbor's half of the wall is fine, ours has fallen. Who pays?",
+   "a": "That is between neighbors and the plot plan. We can price the failed section alone and show both owners where the damage is."
+  },
+  {
+   "q": "Can a new wall be built to match an old one on the next lot?",
+   "a": "Yes, with weathered fieldstone of the same type laid in the same pattern and height."
+  },
+  {
+   "q": "Do you rebuild stone walls in Lancaster?",
+   "a": "Yes. See [Lancaster stone walls](/lancaster/stone-walls)."
+  }
+ ],
+ "sources": "Homes by decade: Census ACS 2020-2024 (B25034). Dated records and district: MACRIS via MassGIS. Precipitation and frost nights: NOAA RCC-ACIS 1991-2020.",
+ "derived": {"34": "12+11+11"},
+ "updated": "December 23, 2026"
+}

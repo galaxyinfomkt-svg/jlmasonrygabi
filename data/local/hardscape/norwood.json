@@ -1,0 +1,48 @@
+{
+ "meta": "Hardscape in Norwood, MA: tight multi-family lots, parking and walks that share space, conduit for lights, and a base built for 49 inches of yearly rain.",
+ "answer": "Fewer than half of Norwood's homes, 47 percent, are single-family houses, and 2,660 sit in two-family and three- or four-unit buildings. Hardscape in [Norwood](/norwood) is therefore often a puzzle of small spaces: parking for two or three households, walks to separate doors, and a patio fitted into whatever ground is left.",
+ "sections": [
+  {
+   "heading": "Laying out a shared lot",
+   "paragraphs": [
+    "On a two-family lot the driveway, the walks and the yard compete for the same ground. We start by counting what has to fit: how many cars, which door each household uses, where trash and recycling live, and where plowed snow can go without burying a walk. Only then is the patio placed, usually where it gets the most privacy from the street and the neighbours. A layout that skips the snow question ends up with a patio under a bank every February.",
+    "The order of work matters more on a small lot than a big one, because there is no spare ground to stage material. Walls and steps go in first, then the base for everything at once, then the surfaces. The [hardscape](/services/hardscape) guide explains why grades are fixed before materials are chosen."
+   ]
+  },
+  {
+   "heading": "Light from the town's own utility",
+   "paragraphs": [
+    "Electricity in town comes from the Norwood Municipal Light Department. Path lights, step lights and post lamps are wired by an electrician, but the masonry has to make room for them: conduit laid in the base before the stone goes down, sleeves under walks, a chase up the back of a pillar. Planning the lights with the layout saves cutting into a finished patio later."
+   ]
+  },
+  {
+   "heading": "Colonial Revival and Italianate fronts",
+   "paragraphs": [
+    "The state inventory's most common Norwood styles are Colonial Revival (51 records) and Italianate (45). Those fronts suit a straight walk on the axis of the door, granite or brick steps, and a low wall or fence at the sidewalk. Many have lost their original steps to concrete replacements; resetting granite, or building brick steps on a proper footing, puts back the proportions the house was built with."
+   ]
+  },
+  {
+   "heading": "Water at 126 feet",
+   "paragraphs": [
+    "The town centre sits at 126 feet, with about 49 inches of precipitation a year and 129 frost nights on average. On a small lot already covered by driveway and roof, little lawn is left to soak up water, so the hardscape has to carry it: pitched surfaces, a trench drain at the garage, permeable pavers where the soil below drains. Water is aimed away from the foundation and away from the neighbour's yard."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can permeable pavers stand in for lawn on a small lot?",
+   "a": "They can take some of the runoff a lawn would have, if the soil beneath drains. The base is deeper and open-graded so water can collect and soak away. On heavy soil they need an underdrain."
+  },
+  {
+   "q": "How do the two owners of a two-family split a hardscape job?",
+   "a": "The plan can be drawn and quoted in parts, each owner's side and the shared areas, so both see their share. The shared driveway and walks are usually built together."
+  },
+  {
+   "q": "Do you work in towns around Norwood?",
+   "a": "Yes. [Hardscape in Dedham](/dedham/hardscape), about 4 miles northeast, is covered on its own page, and the patio itself is described under [Norwood patios](/norwood/patios)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 units in structure (B25024). MassGIS utility provider layers. MACRIS styles. NOAA RCC-ACIS 1991-2020 normals; elevation at the town centre.",
+ "derived": {"2660": "1199+1461"},
+ "updated": "December 23, 2026"
+}

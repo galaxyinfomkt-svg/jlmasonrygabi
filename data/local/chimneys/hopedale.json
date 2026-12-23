@@ -1,0 +1,48 @@
+{
+ "meta": "Hopedale, MA chimney repair: flues for 1,430 oil-heated homes, English Revival and Bungalow chimneys, shared stacks on attached houses, liners.",
+ "answer": "Most chimneys in [Hopedale](/hopedale) are still at work: the Census counts 1,430 occupied homes heated by fuel oil, by far the largest group in town. A Hopedale chimney is therefore usually a boiler or furnace flue running all winter, and the repair has to suit the exhaust going up it as well as the brick you see from the yard.",
+ "sections": [
+  {
+   "heading": "What oil exhaust does to an old flue",
+   "paragraphs": [
+    "An oil burner sends warm, moist gas up the chimney for hours on a cold day. When the flue is too large or unlined, that gas cools before it reaches the top, and the moisture condenses on the inside with sulfur compounds from the fuel. The result is a slow acid wash: flaking clay tile, eroded mortar joints, and a white crust or brown staining on the brick near the top. Inside the attic you may see damp brick even in dry weather.",
+    "A properly sized stainless liner is the usual answer when a newer, more efficient burner has been installed under an old flue. Liner work follows NFPA 211 and the chimney sections of the residential code, and it is coordinated with the heating technician who services the burner."
+   ]
+  },
+  {
+   "heading": "English Revival, Bungalow and Colonial Revival chimneys",
+   "paragraphs": [
+    "Hopedale's recorded buildings lean toward the early twentieth century, with 331 of the inventoried properties dated from 1900 through the 1940s. The most recorded styles are Colonial Revival with 187 entries, English Revival with 63 and Bungalow with 59. Each puts the chimney in a different place. English Revival houses often carry a tall, prominent chimney on the front or side wall, sometimes with decorative brick at the cap, which takes weather on three sides. Bungalow chimneys are usually shorter and pass close to a low roof, where flashing is the weak point. Colonial Revival houses tend to have a central or end chimney with a simple corbel.",
+    "Rebuilding the top of one of these chimneys should copy its pattern, its brick size and its color, and repointing should use a mortar no harder than the brick around it."
+   ]
+  },
+  {
+   "heading": "Shared chimneys on attached houses",
+   "paragraphs": [
+    "Hopedale has 602 attached homes, a large share for a town of its size. On a two-family or attached building one chimney can carry flues from both sides, and work on it is a decision for both owners. We inspect both flues, report on each, and recommend that the crown and the flashing be done once for the whole stack rather than half at a time."
+   ]
+  },
+  {
+   "heading": "When a flue goes quiet",
+   "paragraphs": [
+    "Electricity now heats 338 Hopedale homes. If yours switched from oil and the chimney no longer vents anything, it still needs a sound crown and a cap to keep rain out, or it can be taken down below the roofline. The [chimney service page](/services/chimneys) explains crowns, flashing and rebuilds step by step."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There is a white powder on the bricks near the top of our chimney. Is that serious?",
+   "a": "It is efflorescence, salt carried out by water moving through the masonry. It is a warning, not the damage itself: something, often a cracked crown or condensation from an oil flue, is letting water in."
+  },
+  {
+   "q": "Can the crown be fixed without rebuilding the whole top?",
+   "a": "Often yes, when the brick below is sound. A new poured crown with an overhang and a drip edge protects what is there. Ask about the yard as well; the [Hopedale hardscape page](/hopedale/hardscape) covers walks and walls."
+  },
+  {
+   "q": "Do you work on chimneys in Milford?",
+   "a": "Yes. [Milford chimneys](/milford/chimneys) has its own page."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Attached homes: ACS (B25024). Styles and dates: MACRIS via MassGIS. Liner rule: NFPA 211, 780 CMR R1001-R1003.",
+ "updated": "December 23, 2026"
+}

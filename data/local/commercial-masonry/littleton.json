@@ -1,0 +1,49 @@
+{
+ "meta": "Commercial masonry in Littleton, MA: parapets and copings for 35 psf roof snow and 117 mph wind, apartment buildings, newer veneer, entries and ramps.",
+ "answer": "Commercial masonry in [Littleton](/littleton) is designed against two numbers from the state building code table for the town: a flat-roof snow load of 35 psf (pounds of snow on each square foot of roof) and a design wind speed of 117 miles per hour. On a Littleton storefront, office or apartment building, those loads land hardest on the masonry at the top of the wall, where parapets and copings meet the roof.",
+ "sections": [
+  {
+   "heading": "Parapets, copings and the roof edge",
+   "paragraphs": [
+    "A masonry parapet is exposed on both faces and on top, so it gets wetter and colder than any other part of the building. Snow drifts against it from the roof side, melts in the sun and refreezes in the joints at night. Wind pushes on it from the street side. The typical failures are cracked or displaced coping stones, open head joints under the coping, and brick that has begun to spall on the inside face where roofing traps moisture.",
+    "Repair starts at the coping. We reset or replace copings on a bed with a through-wall flashing beneath, give them a slope and a drip so water falls clear of the wall, and repoint the parapet with a mortar that matches the brick's strength. Where a parapet has leaned or cracked through, it is rebuilt, and if anchorage to the roof structure is in question we ask for an engineer's review before work proceeds. The [commercial masonry service page](/services/commercial-masonry) covers storefronts and multi-family work more broadly."
+   ]
+  },
+  {
+   "heading": "Apartment and attached buildings",
+   "paragraphs": [
+    "Littleton is mostly single-family, but the Census counts 344 homes in buildings of five or more units and 121 attached homes. Those buildings carry masonry that sees more traffic than a house: entry stairs, landings, retaining walls along parking, dumpster enclosures and brick or block at the ground floor. Work on them is planned around tenants, with one entry kept open at a time and walkways fenced where needed.",
+    "On shared property, masonry decisions belong to the owner or the association's board, and we meet with whoever holds that responsibility before scoping the job."
+   ]
+  },
+  {
+   "heading": "Newer buildings and veneer",
+   "paragraphs": [
+    "The 2010s and the early 2020s added 15 percent of the town's present housing, and many newer commercial and multi-family buildings use brick or stone veneer over a framed or block wall. Veneer depends on its flashing, weep openings and air space to drain. When water shows on the inside, the cause is often a missing or buried weep at the base or at a window head, and the repair is to open the veneer at that line and reflash it, not to seal the face."
+   ]
+  },
+  {
+   "heading": "Coordinating with the town",
+   "paragraphs": [
+    "Littleton Electric Light & Water Department is the town's electric utility, and digging for a new ramp, footing or wall begins with a Dig Safe call at 811. Masonry on a building is usually scheduled outside the deep winter: the town averages 139 frost nights a year, and mortar needs protection from freezing while it cures."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can masonry work be done while a business stays open?",
+   "a": "Usually yes. Work is phased by section, entries are kept usable or rerouted, and dusty cutting is done at hours agreed with the owner."
+  },
+  {
+   "q": "Do you also handle the owner's own house?",
+   "a": "Yes. The [Littleton residential masonry page](/littleton/residential-masonry) covers foundations, stoops and brick on homes."
+  },
+  {
+   "q": "Do you do commercial masonry in Ayer?",
+   "a": "Yes. [Ayer commercial masonry](/ayer/commercial-masonry) has its own page."
+  }
+ ],
+ "sources": "Roof snow and wind: 780 CMR 10th ed., Table 301.2(2). Units per building and decade: Census ACS 2020-2024 (B25024, B25034). Utility: MassGIS. Frost: NOAA RCC-ACIS 1991-2020.",
+ "derived": {"15": "12+3"},
+ "updated": "December 23, 2026"
+}

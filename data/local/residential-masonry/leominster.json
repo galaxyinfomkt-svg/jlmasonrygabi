@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Leominster, MA: foundations and stoops on two- to four-family houses, Victorian brick, porch piers, lime repointing.",
+ "answer": "One home in five in [Leominster](/leominster) is in a building of two to four units, and the Census counts 2,003 homes in two-unit buildings and 1,934 in three- and four-unit ones. Residential masonry in Leominster is therefore often work on a multi-family house: a fieldstone or brick foundation carrying several apartments, a front stoop shared by three doors, porch piers under stacked decks.",
+ "sections": [
+  {
+   "heading": "Foundations under the older multi-family houses",
+   "paragraphs": [
+    "About 23 percent of Leominster homes were built before 1940. Many of the two- and three-family houses from that time stand on fieldstone or brick foundations laid with lime mortar. Those foundations were built to breathe: damp ground moisture passes through the joints and dries on the inside. Trouble starts when the joints wash out, when gutters dump water against one corner, or when someone repoints with a hard cement mortar that traps the water in the stone or brick.",
+    "Our first visit to a foundation like this is about water: where it comes from, where it sits, and which section has moved. Repairs then follow the original method. Loose stones are reset, missing joints are packed and pointed with a lime-rich mortar, and badly bulged sections are taken down and relaid. Grading and gutters are part of the fix; without them the same wall fails again."
+   ]
+  },
+  {
+   "heading": "Stoops and porch piers",
+   "paragraphs": [
+    "A front stoop on a three-family house takes the traffic of several households, plus salt and shovels every winter. Brick or concrete stoops from the mid-century often crack where the steps meet the foundation, or settle because their footing was shallow. Massachusetts code sets a 48-inch frost depth for footings, and a rebuilt stoop or pier should bear on a footing at that depth or it will move with the frost.",
+    "Brick piers under porches are another common job. When a pier leans, the porch above tilts with it, and on a multi-family house that may mean two or three decks. We shore the porch, rebuild the pier on a proper footing, and reset the load."
+   ]
+  },
+  {
+   "heading": "Victorian, Queen Anne and Second Empire brick",
+   "paragraphs": [
+    "In the state inventory, the most recorded styles in Leominster are Victorian Eclectic with 54 entries, Queen Anne with 50, and Italianate and Second Empire behind them. Brick on these houses is usually softer than modern brick, and decorative work such as corbels, belt courses and arched window heads needs careful matching. Repointing follows the rule that the mortar must be weaker than the brick; on pre-1900 masonry that means a lime-rich mix, so the joint gives way before the face of the brick does. Around Monument Square Historic District, matching brick color and joint profile matters for the street as a whole."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We own a three-family. Can the stoop be rebuilt while tenants still use it?",
+   "a": "Usually, with planning. We can build a temporary step or keep one side open, and we schedule the noisiest work in agreement with you and your tenants."
+  },
+  {
+   "q": "Our chimney and foundation both need work. Should they be done together?",
+   "a": "It can make sense to inspect both at once. The [Leominster chimney page](/leominster/chimneys) explains what the chimney side involves, and the [residential masonry service page](/services/residential-masonry) covers foundations, veneer and repairs in general."
+  },
+  {
+   "q": "Do you do residential masonry in Lunenburg?",
+   "a": "Yes. [Lunenburg residential masonry](/lunenburg/residential-masonry) has its own page."
+  }
+ ],
+ "sources": "Units per building and homes built before 1940: Census ACS 2020-2024 (B25024, B25034). Styles and district: MACRIS via MassGIS. Frost depth and mortar: 780 CMR and trade practice.",
+ "updated": "December 23, 2026"
+}

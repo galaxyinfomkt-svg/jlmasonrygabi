@@ -1,0 +1,50 @@
+{
+ "meta": "Concrete sidewalks and aprons in Arlington: long walks on multi-unit lots, pouring around 97 to 138 frost nights, salt, rentals and district frontages.",
+ "answer": "Most concrete sidewalk work in Arlington is on lots with more than one household: the town has 5,170 homes in buildings of five or more units and 4,957 in two-family buildings. That means longer walks, two or three entries, a driveway apron crossed many times a day, and often an owner who does not live on site.",
+ "sections": [
+  {
+   "heading": "One walk, several doors",
+   "paragraphs": [
+    "A multi-unit lot often has a single walk from the street that branches to separate entries, plus a path to the bins and the back stair. Each branch needs its own pitch so water runs off the slab instead of collecting where two paths meet. Put control joints at those junctions and at even spacing along the run, so the crack forms in the joint and not across a panel. Where the concrete meets a stoop, a separation joint lets slab and steps move on their own."
+   ]
+  },
+  {
+   "heading": "Choosing pour weather in Arlington",
+   "paragraphs": [
+    "NOAA normals give Arlington between 97 and 138 frost nights a year, 26 days on average that never thaw, and about 3 nights at or below zero. Concrete that freezes before it has gained strength never recovers at the surface and flakes in thin layers. Schedule the pour for a stretch forecast to stay above freezing through the cure, keep the slab covered and damp while it cures, and use sand instead of salt on it through its first winter."
+   ]
+  },
+  {
+   "heading": "Salt and the rental walk",
+   "paragraphs": [
+    "Arlington is 11 miles from the coast, far enough that sea spray is not the problem; de-icer is. Air-entrained concrete with a light broom finish resists it far better than a slick, overworked surface. With 38 percent of homes rented, the person salting the walk is often a tenant or a snow contractor, so tell them what the new slab can take.",
+    "The strip between the sidewalk and the street, and the public walk itself, may be the town's. Ask the Department of Public Works before replacing anything past the property line. The [sidewalks service page](/services/sidewalks) explains the mix, joints and curing in detail."
+   ]
+  },
+  {
+   "heading": "Walks on a district frontage",
+   "paragraphs": [
+    "In the local historic districts, among them Broadway, Russell Street and Pleasant Street, a walk visible from the street is an exterior feature. Swapping concrete for brick, or widening the walk, is a design change for the commission to see first; replacing concrete with matching concrete is a question worth asking them directly."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "One panel sank next to the stoop. Does the whole walk have to go?",
+   "a": "No. A concrete walk is a row of separate panels, so one failed panel can be cut out at its joints and repoured on a compacted base, as long as the cause, usually a downspout emptying there, is fixed too."
+  },
+  {
+   "q": "Who pays for the apron on a two-family condo?",
+   "a": "Usually both owners or the association, since the apron serves both units. Agree on it in writing before the pour, including who decides on the finish."
+  },
+  {
+   "q": "Can the street sidewalk and the front walk be poured together?",
+   "a": "Yes, and forming them together lets the joints line up. For a brick or stone walk to the door, see [Arlington walkways](/arlington/walkways); every service in town is on the [Arlington page](/arlington), 4 miles south of Woburn."
+  }
+ ],
+ "sources": "Units in structure and tenure: ACS 2020-2024 (B25024, B25003). Frost and freezing days: NOAA RCC-ACIS normals 1991-2020. Local districts: MACRIS.",
+ "derived": {
+  "38": "100-62"
+ },
+ "updated": "December 23, 2026"
+}

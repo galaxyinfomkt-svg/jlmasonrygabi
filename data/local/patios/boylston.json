@@ -1,0 +1,52 @@
+{
+ "meta": "Patios in Boylston, MA: rebuilding the thin base under a builder's paver patio, a stone fire pit for wood-burning homes, and joints for 31 freezing days.",
+ "answer": "Thirty-nine percent of [Boylston](/boylston) homes went up between the 1980s and the 2010s, and the patio behind many of them is the original builder's job: pavers on a thin base, set at whatever level the lawn happened to be. A new [patio](/services/patios) in Boylston usually means rebuilding that base properly or starting over in stone.",
+ "sections": [
+  {
+   "heading": "Rebuilding a builder's patio",
+   "paragraphs": [
+    "Lift a few pavers at the low spot and the cause is usually plain: two or three inches of gravel, or none, laid over topsoil. That base holds water and heaves. A patio that carries furniture, a grill and people through 31 days a year below freezing needs several inches of compacted crushed stone, more on clay, a thin bedding layer, and an edge restraint pinned into the base, not into the lawn.",
+    "If the pavers are sound, they are cleaned and relaid on the new base. If they are faded or chipped, a new surface goes down on the same rebuilt base, and the height is reset so the patio falls away from the house."
+   ]
+  },
+  {
+   "heading": "A fire pit in a wood-burning town",
+   "paragraphs": [
+    "Wood is the main heating fuel in 57 Boylston homes, and many more keep a supply for a fireplace, so a built fire pit is a natural addition. It needs a firebrick liner, a drain at the bottom and a heavy stone cap that stays cool enough to touch. The paving closest to the fire should be natural stone or clay brick, since thin concrete pavers can spall from the heat.",
+    "Set the pit well away from the house and from overhanging branches, and check the town's rules for outdoor fires before the first one."
+   ]
+  },
+  {
+   "heading": "Patios at rented homes",
+   "paragraphs": [
+    "About 21 percent of Boylston's occupied homes are not owner-occupied. A landlord's patio should ask for no upkeep: one surface, joints filled with polymeric sand, no loose edging, and a pitch that clears water without anyone sweeping it."
+   ]
+  },
+  {
+   "heading": "Cold nights at 385 feet",
+   "paragraphs": [
+    "The town sits at 385 feet and averages about 5 nights a year at or below zero. Keep rock salt off clay brick and natural stone, use sand for traction, and do not pile shoveled snow on the patio, where its melt sits in the joints and refreezes every night."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a patio be built in late fall?",
+   "a": "Yes, while the ground is not frozen. The base must be compacted on unfrozen soil; pavers set over frozen ground settle unevenly in spring."
+  },
+  {
+   "q": "Our patio is level but water stands on it. Why?",
+   "a": "Level is the problem. A patio needs a steady fall away from the house so rain runs off; a dead-flat surface holds puddles that freeze in the joints."
+  },
+  {
+   "q": "Do you build patios in Northborough?",
+   "a": "Yes, Northborough is 6 miles southeast of Boylston; see [Northborough patios](/northborough/patios). Pillars and seat walls around a patio are on [Boylston custom projects](/boylston/custom-projects)."
+  }
+ ],
+ "sources": "Decade built and tenure: Census ACS 2020-2024 (B25034, B25003). Heating fuel: ACS (B25040). Freezing days and zero nights: NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {
+  "39": "10+11+8+10",
+  "21": "100-79"
+ },
+ "updated": "December 23, 2026"
+}

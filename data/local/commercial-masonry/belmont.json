@@ -1,0 +1,48 @@
+{
+ "meta": "Commercial masonry in Belmont: parapets and lintels on pre-war apartment blocks, three-deckers, and institutional brick in National Register districts.",
+ "answer": "In [Belmont](/belmont), 1,125 homes are in buildings of five or more units and 942 more in three- and four-unit buildings, most of them brick or block raised before the war. Commercial masonry in Belmont is mainly the upkeep of those rental buildings, the shops under some of them and the brick of the larger sites recorded on the National Register.",
+ "sections": [
+  {
+   "heading": "Parapets, copings and the roof edge",
+   "paragraphs": [
+    "Flat-roofed apartment blocks lose masonry at the top first. A parapet is wet on both faces and stands in the wind, so its joints open, the coping stones shift and water runs down inside the wall. The design values for Belmont are 30 psf of snow on a flat roof and 119 mph of wind, and a parapet with loose coping and no flashing under it is the part of the wall least able to meet them.",
+    "The usual sequence is to lift the coping, rebuild loose courses, install a through-wall flashing that laps onto the roof membrane, and reset the coping with anchors and sealed joints. The roofer and the mason should be booked for the same window, since the membrane edge and the flashing have to lap the right way."
+   ]
+  },
+  {
+   "heading": "Lintels over shop and apartment windows",
+   "paragraphs": [
+    "On pre-war brick, steel angles carry the brick over windows and storefront openings. Once they rust, the steel swells and lifts the brick above it, leaving a crack that climbs from the corner of the opening. Painting the edge of the angle does not stop it. The repair is to remove the brick above, clean the angle to bare metal or replace it, prime it, add flashing with end dams and weeps, and relay the brick. On a ground-floor shop the work is staged so the door stays open, with protection over the entrance."
+   ]
+  },
+  {
+   "heading": "Hospital campuses and districts",
+   "paragraphs": [
+    "McLean Hospital and the former Metropolitan State Hospital are listed as National Register districts, as is Pleasant Street, which is also one of the town's three local districts with Common Street and Richardson Farm. Exterior work seen from the street in a local district goes before the commission, so mortar color, brick samples and joint profile are settled before ordering. On older institutional brick the new mortar is matched in color, hardness and tooling to the original."
+   ]
+  },
+  {
+   "heading": "Working around tenants",
+   "paragraphs": [
+    "Of Belmont's homes, 65 percent are owner-occupied, so about 35 percent are rented, many in these larger buildings. Masonry on an occupied building means staging over entrances, notice to tenants and an order of work that keeps exits clear. The [commercial masonry page](/services/commercial-masonry) covers storefronts, multi-family work and repointing at scale."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a three-decker be repointed while tenants live in it?",
+   "a": "Yes. Work goes one elevation at a time, entrances are covered, and windows are protected where cutting raises dust."
+  },
+  {
+   "q": "Why do cracks keep returning over our storefront?",
+   "a": "Rusting steel lintels, most often. Filling the crack does nothing while the steel keeps expanding; the angle has to be exposed and treated or replaced."
+  },
+  {
+   "q": "Do you serve Belmont?",
+   "a": "Yes, about 6 miles south of Woburn. [Commercial masonry in Waltham](/waltham/commercial-masonry) is 3 miles southwest, and the [Belmont page](/belmont) lists the rest."
+  }
+ ],
+ "sources": "Units in structure and tenure: ACS 2020-2024 (B25024, B25003). Snow and wind values: 780 CMR Table 301.2(2). Districts: MACRIS.",
+ "derived": {"35": "100-65"},
+ "updated": "December 23, 2026"
+}

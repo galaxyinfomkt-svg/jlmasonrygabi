@@ -1,0 +1,49 @@
+{
+ "meta": "Custom stonework in Ashland: grill islands on gas or propane lots, a covered kitchen built for 35 psf roof snow, features on builder fill, drive pillars.",
+ "answer": "Ashland's housing is young for an old New England town: 24 percent of its homes went up in the 2000s and 2010s alone. Custom stonework in Ashland is therefore often an addition to a newer yard, such as an outdoor kitchen below the deck, a fire feature or pillars at the drive, built on ground a developer graded and filled.",
+ "sections": [
+  {
+   "heading": "Gas, propane or charcoal",
+   "paragraphs": [
+    "Gas heats 4,935 Ashland homes, supplied by Eversource, so many lots already have a meter on the house wall. A built-in grill can be fed from that service, with the piping done by a gas fitter. Another 313 homes heat with bottled gas; there the propane supplier may be able to tee off the existing tank, or the island gets a bay for a small tank of its own. Whatever the fuel, the base of the island needs vent openings near the ground so leaked gas escapes, and an access door to reach the shutoff."
+   ]
+  },
+  {
+   "heading": "Putting a roof over the grill",
+   "paragraphs": [
+    "A pergola or a solid roof over an outdoor kitchen is a structure in its own right. For Ashland the code sets a flat-roof snow load of 35 psf and a design wind speed of 119 mph. Stone or brick columns carrying a roof need footings below frost and a connection to the beams that resists uplift as well as weight. Ask the building department about a permit before footings are dug, since the roof is what usually brings one into play."
+   ]
+  },
+  {
+   "heading": "Fill behind a newer house",
+   "paragraphs": [
+    "A yard behind a house from the 1990s or 2000s often hides fill, the soil pushed back after the foundation was poured. It keeps settling for years and holds water. An island, seat wall or fire pit belongs on a footing or a slab placed on dug-out, compacted stone, never on topsoil spread over that fill. In the hardest Ashland winters frost comes on 158 nights, and every soft spot under a heavy stone feature shows up as a tilt or a crack."
+   ]
+  },
+  {
+   "heading": "Pillars where the drive meets the road",
+   "paragraphs": [
+    "With 4,500 detached houses in town, many Ashland driveways meet the street at a curb, and pillars set there take plow strikes and salty slush. Set them back from the pavement edge, cap them with granite or another dense stone that sheds water, and use a mortar suited to that exposure. The [custom projects page](/services/custom-projects) explains the block core and veneer that sit inside most pillars."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We own a townhouse. Is a built-in feature possible?",
+   "a": "Ashland has 1,204 attached homes, and on most the yard is association land, so board approval comes first. A low seat wall or a planter is often easier to get approved than a fixed island with a gas line."
+  },
+  {
+   "q": "Will a stone fire pit crack in the cold?",
+   "a": "Not if it has a firebrick or steel liner and drainage at the bottom so rain does not sit in the bowl. Ashland drops to zero or below on about 5 nights a winter, and water frozen inside the pit is a bigger risk than the fire."
+  },
+  {
+   "q": "What should we decide before asking for an estimate?",
+   "a": "Where the feature goes, what it must connect to (gas, power, water) and whether it is used in winter. With that settled, the free on-site estimate can cover footing, materials and layout. See [Ashland patios](/ashland/patios) for the surface around it and the [Ashland page](/ashland) for other work in town."
+  }
+ ],
+ "sources": "Year built, structure type and heating fuel: ACS 2020-2024. Roof snow and wind: 780 CMR Table 301.2(2). Frost range: NOAA PRISM 1991-2020. Gas utility: MassGIS.",
+ "derived": {
+  "24": "15+9"
+ },
+ "updated": "December 23, 2026"
+}

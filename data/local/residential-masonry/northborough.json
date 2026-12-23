@@ -1,0 +1,43 @@
+{
+ "meta": "Residential masonry in Northborough, MA: block foundations from the 1950s, brick on 1970s split-levels, and fieldstone under Georgian and Federal houses.",
+ "answer": "Northborough's state inventory includes 15 Georgian and 27 Federal properties, and 40 of its records date before 1800, the oldest to 1711. Most homes are far younger: the 1950s built 13 percent and the 1970s 14 percent. Residential masonry in [Northborough](/northborough) moves between those ages, and the right mortar, block and repair depend on which one the house belongs to.",
+ "sections": [
+  {
+   "heading": "Concrete block under the 1950s house",
+   "paragraphs": [
+    "Houses of the early postwar years usually stand on concrete block, laid hollow and often never filled or reinforced. Block fails in a recognizable way: a horizontal crack along a mortar joint a few courses below grade, with the wall bowing in where the soil outside freezes and pushes. Stair-step cracks at a corner usually point to settlement instead. The two call for different repairs, so the crack pattern is mapped and the outside grade checked before anything is patched. The centre averages 139 frost nights, up to 160 in a cold winter, and that freeze is exactly what loads a block wall.",
+    "A bowed wall that has stopped moving can be braced from inside. One still moving is dug out on the outside, relieved of water and rebuilt in the damaged courses."
+   ]
+  },
+  {
+   "heading": "Split-levels and raised ranches",
+   "paragraphs": [
+    "The 1970s left the town many houses with a lower level half out of the ground and brick veneer across the bottom of the front. That brick takes ice from the roof, splash from the driveway and water off the stoop. Repairs center on the joints near grade, the stoop where it meets the foundation, and the steel lintel over the garage door, which rusts, swells and lifts the brick above it. A rusted lintel is replaced, not painted, because swollen steel keeps cracking the brick it carries."
+   ]
+  },
+  {
+   "heading": "Fieldstone, lime and the Meeting House Common",
+   "paragraphs": [
+    "Georgian, Federal and Greek Revival houses (the inventory counts 67 Greek Revival records) generally rest on laid fieldstone or split granite with brick or granite underpinning above grade, all set in lime mortar. Lime is softer than cement and lets moisture leave through the joint. Repointing with hard cement traps water in the stone and spalls the old brick, so the work uses a lime-rich mix matched in color, joints raked out by hand and tooled to copy the original.",
+    "The Meeting House Common Historic District is a local district; before changing masonry visible from the street there, ask the town what review applies. Our [residential masonry](/services/residential-masonry) guide covers how a foundation is read before any work is chosen."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a horizontal crack in a block basement serious?",
+   "a": "It deserves attention. A horizontal crack with the wall bowing in means the soil outside is pushing. It is measured through a season or two, and the outside drainage is corrected along with the wall itself."
+  },
+  {
+   "q": "Can an old fieldstone foundation be sealed from outside?",
+   "a": "Not the way poured concrete is. A stone foundation stays dry through grading and gutters, is repointed with lime mortar and is left able to breathe. Coating it from outside often pushes the dampness up into the sill."
+  },
+  {
+   "q": "Do you work in the towns next to Northborough?",
+   "a": "Yes. [Residential masonry in Westborough](/westborough/residential-masonry), about 4 miles south, is on its own page, and freestanding stone near the house is covered under [Northborough stone walls](/northborough/stone-walls)."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS: styles, dated records, local district. Census ACS 2020-2024 year built (B25034). NOAA RCC-ACIS 1991-2020 frost normals.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

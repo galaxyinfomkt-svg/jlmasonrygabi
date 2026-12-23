@@ -1,0 +1,43 @@
+{
+ "meta": "Residential masonry in Auburn, MA: laid stone cellars under pre-1940 houses, block under postwar ones, and brick hidden on altered older homes.",
+ "answer": "Residential masonry in [Auburn](/auburn) divides along one line in the housing record: 20 percent of homes were standing before 1940, and most of the rest went up after the war. The older group usually rests on laid stone, the postwar group on concrete block, and a repair that suits one can harm the other.",
+ "sections": [
+  {
+   "heading": "Laid stone under the older fifth",
+   "paragraphs": [
+    "A house from before 1940 most often sits on fieldstone or split granite set in lime mortar, and some cellars were laid with very little mortar at all. Those walls were built to let soil moisture pass through the joints and dry into the cellar. When a later owner packs the joints with hard cement or paints a sealer on the inside face, the water stays in the stone, and a hard freeze pops the face and opens the joints further.",
+    "The repair is patient. Open joints are raked back to sound material and repointed with a mortar softer than the stone around it, so the joint gives way before the stone does. Outside, the soil is regraded and downspouts are carried clear, because a stone cellar only stays dry when less water reaches it. A section that bulges or has lost stones is taken down and relaid in short runs, with the floor framing supported while it is open."
+   ]
+  },
+  {
+   "heading": "Block and parging on the postwar houses",
+   "paragraphs": [
+    "The 1940s and 1950s together account for 27 percent of Auburn's homes, and houses from those years usually stand on hollow concrete block with a thin coat of cement parging outside. The parging is the first thing to fail. It cracks at grade, where snow sits against it, and lets go in sheets. Patching over a loose coat only hides the problem, so the loose material comes off and a new coat is applied to clean, wetted block.",
+    "Cracks in block need reading before anyone reaches for mortar. A stair-step crack along the joints usually means settlement and can be cut out and repointed. A long horizontal crack with the wall bowing inward means soil pressure, and that wall needs an engineer's opinion before any masonry is done."
+   ]
+  },
+  {
+   "heading": "When the record says altered beyond recognition",
+   "paragraphs": [
+    "Of the 207 Auburn properties in the state inventory, 9 carry the note altered beyond recognition, and Victorian Eclectic, the style recorded most often with 40 entries, is the kind of house that collects siding, enclosed porches and a chimney cut down below the roof. On those houses the masonry is often still there, just covered. Opening a wall or removing a porch can expose brick piers, a brick sill course or a stack that has been leaking into the attic for years. It pays to have the masonry looked at while the siding or trim is off, before it is closed up again."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our fieldstone cellar is damp every spring. Should we seal it from inside?",
+   "a": "No. An interior coating traps the water in the stone. Fix the outside first with gutters, extended downspouts and soil that slopes away, then repoint the open joints with a soft lime mortar. Some dampness in a stone cellar is normal; running water or falling stones are not."
+  },
+  {
+   "q": "Can brick veneer be added to the front of a 1950s ranch?",
+   "a": "Yes, if it has proper support. Veneer needs a ledge on the foundation or a steel angle to sit on, an air space, flashing and weep holes at the bottom. The [residential masonry service page](/services/residential-masonry) explains how veneer is built."
+  },
+  {
+   "q": "Do you also work on houses in Millbury?",
+   "a": "Yes. [Millbury residential masonry](/millbury/residential-masonry) has its own page, and the same free on-site estimate applies."
+  }
+ ],
+ "sources": "Share of homes by decade: Census ACS 2020-2024 (B25034). Property records, styles and the altered note: Massachusetts Historical Commission MACRIS via MassGIS.",
+ "derived": {"27": "21+6"},
+ "updated": "December 23, 2026"
+}

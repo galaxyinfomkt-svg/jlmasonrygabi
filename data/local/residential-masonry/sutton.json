@@ -1,0 +1,43 @@
+{
+ "meta": "House masonry in Sutton, MA: fieldstone foundations on 1800s houses, brick veneer and stoops on 1980s and 2000s homes, and village district repairs.",
+ "answer": "Sutton's houses come in two very different generations: the state inventory dates 405 buildings to before 1900, while 39 percent of today's homes were built in the 1980s and 2000s. JL Masonry handles [residential masonry](/services/residential-masonry) in [Sutton](/sutton) on both, from repointing a fieldstone foundation under a Greek Revival farmhouse to rebuilding the brick stoop of a newer colonial.",
+ "sections": [
+  {
+   "heading": "Stone foundations under the older houses",
+   "paragraphs": [
+    "The inventory lists 67 Sutton buildings dated before 1800 and 338 from the 1800s, with Greek Revival the most recorded style at 72. Houses of that age usually stand on fieldstone or split granite foundations, laid dry or with a lime mortar, and the trouble with them is rarely the stone. It is the joints: decades of groundwater wash the mortar out from the inside, the wall starts to let in water and the occasional small animal, and a few stones near grade work loose.",
+    "Repair starts outside with the soil. We pull grade away from the wall where it has built up, then rake the failed joints and repoint in a soft, lime-rich mortar that lets the old wall breathe. A hard cement mortar in those joints traps moisture in the stone and pushes the problem somewhere else. Where a section has bowed or dropped stones, we take it down and relay it in the same stone."
+   ]
+  },
+  {
+   "heading": "Veneer, steps and stoops on newer homes",
+   "paragraphs": [
+    "Sutton built 22 percent of its homes in the 1980s and 17 percent in the 2000s, with 90 percent owner-occupied. On those houses the masonry is usually a poured concrete foundation with a brick or stone veneer on the front, a brick or concrete stoop, and sometimes a masonry chimney. The common failures are cracked mortar at the stoop where it meets the house, veneer stained by water that has no way out at the base, and steps that have tipped because they were built on backfill.",
+    "We rebuild stoops on footings that reach undisturbed ground, add flashing and weep openings where veneer meets the foundation, and match new brick to the old by size and color. The state code sets Sutton's ground snow load at 50 psf, and the heavy snow that slides off a roof onto a front step is one more reason to build the step on solid ground."
+   ]
+  },
+  {
+   "heading": "Work in the village districts",
+   "paragraphs": [
+    "Sutton has five districts on the National Register, including Sutton Center, West Sutton, Manchaug Village and the Marble, Freegrace Farm district. For a house in one of them, we match mortar color and joint profile to what is already there and keep original stone and brick in place wherever it can be saved. At 668 feet, with 137 frost nights and about 5 nights at or below zero, every repair also has to shed water well."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water comes through our stone foundation in spring. Is repointing enough?",
+   "a": "Repointing slows it a great deal, but the lasting fix also moves water away outside: grading, gutters and downspout extensions."
+  },
+  {
+   "q": "Can new brick match the veneer on a 1980s house?",
+   "a": "Usually closely, once sample bricks are compared with the wall in daylight before anything is ordered."
+  },
+  {
+   "q": "Do you take house masonry near Sutton?",
+   "a": "Yes. Oxford is six miles away; see [Oxford residential masonry](/oxford/residential-masonry). Chimney work is on [Sutton chimneys](/sutton/chimneys)."
+  }
+ ],
+ "sources": "Inventory counts, styles, districts: MACRIS via MassGIS. Decades and tenure: Census ACS 2020-2024 (B25034, B25003). Snow load: 780 CMR 10th ed. Climate: NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {"405": "67+338", "39": "22+17"},
+ "updated": "December 23, 2026"
+}

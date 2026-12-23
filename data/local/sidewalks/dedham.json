@@ -1,0 +1,42 @@
+{
+ "meta": "Concrete walks, aprons and sidewalks in Dedham, where the typical home dates to 1956: heaved panels, plow ridges at the apron, two-family frontage.",
+ "answer": "Dedham's typical home was built in 1956, and 76 percent of the town's houses predate 1980, so a concrete walk in Dedham is usually an old one: original panels that have heaved or sunk, or a patchwork of repairs from several decades. [Sidewalk work](/services/sidewalks) here starts by sorting which panels can stay and which have to go.",
+ "sections": [
+  {
+   "heading": "Sorting an old walk, panel by panel",
+   "paragraphs": [
+    "We judge each panel on its own. A panel cracked once across but still level with its neighbours can stay. A panel that has dropped at one end, tilts toward the house, or stands proud of the next one by more than about half an inch comes out, because that lip is what catches a toe in the dark. Scaling, where the top skin has flaked away to expose the stone in the mix, usually traces back to salt on concrete that was finished while wet or poured without entrained air.",
+    "New panels go on a fresh, compacted crushed stone base. Where the walk carries a car, they are doweled into the sound panels next to them so the two cannot shear apart, and the broom finish runs in the same direction as the old concrete."
+   ]
+  },
+  {
+   "heading": "Aprons and the plow ridge",
+   "paragraphs": [
+    "Where the walk crosses the driveway, the apron takes car tires, the plow blade at the street and meltwater running down the drive. Dedham averages 3 nights a year at or below zero and carries a code ground snow load of 40 psf, so the ridge the plow leaves at the end of a driveway can sit on the apron for a long stretch, melting by day and refreezing at night. We pour aprons thicker and with reinforcement, and cut a joint where apron meets walk so the two can move apart without cracking either one.",
+    "The strip nearest the street may belong to the town rather than to the house, so we confirm who owns it before cutting into it."
+   ]
+  },
+  {
+   "heading": "Two-family frontage",
+   "paragraphs": [
+    "Dedham has 786 homes in two-unit buildings and 323 in three- and four-unit buildings. A two-family house often has two front doors and two walks, or one walk that forks. When the panels are replaced we pitch each branch toward the lawn instead of toward the other door, and put a joint right at the fork, so any crack lands on the line we cut and not across a step."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is it worth sealing a concrete walk?",
+   "a": "On a walk that gets salted, yes. A penetrating silane or siloxane sealer applied after the concrete has cured slows the water and salt that cause scaling. It wears off with traffic and needs a fresh coat every few years; film-forming sealers are slippery when wet and a poor choice for a walk."
+  },
+  {
+   "q": "Could the concrete walk be replaced with bluestone or pavers instead?",
+   "a": "Yes. A front walk can be rebuilt in bluestone, brick or pavers on a crushed stone base, which suits many older Dedham houses. The [Dedham walkway page](/dedham/walkways) covers those materials; concrete stays the plain, durable choice for aprons that take cars."
+  },
+  {
+   "q": "Do you pour walks in Milton too?",
+   "a": "We do. [Milton](/milton/sidewalks) is 5 miles from Dedham, and Dedham lies 16 miles south of our Woburn shop. The [Dedham page](/dedham) covers our other work there."
+  }
+ ],
+ "sources": "Typical year built and age shares: Census ACS 2020-2024 (B25035, B25034). Two-unit and three- to four-unit counts: ACS B25024. Zero-degree nights: NOAA RCC-ACIS 1991-2020. Snow load: 780 CMR.",
+ "updated": "December 23, 2026"
+}

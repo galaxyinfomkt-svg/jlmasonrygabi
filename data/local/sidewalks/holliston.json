@@ -1,0 +1,47 @@
+{
+ "meta": "Holliston, MA sidewalks: concrete beside Greek Revival houses, shared walks at small apartment buildings, joints and curing for 161-frost-night years.",
+ "answer": "Holliston has an older village core inside a town of 1960s subdivisions, and its concrete work splits the same way. Near the Greek Revival houses, the most recorded style in the state inventory for [Holliston](/holliston) with 113 entries, a new sidewalk has to sit politely beside old granite and brick; out in the subdivisions it mostly means replacing a tired front walk and driveway apron.",
+ "sections": [
+  {
+   "heading": "In front of the older houses",
+   "paragraphs": [
+    "About 18 percent of Holliston homes were built before 1940, and the National Register lists the East Holliston Historic District and the Thomas Hollis Historic District. In front of houses like these, a sidewalk often meets a granite step, an old curb or a brick path. A plain gray slab poured hard against that stone looks wrong and can trap water against it. We usually leave a small gap filled with a flexible joint where concrete meets old stone, match the walk's width to what the house had, and consider a broom finish or a tinted mix that reads as quieter beside the granite."
+   ]
+  },
+  {
+   "heading": "Shared walks at the small apartment buildings",
+   "paragraphs": [
+    "Not every Holliston sidewalk serves one family. The Census counts 287 homes in three- and four-unit buildings and 451 in buildings of five or more. Their walks get more traffic, more salt and more plowing than a single house walk. For those we thicken the slab where vehicles may cross, add reinforcement at aprons and corners, and set joints so that a section can be replaced without breaking out the whole run. If an owner of a small building asks what matters most, it is the drainage at the door: a landing that pitches toward the entry will ice and invite a fall every winter."
+   ]
+  },
+  {
+   "heading": "Joints, curing and the hard winters",
+   "paragraphs": [
+    "NOAA normals give Holliston 139 frost nights in an average year and as many as 161 in a hard one. Concrete cracks as it shrinks and as the ground moves; good work decides where. Control joints are cut to a depth of about a quarter of the slab, spaced roughly as far apart as the walk is wide, so each panel stays close to square. Expansion joints go where the walk meets the foundation, the steps and the street curb.",
+    "Curing matters just as much. A slab kept damp and covered in its first days gains strength at the surface, which is where salt attacks. Skip rock salt the first winter, use sand instead, and seal the surface once it has cured. The [sidewalk service page](/services/sidewalks) has the full curing routine."
+   ]
+  },
+  {
+   "heading": "Before the saw cuts",
+   "paragraphs": [
+    "Eversource supplies both electricity and gas in Holliston, so service lines often run under the front yard. Every job starts with Dig Safe at 811, and we confirm whether the town considers the strip near the street to be its own before work there."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our 1960s walk is sinking near the house. Is that the concrete or the soil?",
+   "a": "Almost always the soil. The backfill around a foundation keeps settling for years, and a walk poured on it follows. The fix is to remove that panel, compact or replace the fill and pour again."
+  },
+  {
+   "q": "Can stamped concrete be used in front of an older house?",
+   "a": "It can, though a plain broom finish usually suits a Greek Revival front better. Stamped concrete also needs resealing to keep salt out. If you want stone underfoot, see the [Holliston walkway page](/holliston/walkways)."
+  },
+  {
+   "q": "Do you pour sidewalks in Sherborn?",
+   "a": "Yes. [Sherborn sidewalks](/sherborn/sidewalks) has its own page."
+  }
+ ],
+ "sources": "Styles and districts: Massachusetts Historical Commission (MACRIS) via MassGIS. Homes by age and units: Census ACS 2020-2024. Frost normals: NOAA RCC-ACIS 1991-2020. Utilities: MassGIS.",
+ "updated": "December 23, 2026"
+}

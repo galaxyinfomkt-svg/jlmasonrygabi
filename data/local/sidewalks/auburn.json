@@ -1,0 +1,48 @@
+{
+ "meta": "Concrete sidewalks in Auburn, MA: replacing 1950s and 1960s slabs, curing before a winter with 33 frozen days, and walks at apartment buildings.",
+ "answer": "Many concrete sidewalks in [Auburn](/auburn) date from the same years as the houses beside them, and the 1950s and 1960s alone built 30 percent of the town's homes. A slab poured then was often thin, unreinforced and cut with too few joints, so it cracks where it wants to. A new Auburn sidewalk is laid out so the cracks fall where we choose.",
+ "sections": [
+  {
+   "heading": "What a postwar slab looks like now",
+   "paragraphs": [
+    "The usual walk from that era is a few inches of concrete poured on whatever soil was left after the foundation was backfilled. With time the fill settles unevenly, a tree root lifts one panel, and the joint between two panels opens into a trip edge. The surface has also taken years of rock salt, so the top layer scales off and leaves exposed stone. Grinding a lifted edge can help one panel for a while; once several panels have tilted or the surface is scaling across the walk, full replacement on a new base is the honest answer."
+   ]
+  },
+  {
+   "heading": "Thickness, joints and base for 140 frost nights",
+   "paragraphs": [
+    "Auburn averages 140 frost nights a year, and each one can freeze water that sits in the base under a slab. So the old concrete and the soft soil under it come out, and a compacted gravel base goes in that drains instead of holding water. A walkway slab is poured at about 4 inches thick; where a car crosses it, such as a driveway apron, it goes to 6 inches with reinforcement. The mix is air-entrained, which gives the hardened concrete tiny voids where freezing water can expand without breaking the surface.",
+    "Control joints are tooled or cut at regular spacing, roughly as far apart as the walk is wide, so the slab cracks inside a joint instead of across a panel. The finish is a light broom texture across the direction of travel, for grip on wet or frosty mornings."
+   ]
+  },
+  {
+   "heading": "Curing before the cold arrives",
+   "paragraphs": [
+    "Fresh concrete has to gain strength before it freezes. With an average of 33 days a year that never rise above freezing and 6 nights at or below zero, a late-fall pour in Auburn needs blankets and a forecast watched closely, and a pour in the depth of winter is not worth the risk. Through its first winter, keep rock salt off the new slab and use sand for grip; salt drawn into young concrete is the main cause of early scaling."
+   ]
+  },
+  {
+   "heading": "Walks at the larger buildings",
+   "paragraphs": [
+    "Auburn has 622 homes in buildings of five or more units and 300 attached homes. Their walks see daily foot traffic, carts and the plow blade, and the work has to keep a door reachable while it goes on. Pouring in sections, one entrance at a time, keeps residents moving. The [sidewalk service page](/services/sidewalks) covers mix and finish in more detail."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can we put rock salt on a new concrete sidewalk?",
+   "a": "Not through the first winter. Use sand or a de-icer labeled safe for new concrete, and shovel early so snow does not pack into ice."
+  },
+  {
+   "q": "Who fixes the sidewalk along the street, us or the town?",
+   "a": "It depends on who owns that strip. Ask the town before planning work in the public way; a walk on your own land, from the street edge to your door, is yours to replace."
+  },
+  {
+   "q": "Do you pour sidewalks in Oxford too?",
+   "a": "Yes. [Oxford sidewalks](/oxford/sidewalks) has its own page, and our [Auburn walkway page](/auburn/walkways) covers stone and paver walks."
+  }
+ ],
+ "sources": "Homes by decade and building type: Census ACS 2020-2024 (B25034, B25024). Frost nights and freezing days: NOAA RCC-ACIS, PRISM grid, 1991-2020.",
+ "derived": {"30": "21+9"},
+ "updated": "December 23, 2026"
+}

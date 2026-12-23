@@ -1,0 +1,43 @@
+{
+ "meta": "Chimney repair in Dedham, where 68 percent of homes heat with gas: liners for gas exhaust, flues left idle by electric heat, Federal-era brick, 120 mph wind.",
+ "answer": "In Dedham, 68 percent of occupied homes are warmed by gas from the street main and only 13 percent by oil, so most working [chimneys](/services/chimneys) in Dedham now vent a gas appliance, whose exhaust is cool, wet and hard on clay tile laid for oil or wood. Others vent nothing at all once the boiler beneath them gives way to electric heat.",
+ "sections": [
+  {
+   "heading": "What gas does to an old flue",
+   "paragraphs": [
+    "Burning gas produces mostly water vapor, and the flue gas leaving a modern boiler or water heater is far less hot than oil smoke. Inside a tall, unlined or oversized flue it loses heat on the way up, condenses on the tile and wets the joints with mildly acidic water. The damage often shows outside first: white staining on the upper courses, joints that crumble under a fingernail and, in the attic, brick that looks damp in January.",
+    "The usual fix is a stainless liner matched to the appliance's output, installed to NFPA 211 and the residential code (R1001-R1003), plus a new crown and cap. Dedham's typical home dates to 1956, and houses of that era often pair a boiler flue with a fireplace flue in one stack. We inspect both, because a cracked tile between them lets exhaust drift into the wrong one."
+   ]
+  },
+  {
+   "heading": "When the boiler goes and the chimney stays",
+   "paragraphs": [
+    "Dedham has adopted the state's specialized energy code, in force from January 1, 2025, and 15 percent of occupied homes in town already heat with electricity. When an existing house trades its boiler for electric heat, the chimney loses its job but keeps all of its exposure to rain, wind and frost.",
+    "An unused stack should be capped against rain and animals, and its crown kept whole. If it will never vent again, it can come down to just under the roof deck and be roofed over, or stay capped and dry as a chase for future wiring or a later appliance. Leaving an open, unheated flue to fill with rain every storm is the one choice that invites damage."
+   ]
+  },
+  {
+   "heading": "Federal and Greek Revival stacks",
+   "paragraphs": [
+    "Dedham's inventory lists 67 Federal and 106 Greek Revival buildings, and 30 percent of the town's homes were built before 1940. Chimneys on those houses were laid in soft brick and lime mortar, and we repoint them with a lime-rich mix matched in color and joint profile, so the joint, not the brick, gives way when the stack moves.",
+    "Tall stacks on old roofs also catch the wind. The code puts Dedham's design wind at 120 mph, and a top course of loose brick is where most rebuilds begin."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a new gas furnace vent into our fireplace flue?",
+   "a": "Not into a fireplace flue that is still used for fires. Each gas appliance needs its own flue or a liner matched to it. Where the stack has only one usable flue, lining it for the appliance and deciding the fireplace's future go together."
+  },
+  {
+   "q": "Why does our chimney leak only in winter?",
+   "a": "Usually snow. Dedham's code puts the ground snow load at 40 psf, and snow drifts against the uphill side of a chimney, melts by day and works under the flashing. A small cricket behind the stack and new step flashing send that melt around the chimney instead of indoors."
+  },
+  {
+   "q": "Is Needham part of your chimney area too?",
+   "a": "Yes. [Needham](/needham/chimneys) is 4 miles from Dedham, and Dedham is 16 miles south of our Woburn shop. The [Dedham page](/dedham) covers our other masonry in town."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Energy code: Mass. DOER adoption list. Styles: MACRIS via MassGIS. Wind and snow: 780 CMR Table 301.2(2). Liners: NFPA 211.",
+ "updated": "December 23, 2026"
+}

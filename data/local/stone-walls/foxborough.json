@@ -1,0 +1,43 @@
+{
+ "meta": "Stone walls in Foxborough: old fieldstone lines beside newer houses, an inventory reaching back to 1680, relaying fallen stretches, and wet ground.",
+ "answer": "In Foxborough, 45 percent of homes were built in 1980 or later, yet the state inventory reaches back to 1680, so a newer lot can easily border a fieldstone wall far older than the house beside it. [Stone wall work](/services/stone-walls) in Foxborough is often about that kind of wall: rebuilding the stretch that has tumbled, extending it, or laying a new wall next to it that looks as if it belongs.",
+ "sections": [
+  {
+   "heading": "How an old field wall is built",
+   "paragraphs": [
+    "Most early walls here were laid dry, two faces of fieldstone with smaller stone packed into the middle, sometimes with a long through-stone tying both faces together. Nothing holds them but weight and friction. Over a century or two, frost, tree roots and the odd falling limb push stones out of line, and once a few face stones go, the core spills and the wall slumps.",
+    "The inventory lists 17 Foxborough properties dated before 1800 and 200 from the 1800s. A wall bordering one of those older places may be part of what makes it notable, and rebuilding it with its own stones in its own pattern keeps that intact."
+   ]
+  },
+  {
+   "heading": "Relaying the fallen stretch",
+   "paragraphs": [
+    "We take a failed section down to stones that are still sound and firmly bedded, sorting what comes off by size. Where the ground is soft, a shallow trench of crushed stone goes under the bottom course so water drains out from below. The largest stones go back in first, set long side into the wall, each one bridging a joint beneath it. Both faces lean slightly inward as they rise, through-stones go in at intervals, and the cap stones are chosen last for size and a flat top.",
+    "Where the wall needs to be longer, new stone is matched for color, shape and weathering to what is already there. Freshly quarried rock looks wrong beside a lichen-covered field wall for many years."
+   ]
+  },
+  {
+   "heading": "Wet ground along the wall line",
+   "paragraphs": [
+    "Foxborough averages 127 frost nights and about 3 nights a year at or below zero, and a wall that crosses low, wet ground takes the worst of it, since saturated soil heaves more than drained soil. Under the Wetlands Protection Act (M.G.L. c.131 s.40), work within 100 feet of a wetland or 200 feet of a perennial stream goes before the Conservation Commission, so we check that before the first stone comes down."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The wall sits on the line between our yard and the neighbor's. Who decides about repairs?",
+   "a": "The owners do, together. We can rebuild a boundary wall, but we do not settle where the line runs. If there is any doubt, a survey comes before the stones move, and both neighbors should agree on the plan in writing."
+  },
+  {
+   "q": "Can mortar be added to an old dry wall so it stops falling apart?",
+   "a": "It is rarely a good idea. A dry wall moves a little every winter; mortar packed into it cracks along those movements and holds water in the wall. Relaying the loose section dry, on a drained base, lasts longer and keeps the look."
+  },
+  {
+   "q": "Do you work on stone walls in Walpole?",
+   "a": "Yes. [Walpole](/walpole/stone-walls) is 5 miles from Foxborough, and Foxborough is 29 miles south of our Woburn shop. The [Foxborough page](/foxborough) has our other masonry there."
+  }
+ ],
+ "sources": "Inventory dates and counts: MACRIS via MassGIS. Share built 1980 or later: Census ACS 2020-2024 (B25034). Frost and zero nights: NOAA RCC-ACIS 1991-2020. Wetlands: M.G.L. c.131 s.40.",
+ "derived": {"45": "100-55"},
+ "updated": "December 23, 2026"
+}

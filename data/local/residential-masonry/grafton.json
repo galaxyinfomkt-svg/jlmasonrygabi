@@ -1,0 +1,42 @@
+{
+ "meta": "Brick, stone and foundation work on Grafton houses: 161 Greek Revival and 77 Federal records, Queen Anne porch piers, ranch stoops and attached homes.",
+ "answer": "Grafton's state inventory holds 1,310 properties, and after the ranch its most recorded styles are Greek Revival with 161 entries, Colonial Revival with 128 and Queen Anne with 89. [Residential masonry](/services/residential-masonry) in Grafton follows those houses: granite and fieldstone under the older ones, brick piers and porch steps on the Victorian ones, and concrete stoops and brick veneer on the mid-century ones.",
+ "sections": [
+  {
+   "heading": "Granite sills and fieldstone cellars",
+   "paragraphs": [
+    "The inventory counts 38 Grafton buildings dated before 1800, the oldest to 1664, and 77 recorded as Federal. Houses of that age and the Greek Revival houses that followed usually rest on fieldstone below ground and dressed granite where the foundation shows above it. The granite rarely fails. The joints between the stones do, and the usual signs are sand on the cellar floor, a soft joint that scrapes out with a key, or daylight visible between stones.",
+    "We rake out loose mortar and repoint with a lime-rich mix that stays softer than the stone, so moisture can still leave through the joints. A cement coat over the inside face looks tidy for a while, then traps water and lets go, taking joint material with it."
+   ]
+  },
+  {
+   "heading": "Porch piers on Queen Anne houses",
+   "paragraphs": [
+    "A Queen Anne porch often stands on brick piers rather than a continuous foundation. Each pier carries a point load, and a pier that settles a fraction of an inch shows up as a sagging porch floor or a column out of plumb. When a pier has moved, we shore the porch, take the pier down, pour a new footing to the 48-inch frost depth set by Massachusetts' residential code, and rebuild it in brick matched to the house. Steps on those porches are often granite, which can be lifted, reset level on a new base and reused."
+   ]
+  },
+  {
+   "heading": "Ranch stoops and attached homes",
+   "paragraphs": [
+    "Ranch is the style recorded most in Grafton, 185 times, and a ranch usually has a low front stoop of brick or concrete with one or two steps. Those stoops tend to drift away from the house, leaving a gap at the threshold that lets water under the door. A rebuilt stoop goes on a proper footing, tied neither to the foundation nor the framing, with a slight pitch away from the door.",
+    "Grafton also has 1,178 attached homes. On a townhouse row, front steps and veneer often belong to an association, so check who owns the masonry, and who approves its color, before work is scheduled."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our house is in the Fisherville Historic District. Does that limit repairs?",
+   "a": "Fisherville is on the National Register. The local historic district the state inventory lists for Grafton is the Grafton Common Historic District. If the house is on the Common, talk with the town before changing masonry visible from the street; elsewhere, matching the original brick and mortar is still the right call for an old house."
+  },
+  {
+   "q": "Should an old stone foundation be parged on the outside?",
+   "a": "Not with hard cement. If the face above grade needs protection, a lime-based render that breathes is the safer choice, along with fixing the grade and downspouts so less water reaches the wall to begin with."
+  },
+  {
+   "q": "Do you do house masonry in Westborough too?",
+   "a": "Yes. [Westborough](/westborough/residential-masonry) is 6 miles from Grafton, and Grafton is 33 miles southwest of our Woburn shop. The [Grafton page](/grafton) covers our other work in town."
+  }
+ ],
+ "sources": "Inventory counts, dates, styles and districts: Massachusetts Historical Commission MACRIS via MassGIS. Attached homes: Census ACS 2020-2024 (B25024). Frost depth: 780 CMR.",
+ "updated": "December 23, 2026"
+}

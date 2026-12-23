@@ -1,0 +1,48 @@
+{
+ "meta": "Retaining walls in Auburn, MA: drainage for 49 inches of yearly precipitation, buried oil lines, plow piles and timber walls from the 1970s and 1980s.",
+ "answer": "A retaining wall in [Auburn](/auburn) has to shed about 49 inches of rain and melted snow a year, and at a town centre 610 feet up, much of that water arrives as snowmelt over ground that is still frozen. When a wall here leans, the cause is usually water trapped behind it rather than a wall that was too thin.",
+ "sections": [
+  {
+   "heading": "Gravel behind the wall, an outlet that stays open",
+   "paragraphs": [
+    "Every wall we build holds soil with two things working together: the weight and interlock of the block or stone, and a drainage zone behind it. That zone is clean crushed stone, a foot or more deep behind the face, with a perforated pipe at the base wrapped in fabric so fine soil does not clog it. The pipe has to discharge somewhere lower, to daylight, and that is where Auburn winters cause trouble.",
+    "The town averages 33 days a year that never climb above freezing. An outlet that ends in a shady low spot freezes shut, the gravel behind the wall fills with meltwater, and the next frost pushes on the whole height of the wall at once. We run outlets to open, sunny ground with a steady fall, and keep the end of the pipe screened and clear of mulch."
+   ]
+  },
+  {
+   "heading": "Find the oil lines before digging into a bank",
+   "paragraphs": [
+    "Oil heats 3,805 Auburn homes, and on many lots a buried tank, a fill pipe or a supply line runs somewhere near the house. A new wall usually means cutting into a slope, and the cut is often right where those lines go. A call to Dig Safe at 811 marks utility gas, electric and water, but private lines such as an oil feed or an old abandoned tank are the owner's to locate. We ask about them at the estimate and plan the cut around them."
+   ]
+  },
+  {
+   "heading": "Replacing timber walls from the 1970s and 1980s",
+   "paragraphs": [
+    "Those two decades built 26 percent of Auburn's homes, and landscape timbers were a common way to terrace a lot then. Timber rots first at the bottom course, where it stays wet, so an old tie wall leans from the base. Replacing it with segmental block or stone means removing the rotted wood completely and the soil it has mixed into, then building on a compacted gravel base set below the frost line. Under the state building code, a wall taller than 4 feet from the bottom of its footing, or one holding up a driveway or other load, needs a permit and an engineered design."
+   ]
+  },
+  {
+   "heading": "Snow piled on top",
+   "paragraphs": [
+    "The code sets Auburn's ground snow load at 50 psf. That figure is for roofs, but it says how much snow this town gets. A wall at the edge of a driveway often ends up with the plow pile on top of it, and that weight was rarely part of its design. If the wall sits by the driveway, we set it back or size it for that load."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our railroad tie wall leans at the top. Can it be braced?",
+   "a": "Bracing buys little time once the bottom tie is soft. When the base has rotted, replacement is the sound choice, and the [retaining wall service page](/services/retaining-walls) explains how a new wall is built from the footing up."
+  },
+  {
+   "q": "Can the new wall be fieldstone instead of block?",
+   "a": "Yes. A dry-laid stone wall holds a low bank well if it is battered back into the slope and drained like any other wall. Taller walls are usually block, faced with stone if you want the look."
+  },
+  {
+   "q": "Do you build retaining walls in Leicester?",
+   "a": "Yes. See [Leicester retaining walls](/leicester/retaining-walls)."
+  }
+ ],
+ "sources": "Precipitation and freezing days: NOAA RCC-ACIS, PRISM 1991-2020. Heating fuel and decade built: Census ACS 2020-2024 (B25040, B25034). Ground snow load: 780 CMR Table 301.2(2).",
+ "derived": {"26": "14+12"},
+ "updated": "December 23, 2026"
+}

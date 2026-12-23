@@ -1,0 +1,43 @@
+{
+ "meta": "Concrete sidewalks in Ayer, MA: working around gas service lines and shutoff boxes, pouring in sections at rentals, and 31 days a year below freezing.",
+ "answer": "Gas heats 2,120 homes in [Ayer](/ayer), and on most of those lots the gas service runs from the street to the meter right under the front walk. Replacing a concrete sidewalk in Ayer starts with knowing what is buried beneath it, then pouring a slab that leaves every line, valve and shutoff reachable.",
+ "sections": [
+  {
+   "heading": "What lies under the walk",
+   "paragraphs": [
+    "A front walk is the shortest route from the street to the house, and utilities took the same route. The gas service, the water service and sometimes an old electric conduit can all sit a few feet down under the slab, and the water curb box, a small iron cap, may be set right in the concrete. Before any digging, a call to Dig Safe at 811 brings the utilities out to mark their lines. Breaking out old concrete is done with care over marked lines, and the new base is compacted by hand near them rather than with a heavy plate.",
+    "Any shutoff box in the walk gets reset flush with the new surface so it can still be opened. Burying one under fresh concrete creates a problem for the next person who needs to shut the water off."
+   ]
+  },
+  {
+   "heading": "Pouring for a long freeze",
+   "paragraphs": [
+    "Ayer averages 31 days a year that never rise above freezing and 136 frost nights. New concrete needs a run of mild days to cure before it meets its first freeze, so pours are planned for the warmer months, with insulated blankets ready for a cold night in spring or fall. The mix is air-entrained, the walk is about 4 inches thick on a drained gravel base, and control joints are cut at regular spacing. A slab that crosses a driveway is thickened to 6 inches.",
+    "Five nights a year at or below zero means salt and de-icer get used heavily. New concrete should get sand, not salt, through its first winter."
+   ]
+  },
+  {
+   "heading": "Rentals and larger buildings",
+   "paragraphs": [
+    "Thirty-one percent of Ayer homes are rented, and 675 are in buildings of five or more units. Tenants need a way in every day of the job. On those properties the walk is broken out and poured in sections, one door at a time, with a marked temporary route around the work, and each section is roped off until it can carry foot traffic. The [sidewalk service page](/services/sidewalks) explains the pour in more detail."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There is a gas line under our walk. Can it still be replaced?",
+   "a": "Yes. Once it is marked, the old slab is broken out carefully over it and the new base placed by hand near the line. The line itself stays untouched."
+  },
+  {
+   "q": "Our water shutoff is in the middle of the sidewalk. What happens to it?",
+   "a": "It is raised or lowered to sit flush with the new concrete and left accessible."
+  },
+  {
+   "q": "Do you pour sidewalks in Shirley?",
+   "a": "Yes. [Shirley sidewalks](/shirley/sidewalks) has its own page."
+  }
+ ],
+ "sources": "Heating fuel, tenure and building size: Census ACS 2020-2024 (B25040, B25003, B25024). Freezing days and frost nights: NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {"31": "100-69"},
+ "updated": "December 23, 2026"
+}

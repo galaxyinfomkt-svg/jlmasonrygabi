@@ -1,0 +1,47 @@
+{
+ "meta": "Stone walls in Arlington: resetting old fieldstone on a town record that reaches 1637, dry-laid or mortared on small lots, wetland buffers, district walls.",
+ "answer": "Arlington's oldest dated building on the state record goes back to 1637, and 15 inventoried buildings predate 1800, so some Arlington lots carry stone laid long before modern cement. A stone wall job in Arlington is often a repair: resetting fallen stones, rebuilding a bulged run, or adding a section that has to sit next to an old one without looking new.",
+ "sections": [
+  {
+   "heading": "Repairing an old run",
+   "paragraphs": [
+    "A dry-laid wall moves a little every winter; that flexibility is how it survives. When a section falls, take it down to stone that is still tight, sort what comes out by size, and relay it with long stones running into the wall and smaller ones packed behind the faces. Setting the stones back in a fresh bed of cement makes the repaired part rigid while the rest still flexes, and the seam between the two cracks.",
+    "If the wall was mortared from the start, find out what that mortar is. On early work it is usually lime, and the repair should be lime-rich as well, so the new joints give way before the old stone does."
+   ]
+  },
+  {
+   "heading": "New walls where space is tight",
+   "paragraphs": [
+    "Many Arlington walls are short runs along a front sidewalk or a side line. A dry wall needs a broad base that narrows toward the top, which takes room a narrow strip may not have. There a mortared wall on a concrete footing below frost can fit better, provided it has a way to shed water: weep gaps near the bottom and a cap that overhangs both faces. With about 48 inches of precipitation a year and at least 97 frost nights even in a mild one, water left inside a wall freezes over and over."
+   ]
+  },
+  {
+   "heading": "Low ground and wetland buffers",
+   "paragraphs": [
+    "Arlington's centre stands only 70 feet above sea level, and low ground is often close to wet ground. Under the Wetlands Protection Act, work within 100 feet of a wetland or 200 feet of a perennial stream goes before the local Conservation Commission, and building a wall counts as work. Check the town's resource maps before digging along a back line."
+   ]
+  },
+  {
+   "heading": "Walls on a district street",
+   "paragraphs": [
+    "A wall across the front of a lot in one of the seven local historic districts, such as Jason - Gray or Central Street, is a visible exterior feature. Rebuilding with the same stones on the same line is the simplest case to bring to the commission. Raising it, adding a cut cap or changing to split granite are design changes that need their review. The [stone walls service page](/services/stone-walls) compares the stone types."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a new section match our old fieldstone?",
+   "a": "Fieldstone matching depends on color, weathering and lichen as much as size. Stones from a part of the wall being removed, or from the yard, give the closest match; new fieldstone takes years to weather in."
+  },
+  {
+   "q": "A tree root has pushed our wall over. What can be done?",
+   "a": "Usually the wall is taken down around the root and rebuilt with a long bridging stone over it, or the line is shifted. Cutting a large root can harm the tree, so get an arborist's opinion first."
+  },
+  {
+   "q": "What if the wall holds back soil?",
+   "a": "Then it is a retaining wall, with drainage and footing needs of its own; see [Arlington retaining walls](/arlington/retaining-walls). Neighbouring [Lexington stone walls](/lexington/stone-walls) are covered too, and the [Arlington page](/arlington) lists all work in town."
+  }
+ ],
+ "sources": "Oldest dated building and pre-1800 records: MHC MACRIS via MassGIS. Precipitation and frost: NOAA PRISM 1991-2020. Elevation: USGS.",
+ "updated": "December 23, 2026"
+}

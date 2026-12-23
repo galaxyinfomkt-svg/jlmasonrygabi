@@ -1,0 +1,48 @@
+{
+ "meta": "Hardscape in Norfolk, MA: first layouts for houses from the 2010s, second ones for 1970s and 1980s yards, and old farm walls kept in the plan.",
+ "answer": "Norfolk built 16 percent of its homes in the 2010s, while the 1980s added 23 percent and the 1970s 17. Hardscape in [Norfolk](/norfolk) therefore splits in two: a first full layout for a yard that is still mostly lawn, and a second one for a yard whose original walk, steps and wall have worn out.",
+ "sections": [
+  {
+   "heading": "A first plan for a newer lot",
+   "paragraphs": [
+    "On a house finished in recent years, the builder usually left a graded yard, a short poured walk or none at all, and front steps sized to pass inspection rather than for daily use. That is the easiest moment to plan everything together: where the patio sits relative to the kitchen door, how the walk meets the driveway, whether a seat wall or a low wall can turn a slope into usable ground. Grades come first, then drainage, then materials, an order the [hardscape service page](/services/hardscape) explains in full.",
+    "Few owners build it all in one season. A plan drawn as a whole lets the patio go in first and the walls and paths follow, without tearing up finished work."
+   ]
+  },
+  {
+   "heading": "The second layout, forty years on",
+   "paragraphs": [
+    "Yards from the 1970s and 1980s show their age in predictable places: a railroad-tie wall gone soft, a concrete stoop pulling away from the house, a walk that was never wide enough. Patching each piece keeps the old layout and its old mistakes. A better start is how the family uses the yard now. Often the original patio was too small and in the wrong corner, and the right answer is to move it toward the sun or the view and let the paths and walls follow."
+   ]
+  },
+  {
+   "heading": "Stone the farms left",
+   "paragraphs": [
+    "Norfolk's state inventory records 319 properties, and 65 of them are dated before 1800, the oldest to 1680. On many lots that history survives as fieldstone walls along an old boundary or the edge of a former field. A good layout uses them: a patio edge lined up with the old wall, stone from a fallen section reused in a seat wall, a gap rebuilt as the opening for a path. Moving a wall that runs along a property line is a conversation with the neighbour before it is a masonry job."
+   ]
+  },
+  {
+   "heading": "Water, frost and the wetland rule",
+   "paragraphs": [
+    "The centre averages 49 inches of precipitation and 134 frost nights, anywhere from 118 to 155 depending on the winter, with about 23 days that stay below freezing. Roofs, patios and walks all shed that water somewhere, and the plan has to say where: a swale, a dry well, a pipe to daylight. If any part of the work lies within 100 feet of a wetland, the Wetlands Protection Act places it under the local Conservation Commission, so that is checked before the layout is final."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a new plan keep our existing patio?",
+   "a": "If its base is sound and it drains away from the house, yes. The surface can be cleaned and reset and the new walls and paths matched to it. If it has settled toward the foundation, it is rebuilt."
+  },
+  {
+   "q": "We have an oil fill and a propane tank outside. Does that change the layout?",
+   "a": "It does. The fill pipe and the tank both need a clear, firm path for the delivery driver and hose, and a propane tank needs open space around it. Both are drawn into the plan so a wall or planter never blocks them."
+  },
+  {
+   "q": "Do you also build retaining walls, and work in nearby towns?",
+   "a": "Yes. [Retaining walls in Norfolk](/norfolk/retaining-walls) are covered separately, and layouts a few miles southwest are on [hardscape in Franklin](/franklin/hardscape)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 year built (B25034). MACRIS inventory via MassGIS, dated records. NOAA RCC-ACIS 1991-2020 normals. Wetlands Protection Act, M.G.L. c.131 s.40.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

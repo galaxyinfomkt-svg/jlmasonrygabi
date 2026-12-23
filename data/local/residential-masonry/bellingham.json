@@ -1,0 +1,47 @@
+{
+ "meta": "Residential masonry in Bellingham: brick veneer on 1973-era split-levels, townhouse rows with shared stoops, and lime work on houses dating back to 1702.",
+ "answer": "The typical house in [Bellingham](/bellingham) was built in 1973, and 62 percent of the housing went up before 1980, so most residential masonry here is brick or block from the split-level and raised-ranch years, now old enough to need real repair. A much smaller group is far older: the state inventory lists 15 Bellingham buildings dated before 1800, the earliest from 1702.",
+ "sections": [
+  {
+   "heading": "Brick fronts on split-levels and raised ranches",
+   "paragraphs": [
+    "Many houses of that period wear brick on the lower story only, with siding above. That brick is a single veneer tied to the wood frame with metal ties, with an air space behind it and weep openings at the bottom course. When the weeps are mortared shut or buried by a raised flower bed, water stays behind the brick, the ties rust and the lower courses spall.",
+    "Repair starts by opening the weeps and pulling the soil down below them, then replacing face-damaged brick with a matched unit and repointing. Where the veneer bulges or a corner has cracked in a stair-step line, we take the section down, check the ties and the flashing at the foundation, and relay it. Brick sills laid on edge under the windows are a frequent leak on these houses; a cracked sill is rebuilt with a pitch and a drip."
+   ]
+  },
+  {
+   "heading": "Townhouses and attached rows",
+   "paragraphs": [
+    "The census counts 557 attached single-family homes in town beside 4,946 detached ones. In an attached row, the front stoops, the brick at the party line and the foundation wall are often common property of a condominium association. A repair that stops at one unit's line can leave a visible seam in mortar color, so the association should approve one mix and one joint profile for the whole row. We match it to the cleanest original section, not to the most weathered one."
+   ]
+  },
+  {
+   "heading": "The Federal and Greek Revival houses",
+   "paragraphs": [
+    "Greek Revival, with 17 records, and Federal, with 11, are among the styles the inventory lists most often here. Houses of that age usually stand on fieldstone or split granite laid in lime mortar, and their brick chimney bases and hearths are soft. They get lime-rich mortar, never a hard Portland mix, so the joint wears instead of the brick or stone. Old joints are raked out by hand rather than with a grinder that widens them."
+   ]
+  },
+  {
+   "heading": "Water at the foundation line",
+   "paragraphs": [
+    "Bellingham gets 50 inches of precipitation a year and 3 nights at or below zero. Gutters that spill at the corners and soil sloped toward the wall do more harm to house masonry than age does, so most repairs include re-grading the soil away and extending the downspouts. The [residential masonry page](/services/residential-masonry) explains veneer, foundations and stoops in more depth."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why does the brick at the bottom of our house flake?",
+   "a": "Usually water trapped behind it, or salt from snow piled against it. Freezing water pops the face off. Fix the water path first, then replace the damaged units."
+  },
+  {
+   "q": "Can one unit's stoop be rebuilt in a townhouse row?",
+   "a": "Yes, once the association approves the work. The brick, mortar color and joint are matched to the rest of the row so it does not stand out."
+  },
+  {
+   "q": "Do you work in Bellingham?",
+   "a": "Yes, 32 miles southwest of Woburn. See the [Bellingham page](/bellingham) and [residential masonry in Medway](/medway/residential-masonry), 6 miles northeast."
+  }
+ ],
+ "sources": "Year built and units in structure: ACS 2020-2024 (B25035, B25024). Styles and dates: MACRIS via MassGIS. Precipitation and cold nights: NOAA PRISM 1991-2020.",
+ "updated": "December 23, 2026"
+}

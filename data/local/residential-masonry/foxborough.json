@@ -1,0 +1,43 @@
+{
+ "meta": "Foundations, stoops and brick on Foxborough houses: Greek Revival stone foundations, 1950s block walls, 1960s and 1970s stoops, brick veneer.",
+ "answer": "Foxborough's state inventory records 308 properties, the oldest dated 1680, and Greek Revival is the style it lists most, 49 times, yet only 15 percent of the town's homes were built before 1940. [Residential masonry](/services/residential-masonry) in Foxborough therefore covers two very different houses: the older frame house sitting on stone, and the postwar house on block or poured concrete with a brick stoop at the door.",
+ "sections": [
+  {
+   "heading": "Stone under a Greek Revival house",
+   "paragraphs": [
+    "A house of the 1800s in Foxborough usually stands on a foundation of fieldstone or split granite, sometimes laid dry below grade and pointed with lime mortar above it. Those walls were built to breathe. Moisture passes through the joints and dries out on the inside, which is why a cellar like that smells damp but stands for a very long time. The repair that keeps it standing is repointing with a soft, lime-rich mortar and fixing the grade outside so water runs away from the wall.",
+    "The repair that hurts it is a coat of hard cement parging over the outside face. It traps water in the stone, the water freezes, and the parging comes off in sheets with pieces of the joint behind it."
+   ]
+  },
+  {
+   "heading": "Block foundations from the 1950s",
+   "paragraphs": [
+    "Some 15 percent of Foxborough homes were built in the 1950s, many of them on concrete block. A block wall shows its problems in the joints. A stepped crack that follows the mortar usually means a corner has settled, and it is repointed and watched. A long horizontal crack partway up the wall, or a wall that bows inward, means soil pressure, and that calls for an engineer before any masonry is touched.",
+    "Most of the water in a block cellar comes from the roof. Downspouts that dump at the foundation and a grade that slopes toward the house will defeat any patch on the inside."
+   ]
+  },
+  {
+   "heading": "Stoops from the 1960s and 1970s",
+   "paragraphs": [
+    "Another 24 percent of homes date from the 1960s and 1970s, and the front stoop of that era is often brick on a concrete slab that was never carried below frost. The slab tips away from the house, the brick treads loosen, and the top step opens a gap at the threshold. Massachusetts' residential code sets a 48-inch frost depth for footings, so a rebuilt stoop goes on footings at that depth, with treads of granite or solid brick pitched slightly outward to shed water."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our house is in the Baker Street Local Historic District. What should we know?",
+   "a": "Baker Street is the local historic district the state inventory lists for Foxborough. Before changing masonry that can be seen from the street, such as steps, a foundation face or a chimney, talk with the town's historic district commission, and plan to match the existing brick, stone and joint color."
+  },
+  {
+   "q": "Can brick veneer be added to a 1970s house?",
+   "a": "Often, yes. Veneer needs something to sit on, either a ledge in the foundation or a new footing along the wall, plus metal ties into the framing, a drainage space behind the brick and weep openings at the bottom. Without those it traps water against the sheathing."
+  },
+  {
+   "q": "Do you do house masonry in Sharon as well?",
+   "a": "Yes. [Sharon](/sharon/residential-masonry) is 5 miles from Foxborough, and Foxborough sits 29 miles south of our Woburn shop. The [Foxborough page](/foxborough) covers our other work in town."
+  }
+ ],
+ "sources": "Inventory, oldest date, styles and district: MACRIS via MassGIS. Decades of construction: Census ACS 2020-2024 (B25034). Frost depth: 780 CMR.",
+ "derived": {"24": "12+12"},
+ "updated": "December 23, 2026"
+}

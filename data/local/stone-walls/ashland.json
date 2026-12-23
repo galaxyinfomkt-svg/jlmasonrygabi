@@ -1,0 +1,46 @@
+{
+ "meta": "Stone walls in Ashland: repairing fieldstone on older lots, new walls that read as old on newer ones, wetland buffers, and mortared walls below frost.",
+ "answer": "Ashland has 15 buildings on the state inventory dated before 1800 and 109 from the 1800s, so its older lots can still have fieldstone walls along a road or an old field edge. Most Ashland homes, though, are recent, which means many stone wall requests here are for new walls meant to look as if they had always been there.",
+ "sections": [
+  {
+   "heading": "Old fieldstone, repaired the old way",
+   "paragraphs": [
+    "A wall of that age was usually built dry, from stone cleared off the land, with a rubble core and the larger pieces on the faces. It slumps where frost has heaved the bottom course or where roots have pushed between stones. The repair is to dismantle the bad section down to firm ground, use the largest stones as the new base, and rebuild the faces with each stone touching its neighbours and tipped slightly inward. Mortaring loose stones where they lie only moves the failure further along the wall."
+   ]
+  },
+  {
+   "heading": "New walls that read as old",
+   "paragraphs": [
+    "On a house from the 1990s or 2000s, a stone wall often frames the front lawn or lines the drive. Reclaimed fieldstone, weathered and irregular, gives the old-wall look; split granite or quarried wall stone looks crisper and more formal. A dry wall needs no footing, only a trench of compacted stone under it. A mortared wall is rigid and needs a concrete footing below frost, or it cracks in a winter like Ashland's hardest, with 158 frost nights."
+   ]
+  },
+  {
+   "heading": "Walls near wet ground",
+   "paragraphs": [
+    "Ashland lots that back onto a brook or a marsh need a check before any wall goes in. Under the Wetlands Protection Act, digging within 100 feet of a wetland or 200 feet of a perennial stream comes under the local Conservation Commission. A wall along a back property line is the usual case. The [stone walls service page](/services/stone-walls) explains dry-laid and mortared construction in detail."
+   ]
+  },
+  {
+   "heading": "No district review, still worth care",
+   "paragraphs": [
+    "The state inventory shows no local or National Register historic districts in Ashland, so a stone wall does not go before a commission. That leaves the decision with the owner. A run of fieldstone beside one of the 70 inventoried buildings from the first half of the 1900s is part of what makes such a lot look settled, and it is usually worth resetting before replacing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can stones from our own yard go into a new wall?",
+   "a": "Often, if there are enough of them and they are sound. Mixed sizes suit a dry wall; a mortared wall with a flat cap needs some larger flat stones brought in."
+  },
+  {
+   "q": "How tall can a freestanding stone wall be?",
+   "a": "A dry garden or boundary wall usually stays around waist height to stay stable. Taller freestanding walls should be mortared on a footing. If the wall holds back soil, it is a retaining wall instead; see [Ashland retaining walls](/ashland/retaining-walls)."
+  },
+  {
+   "q": "The plow keeps knocking stones off our roadside wall. What helps?",
+   "a": "Set the wall back from the pavement if the lot line allows, and put the heaviest stones in the lower courses on the road side. The [Ashland page](/ashland) lists other masonry in town, and [Holliston stone walls](/holliston/stone-walls) covers the neighbouring town."
+  }
+ ],
+ "sources": "Inventoried buildings by date: MHC MACRIS via MassGIS. Frost range: NOAA PRISM 1991-2020. Wetlands rule: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

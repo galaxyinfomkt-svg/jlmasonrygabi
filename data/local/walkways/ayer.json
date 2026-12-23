@@ -1,0 +1,48 @@
+{
+ "meta": "Walkways in Ayer, MA: matching the walk to Craftsman and Colonial Revival porches, replacing 1970s and 1980s concrete, and rain on frozen ground.",
+ "answer": "A good walkway in [Ayer](/ayer) starts at the porch steps and works back to the street. Colonial Revival is the style the inventory records most here, with 62 houses, and Craftsman houses add 13 more, so many Ayer walks lead to a wide porch with its own masonry that the new path has to meet cleanly.",
+ "sections": [
+  {
+   "heading": "Meeting the porch",
+   "paragraphs": [
+    "The joint between walk and steps is where most front walks look wrong. On a Colonial Revival house with granite or brick steps, the walk is laid square to the bottom tread and at the same height as the landing in front of it, in brick or bluestone that suits the steps. A Craftsman porch is broader and lower, often with heavy piers, and a wider walk with a plain border reads better than a narrow ribbon. If the steps themselves have settled or cracked, they are rebuilt first, since the walk takes its height from them.",
+    "Brick laid on sand looks right on these houses and can be lifted and reset later. Mortared brick on a concrete slab looks tighter but cracks along the slab's lines when frost moves it."
+   ]
+  },
+  {
+   "heading": "Concrete and asphalt from the 1970s and 1980s",
+   "paragraphs": [
+    "Those decades built 23 percent of Ayer's homes, and many came with a concrete or asphalt walk from the driveway. Asphalt walks crumble at the edges and grow weeds through the cracks; concrete ones heave at the joints. Neither can be topped with stone successfully. Both come out, the base is rebuilt with compacted gravel, and the new walk is laid in pavers, bluestone or a fresh concrete pour, whichever suits the house and the budget."
+   ]
+  },
+  {
+   "heading": "Rain on frozen ground",
+   "paragraphs": [
+    "Ayer's centre sits at 236 feet and takes about 47 inches of precipitation a year. When winter rain falls on frozen soil, the water cannot soak in, so it runs across the surface and, if a walk sits low, settles on it and freezes overnight. Ayer averages 31 days that never climb above freezing and 5 nights at or below zero, so a walk should sit slightly above the lawn on both sides, pitch to one side, and never collect the outflow of a downspout. Where a gutter must empty near the walk, a buried pipe can carry the water past it to the lawn."
+   ]
+  },
+  {
+   "heading": "Attached homes",
+   "paragraphs": [
+    "Ayer counts 405 attached homes. Their walks are often common property, so the association decides material and timing. The [walkway service page](/services/walkways) explains the base layers in more detail."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can our old asphalt walk be covered with pavers?",
+   "a": "Not well. Asphalt flexes and holds water. It should be removed and replaced with a compacted gravel base before pavers go down."
+  },
+  {
+   "q": "Should the walk be brick or bluestone on a Colonial Revival house?",
+   "a": "Either fits. Match the steps and any existing brick on the house; bluestone suits granite steps, brick suits brick ones."
+  },
+  {
+   "q": "Do you build walkways in Westford?",
+   "a": "Yes. See [Westford walkways](/westford/walkways)."
+  }
+ ],
+ "sources": "Styles recorded: MACRIS via MassGIS. Decade shares and building types: Census ACS 2020-2024 (B25034, B25024). Precipitation and freezing days: NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {"23": "12+11"},
+ "updated": "December 23, 2026"
+}

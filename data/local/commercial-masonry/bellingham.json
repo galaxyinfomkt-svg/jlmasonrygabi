@@ -1,0 +1,48 @@
+{
+ "meta": "Commercial masonry in Bellingham, MA: apartment and condominium work, utility mark-outs with two electric and two gas providers, and parapets in high wind.",
+ "answer": "The commercial side of masonry in [Bellingham](/bellingham) includes a sizable stock of shared housing: 635 homes in buildings of five or more units and 557 attached homes, many run by associations or landlords. Add a town served by two electric companies and two gas companies, and planning the dig is as much a part of the job as laying block.",
+ "sections": [
+  {
+   "heading": "Associations and apartment owners",
+   "paragraphs": [
+    "For a condominium association, masonry usually means common elements: entry steps and landings, the retaining wall at the parking edge, the dumpster enclosure, brick or block piers under decks and the walks between buildings. The board approves the scope, and the work is scheduled around residents. For an apartment owner, and about 21 percent of Bellingham homes are renter-occupied, the priority is keeping every entrance usable. In both cases we phase the job building by building, keep a marked route open to each door and leave work areas fenced at the end of each day.",
+    "A written scope with each repair located on a site plan helps a board compare bids and plan reserves."
+   ]
+  },
+  {
+   "heading": "Marking a site with several utilities",
+   "paragraphs": [
+    "Electric service in Bellingham comes from both Eversource and National Grid, and gas from both Eversource and Liberty Utilities, depending on the location. A call to Dig Safe at 811 notifies the member utilities, but on a commercial site many lines are private: parking lot lighting, irrigation, site drainage and the feed to a sign or a gate. Those are located from the owner's plans or by a private locating service before excavation for a footing or a wall."
+   ]
+  },
+  {
+   "heading": "Copings, parapets and the wind figure",
+   "paragraphs": [
+    "Bellingham's design wind speed is 121 mph and its flat-roof snow load is 35 psf. Parapet walls and copings on low commercial roofs take both: wind drives rain into the joints of the coping, and snow piled against the parapet holds water there as it melts. Copings are set with through-wall flashing beneath them, joints are sealed or pointed with the right mortar, and the inside face of the parapet is kept dry so freeze cycles do not break it apart. Bellingham's 23 days a year that never thaw make that water management the difference between a parapet that lasts and one that sheds brick."
+   ]
+  },
+  {
+   "heading": "Historic review",
+   "paragraphs": [
+    "The state inventory records 124 Bellingham properties, the oldest from 1702, but lists no local historic district in town. Masonry on older commercial buildings still deserves a matching mortar and brick. The [commercial masonry service page](/services/commercial-masonry) covers storefronts and multi-family work."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can residents keep using the entry while the steps are rebuilt?",
+   "a": "Where a building has a second entrance, we close one at a time. Where it has only one, a temporary ramp or stair keeps it usable."
+  },
+  {
+   "q": "Does our older building need a historic commission review?",
+   "a": "The state inventory lists no local historic district in Bellingham, but ask the town about any building permit the work needs."
+  },
+  {
+   "q": "Do you take commercial work in Milford?",
+   "a": "Yes. See [Milford commercial masonry](/milford/commercial-masonry)."
+  }
+ ],
+ "sources": "Building types and tenure: Census ACS 2020-2024 (B25024, B25003). Utility providers: MassGIS layers. Wind and snow: 780 CMR Table 301.2(2). Inventory: MACRIS via MassGIS.",
+ "derived": {"21": "100-79"},
+ "updated": "December 23, 2026"
+}

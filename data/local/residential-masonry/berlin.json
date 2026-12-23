@@ -1,0 +1,48 @@
+{
+ "meta": "Residential masonry in Berlin: lime work on Federal and Greek Revival farmhouses from 1740 on, and veneer, parging and stoops on post-1990 houses.",
+ "answer": "Houses in [Berlin](/berlin) fall into two very different groups for a mason. The state inventory records 42 Greek Revival and 40 Federal buildings, 21 of them dated before 1800, while the typical home in town was built in 1992. The repairs, the mortar and even the questions owners ask are different for each group.",
+ "sections": [
+  {
+   "heading": "Farmhouses on granite and fieldstone",
+   "paragraphs": [
+    "The early houses stand on fieldstone and split granite, laid dry or with a little mortar, with brick only in the chimney, the hearths and sometimes part of the cellar. Their mortar was lime and sand. Repairs follow that: loose stones are reset, voids are packed, and joints are pointed with lime-rich mortar that is softer than the stone around it.",
+    "A cement patch on these walls traps water behind it and breaks the stone at its edges. A cellar wall that weeps after rain is usually a drainage problem outside, so the grading and the gutters are corrected before any mortar work begins."
+   ]
+  },
+  {
+   "heading": "Hearths for the wood-burning homes",
+   "paragraphs": [
+    "Most Berlin homes heat with oil, 674 of them, but 36 burn wood. A stove set on an old hearth needs the hearth and the floor below it checked: cracked hearth brick, or a thin slab resting on wood framing, is rebuilt to give the stove the clearance and support it needs. Firebox walls get firebrick laid in refractory mortar, never ordinary brick."
+   ]
+  },
+  {
+   "heading": "Stone veneer and stoops on newer houses",
+   "paragraphs": [
+    "On houses from the 1990s onward, the masonry is usually a poured foundation with parging, a veneer of natural or manufactured stone across the front, and a stoop or steps at the entry. Veneer problems here are almost always water details: no flashing above a window head, no weep screed at the bottom, or stone run down into the soil or onto a deck ledger.",
+    "The cure is to remove the courses at the problem line, add the missing flashing or screed and reset the stone. Parging that peels off a foundation is ground back to sound concrete and reapplied over a bonding coat, with the soil kept below its bottom edge."
+   ]
+  },
+  {
+   "heading": "Shared walls and shared stoops",
+   "paragraphs": [
+    "Berlin counts 163 homes in two-family buildings and 300 attached units. Where a foundation or a front stoop is shared, both owners agree on the work and the color match first. More on foundations, veneer and stoops is on the [residential masonry page](/services/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is manufactured stone veneer a problem?",
+   "a": "Not in itself. Most failures come from missing flashing or the stone touching soil, and those are fixed without redoing the whole wall."
+  },
+  {
+   "q": "Can old brick in a farmhouse chimney base be matched?",
+   "a": "Usually, with reclaimed brick and a lime mortar tinted to the original color."
+  },
+  {
+   "q": "Do you serve Berlin?",
+   "a": "Yes, 26 miles west of Woburn. See the [Berlin page](/berlin), [Berlin patios](/berlin/patios), or [residential masonry in Clinton](/clinton/residential-masonry), 3 miles northwest."
+  }
+ ],
+ "sources": "Styles, pre-1800 count and oldest date: MACRIS via MassGIS. Typical year built and units: ACS 2020-2024 (B25035, B25024). Fuel: ACS (B25040).",
+ "updated": "December 23, 2026"
+}

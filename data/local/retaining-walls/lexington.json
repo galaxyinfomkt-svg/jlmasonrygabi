@@ -1,0 +1,48 @@
+{
+ "meta": "Retaining walls in Lexington, MA: walls beside split-levels and raised ranches, mid-century districts, new-home regrading, drainage, permit height.",
+ "answer": "The state inventory records 219 Split-Level and Raised Ranch houses in [Lexington](/lexington), a type designed to sit into a slope, with one level partly below grade. Those houses created many of Lexington's retaining walls: the wall beside a sunken driveway, the wall that holds the yard behind a walk-out level, and the low wall that squares off a front lawn.",
+ "sections": [
+  {
+   "heading": "Walls built with the split-level",
+   "paragraphs": [
+    "When these houses went up, mostly in the 1950s and 1960s, decades that together built 31 percent of the town's present homes, the walls beside them were often poured concrete, mortared fieldstone or concrete block with little drainage behind. Sixty winters later, the usual faults are a wall leaning out at the top, a crack that widens every spring, and water seeping through the face after every storm. All three point to the same cause: water building up behind a wall that was never given a way to let it out.",
+    "Repair depends on how far the wall has moved. A wall that is plumb but weeping may need drainage added behind it. A wall leaning or cracked through needs to be rebuilt, with a compacted stone footing, clean crushed stone backfill and a perforated drain at the base that daylights or ties into a dry well."
+   ]
+  },
+  {
+   "heading": "Mid-century districts and older ground",
+   "paragraphs": [
+    "Two of Lexington's National Register districts, Six Moon Hill and Peacock Farm, are mid-century neighborhoods where houses and landscape were designed together, so a wall there should keep the original lines and materials as closely as possible. At the other end of the record, the inventory dates the oldest Lexington property to 1636 and lists 51 from before 1800; on those lots an old fieldstone wall may be part of the property's history and is often better rebuilt in the same dry-laid manner than replaced with block."
+   ]
+  },
+  {
+   "heading": "New houses, new grades",
+   "paragraphs": [
+    "The 2010s and the early 2020s built 13 percent of Lexington's homes. New construction on an established lot often means cut and fill around the house, and new walls to hold it. Walls taller than four feet, measured from the bottom of the footing, or walls holding up a driveway or structure, need a building permit and usually an engineered design under 780 CMR."
+   ]
+  },
+  {
+   "heading": "Water first",
+   "paragraphs": [
+    "Lexington receives around 48 inches of precipitation a year in the NOAA normals. Every wall we build is planned for that water: where it enters behind the wall, how it drains through the backfill and where it leaves. The [retaining wall service page](/services/retaining-walls) explains block, stone and drainage choices in detail."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our wall by the driveway leans outward. Can it be pushed back?",
+   "a": "Rarely for long. Once a wall has rotated, the soil behind it has moved too. Rebuilding with proper drainage and a wider base is the lasting fix."
+  },
+  {
+   "q": "Can a retaining wall also give us a flat patio area?",
+   "a": "Yes, that is a common reason to build one. The [Lexington patio page](/lexington/patios) covers what goes on top."
+  },
+  {
+   "q": "Do you build retaining walls in Bedford?",
+   "a": "Yes. [Bedford retaining walls](/bedford/retaining-walls) has its own page."
+  }
+ ],
+ "sources": "Styles, districts, oldest dated property: MACRIS via MassGIS. Homes by decade: Census ACS 2020-2024 (B25034). Precipitation: NOAA RCC-ACIS 1991-2020. Permit rule: 780 CMR.",
+ "derived": {"31": "17+14", "13": "10+3"},
+ "updated": "December 23, 2026"
+}

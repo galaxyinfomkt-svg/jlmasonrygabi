@@ -1,0 +1,47 @@
+{
+ "meta": "Residential masonry in Littleton, MA: block foundations and stoops on 1950s homes, fieldstone under 18th-century houses, brick on Colonial Revival fronts.",
+ "answer": "About 39 percent of [Littleton](/littleton) homes were built before 1960, and the 1950s alone account for 16 percent, matching the share from before 1940. Littleton house masonry therefore comes in two kinds: block foundations and concrete stoops from the postwar years, and fieldstone and old brick under the town's oldest houses, some dated before 1800.",
+ "sections": [
+  {
+   "heading": "The 1950s foundation and stoop",
+   "paragraphs": [
+    "A house of the 1950s typically sits on a concrete block foundation, often with a poured stoop or brick steps at the front door. Seventy years on, the common complaints are a horizontal crack along one block wall, a damp basement corner, efflorescence on the inside face, and front steps that have pulled away from the house or tilted toward it.",
+    "A horizontal crack in block deserves attention, because it usually means soil pressure is pushing the wall inward. We measure how far the wall has bowed and whether it is still moving. Small, stable cracks can be repointed and the outside grading corrected; walls that have moved need reinforcement or rebuilding, and that may call for an engineer's opinion. A stoop that has separated from the house is usually rebuilt on a new footing at the 48-inch frost depth the state code requires, so it stops riding up and down with the frost."
+   ]
+  },
+  {
+   "heading": "Stone and brick under the older houses",
+   "paragraphs": [
+    "The state inventory dates the oldest Littleton property to 1676 and lists 43 from before 1800. Houses of that age usually stand on fieldstone foundations, sometimes with brick above grade, laid in lime mortar that is softer than the stone. Repairs keep that softness. Joints are cleaned out by hand and repointed with a lime-rich mortar, loose stones are reset, and gaps are packed rather than filled with cement, which would hold water against the old stone."
+   ]
+  },
+  {
+   "heading": "Colonial Revival and Greek Revival fronts",
+   "paragraphs": [
+    "Colonial Revival is the most recorded style in Littleton's inventory, with 43 entries, followed by Victorian Eclectic, Greek Revival and Federal. On these houses the brick work most often seen is a front stoop, a foundation skirt with brick facing, and the chimney. Matching the brick and the joint profile is what makes a repair disappear. Where a brick face has spalled, we replace individual units with salvaged or color-matched brick rather than coat the wall."
+   ]
+  },
+  {
+   "heading": "When the chimney is part of the job",
+   "paragraphs": [
+    "Oil still heats 1,184 Littleton homes, so many houses have a working flue in the same masonry mass as the foundation. If the chimney needs attention too, the [Littleton chimney page](/littleton/chimneys) explains the flue side. The [residential masonry service page](/services/residential-masonry) covers foundations, veneer and repointing in general."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water comes into one corner of our 1950s basement. Is it the foundation?",
+   "a": "Often it is the grade and gutters. If soil slopes toward the wall or a downspout empties beside it, the block will pass water. Correcting that comes before any repair to the wall itself."
+  },
+  {
+   "q": "Can a crumbling fieldstone foundation be saved?",
+   "a": "In most cases. Fieldstone foundations are repaired section by section with lime mortar, and only stones that have moved are reset."
+  },
+  {
+   "q": "Do you do residential masonry in Westford?",
+   "a": "Yes. [Westford residential masonry](/westford/residential-masonry) has its own page."
+  }
+ ],
+ "sources": "Homes by decade: Census ACS 2020-2024 (B25034). Heating fuel: ACS (B25040). Styles and dates: Massachusetts Historical Commission (MACRIS) via MassGIS. Frost depth: 780 CMR.",
+ "updated": "December 23, 2026"
+}

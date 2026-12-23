@@ -1,0 +1,47 @@
+{
+ "meta": "Custom stonework in Beverly: outdoor kitchens and fire features built for salt air and wind, and gate posts matched to Queen Anne and Federal houses.",
+ "answer": "A custom project in [Beverly](/beverly) is built 2 miles from the ocean, at 29 feet above sea level, where salt air and wind work on stone, metal and mortar all year. Winters are gentler here, 107 frost nights on average, so the deciding questions are corrosion, wind and fitting in with the city's older houses.",
+ "sections": [
+  {
+   "heading": "Kitchens that face the sea air",
+   "paragraphs": [
+    "An outdoor kitchen near the coast needs materials that tolerate chloride. Granite counters and caps hold up well; soft limestone and some sandstones pit and stain. Doors, grill inserts and fasteners should be a marine grade of stainless, since ordinary stainless shows rust spots near salt water.",
+    "The block core of the island is faced with stone or stucco, and the counter overhangs so rain and spray drip off instead of running into the joints. Half of Beverly's homes are on gas, so a grill or side burner can often be tied to the house line by a gas fitter, with vents set low in the island base."
+   ]
+  },
+  {
+   "heading": "Fire features in the wind",
+   "paragraphs": [
+    "The code designs Beverly for 119 mph winds, and on an open lot an ordinary breeze is enough to push flame and smoke sideways. A gas fire table needs a glass wind guard and a burner placed out of the gusts. A wood fireplace needs a chimney tall enough to draw and a firebox that faces away from the prevailing wind on that lot. A freestanding fireplace stack is reinforced inside and set on a wide footing."
+   ]
+  },
+  {
+   "heading": "Posts, piers and gates for old houses",
+   "paragraphs": [
+    "Queen Anne is the second most recorded style in Beverly's inventory, with 107 buildings, followed by Greek Revival, Colonial, Federal and Italianate. Each suggests its own gate post. Granite posts with a simple chamfer suit a Federal or Greek Revival front. A Queen Anne or Italianate house can carry a brick pier with a corbeled cap and a lantern on top. We draw the pier to the house's own proportions and set a conduit for the light in its core."
+   ]
+  },
+  {
+   "heading": "Mild frost, still frost",
+   "paragraphs": [
+    "Frost nights here range from 74 in a soft winter to 126 in a hard one, and only 2 nights a year reach zero. That is easier on stone, but a footing still goes below frost and caps are sealed where salt and water collect. See the [custom projects page](/services/custom-projects) for how islands and piers are built."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a pizza oven work near the coast?",
+   "a": "Yes. The dome is refractory inside, but outside it needs a weather shell and a cap or roof that keeps spray and rain off the insulation."
+  },
+  {
+   "q": "Will a fire pit work on a windy lot?",
+   "a": "A sunken or walled pit, or a gas table with a guard, handles wind well. Keep it out of the strongest gusts and well away from the house."
+  },
+  {
+   "q": "Do you serve Beverly?",
+   "a": "Yes, 15 miles east of Woburn. See the [Beverly page](/beverly), [Beverly patios](/beverly/patios) for the surface around a feature, and [custom projects in Peabody](/peabody/custom-projects), 3 miles southwest."
+  }
+ ],
+ "sources": "Elevation and coast distance: measured at the town centre. Wind: 780 CMR. Styles: MACRIS. Frost range: NOAA RCC-ACIS 1991-2020. Gas share: ACS (B25040).",
+ "updated": "December 23, 2026"
+}

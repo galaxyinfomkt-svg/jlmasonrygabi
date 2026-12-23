@@ -1,0 +1,44 @@
+{
+ "meta": "Concrete walks and aprons in Charlton: builder walks from the 1980s to 2000s, 885 feet up, 38 days that stay frozen, oil trucks crossing the walk.",
+ "answer": "In Charlton, 82 percent of homes are single-family houses and 85 percent are lived in by their owners, so [concrete sidewalk work](/services/sidewalks) here usually means a private walk from the driveway to the front door rather than a strip along the street. Most of those walks were poured with the house in the 1980s, 1990s or 2000s, the three decades that hold 56 percent of Charlton's homes, and many have now cracked in the same few predictable places.",
+ "sections": [
+  {
+   "heading": "Where a builder walk gives out",
+   "paragraphs": [
+    "A walk poured alongside a new house went down on soil that had only just been shoved back against the foundation. That loose backfill compacts slowly under its own weight, so the panel nearest the front step drops first and starts tipping rain toward the house. The second weak spot is the joint where the walk meets the driveway apron, since the apron rides with the driveway and the walk does not. The third is any long panel poured without a control joint, which ends up with a crooked crack somewhere near its middle.",
+    "When most panels are sound we saw out only the failed ones, compact a fresh base of crushed stone and pour new concrete against a clean, square edge instead of smearing patch over a crack. When most of the walk has moved, replacing it in one go, with a new pitch away from the foundation, causes less trouble in the long run than chasing each crack."
+   ]
+  },
+  {
+   "heading": "Pouring concrete at 885 feet",
+   "paragraphs": [
+    "Charlton's town centre sits at 885 feet and averages 135 frost nights, with a cold year reaching 152. About 38 days a year never climb above freezing. Concrete that will see that much cold needs entrained air, enough cement in the mix to resist scaling, and a broom finish that gives a boot something to grip on ice. Joints are cut so each panel stays close to square, which keeps the cracks on lines we chose.",
+    "Timing matters as much as the mix. Fresh concrete that freezes before it gains strength loses its surface, so a late-season pour in Charlton waits for a forecast of nights above freezing, and the slab goes under insulated blankets if the cold comes early. When a walk can wait, spring or summer is the easier season to pour it."
+   ]
+  },
+  {
+   "heading": "Oil trucks, plows and salt",
+   "paragraphs": [
+    "The state's utility map shows no gas provider in Charlton, and 58 percent of occupied homes heat with oil, so the delivery hose gets dragged over the walk all winter and a heavy truck may swing onto the apron. We pour a thicker, reinforced apron where a truck turns and keep a joint line away from the path to the fill pipe. Heating oil left on young concrete stains it, so wipe a drip the day it happens.",
+    "Rock salt is hard on new concrete. For the first winter, sand or a deicer labeled for concrete is the safer choice, and a light hand with salt after that keeps the surface intact far longer."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Dig Safe needed just to replace a front walk?",
+   "a": "Yes. State law (M.G.L. c.82 s.40) requires notice to Dig Safe at 811 at least 72 hours before digging, weekends and holidays excluded. Removing a walk and its base is excavation, and a buried propane line from a tank to the house can run right under a front path."
+  },
+  {
+   "q": "Will new panels match the color of the old walk?",
+   "a": "Close, not exact. New concrete starts lighter and darkens as it weathers. When only a few panels are replaced, matching the broom direction and the joint pattern makes the repair read as part of the walk long before the color catches up."
+  },
+  {
+   "q": "We live just over the line in Oxford. Is that within reach?",
+   "a": "It is. Charlton is 48 miles southwest of our Woburn shop and [Oxford](/oxford/sidewalks) lies 6 miles from it, so walks and aprons there are part of the same trip. Our other masonry in town is on the [Charlton page](/charlton)."
+  }
+ ],
+ "sources": "Single-family, owner share and decades: Census ACS 2020-2024 (B25024, B25003, B25034). Heating fuel: ACS B25040. Gas provider: MassGIS. Frost and freeze days: NOAA RCC-ACIS 1991-2020.",
+ "derived": {"56": "22+15+19"},
+ "updated": "December 23, 2026"
+}

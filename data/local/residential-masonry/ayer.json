@@ -1,0 +1,47 @@
+{
+ "meta": "Residential masonry in Ayer, MA: porch piers on early 1900s houses, brick that fits Italianate and Craftsman homes, and shared walls in attached homes.",
+ "answer": "In [Ayer](/ayer), the state inventory dates 184 properties to the first half of the twentieth century, more than to any other period. Houses of that age stand on porches, piers and foundations built for coal heat and drafty walls, and residential masonry in Ayer is often about keeping that older work sound as the rest of the house is modernized.",
+ "sections": [
+  {
+   "heading": "The porch pier problem",
+   "paragraphs": [
+    "Front porches from the early 1900s usually rest on brick or stone piers, often only a couple of feet deep. Ayer averages 136 frost nights a year, and a pier that sits above the frost line rises and drops a little each winter. After enough winters the porch floor slopes, a column leans, or the steps pull away from the deck. Shimming the framing treats the symptom.",
+    "The lasting repair is to support the porch temporarily, take the pier down, pour a footing below the 48-inch frost depth and rebuild the pier on it, reusing the old brick where it is sound so the porch keeps its look. One sunken pier can be done alone; when several have moved, it makes sense to rebuild them together rather than chase one each spring."
+   ]
+  },
+  {
+   "heading": "Masonry that belongs to the style",
+   "paragraphs": [
+    "The inventory records 19 Italianate houses in Ayer, 13 Craftsman and 9 Queen Anne, each with its own masonry habits. Italianate houses often have brick foundations above grade with a granite sill under the framing. Craftsman houses favor heavy porch piers, sometimes fieldstone or cobble with wide joints. Queen Anne houses mix brick chimneys with decorative caps. A repair should keep the original brick size, bond and joint profile, and the mortar should be soft enough to match the old brick, because a hard modern mix on old brick sends the frost damage into the brick instead of the joint."
+   ]
+  },
+  {
+   "heading": "Insulating without trapping water",
+   "paragraphs": [
+    "Owners of older houses often add insulation, air sealing and new heating, and Ayer adopted the stretch energy code in 2012. Tightening a house changes how its masonry dries. A brick foundation wall that once dried into a warm, leaky basement may stay wet once the basement is sealed and insulated on the inside. Before closing up a stone or brick cellar, fix the grading and gutters outside, repoint open joints, and leave the masonry a way to dry."
+   ]
+  },
+  {
+   "heading": "Attached homes",
+   "paragraphs": [
+    "Ayer has 405 attached homes. Where units share a masonry foundation or a firewall, a repair on one side can affect the neighbor, so the work is planned with both owners or the association. The [residential masonry service page](/services/residential-masonry) covers foundations and veneer in general."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "One porch pier sank and the floor slopes. Is that a masonry job?",
+   "a": "Yes, along with some carpentry. The porch is supported, the pier rebuilt on a frost-depth footing, and the framing lowered back onto it."
+  },
+  {
+   "q": "Can old brick on our early 1900s house be matched?",
+   "a": "Often with salvaged brick from the same house, such as an unused chimney or the back of a pier. New brick can be chosen by size and color when that is not enough."
+  },
+  {
+   "q": "Do you work on houses in Groton?",
+   "a": "Yes. See [Groton residential masonry](/groton/residential-masonry)."
+  }
+ ],
+ "sources": "Dated properties and styles: Massachusetts Historical Commission MACRIS via MassGIS. Frost nights: NOAA RCC-ACIS 1991-2020. Building types: Census ACS 2020-2024 (B25024). Stretch code: Mass. DOER list.",
+ "updated": "December 23, 2026"
+}

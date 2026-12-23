@@ -1,0 +1,42 @@
+{
+ "meta": "Stone walls in Clinton: an inventory that begins in 1730, 211 records from the 1800s, 47 inches of precipitation and plow snow piled against the wall.",
+ "answer": "The state inventory for Clinton holds 349 properties but only 8 dated before 1800, the oldest from 1730, against 211 from the 1800s. For [stone walls](/services/stone-walls) in Clinton that record suggests what to expect: a wall in front of a house here more often belongs to the house's own century, mortared and capped, than to a colonial farm boundary, though old fieldstone lines do survive.",
+ "sections": [
+  {
+   "heading": "Dry-laid or mortared: the first question",
+   "paragraphs": [
+    "Before quoting anything we look at how the wall was built. A dry-laid wall stands by weight and friction, leans slightly inward on both faces and shifts a little every winter. When it bulges or sheds stones, that stretch comes down to sound footing and goes back up with the same stones, each one tipped so it bears on two below it.",
+    "A mortared wall fails another way. Its joints crack where the wall settles, rain gets in, and ice pries the face apart from behind. Those walls are cut out and repointed, and any loose stone is reset in fresh mortar. On a wall laid before 1900 the original joint is usually lime, softer than the stone, and a lime-rich mix keeps it that way, so if the wall moves the joint cracks and the stone survives. Hard modern mortar on an old wall tends to do the reverse and spall the faces."
+   ]
+  },
+  {
+   "heading": "Water, frost and the plow",
+   "paragraphs": [
+    "Clinton gets about 47 inches of precipitation a year, and the town centre sees about 30 days that never rise above freezing and 5 nights at or below zero. A wall sitting in wet ground freezes from underneath and heaves. For a new wall we strip topsoil down to firm subsoil, lay a trench of crushed stone and set the largest stones in it, so water drains out from under the wall instead of pooling beneath it.",
+    "Walls along a driveway or the street carry one more load: the snowbank. Clinton's code ground snow load is 50 psf, and a plow pile shoved against a wall all winter both pushes it and soaks it. A cap bedded in mortar and a face battered back slightly shed that load far better than a plumb face topped with loose stones."
+   ]
+  },
+  {
+   "heading": "Walls on the town record",
+   "paragraphs": [
+    "Seven National Register districts are listed in Clinton, among them the Clinton Central Business District, Lancaster Mills and the Wachusett Dam Historic District. The state inventory shows no local historic district in town. On any listed property, photograph the wall before work begins, then rebuild it with the same stone, coursing and joint color so the repair disappears into the original. The [Clinton page](/clinton) covers our other masonry there."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the wall be rebuilt with the stones that fell out of it?",
+   "a": "Nearly always. Fallen stones are sorted by size and reused in the stretch they came from. When some are missing or broken, we look for fieldstone with the same color and weathering, so the repair does not show up as a patch of new rock."
+  },
+  {
+   "q": "Our wall runs near a brook. Does that change anything?",
+   "a": "It can. Under the Wetlands Protection Act (M.G.L. c.131 s.40), work within 100 feet of a wetland or 200 feet of a perennial stream goes before the local Conservation Commission. We measure the wall's distance from the water before any digging is scheduled."
+  },
+  {
+   "q": "Do you rebuild walls in Bolton as well?",
+   "a": "Yes. [Bolton](/bolton/stone-walls) is 4 miles east of Clinton. Clinton itself is 27 miles west of our Woburn shop, so the two make an easy pairing for a site visit."
+  }
+ ],
+ "sources": "Inventory counts, oldest date and districts: Massachusetts Historical Commission MACRIS via MassGIS. Precipitation and freeze days: NOAA RCC-ACIS 1991-2020. Snow load: 780 CMR Table 301.2(2).",
+ "updated": "December 23, 2026"
+}

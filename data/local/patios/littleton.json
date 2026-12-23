@@ -1,0 +1,42 @@
+{
+ "meta": "Patios in Littleton, MA: paver patios from the 1990s to 2010s at mid-life, propane for fire tables, a base for 159 frost nights, 48 inches of rain.",
+ "answer": "Over a third of the homes standing in [Littleton](/littleton) were built in the three decades from the 1990s on: 11 percent in the 1990s, 13 percent in the 2000s and 12 percent in the 2010s. Behind many of them is a paver or stone patio put in with the house or soon after, so in Littleton patio work is as often about saving a patio of that age as about building a new one.",
+ "sections": [
+  {
+   "heading": "Three generations of the same patio",
+   "paragraphs": [
+    "The oldest of these patios, from the 1990s, are now around thirty and usually show it in the base: a dip in the middle where water pools, a corner that rose and never came back, and joint sand gone. The 2000s patios tend to fail at the edge, where a plastic restraint spiked into topsoil has let the outer row creep. Patios from the 2010s are generally sound but may already have a soft spot over backfill near the foundation.",
+    "In each case the pavers or stones are usually fine. What we rebuild is underneath: we lift the surface in sections, dig out the soft base, replace it with crushed stone compacted in layers, reset a firm edge below the turf line, relay the units and lock the joints. If the patio is simply too small for how the family uses it, this is the moment to widen it, because the new base can be continuous."
+   ]
+  },
+  {
+   "heading": "Propane and fire tables",
+   "paragraphs": [
+    "Bottled gas heats 473 homes in Littleton, about 12 percent, alongside oil and natural gas. On a propane property, a fire table or built-in grill can be fed from the tank, but the line, its route and any clearance from the tank have to be settled with the gas supplier before we lay the base. A sleeve placed under the patio during the build saves lifting stone later. Natural gas, where the house already has it, works the same way through an extension run by a plumber."
+   ]
+  },
+  {
+   "heading": "A base for the cold years",
+   "paragraphs": [
+    "NOAA normals give Littleton 139 frost nights in an average year, up to 159 in a hard one, about 29 days that stay below freezing and around 5 nights at zero or colder, with roughly 48 inches of precipitation. A patio that drains survives that; one that holds water heaves. Every patio we build pitches away from the house, sits on a compacted crushed-stone base over firm subsoil, and has a planned outlet for the water that runs off it. The [patio service page](/services/patios) explains base depth and materials, and the [Littleton hardscape page](/littleton/hardscape) covers the steps and walls that often come with a patio here."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our pavers look faded. Can they be cleaned instead of replaced?",
+   "a": "Usually. Pavers can be cleaned, re-sanded and sealed to bring back some color, as long as the surface is level. If it is not, the base needs work first and cleaning comes last."
+  },
+  {
+   "q": "Can a patio be built over the old one?",
+   "a": "Only when the old one is level and drains, which is uncommon after a few decades. Building on a failing patio copies its faults within a few winters."
+  },
+  {
+   "q": "Do you build patios in Boxborough?",
+   "a": "Yes. [Boxborough patios](/boxborough/patios) has its own page."
+  }
+ ],
+ "sources": "Homes by decade and heating fuel: Census ACS 2020-2024 (B25034, B25040). Frost nights, freezing days, precipitation: NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020.",
+ "derived": {"36": "11+13+12"},
+ "updated": "December 23, 2026"
+}

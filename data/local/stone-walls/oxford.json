@@ -1,0 +1,48 @@
+{
+ "meta": "Stone walls in Oxford, MA: resetting dry fieldstone from the 1700s and 1800s, mortared fronts on older streets, and new walls built for hard winters.",
+ "answer": "Oxford's state inventory dates 22 properties before 1800 and 193 to the 1800s, with the oldest record from 1713. The fieldstone walls of that farm era still line many lots in [Oxford](/oxford), and most [stone wall](/services/stone-walls) work here is keeping them standing: lifting fallen stones back, resetting a bulged run and closing gaps left by old cart openings.",
+ "sections": [
+  {
+   "heading": "How a dry wall comes apart",
+   "paragraphs": [
+    "A dry-laid fieldstone wall has no mortar; it stands on friction, gravity and the way each stone is fitted to the next. Every freeze heaves the ground under it a little, and over decades the wall loosens. Cap stones slide off, a section bellies out, a tree root pries the base apart. The fix is to take the damaged length down to its bottom course, set the largest stones back first on a firm bed, tie the two faces together with long through-stones, and build back up with a slight inward lean. Done that way, the repaired run looks like the wall on either side, because it is the same stone set the same way.",
+    "Since a dry wall has no footing below the frost line, it is expected to move a little and settle back. That give is the reason it can ride out frost that would crack a rigid wall."
+   ]
+  },
+  {
+   "heading": "Cold ground at 509 feet",
+   "paragraphs": [
+    "Oxford's centre sits at 509 feet and gets about 49 inches of precipitation a year, and its frost season runs from 117 nights in a mild winter to 163 in a severe one. For a new freestanding wall, that means a trench dug out and filled with compacted crushed stone beneath the first course, so water drains from under the wall instead of freezing there. A mortared wall needs more: a concrete footing taken to frost depth and control joints along its length, or it cracks where the ground moves most."
+   ]
+  },
+  {
+   "heading": "Walls on the older streets",
+   "paragraphs": [
+    "The Oxford Main Street Historic District is on the National Register, and the town's inventory is led by Greek Revival (73 records) and Federal (32) houses. Front walls on those lots are often mortared fieldstone or split granite under a dressed cap. Repointing them calls for a lime-rich mortar softer than the stone, kept back from the face so the stone, not the joint, is what you see. Grey cement smeared across the face is the usual mark of an earlier repair that needs undoing."
+   ]
+  },
+  {
+   "heading": "New walls on later lots",
+   "paragraphs": [
+    "The 1980s built 18 percent of Oxford's homes and the 1950s another 16 percent. Lots from those years often have no wall at all, or a loose row of boulders left from clearing. A new fieldstone wall along the front line or around a garden can be built from stone already on the property, which matches the older walls in town better than bought stone does."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can stone from an old wall go into a new one?",
+   "a": "From your own wall, yes, and it is often the closest match available. A wall on a boundary may belong to both neighbours, so check before moving it."
+  },
+  {
+   "q": "Should a fallen dry wall be rebuilt with mortar?",
+   "a": "Usually not. Mortar makes the wall rigid, traps water and cracks with the frost. A dry wall is rebuilt dry, the way it was laid."
+  },
+  {
+   "q": "Do you build stone walls in nearby towns?",
+   "a": "Yes. [Stone walls in Charlton](/charlton/stone-walls), about 6 miles west, have their own page, and walls that hold back soil are covered under [Oxford retaining walls](/oxford/retaining-walls)."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS: dated records, styles, National Register district. NOAA RCC-ACIS 1991-2020 normals. Census ACS 2020-2024 year built (B25034).",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

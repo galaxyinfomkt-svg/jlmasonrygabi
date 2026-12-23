@@ -1,0 +1,41 @@
+{
+ "meta": "Walkways in Bedford, MA: granite and brick walks for houses in the old districts, resetting granite steps, and bases built for up to 152 frost nights.",
+ "answer": "The National Register lists seven historic districts in [Bedford](/bedford), from Old Bedford Center to Old Billerica Road, and the front walks of older houses there are often granite slabs or brick laid long before anyone living there now. A walkway in Bedford is frequently a question of what to keep, what to reset and what to rebuild underneath.",
+ "sections": [
+  {
+   "heading": "Keep the stone, rebuild the bed",
+   "paragraphs": [
+    "Old granite walk slabs are thick and nearly indestructible. They fail by tipping: one end sinks, the other rises, and the joint becomes a trip edge. The fix is to lift each slab, dig out the soft soil and roots under it, place and compact a gravel bed, and set the slab back level with a slight cross pitch. The stone that comes back is the same stone, and the walk looks as it did.",
+    "Old brick walks are similar. Bricks that have spalled are turned over or replaced with salvaged brick of the same size, the base is rebuilt, and the pattern, often running bond or herringbone, is relaid as it was. Inside the town's local districts, the Bedford Historic District and the Old Burying Ground, replacing a visible walk with a different material can need the commission's review, while resetting the original stone usually counts as repair."
+   ]
+  },
+  {
+   "heading": "Granite steps at the end of the walk",
+   "paragraphs": [
+    "Greek Revival houses, 53 in the state inventory, and Federal houses, 33 more, often have one or two granite steps at the door. When the walk is rebuilt, the steps are checked too: a step that has dropped toward the house sends water against the sill. It is lifted, set on a footing, and pitched outward, and the walk is set to meet it flush. If the step is cracked through, a matching granite step from salvage keeps the entry consistent with the house."
+   ]
+  },
+  {
+   "heading": "A base for a range of winters",
+   "paragraphs": [
+    "Bedford averages 132 frost nights, but the yearly count has run from 108 to 152. A walk base is built for the harsh end of that range, because one hard winter undoes a shallow base for good. With 48 inches of yearly precipitation, the gravel is often wet going into the cold, so it needs to drain: crushed stone compacted in lifts over filter fabric on soft ground, an edge that holds it in place, and a pitch across the walk so water leaves it. The [walkway service page](/services/walkways) explains the layers in more depth."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a new walk be heated so we do not have to shovel?",
+   "a": "Yes. Snowmelt tubing or electric mats go into the bed under pavers or stone. Many Bedford houses heat with gas, and a hydronic loop can run from the boiler; a heating contractor sizes and connects it."
+  },
+  {
+   "q": "Should we keep our old granite walk or replace it?",
+   "a": "Keep it. Granite slabs outlast any replacement. Resetting them on a new base fixes the tipping."
+  },
+  {
+   "q": "Do you build walkways in Burlington?",
+   "a": "Yes. See [Burlington walkways](/burlington/walkways)."
+  }
+ ],
+ "sources": "Districts and styles: MACRIS via MassGIS. Frost nights and precipitation: NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages.",
+ "updated": "December 23, 2026"
+}
