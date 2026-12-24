@@ -1,0 +1,47 @@
+{
+ "meta": "Retaining walls in Paxton: drainage for 50 inches of precipitation, resetting old dry-laid stone on lots dating to 1720, and the 4-foot permit line.",
+ "answer": "A retaining wall in [Paxton](/paxton) holds back ground that takes in about 50 inches of precipitation a year and then freezes on 125 nights. What decides whether a Paxton wall stays plumb is mostly what happens behind it: the drain stone, the outlet and the backfill, more than the block or boulder on the face.",
+ "sections": [
+  {
+   "heading": "Water is the load",
+   "paragraphs": [
+    "Soil that drains is light on a wall. Soil that is saturated and then frozen pushes far harder, and it pushes unevenly, which is why failing walls bulge in one section or tip at a corner. A wall built to last in Paxton gets a zone of clean crushed stone directly behind the face, a perforated pipe at the base that daylights to a lower point on the lot, and filter fabric between the stone and the native soil so fines do not clog the drain. The top of the backfill is capped with soil and graded so surface water runs along the wall rather than into it.",
+    "At 1,129 feet, the spring thaw here comes with frozen ground still below. Meltwater cannot sink in, so it runs sideways until it meets something, often the back of a wall. Weep outlets on a mortared wall must stay open through that season."
+   ]
+  },
+  {
+   "heading": "Old stone on old lots",
+   "paragraphs": [
+    "Paxton's inventory has 123 properties, 36 of them dated before 1800 and the oldest to 1720, with Georgian and Colonial houses among the recorded styles. Lots of that age often carry dry-laid fieldstone retaining a terrace, a barn bank or a driveway cut. When those walls bulge, the stone is usually sound and only the base and batter have failed. Taking the section down, setting a new base of crushed stone, and relaying the same stones with a lean back into the hill keeps the wall's character and fixes the cause. Mixing in new quarried stone is a last resort, used where originals have split."
+   ]
+  },
+  {
+   "heading": "Block, boulder or poured",
+   "paragraphs": [
+    "Segmental block suits a long, even wall along a driveway and is quick to keep in line. Boulder walls fit a natural slope at the edge of a lawn and drain freely between stones. A poured or mortared wall makes sense where space is tight and the wall carries a fence or a parking area, but it needs the most careful drainage of the three."
+   ]
+  },
+  {
+   "heading": "When a permit applies",
+   "paragraphs": [
+    "Under the state building code, a retaining wall 4 feet tall or less, measured from the bottom of the footing to the top of the wall, does not need a building permit unless it supports a surcharge such as a driveway. Taller walls need a permit and usually an engineered design. Splitting a tall grade into two terraced walls can keep each one under that line, if the upper wall is set back far enough."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our old stone wall is leaning. Can it be saved?",
+   "a": "Often. If the stones are intact, the section is taken down, rebuilt on a new base and relaid with the same stone."
+  },
+  {
+   "q": "Does a short garden wall need drainage?",
+   "a": "Yes, even a low wall needs drain stone behind it. Without it, frost works the wall out of line within a few winters."
+  },
+  {
+   "q": "Do you build walls near Paxton?",
+   "a": "Yes, for example [retaining walls in Holden](/holden/retaining-walls). The [retaining wall service page](/services/retaining-walls) covers materials and drainage. Call (617) 913-9845 for a free estimate on site."
+  }
+ ],
+ "sources": "Precipitation and frost nights: PRISM and NOAA RCC-ACIS, 1991-2020. Inventory dates and styles: MACRIS via MassGIS. Permit threshold: 780 CMR.",
+ "updated": "December 23, 2026"
+}

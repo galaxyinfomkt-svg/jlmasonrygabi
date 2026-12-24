@@ -1,0 +1,45 @@
+{
+ "meta": "Residential masonry in Lincoln: fieldstone and granite foundations under Federal and Greek Revival houses, and shared steps and walls in small multi-unit homes.",
+ "answer": "Residential masonry in [Lincoln](/lincoln) covers two kinds of property: the single-family house, which is 57 percent of homes, and small shared buildings, where 14 percent of homes sit in two- to four-unit structures. On the older side, the state inventory dates 102 Lincoln buildings to the 1800s, and many of those Greek Revival, Federal and Colonial houses stand on fieldstone and granite.",
+ "sections": [
+  {
+   "heading": "Granite and fieldstone below the sill",
+   "paragraphs": [
+    "Inventory counts here are 28 Greek Revival, 26 Federal and 23 Colonial properties. A house of that kind usually has a cellar of laid fieldstone, often with a course of cut granite above grade carrying the sill. Those walls were laid with little or no mortar, or with a soft lime mix, and they were meant to breathe. When the joints wash out, we repoint with a lime-rich mortar so the joint gives way before the stone does, and we leave the wall able to dry toward the cellar.",
+    "A damp cellar wall is normal for this kind of house. Running water, stones falling out of the face or a bulge that grows from one season to the next are the signs to call about."
+   ]
+  },
+  {
+   "heading": "Shared buildings, shared repairs",
+   "paragraphs": [
+    "Lincoln has 354 homes in three- and four-unit buildings and 51 in two-unit ones, 405 in all. In those, the front steps, the foundation and the porch piers belong to everyone, so the first question is who decides. We put the condition and the options in writing so all owners see the same thing, and we price each part separately in case the group wants to do the urgent piece first.",
+    "The census also counts 525 attached single-family homes in Lincoln. A shared stoop or a common foundation line can tie two neighbors to the same repair, so the same written description helps there too."
+   ]
+  },
+  {
+   "heading": "Houses from the early 1900s",
+   "paragraphs": [
+    "The inventory also dates 153 Lincoln buildings to the years between 1900 and the end of the 1940s. By then foundations were often poured or block, and front steps were brick or concrete on a small footing. Those steps are now old enough to have shifted with frost. Rebuilding them is a frequent need on houses of that age, and the work is described under [residential masonry](/services/residential-masonry). If a chimney on the same house needs attention, see [Lincoln chimneys](/lincoln/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our fieldstone foundation leaks at the corners. Can it be fixed from inside?",
+   "a": "Repointing from inside helps with loose stones and drafts, but water at a corner usually comes from outside: a downspout, a low grade or a gutter. We look at both sides before suggesting anything."
+  },
+  {
+   "q": "Who pays for the steps in a three-unit building?",
+   "a": "That depends on the condo documents or the ownership agreement, not on us. We give one estimate for the whole job so the owners can split it however their papers say."
+  },
+  {
+   "q": "Do you do house masonry in Lexington?",
+   "a": "Yes, see [residential masonry in Lexington](/lexington/residential-masonry), 4 miles east of Lincoln. Free estimate on site: (617) 913-9845."
+  }
+ ],
+ "sources": "Single-family and 2-4 unit shares: Census ACS 2020-2024 (B25024). Styles and dated buildings: MACRIS via MassGIS. Lime mortar on old masonry: 780 CMR and masonry practice.",
+ "derived": {
+  "405": "354+51"
+ },
+ "updated": "December 23, 2026"
+}

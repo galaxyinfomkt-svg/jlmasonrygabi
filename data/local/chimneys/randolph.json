@@ -1,0 +1,44 @@
+{
+ "meta": "Chimneys in Randolph, MA: exterior stacks on raised ranches and Contemporary houses, a 122 mph design wind, and flues sized for gas from Eversource.",
+ "answer": "Most chimneys in [Randolph](/randolph) are mid-century: 36 percent of the town's homes were built in the 1950s and 1960s, and Contemporary and split-level houses top its historic inventory. On those homes the [chimney](/services/chimneys) usually runs up an outside wall, open on three sides to the weather and to a 122 mph design wind.",
+ "sections": [
+  {
+   "heading": "The outside stack on a raised ranch",
+   "paragraphs": [
+    "On a raised ranch or split-level, the chimney often stands against a gable or side wall, rising from a lower-level fireplace past the main floor and above the roof. An outside stack is cold on three faces, so flue gases cool faster and condense more, and the brick goes through more freeze cycles than an interior chimney would. Randolph averages 117 frost nights a year. Typical signs are spalled brick near the top, a crown broken into pieces, and a gap opening where the stack meets the siding.",
+    "That gap matters. A stack pulling away from the house is checked at its footing and tied back to the framing, or rebuilt above the point where it separates."
+   ]
+  },
+  {
+   "heading": "Tall chimneys on Contemporary houses",
+   "paragraphs": [
+    "Contemporary houses, 253 records in the state inventory, often have a tall, plain masonry chimney rising well above a low-pitched roof. The taller and less braced a stack is above the roofline, the more the 122 mph design wind in the code tables matters. Loose top courses are rebuilt with fresh mortar and, where needed, reinforcement, and the cap is anchored to the masonry rather than simply set on top."
+   ]
+  },
+  {
+   "heading": "Gas, oil and the size of the flue",
+   "paragraphs": [
+    "Gas heats 55 percent of Randolph's occupied homes, supplied by Eversource Energy (EGMA), while 2,714 households still burn oil. Liners and flues follow NFPA 211 and the chimney sections of the residential code. When a boiler or water heater is replaced, the flue is checked for size: an old flue much larger than a modern appliance needs leaves the exhaust too cool to rise cleanly, and the liner is matched to the new unit. A stainless liner can usually be dropped into the old clay tile flue without opening the brick."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our lower-level fireplace smokes when the wind blows. Is it the chimney?",
+   "a": "Often. On a split-level the top of the stack may sit lower than a nearby ridge, so gusts push down the flue. A taller extension or a cap made for downdraft can help; an inspection measures the heights first."
+  },
+  {
+   "q": "Can an exterior chimney come down if we stop using the fireplace?",
+   "a": "Yes, to the roofline or all the way, depending on the house. Taking it all the way down means patching siding and foundation where it stood; capping a sound stack and keeping it is the smaller job."
+  },
+  {
+   "q": "Do you repair chimneys in Canton and Stoughton?",
+   "a": "Yes. Canton is 5 miles west of Randolph and Stoughton 4 miles southwest; see [Canton chimneys](/canton/chimneys). Randolph is 23 miles south of our Woburn shop. Free on-site estimate: (617) 913-9845."
+  }
+ ],
+ "sources": "Decade built and heating fuel: ACS 2020-2024. Gas utility: MassGIS. Styles: MACRIS. Wind: 780 CMR Table 301.2(2). Liners: NFPA 211. Frost: NOAA RCC-ACIS 1991-2020.",
+ "derived": {
+  "36": "17+19"
+ },
+ "updated": "December 23, 2026"
+}

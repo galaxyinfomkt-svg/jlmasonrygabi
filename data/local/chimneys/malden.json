@@ -1,0 +1,44 @@
+{
+ "meta": "Malden chimney repair: flues that carried coal, oil and then gas, stacks shared by two- and three-family units, and tall Queen Anne tops in a 119 mph wind zone.",
+ "answer": "The Census still counts 138 Malden homes heated with coal and 2,553 with oil, in a city where 45 percent of the housing predates 1940. Many [chimneys](/services/chimneys) in [Malden](/malden) have carried three fuels in their life, and each one left something different inside the flue.",
+ "sections": [
+  {
+   "heading": "What each fuel leaves behind",
+   "paragraphs": [
+    "Coal and oil smoke carry sulfur. Season after season it settles in the flue as an acid soot that eats the mortar between the tiles and, in unlined stacks, the inner face of the brick. Gas burns cleaner but wetter: its exhaust is mostly water vapor, and in a cold, oversized flue that vapor condenses and runs down the inside. Utility gas now heats 16,006 occupied Malden homes, 61 percent, so a chimney that once vented a coal stove may now carry only a small water heater.",
+    "From the street the symptoms look alike: white stains on the brick, a damp patch on the attic side, flakes of tile at the cleanout. A camera run down the flue tells which story it is. The repair is usually a stainless liner sized for the appliance that remains, plus work on the brick above the roof where moisture has already loosened the joints."
+   ]
+  },
+  {
+   "heading": "One stack, several households",
+   "paragraphs": [
+    "Two- to four-unit buildings hold 34 percent of Malden homes, 9,367 units in all. On a two-family or a three-decker the chimney often has two or three flues side by side, one per boiler or per apartment. When one unit's heater is converted and another's is not, the flues age at different rates, and a crack in the brick between them can let exhaust pass from one flue into the next. Every flue in the stack gets inspected along with the one that prompted the call."
+   ]
+  },
+  {
+   "heading": "Queen Anne tops in the wind",
+   "paragraphs": [
+    "Queen Anne is the style the state inventory records most often in Malden, with 86 entries, ahead of Colonial Revival. Chimneys of that style tend to run tall, with corbels and panels near the cap, and those projecting courses shed water poorly and lose their joints first. The building code puts Malden's design wind at 119 mph and its ground snow load at 40 psf, and a tall stack with weak mortar near the top is exposed to both. Loose top courses are taken down and relaid in a soft mortar, keeping the pattern so the house keeps its outline."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We have an old coal stove nobody uses. Should the chimney come down?",
+   "a": "Not necessarily. An unused flue can be capped at the top, with a vent so it can breathe, and kept for later. If the brick above the roof is failing and nobody plans to burn anything, taking the stack down below the roofline is also an option, and the roof is patched over it."
+  },
+  {
+   "q": "What do you need from us to inspect a three-family?",
+   "a": "Access to each unit's boiler or heater, to the basement cleanout and to the roof. Tenants should know that a camera goes down from the top and that each heater may be shut off for a short time while its flue is checked."
+  },
+  {
+   "q": "Are you near Malden?",
+   "a": "Woburn is 6 miles northwest, and the estimate on site is free; call (617) 913-9845. Medford is next door: [chimneys in Medford](/medford/chimneys)."
+  }
+ ],
+ "sources": "Heating fuel by home: Census ACS 2020-2024 (B25040); units by building type: B25024. Styles: MACRIS. Wind and snow: 780 CMR Table 301.2(2).",
+ "derived": {
+  "9367": "5987+3380"
+ },
+ "updated": "December 23, 2026"
+}

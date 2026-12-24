@@ -1,0 +1,48 @@
+{
+ "meta": "Custom stonework in Reading: outdoor kitchens on a gas line, lit pillars on municipal power, piers and seat walls for Craftsman and Colonial Revival houses.",
+ "answer": "Custom projects in [Reading](/reading) start with what the house is connected to: gas from National Grid (Boston Gas) and power from the Reading Municipal Light Department. With 82 percent of homes owner-occupied, most pieces here are built for people planning to stay, and each one has to come through 122 frost nights a year.",
+ "sections": [
+  {
+   "heading": "Kitchens and fire tables on gas",
+   "paragraphs": [
+    "A grill island or a gas fire table running off the house supply needs a line trenched out to it and a gas fitter to connect it. The stonework is built around a sleeve with an access panel, so the valve and the line can be reached later without taking stone apart. Before that trench is dug, Dig Safe has to be notified at 811 at least 72 hours ahead, not counting weekends and holidays.",
+    "The counter sits on a footing below frost or on a reinforced slab over deep compacted gravel. A counter that moves even slightly with the ground cracks its stone top along the joints, and the crack lets water into the box underneath. Doors and vents in the base let any gas that leaks escape and let the inside dry out."
+   ]
+  },
+  {
+   "heading": "Pillars, lights and conduit",
+   "paragraphs": [
+    "Lit pillars at a driveway or a gate need conduit set in the footing before the first course goes up. Running it later means drilling through the finished stone. The electrician makes the connection; in Reading the power company is the municipal light department rather than one of the large utilities, so any question about a new circuit or meter goes there.",
+    "A pillar takes water through its top. The cap is a single stone that overhangs every face, with a drip cut underneath, and the core is filled solid instead of left hollow, so there is no cavity for water to collect in and freeze."
+   ]
+  },
+  {
+   "heading": "Matching the house it stands beside",
+   "paragraphs": [
+    "Among the 419 Reading records in the state inventory are 69 Colonial Revival and 37 Craftsman buildings. A Craftsman house suits low, heavy piers of fieldstone with a thick cap, and a seat wall built the same way. A Colonial Revival front suits brick piers with a cast or granite cap and a seat wall in the same brick. Pieces placed at the front of a house in a local historic district may need the commission's review; work in a back yard usually draws less attention, but the commission is the one to ask."
+   ]
+  },
+  {
+   "heading": "Water on every flat surface",
+   "paragraphs": [
+    "Reading averages 49 inches of precipitation and 27 days a year that stay below freezing, with frost nights ranging from 98 to 140. Every level surface on a custom piece, a counter, a bench top, a pier cap, is pitched to drain and overhangs its face. The joints between cap stones are the weak point, so they are kept few and set tight. Larger layouts that tie several pieces together are covered under [hardscape in Reading](/reading/hardscape), and the [custom projects page](/services/custom-projects) shows what else can be built."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can an outdoor kitchen go on our existing patio?",
+   "a": "Only if the patio's base can carry it. Stone counters are heavy, and a patio laid on a thin bed will sink under them. Often the kitchen gets its own footing, with the patio cut back and rejoined around it."
+  },
+  {
+   "q": "We want a fire feature but have no gas in the back yard. What are the options?",
+   "a": "A line can be run from the house meter, a propane tank can feed it, or the feature can burn wood. Each changes the design: wood needs more clearance and a lined fire box."
+  },
+  {
+   "q": "Do you build custom stonework near Reading?",
+   "a": "Yes. Reading is 4 miles northeast of Woburn, and [custom stonework in Wakefield](/wakefield/custom-projects) is 2 miles southeast. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Utilities: MassGIS provider layers. Tenure: ACS 2020-2024 (B25003). Styles: MACRIS via MassGIS. Climate: NOAA RCC-ACIS, PRISM 1991-2020. Dig Safe: M.G.L. c.82 s.40.",
+ "updated": "December 23, 2026"
+}

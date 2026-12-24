@@ -1,0 +1,46 @@
+{
+ "meta": "Chimney repair in Mendon, MA: 1980s and 1990s chimneys reaching middle age, oil and propane flues, center chimneys in two local districts, 137 frost nights.",
+ "answer": "About 64 percent of the homes in [Mendon](/mendon) were built after 1980, and on many of them the masonry chimney is now old enough that its crown, flashing and clay liner need a first serious look. Because oil remains the main fuel in town, [chimney work](/services/chimneys) in Mendon centers on flues that carry oil exhaust most of the year.",
+ "sections": [
+  {
+   "heading": "Chimneys from the 1980s and 1990s",
+   "paragraphs": [
+    "Houses of those decades were usually given a brick chimney with a clay tile liner and a crown troweled from cement mortar right against the tile. That crown is the first part to go. It cracks as the liner heats and cools, water gets in, and Mendon gives it 137 frost nights a year to work with, from 122 to 158 depending on the winter, plus about 4 nights at zero or below.",
+    "The lasting fix is a new crown cast with an overhang and a drip edge, separated from the liner by a bond break so the two can move independently. Below it we check the top courses of brick, which take the most water, and the step flashing where the chimney passes through the roof."
+   ]
+  },
+  {
+   "heading": "Oil, propane and wood each ask something different",
+   "paragraphs": [
+    "Oil heats 74 percent of occupied homes in Mendon, bottled gas 10 percent, and the Census counts 13 homes heated mainly by wood. An oil boiler that runs steadily leaves soot and scale in the flue, and the tile joints must stay tight. NFPA 211 calls for a yearly inspection of chimneys in use.",
+    "When an old boiler is replaced with a high-efficiency unit, the original flue is often too large for it, and the cooler exhaust condenses inside the brick. The usual answer is a stainless liner sized for the new appliance. Many propane units vent through the side wall instead, which leaves the chimney unused; it still needs a cap and a sound crown, or rain goes straight down into the house.",
+    "A wood stove needs a liner rated for wood and proper clearance to framing, and a wood flue gets swept as well as inspected."
+   ]
+  },
+  {
+   "heading": "Older stacks in Mendon Center and Washington Street",
+   "paragraphs": [
+    "The state inventory dates 19 Mendon properties to before 1800, the oldest to 1669, and records 38 in the Federal style. Houses of that period often have a large central or paired chimney, unlined, built of soft brick. Both of the town's local historic districts, Mendon Center and Washington Street, can review a rebuild that changes what is visible from the street, so we rebuild above the roof in matching brick and mortar and leave any change in shape for the commission to weigh first."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched from oil to a heat pump. Does the chimney still need care?",
+   "a": "Yes. An unused chimney still takes rain and frost. Cap it, keep the crown and flashing sound, and have it checked before anyone connects a stove to it later."
+  },
+  {
+   "q": "How tall should the chimney stand above the roof?",
+   "a": "It must clear the roof and anything nearby by the distances in the building code. If a rebuild is needed, we measure on site and keep the new top at or above the required height."
+  },
+  {
+   "q": "Do you work in Hopedale and Milford too?",
+   "a": "Yes. Hopedale is 2 miles north and Milford 3 miles northeast. See [chimneys in Hopedale](/hopedale/chimneys), or call (617) 913-9845."
+  }
+ ],
+ "sources": "Year built and heating fuel: Census ACS 2020-2024 (B25034, B25040). Dated records, styles and districts: MACRIS via MassGIS. Frost nights: NOAA PRISM 1991-2020. NFPA 211.",
+ "updated": "December 23, 2026",
+ "derived": {
+  "64": "100-36"
+ }
+}

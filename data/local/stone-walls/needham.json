@@ -1,0 +1,43 @@
+{
+ "meta": "Stone walls in Needham, MA: farm-era fieldstone lines beside 2010s houses, dry-laid resets, mortared walls on footings, 48 inches of rain, wetland buffers.",
+ "answer": "Stone wall work in [Needham](/needham) sits between two eras: the state inventory holds 16 records dated before 1800, the oldest from 1707, while 13 percent of today's homes went up in the 2010s. Most requests here are either keeping an old fieldstone line standing or building a new wall that looks as if it had always been there.",
+ "sections": [
+  {
+   "heading": "Old field lines on rebuilt lots",
+   "paragraphs": [
+    "When an older Needham house is replaced, the lot often keeps its boundary wall and the new grading runs up to it. A dry-laid fieldstone wall was never meant to hold soil. If fill is pushed against one face, the wall starts acting as a retaining wall, water collects behind it, and frost shoves the top stones out of line. Keep finished grade below the bottom course on both sides, or build a proper [retaining wall in Needham](/needham/retaining-walls) behind it and let the old stones stay as a facing.",
+    "Before a machine works near a boundary wall, settle whose wall it is. Many of these lines mark a property edge, and taking one apart without the neighbour's agreement causes trouble no mason can repair."
+   ]
+  },
+  {
+   "heading": "Resetting a dry-laid run",
+   "paragraphs": [
+    "Fieldstone walls fail slowly. A heave lifts one stone, the next spring the gap widens, and a section leans. Needham averages 129 frost nights a year, anywhere from 105 to 149, plus 25 days that never get above freezing, so the ground under a wall is moving for much of the winter. Resetting means taking the leaning run down to sound stones, digging out the soil that has crept in, laying a bed of crushed stone and rebuilding with each stone tilted slightly inward, long side into the wall. Split stones go into the core; the faces get the flattest, squarest ones.",
+    "Mortar poured into an old dry wall is usually a mistake. It traps water, cracks on the first heave, and turns a repair that could be undone into one that has to be broken out."
+   ]
+  },
+  {
+   "heading": "New walls next to new houses",
+   "paragraphs": [
+    "A new wall for a recent house can be dry-laid, mortared over a concrete footing, or a stone veneer over a block core. Mortared walls look tidier and suit a front entrance, but they cannot flex, so the footing has to sit below frost depth. Dry-laid walls take movement and can be repaired stone by stone. For the stone itself, pick something close to what is already on the street; a gray weathered fieldstone sits better next to an old wall than a bright quarried veneer.",
+    "Needham gets about 48 inches of precipitation a year. Decide where water goes at the low end of any new wall before it is built: weep gaps, a gravel trench, or a gentle swale that carries runoff past the last stone."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there a rule about building walls near wetlands?",
+   "a": "Yes. Work within 100 feet of a wetland or 200 feet of a river falls under the Wetlands Protection Act, M.G.L. c. 131 s. 40, so ask the town conservation office before digging. The [stone wall service page](/services/stone-walls) covers the building methods."
+  },
+  {
+   "q": "Can a repair match the stones in our old wall?",
+   "a": "Usually, by reusing the stones from the fallen section and adding fieldstone of similar color and size for the gaps. A patch of new, sharp-edged stone stands out until weather dulls it, so the weathered faces always go outward."
+  },
+  {
+   "q": "Our wall continues onto the next town's side. Do you work there too?",
+   "a": "Yes. [Stone walls in Wellesley](/wellesley/stone-walls) covers the town 3 miles west. Call (617) 913-9845 to book a free on-site estimate in Needham."
+  }
+ ],
+ "sources": "Records before 1800 and oldest date: MACRIS via MassGIS. Homes by decade: Census ACS 2020-2024 (B25034). Frost nights and freezing days: NOAA RCC-ACIS 1991-2020. Precipitation: PRISM 1991-2020.",
+ "updated": "December 23, 2026"
+}

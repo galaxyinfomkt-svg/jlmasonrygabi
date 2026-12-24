@@ -1,0 +1,47 @@
+{
+ "meta": "Commercial masonry in Lincoln: townhouse groups, multi-unit buildings and listed properties, detailed for a 35 psf roof snow load and 118 mph wind.",
+ "answer": "Commercial masonry in [Lincoln](/lincoln) is less about storefronts than about shared housing and listed properties: 525 homes are attached townhouses, 354 sit in three- and four-unit buildings and 304 in buildings of five or more. Those owners are boards and managers, and the brick, block and stone they look after is checked against a code roof snow load of 35 psf and a design wind of 118 mph.",
+ "sections": [
+  {
+   "heading": "Boards, managers and one shared wall",
+   "paragraphs": [
+    "Owners live in 57 percent of Lincoln's homes, which leaves about 43 percent rented, and in a townhouse group or small apartment building nobody owns the retaining wall, the entry steps or the brick veneer alone. The work is approved by a board or a manager, paid from a common fund, and scheduled around residents who still need their doors. We write the scope so it can be voted on: what is failing, what it touches, and which parts can wait for a second phase. The [commercial masonry service page](/services/commercial-masonry) lists the kinds of work we take on."
+   ]
+  },
+  {
+   "heading": "The top of the wall",
+   "paragraphs": [
+    "On a flat or low roof, snow and wind act first on the parapet and the coping. A coping stone with open joints lets water straight into the wall below, and at 118 mph design wind a loose cap is a hazard. Repairs there mean resetting copings on a sound bed, replacing failed flashing where the roof meets the masonry, and keeping scuppers and drains clear so meltwater does not back up against the brick."
+   ]
+  },
+  {
+   "heading": "Properties on the National Register",
+   "paragraphs": [
+    "Lincoln's National Register list includes the Grange Complex - Codman Estate, the Gropius House and the Lincoln Center Historic District, and several of those places are held by organizations rather than families. Work on that kind of building starts with documenting what is there, matching the original mortar in color and strength, and choosing lime-based mixes for old soft brick so the joint, and not the brick, is the part that wears."
+   ]
+  },
+  {
+   "heading": "Additions and the energy code",
+   "paragraphs": [
+    "Lincoln follows the state's specialized energy code, in effect there since January 1, 2024. That matters when a project adds new building area; for repair of existing masonry it rarely changes anything."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can entry steps be rebuilt while residents keep using the building?",
+   "a": "Yes, if there is a second door or the work is split so one half of a wide stair stays open. We plan the sequence with the manager before any demolition."
+  },
+  {
+   "q": "Who signs off on work at a listed property?",
+   "a": "The owner, plus any review body that applies to that property. We provide drawings, mortar samples and photos so that approval is quick to give."
+  },
+  {
+   "q": "Do you take commercial jobs in Waltham?",
+   "a": "Yes, see [commercial masonry in Waltham](/waltham/commercial-masonry), 5 miles southeast of Lincoln. Our Woburn shop is 9 miles from Lincoln; call (617) 913-9845."
+  }
+ ],
+ "sources": "Units per building and tenure: Census ACS 2020-2024 (B25024, B25003). Roof snow and wind: 780 CMR 10th ed., Table 301.2(2). Register list: MACRIS via MassGIS. Energy code: Mass. DOER.",
+ "derived": {"43": "100-57"},
+ "updated": "December 23, 2026"
+}

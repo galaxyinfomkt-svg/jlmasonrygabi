@@ -1,0 +1,47 @@
+{
+ "meta": "Oxford chimney repair: flues still working for oil boilers and wood stoves, Federal-era center stacks, and crowns that carry a 50 psf snow load.",
+ "answer": "Utility gas reaches just 200 occupied homes in Oxford, so a masonry chimney here is usually still venting an oil boiler, a propane appliance or a wood stove through the whole heating season. JL Masonry inspects an Oxford chimney as a working vent first and as brickwork second.",
+ "sections": [
+  {
+   "heading": "Oil, propane and wood: three different wear patterns",
+   "paragraphs": [
+    "An oil flue collects a fine acidic soot. Season after season that residue softens the mortar inside the liner joints and eats at clay tile, so a camera often finds gaps between tiles long before the outside brick looks bad. The 439 Oxford homes on bottled gas produce wetter exhaust; in an old, unlined or oversized flue it condenses and leaves the brick near the top damp, which shows as flaking faces after a winter.",
+    "Wood is the main fuel in 137 homes, and a stove added for backup heat counts too. Wood flues need yearly sweeping, and a crack in the tile means a stainless liner insulated to the size of the stove outlet. Liner and clearances follow NFPA 211."
+   ]
+  },
+  {
+   "heading": "Snow sitting on the crown",
+   "paragraphs": [
+    "The state building code assigns Oxford a ground snow load of 50 psf, and the town averages 32 days when the air never rises above freezing. Snow that drifts against a chimney on the roof stays there and melts slowly into whatever it touches. A thin mortar wash on top of the stack cracks under that cycle, water drops into the brick below, and the next freeze opens the top courses. A cast crown with an overhang and a drip groove, and step flashing let into the joints rather than glued to the face, hold up much better here."
+   ]
+  },
+  {
+   "heading": "The big center chimney",
+   "paragraphs": [
+    "Of the 258 Oxford properties in the state inventory, 22 are dated before 1800 and 32 are recorded as Federal style. Houses of that period often have one large chimney with several flues, built of soft brick in lime mortar and sometimes resting on a stone base in the cellar. They are worth keeping, but the repair rules differ: lime mortar to match, careful flue-by-flue assessment, and a liner fitted to the one flue still in service while the others are capped. Oxford's Main Street Historic District is on the National Register, and owners there often want the visible top to stay true to the original even when the law does not require it."
+   ]
+  },
+  {
+   "heading": "When the heat source changes",
+   "paragraphs": [
+    "Electricity already heats 1,039 Oxford homes and 80 use solar. If a heat pump replaces the boiler, decide what the chimney is for. Keep it for a wood stove, cap it with a ventilated top so it can dry, or take it down below the roof."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How often should a chimney on an oil boiler be checked?",
+   "a": "A yearly look at the boiler service visit is a good habit. Soot buildup and a falling tile can block the flue, so any change in how the boiler runs is worth a camera inspection."
+  },
+  {
+   "q": "Can we put a wood stove into our old fireplace flue?",
+   "a": "Usually, with a stainless liner sized to the stove and proper hearth and wall clearances. The flue is inspected first."
+  },
+  {
+   "q": "Do you work near Oxford?",
+   "a": "Yes, including [chimneys in Webster](/webster/chimneys). The [Oxford town page](/oxford) covers other work here, and the [chimney service page](/services/chimneys) explains liners and crowns. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Snow load: 780 CMR Table 301.2(2). Freezing days: PRISM 1991-2020. Inventory, styles and district: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

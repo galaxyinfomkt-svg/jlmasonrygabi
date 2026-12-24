@@ -1,0 +1,42 @@
+{
+ "meta": "Stone walls in Malden, MA: an inventory record from 1649, the Fells parkway districts, and ground 11 feet above sea level that stays wet at the base.",
+ "answer": "[Malden](/malden) has a property in the state inventory dated 1649, and its centre sits only 11 feet above sea level, so [stone walls](/services/stone-walls) in Malden are often very old and often standing in damp ground. A repair that ignores the water under a wall tends to fail at the bottom course first.",
+ "sections": [
+  {
+   "heading": "Low ground under the bottom course",
+   "paragraphs": [
+    "Rain and snowmelt add up to 49 inches a year here, and on low, flat lots it drains slowly. The first stones of a wall then sit in wet soil for much of the year. Fine soil pumps up into the gaps, the base stones tilt a little each spring, and the wall leans or bellies even while the face above still looks fine.",
+    "The cure starts below grade. The failed section is taken down, the trench is dug past the dark topsoil and filled with crushed stone that drains, sometimes with a perforated pipe at the low end. The largest, flattest stones go back first, tipped so the face leans slightly back, and the rest is rebuilt on them."
+   ]
+  },
+  {
+   "heading": "Many light freezes, few deep ones",
+   "paragraphs": [
+    "Malden averages 103 frost nights a year, with a range of 77 to 120, yet only about 2 nights reach zero and 25 days stay below freezing from morning to night. Short, repeated freezes are hard on mortar that already holds water. On a mortared wall we test the joints with a knife: if the mortar crumbles to sand, it is raked out and repointed with a lime mix matched to the old color. If the joints are sound and the stones still move, the trouble is in the base, and new pointing will not hold."
+   ]
+  },
+  {
+   "heading": "Walls along the Fells parkways",
+   "paragraphs": [
+    "Four Malden listings on the National Register relate to the Fells: the Fells Connector Parkways, the Fellsmere Park Parkways, the Middlesex Fells Reservation Parkways and the Middlesex Fells Reservoirs Historic District. The city has no local historic district, so no commission reviews a private wall. Walls on house lots along those corridors still read as part of the setting, and a rebuild in the same stone, with the same batter and cap, keeps them that way.",
+    "The inventory records 333 Malden buildings from the 1800s. Walls in front of those houses often have granite caps, a squared face and tight joints; walls further back on the lot tend to be rougher fieldstone. Each is repaired in its own manner rather than evened out to one look."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The wall between our yard and the neighbor's leans toward us. Whose job is it?",
+   "a": "That depends on where the line runs and what the deeds say, which is a question for the two owners or a surveyor. What we can do is show both of you what is causing the lean and price the section that needs relaying, so the conversation starts from the same facts."
+  },
+  {
+   "q": "Can a stone wall stand where the yard floods in spring?",
+   "a": "Yes, if its base drains. A dry-laid wall on crushed stone lets water pass through. A mortared wall in that spot needs weep openings and a drained back, or it holds water like a dam."
+  },
+  {
+   "q": "Is Malden close to you?",
+   "a": "Six miles from our Woburn shop, and the estimate on site is free. For a wall that holds back a slope, see [retaining walls in Malden](/malden/retaining-walls); Melrose owners can see [stone walls in Melrose](/melrose/stone-walls)."
+  }
+ ],
+ "sources": "Elevation, rain and frost: town sheet, NOAA RCC-ACIS 1991-2020 normals. Oldest record, 1800s count and the Fells listings: Massachusetts Historical Commission (MACRIS) via MassGIS.",
+ "updated": "December 23, 2026"
+}

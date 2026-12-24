@@ -1,0 +1,46 @@
+{
+ "meta": "Stone walls in Randolph: 12 records before 1800 in a town built mostly after 1950, 51 inches of rain a year, and when a fieldstone wall should be mortared.",
+ "answer": "Randolph's state inventory holds only 12 records dated before 1800, the oldest from 1713, so most stone walls in [Randolph](/randolph) were not laid by farmers. They went up with the houses of the 1950s through the 1980s as lot lines, front borders and garden edges, and they now stand in 51 inches of precipitation a year.",
+ "sections": [
+  {
+   "heading": "Walls that arrived with the subdivision",
+   "paragraphs": [
+    "Building in Randolph ran strongest from the 1950s to the 1980s, four decades that together hold 64 percent of its homes. A wall from that period is usually one of two things. The first is a single face of fieldstone or split granite set in cement mortar on a shallow concrete strip, built to look solid along the front of a lot. The second is a low dry border, stacked without mortar, that was never meant to carry more than its own weight.",
+    "Both show their age in the same order. The cap stones start to rock underfoot, the joint just below the cap opens, and then the wall leans toward whichever side the yard drains to. A mortared wall that leans on a shallow strip usually has to come down to grade and go back up on a real footing. A dry border can often be lifted, sorted by size and reset with nearly all of its own stone."
+   ]
+  },
+  {
+   "heading": "Rain first, then the freeze",
+   "paragraphs": [
+    "The PRISM normal for the town centre is 51 inches of precipitation a year. That water has to leave the core of a wall before the freeze, and Randolph averages 117 frost nights, a count that has ranged from 95 to 132. In a dry wall the water simply runs out through the gaps, which is why a dry wall can shift a little every winter and stay standing. In a mortared wall it soaks in through a cracked cap, freezes inside and pushes the face stones apart.",
+    "So a mortared wall here gets three things a decorative strip never had: a footing that reaches the 48 inches the state code sets for frost, a core packed solid with mortar and small stone instead of loose rubble, and a cap that overhangs both faces and is pitched so rain drips clear of the wall below it."
+   ]
+  },
+  {
+   "heading": "Dry or mortared on a mid-century lot",
+   "paragraphs": [
+    "Dry-laid stone suits a wall at the back line, a wall around planting beds, or a run beside big trees whose roots will keep moving the ground. Mortar suits a wall at the front walk, a wall that must stand plumb beside a driveway, and any wall with pillars or a gate hung on it. Many yards from the 1960s also have a short wall where the lot was cut to set a raised ranch into the grade. If that wall holds soil instead of marking a line, it is a [retaining wall in Randolph](/randolph/retaining-walls) and gets drainage behind it.",
+    "Walls near water need one check before any stone moves: the Wetlands Protection Act puts work within 100 feet of a wetland under the local Conservation Commission. The [stone wall service page](/services/stone-walls) explains how dry and mortared walls are built."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the stone from our old wall be used again?",
+   "a": "Usually most of it. As the wall comes down the stone is sorted by size: long pieces for the base and the cap, smaller ones for the core. Some new stone is often needed for broken or missing pieces, picked to match the colour and texture of what is already there."
+  },
+  {
+   "q": "One of the 12 early records is near us. Does an old wall need a different repair?",
+   "a": "Randolph has no local historic district on the state list, so no district commission reviews the work. The method still changes: an early wall is rebuilt in its own pattern, and if it was ever mortared, the new joints use a soft lime mortar rather than hard cement."
+  },
+  {
+   "q": "Do you build stone walls in the towns near Randolph?",
+   "a": "Yes. Randolph is 23 miles south of Woburn, and [stone walls in Braintree](/braintree/stone-walls) are covered 3 miles northeast. The estimate is free and done at the wall: call (617) 913-9845."
+  }
+ ],
+ "sources": "Records by date: MACRIS via MassGIS. Decade built: ACS 2020-2024 (B25034). Precipitation and frost nights: PRISM via NOAA RCC-ACIS, 1991-2020. Frost depth: 780 CMR. Wetlands: M.G.L. c.131 s.40.",
+ "derived": {
+  "64": "17+19+13+15"
+ },
+ "updated": "December 23, 2026"
+}

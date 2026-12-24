@@ -1,0 +1,46 @@
+{
+ "meta": "Salem chimney repair for two- to four-unit houses, gas and electric conversions, Federal and Italianate stacks, salt wind at 119 mph, and district review.",
+ "answer": "In Salem, 8,160 homes sit in buildings of two to four units, so a [Salem](/salem) chimney often serves more than one household, each with its own boiler or water heater, or with nothing at all after a move to electric heat. Chimney work here begins by tracing every flue in the stack to the apartment and the appliance it serves.",
+ "sections": [
+  {
+   "heading": "Tracing each flue to its apartment",
+   "paragraphs": [
+    "Gas heats 55 percent of Salem's occupied homes and electricity 25 percent, with oil in 3,384. In a two- or three-unit house that mix can share a single stack: a gas boiler venting up one flue, a disused oil flue beside it, and a fireplace flue nobody has lit in years. Each gets its own answer. A gas appliance in use needs a liner sized for its cooler, wetter exhaust under NFPA 211. A flue that serves nothing is closed off at the bottom and capped at the top. A fireplace flue that will be used again is checked for cracked tile before the first fire.",
+    "Because the units share the brick, the estimate should name which owner or which unit each item belongs to: the liner for the first floor, the crown for everyone, the flashing for whoever owns the roof."
+   ]
+  },
+  {
+   "heading": "Salt and wind on the top courses",
+   "paragraphs": [
+    "Salem's centre lies 2 miles from the coast at 14 feet above the sea, and the code sets its design wind at 119 mph. Wind-driven rain carries salt into the brick at the top of the stack, the part of the chimney that dries most slowly after a storm. As the salt crystallizes inside the brick it pops the faces off, and a white crust appears on the courses just above the roof.",
+    "Repair means taking the top down to sound brick, relaying it in brick that matches, forming a crown that overhangs every side and fastening the cap so a gale cannot lift it. The city averages 103 frost nights and 1 night at or below zero, so in Salem salt and wind usually do more damage to a stack than deep cold."
+   ]
+  },
+  {
+   "heading": "Federal and Italianate stacks in the districts",
+   "paragraphs": [
+    "The state inventory counts 518 Federal buildings in Salem, 500 Victorian Eclectic and 428 Italianate. Federal houses often have tall, plain end chimneys in soft brick. Italianate and Victorian houses carry stacks with corbelled bands and shaped caps. Those details are rebuilt in the same pattern and with lime mortar. In a local historic district such as McIntire or Washington Square, changing the height, brick or cap of a stack that shows from the street needs the historical commission's review before work starts.",
+    "Salem adopted the specialized energy code in July 2024, so before a new fuel-burning appliance goes onto an old flue, ask the building department how that code applies to the house. The [chimney service page](/services/chimneys) covers relining and rebuilds."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our unit switched to a heat pump. What happens to our flue?",
+   "a": "If nothing else vents into it, it can be sealed at the bottom and capped and screened at the top, so it stops taking in rain. The rest of the stack still needs upkeep, and that is usually shared under the condo documents."
+  },
+  {
+   "q": "Why is our chimney crumbling only near the top?",
+   "a": "That is where salt, wind-driven rain and the slowest drying meet. The brick below the roof stays drier. Repairs to brick on the rest of the house fall under [residential masonry in Salem](/salem/residential-masonry)."
+  },
+  {
+   "q": "Do you repair chimneys near Salem?",
+   "a": "Yes. Salem is 13 miles east of Woburn, and [Beverly chimney work](/beverly/chimneys) is 3 miles north. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Units in structure and heating fuel: ACS 2020-2024 (B25024, B25040). Styles, districts: MACRIS via MassGIS. Wind: 780 CMR Table 301.2(2). Frost: NOAA RCC-ACIS 1991-2020. Energy code: Mass. DOER.",
+ "derived": {
+  "8160": "3743+4417"
+ },
+ "updated": "December 23, 2026"
+}

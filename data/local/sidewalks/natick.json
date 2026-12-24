@@ -1,0 +1,43 @@
+{
+ "meta": "Concrete sidewalks in Natick, MA: walks at apartment and condo buildings, 32 percent of homes rented, and young concrete salted through 135 frost nights.",
+ "answer": "Close to a third of the homes in [Natick](/natick) are rented, 32 percent by the census count, and more than a quarter sit in buildings of five or more units. So a concrete sidewalk job in Natick is often ordered by a landlord, a property manager or a condominium board, on walks that carry more feet, more shovels and more salt than a private front walk.",
+ "sections": [
+  {
+   "heading": "What a manager needs from a sidewalk",
+   "paragraphs": [
+    "On a multi-unit property the questions are trip edges, standing water at the entries, and how much of the walk can stay open during the work. We mark every panel that has lifted or dropped at a joint, every spot where water pools at a door, and every crack wide enough to catch a heel. The replacement is then planned panel by panel so one entrance is always usable, with joints laid out to line up with doors and corners so any later repair can be cut out cleanly."
+   ]
+  },
+  {
+   "heading": "Young concrete and deicer",
+   "paragraphs": [
+    "Natick's centre averages 135 frost nights and 4 nights at zero a year, with 48 inches of precipitation. A new walk at a rental building is salted hard from the first storm, which is exactly when fresh concrete is weakest. The mix is air-entrained, the broom finish goes on without water added to the surface, and the slab cures under covers or a curing compound. For the first winter we ask owners to use sand or a deicer labeled safe for new concrete, and to seal the surface before the second. Snow piled from the lot should go on the lawn side, not on top of the new slab, where it melts and refreezes for weeks."
+   ]
+  },
+  {
+   "heading": "Aprons, entries and the strip by the street",
+   "paragraphs": [
+    "Larger buildings often need an apron where trucks enter, rebuilt thicker, reinforced and split from the walk with a full-depth joint. Where a building has a ramp or a level entry, the new slope is set to meet the existing door and landing exactly. The strip at the street may belong to the town, so we confirm who owns it before cutting. Wheel stops and curb edges at a parking area get the same attention, since a broken curb lets plows chew into the walk behind it. Mix, joints and curing are covered on the [sidewalk service page](/services/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can you replace a sidewalk while tenants are still using the building?",
+   "a": "Yes. We work in sections with barriers and a marked path, and keep at least one entrance open throughout."
+  },
+  {
+   "q": "Our walk has heaved over a tree root. What happens?",
+   "a": "We cut out the raised panels, have an arborist look at the root if the tree matters, rebuild the base and pour again. A thicker, reinforced panel helps where the root stays."
+  },
+  {
+   "q": "Do you pour sidewalks in Framingham too?",
+   "a": "Yes, [Framingham](/framingham/sidewalks), 3 miles west, has its own page. For stone or brick paths in town, see the [Natick walkway page](/natick/walkways)."
+  }
+ ],
+ "sources": "Tenure and building sizes: Census ACS 2020-2024 (B25003, B25024). Frost nights, zero nights, precipitation: NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {
+  "32": "100-68"
+ },
+ "updated": "December 23, 2026"
+}

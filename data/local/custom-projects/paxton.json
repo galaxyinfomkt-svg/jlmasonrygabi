@@ -1,0 +1,42 @@
+{
+ "meta": "Custom stonework in Paxton: no gas main, so kitchens run on propane or wood; lighting from the town light department; and features built for 48 days of ice.",
+ "answer": "The state utility map shows no natural gas provider serving [Paxton](/paxton), so a custom outdoor kitchen, fireplace or heated feature here runs on a propane tank, on wood, or on electricity from the Paxton Municipal Light Department. Settling the fuel and the power first decides how big the stonework gets and where it can stand on the lot.",
+ "sections": [
+  {
+   "heading": "Choosing the fuel",
+   "paragraphs": [
+    "Two hundred occupied Paxton homes heat with bottled gas, so a delivery tank is a familiar sight in town. A grill island set close to the house can share that tank through a buried line run by the supplier. A feature at the far end of the yard often makes more sense on its own refillable cylinder housed in a vented stone bay.",
+    "Wood suits Paxton projects that center on fire rather than cooking: an outdoor fireplace with a tall flue, a wood-fired oven, or a ring of stone around a pit. Those need firebrick at the hot face and enough clearance from trees, fences and the house. An electric option, such as a built-in infrared heater over a bar, draws on the municipal light plant and needs conduit placed before the masonry rises."
+   ]
+  },
+  {
+   "heading": "Ice on the top of everything",
+   "paragraphs": [
+    "At 1,129 feet, Paxton's town centre averages 48 days a year that never climb above freezing, with 125 frost nights and 4 nights at or below zero. On custom work, the flat surfaces suffer most: counters, pier caps and the top of a seat wall hold snow and ice for days, then soak in the meltwater. We pitch every cap slightly, cut a drip under the overhang, and choose dense granite or bluestone for tops instead of a porous cast product. Stainless doors and vents in an island should be set so water drains out of the frame, not into the cabinet below."
+   ]
+  },
+  {
+   "heading": "Footings and the house beside it",
+   "paragraphs": [
+    "Anything heavy, from a fireplace to a pair of entry piers, stands on a footing below the 48-inch frost depth. With 89 percent of homes single-family, a Paxton feature usually stands alone on a private lot, and the footing is the part of the job nobody sees but everyone relies on.",
+    "For the look, the state inventory lists 32 Greek Revival and 12 Federal properties in Paxton, plus 6 Postwar Traditional homes. Square granite posts and a simple dry-laid seat wall fit the older houses. Houses from the 1960s, Paxton's largest decade at 21 percent, carry a fieldstone fire pit or a brick-and-bluestone grill counter without looking out of place."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can an outdoor kitchen work at all in a Paxton winter?",
+   "a": "It can be used on clear days, but plan for it to sit under snow. Drain any water line before the first freeze and cover the grill head."
+  },
+  {
+   "q": "Do we need a permit for an outdoor fireplace?",
+   "a": "Check with the Paxton building department. Larger fireplaces and anything with a gas line generally need one."
+  },
+  {
+   "q": "Do you build custom projects near Paxton?",
+   "a": "Yes, including [custom projects in Holden](/holden/custom-projects). The [custom projects page](/services/custom-projects) shows the kinds of work. Call (617) 913-9845 for a free estimate on site."
+  }
+ ],
+ "sources": "Gas and electric providers: MassGIS utility layers. Heating fuel and decade built: ACS 2020-2024 (B25040, B25034). Climate: PRISM via ACIS 1991-2020. Styles: MACRIS. Frost depth: 780 CMR.",
+ "updated": "December 23, 2026"
+}

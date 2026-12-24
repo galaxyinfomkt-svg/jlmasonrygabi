@@ -1,0 +1,45 @@
+{
+ "meta": "Retaining walls in Medfield, MA: block walls on lots graded in the 2000s and 2010s, reading a lean or bulge, drainage behind, and the 4-foot permit line.",
+ "answer": "About 16 percent of [Medfield](/medfield) homes were built in the 2000s and 2010s, and newer lots were often graded with a segmental block wall to flatten the back yard. Those walls are now old enough to reveal whether anyone put drainage behind them, and most calls about [retaining walls](/services/retaining-walls) in Medfield begin with a wall that has started to lean or bulge.",
+ "sections": [
+  {
+   "heading": "Read the wall before fixing it",
+   "paragraphs": [
+    "A belly halfway up usually means water pressure behind the face. A lean of the whole wall from the bottom means the footing or the first course has slid or rotated. A crack that steps through the blocks near one end points to settlement under that corner. Each one calls for a different repair, which is why the diagnosis comes first.",
+    "Lifting the cap and digging a test hole behind the wall answers most questions on the spot. Either there is clean crushed stone and a pipe back there, or there is native soil packed right against the block."
+   ]
+  },
+  {
+   "heading": "Water is most of the load",
+   "paragraphs": [
+    "Medfield averages 49 inches of precipitation, and soil behind a wall that cannot drain gets heavier with every storm, then freezes and swells on top of that through 129 frost nights a year. A sound rebuild puts a perforated pipe at the base of the wall, bedded in stone so silt does not choke it, running out to daylight or a dry well.",
+    "Clean crushed stone fills the zone right behind the blocks for the full height, filter fabric separates that stone from the soil, and the backfill is compacted in thin lifts. Taller walls add layers of geogrid tied into the courses and laid back into the slope."
+   ]
+  },
+  {
+   "heading": "Where a permit comes in",
+   "paragraphs": [
+    "Under 780 CMR, a wall taller than 4 feet from the bottom of its footing to its top, or any wall holding up a driveway, parking or a slope above it, needs a building permit and usually an engineered design. Two shorter terraced walls with a planted step between them can be simpler than one tall one, provided the upper wall sits far enough back not to bear on the lower."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a leaning block wall be pushed back into line?",
+   "a": "Not in a way that lasts. The blocks come down to the point where the wall is still straight, drainage goes in behind, and the same blocks are reset if they are undamaged."
+  },
+  {
+   "q": "Our wall holds up the driveway. Does that change things?",
+   "a": "Yes. A parked car is a surcharge, so even a short wall below the drive falls outside the permit exemption and should be designed for that weight."
+  },
+  {
+   "q": "Could fieldstone or granite replace the block?",
+   "a": "On an older lot with stone already around, a mortared stone face on a concrete core, or a heavy dry-laid boulder wall, can look more at home. The drainage behind it stays the same; for freestanding walls see [stone walls in Medfield](/medfield/stone-walls)."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 decade built (B25034). NOAA PRISM precipitation and frost 1991-2020. 780 CMR retaining wall permit exemption.",
+ "derived": {
+  "16": "9+7"
+ },
+ "updated": "December 23, 2026"
+}

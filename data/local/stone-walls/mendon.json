@@ -1,0 +1,42 @@
+{
+ "meta": "Stone walls in Mendon, MA: the North Avenue Rural Historic District, records back to 1669, field walls crossing 1980s yards and frost at 373 feet.",
+ "answer": "[Mendon](/mendon) has a National Register district named for its countryside, the North Avenue Rural Historic District, and the state inventory dates 19 properties in town to before 1800, the oldest to 1669. Most [stone walls](/services/stone-walls) here are old field and boundary walls laid dry, now running through the yards of houses built since the 1980s.",
+ "sections": [
+  {
+   "heading": "Field walls that outlived the fields",
+   "paragraphs": [
+    "A wall from the farming years was built from stone cleared off the land, laid dry with two faces and a core of smaller rubble, and wider at the bottom than the top. It was never meant to be perfectly straight. It comes down slowly: a tree root levers out one section, frost tips a face stone, someone borrows a few capstones for a garden, and the gap widens every winter.",
+    "Rebuilding uses the stones already on site. We take the damaged run down to sound courses, sort the stones by size, reset the base on level ground and relay the faces with the weathered sides out, putting through stones across the wall at intervals and the largest flat stones on top. Done this way the repair is hard to pick out after a season."
+   ]
+  },
+  {
+   "heading": "Walls inside newer subdivisions",
+   "paragraphs": [
+    "The 1980s alone built 26 percent of today's Mendon homes, and many of those lots were drawn along existing walls. Since then, driveways have been punched through, the ends of each opening have begun to unravel, and lawn grading has buried the bottom course. Opening ends are rebuilt square with long stones laid alternately in each direction so they lock. Where an owner wants a wall extended, matching stone has to be weathered stone, not freshly split, or the new run stands out for years."
+   ]
+  },
+  {
+   "heading": "Frost at 373 feet",
+   "paragraphs": [
+    "The center sits at 373 feet and sees 137 frost nights in an average year, with about 4 nights at zero or below. A dry wall rides that movement because each stone can shift a little and settle back. A mortared wall cannot, so any new mortared wall stands on a footing at 48 inches, below frost.",
+    "Mendon Center and Washington Street are both local historic districts. A wall facing the street inside either one may need review before it is rebuilt in a different form, so we start with a repair in kind."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can we take stone from a wall at the back of the lot to build one out front?",
+   "a": "It can be done, and it gives a perfect match. Check first that the back wall is yours alone and not a boundary shared with a neighbour, and whether it lies in a protected area."
+  },
+  {
+   "q": "Should an old dry wall be mortared so it stops falling?",
+   "a": "No. Mortar makes the wall rigid, and frost then cracks it in long lines. Resetting it dry on a good base lasts better."
+  },
+  {
+   "q": "Do you rebuild walls in Uxbridge and Upton?",
+   "a": "Yes. Uxbridge is 4 miles southwest and Upton 5 miles northwest. See [stone walls in Uxbridge](/uxbridge/stone-walls), or call (617) 913-9845."
+  }
+ ],
+ "sources": "Dated records and districts: Massachusetts Historical Commission (MACRIS) via MassGIS. Decades built: Census ACS 2020-2024 (B25034). Frost and zero nights: NOAA PRISM 1991-2020.",
+ "updated": "December 23, 2026"
+}

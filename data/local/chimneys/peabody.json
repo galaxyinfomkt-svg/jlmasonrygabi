@@ -1,0 +1,47 @@
+{
+ "meta": "Peabody chimney repair: salt air 3 miles from the coast, 5,377 oil-fired flues, stacks left idle by heat pumps, and Greek Revival and Second Empire tops.",
+ "answer": "Peabody's town centre is only 3 miles from the coast, so a chimney here weathers salt-laden wind as well as rain and frost. Add 5,377 homes still heating with oil and 4,370 already on electric heat, and the work on a Peabody chimney usually comes down to three things: the top that faces the weather, the flue that carries exhaust, and the chimneys that no longer carry anything.",
+ "sections": [
+  {
+   "heading": "Salt on the wind",
+   "paragraphs": [
+    "Sea air carries salt inland, and the chimney is the tallest masonry on the house, so it catches the most. Salt crystallizes in the pores of brick and mortar as the wall dries, and over many cycles it breaks the face of the brick into powder and flakes. Metal suffers too. Galvanized flashing and steel caps corrode faster near salt water, so for Peabody we suggest copper or stainless flashing counter-set into the mortar joints, and a stainless cap.",
+    "The state code assigns a design wind of 119 mph. Storms drive rain sideways into the windward face, so open joints on that side get repointed first, and a crown with a generous overhang throws water clear of the brick below."
+   ]
+  },
+  {
+   "heading": "Working oil flues",
+   "paragraphs": [
+    "Oil remains the fuel in 5,377 occupied Peabody homes, and 732 more heat with bottled gas. An oil boiler leaves sulfur-bearing soot in the flue that attacks clay tile joints; a camera inspection often finds open joints or a slipped tile before any outside sign appears. A stainless liner sized to the boiler, installed to NFPA 211, is the standard repair when the tile has failed. A sweep at the annual boiler service keeps the soot from building up."
+   ]
+  },
+  {
+   "heading": "Chimneys with nothing left to vent",
+   "paragraphs": [
+    "Those electric homes are supplied by the Peabody Municipal Light Plant, and Peabody adopted the state stretch energy code on January 1, 2024. When a heat pump replaces the boiler, the chimney stops getting warm air through it and stays damp. A cap that lets it breathe, a sound crown and tight flashing keep that idle stack from leaking. If no stove or fireplace will ever use it again, taking it down below the roofline and closing the roof is the other choice."
+   ]
+  },
+  {
+   "heading": "Older tops in the inventory",
+   "paragraphs": [
+    "The state inventory dates Peabody's oldest property to 1644 and records 67 Greek Revival, 23 Federal and 15 Second Empire buildings. Chimneys on those houses were laid in lime mortar with soft brick and often have corbeled caps. Rebuilding the top in matching brick and a lime-based mortar keeps the original pattern and avoids hard joints that crack old brick."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why is the brick on our chimney turning to powder?",
+   "a": "Salt and water moving through the brick are the usual cause near the coast. The repair is to stop the water at the crown and flashing first, then replace the damaged brick."
+  },
+  {
+   "q": "Should we remove a chimney we no longer use?",
+   "a": "If no stove or fireplace will use it, removal below the roof is reasonable. If you may add a wood stove later, cap and maintain it instead."
+  },
+  {
+   "q": "Do you repair chimneys near Peabody?",
+   "a": "Yes, for example [chimneys in Danvers](/danvers/chimneys). See the [chimney service page](/services/chimneys) and the [Peabody town page](/peabody). Call (617) 913-9845 for a free estimate on site."
+  }
+ ],
+ "sources": "Coast distance and wind: town fact sheet, 780 CMR Table 301.2(2). Heating fuel: ACS 2020-2024 (B25040). Utility: MassGIS. Energy code: Mass. DOER. Inventory and styles: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,42 @@
+{
+ "meta": "Stone walls in Melrose, MA: front-yard and garden walls of a Victorian city, oldest record 1640, 114 frost nights and wet ground at 54 feet.",
+ "answer": "The oldest dated property in the state inventory for [Melrose](/melrose) goes back to 1640, yet only 10 of its 681 records come from before 1800. Most [stone walls](/services/stone-walls) here belong to the Victorian and early 1900s city rather than to colonial farms: mortared front-yard walls along the sidewalk, garden walls behind the house, and short walls that hold a lawn above a driveway.",
+ "sections": [
+  {
+   "heading": "Walls built with the houses",
+   "paragraphs": [
+    "The inventory dates 528 Melrose properties to the 1800s and 129 to the first half of the 1900s. Walls of that age in a built-up city were usually laid with mortar and finished with cut caps, because they faced the street. The failures we see follow a pattern: caps rocking loose, joints washed hollow behind the face, and the end of the wall beside a walk or driveway lifted out of line by frost.",
+    "Resetting a cap means cleaning the bed, setting it in fresh mortar with a slight pitch toward the yard side, and sealing the joint between caps. Repointing uses a mortar softer than the stone so that, if anything cracks, it is the joint and not the face."
+   ]
+  },
+  {
+   "heading": "Water behind the wall",
+   "paragraphs": [
+    "Melrose sits at 54 feet and takes about 49 inches of precipitation a year, and its 114 frost nights range from 89 in a mild winter to 130 in a hard one. A front wall holding even a foot or two of lawn has wet soil pressing on its back for much of the year. When that water freezes it pushes, and a mortared wall cannot flex the way a dry one can, so it cracks and leans.",
+    "When we rebuild, the soil behind the wall comes out and is replaced with clean crushed stone, with weep openings through the base so water drains to the sidewalk side instead of building up. A mortared wall stands on a concrete footing at 48 inches, the frost depth in the state code."
+   ]
+  },
+  {
+   "heading": "Parkways and the town center",
+   "paragraphs": [
+    "Two parkway districts along the edge of the Fells are listed on the National Register, and the Melrose Town Center Historic District is both national and local. A wall in the local district that faces a public way may need review before it is rebuilt in a different stone or style; repairing it in kind is the simplest path."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our front wall leans toward the sidewalk. Can it be pushed back?",
+   "a": "Not safely. A leaning mortared wall is taken down to the point where it is still plumb, the backfill and drainage are fixed, and the stones are relaid in order."
+  },
+  {
+   "q": "Can new stone match a wall from the 1800s?",
+   "a": "Close matches are possible by sorting salvaged stone for color and size. Reusing the original stones from the fallen section always gives the closest match."
+  },
+  {
+   "q": "Do you cover Wakefield and Saugus as well?",
+   "a": "Yes. Wakefield is 3 miles north and Saugus 3 miles east. See [stone walls in Wakefield](/wakefield/stone-walls), or call (617) 913-9845."
+  }
+ ],
+ "sources": "Dated records and districts: Massachusetts Historical Commission inventory (MACRIS) via MassGIS. Frost nights and precipitation: NOAA RCC-ACIS, PRISM grid, 1991-2020.",
+ "updated": "December 23, 2026"
+}

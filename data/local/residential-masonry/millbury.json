@@ -1,0 +1,50 @@
+{
+ "meta": "Residential masonry in Millbury, MA: block foundations of 1950s and 1960s houses, stoops pulling away, 601 two-family homes and lime-mortar stone cellars.",
+ "answer": "The typical [Millbury](/millbury) home was built in 1965, and the 1950s and 1960s together account for 26 percent of the town's 5,819 homes. [Residential masonry](/services/residential-masonry) in Millbury is therefore largely the concrete block and poured foundations, brick veneer and front stoops of postwar houses, plus the stone cellars under the older village houses.",
+ "sections": [
+  {
+   "heading": "Block foundations of the postwar decades",
+   "paragraphs": [
+    "Houses from those years usually stand on hollow concrete block. Block handles weight well but resists sideways pressure poorly, and the soil against a foundation pushes hardest when it is wet and frozen. Millbury gets about 48 inches of precipitation a year and 140 frost nights. A long horizontal crack partway up the wall, sometimes with the wall bowing inward, means soil pressure. Stepped cracks that follow the mortar joints usually mean settlement at one corner.",
+    "We measure how far a wall has moved before recommending anything. A small, old crack is sealed and watched. A bowing wall may need reinforcement or a partial rebuild, and in that case an engineer's opinion comes first. In every case we check the grading and the downspouts, because water against the wall is what keeps the pressure on."
+   ]
+  },
+  {
+   "heading": "Stoops that pull away from the house",
+   "paragraphs": [
+    "Concrete and brick front stoops of that era were often set on shallow footings or on fill. Frost lifts them unevenly, and a gap opens between the top step and the threshold that lets water run toward the sill. Patching the gap does not stop it. A lasting repair rebuilds the stoop on footings at 48 inches, ties it to the foundation where appropriate, and pitches the landing away from the door."
+   ]
+  },
+  {
+   "heading": "Two- to four-family houses",
+   "paragraphs": [
+    "Eighteen percent of Millbury homes are in two- to four-family buildings: 601 in two-family houses and 416 in three- and four-family buildings. Those houses carry rear stairs on masonry piers, side entries with their own steps, and one foundation shared by several households. A repair plan lists each item by entry so the owner can schedule around tenants."
+   ]
+  },
+  {
+   "heading": "The older stone cellars",
+   "paragraphs": [
+    "About a quarter of the housing predates 1940. Those houses tend to sit on fieldstone or split granite bedded in lime mortar, and they are repointed with lime-rich mortar that stays softer than the stone, never sealed over with hard cement."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water comes through a crack each spring. Do we need a mason or a waterproofing company?",
+   "a": "Start with a mason's look at the crack and the outside grading. Many leaks stop once the crack is sealed and water is sent away from the wall; interior drainage systems are a separate choice."
+  },
+  {
+   "q": "Can damaged brick veneer be repaired without an obvious patch?",
+   "a": "Usually. We match brick from salvage or a close modern blend and color-match the mortar, then replace whole bricks rather than patching faces."
+  },
+  {
+   "q": "Do you work in Sutton and Oxford?",
+   "a": "Yes. Sutton is 3 miles south and Oxford 8 miles southwest. See [residential masonry in Sutton](/sutton/residential-masonry), or call (617) 913-9845."
+  }
+ ],
+ "sources": "Year built, decades and building type: Census ACS 2020-2024 (B25035, B25034, B25024). Precipitation and frost nights: NOAA RCC-ACIS PRISM 1991-2020.",
+ "updated": "December 23, 2026",
+ "derived": {
+  "26": "11+15"
+ }
+}

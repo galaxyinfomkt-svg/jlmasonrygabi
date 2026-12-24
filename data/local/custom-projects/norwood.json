@@ -1,0 +1,48 @@
+{
+ "meta": "Custom stonework in Norwood: grill islands fed from the gas main, lit pillars wired from the town light department, and piers sized to the Colonial Revival lot.",
+ "answer": "Most one-off stone features in [Norwood](/norwood) start with two utility questions, because 8,215 homes here already have a gas line from National Grid and the electricity comes from the Norwood Municipal Light Department rather than a private utility. A grill island, a lit entry pier or a seat wall with step lights is designed around those connections first, and the stone comes second.",
+ "sections": [
+  {
+   "heading": "A gas branch is usually close by",
+   "paragraphs": [
+    "Sixty-two percent of occupied Norwood homes heat with utility gas, so the meter for an outdoor kitchen is often already on the back wall. A gas fitter runs the branch and pulls the permit for it; our part is the masonry around it: a sleeve through the base, a vented cabinet under the burner, a removable access panel at the shutoff, and a countertop that overhangs enough to keep rain off the knobs. In the 265 households that heat with bottled gas, a cylinder bay is built into the island instead, with an open side so a leak cannot pool.",
+    "A wood-fired oven or a built fire feature changes the order of work. Firebrick, a refractory core and clearances to the house come before any facing stone is chosen, and the flue height is set so smoke clears the eaves."
+   ]
+  },
+  {
+   "heading": "Power from the light department",
+   "paragraphs": [
+    "Norwood is one of the Massachusetts towns with its own municipal light plant, and anything that glows, heats or chills in the yard draws from it. Pillar lanterns, a refrigerator drawer in the island or a heat lamp over a bar top need a conduit laid in the footing trench before the concrete goes in. Coring through finished granite afterward is slow and leaves a scar. We mark every run on a sketch for the electrician so the conduit, the junction boxes and the stone joints line up."
+   ]
+  },
+  {
+   "heading": "Proportions that suit the street",
+   "paragraphs": [
+    "The state inventory records 51 Colonial Revival and 45 Italianate properties in Norwood, along with 27 Queen Anne houses. Those styles give a clear hint for entry features. A Colonial Revival front calls for square brick or granite piers with a flat cap and a modest height; an Italianate house carries a heavier cap with a projecting edge; a Queen Anne lot can take fieldstone and a more irregular line. On a 1990s or 2010s house (8 and 7 percent of the stock), a cleaner cut face and tighter joints usually look right.",
+    "With 47 percent of homes single-family and 6,460 detached, many yards have room for one strong feature. A single well-placed seat wall around a fire pit often does more than three small pieces scattered across the lawn."
+   ]
+  },
+  {
+   "heading": "Built to stand through the cold",
+   "paragraphs": [
+    "Norwood's town centre averages 129 frost nights a year and 4 nights at or below zero. A stone island or pier carries far more weight than a patio paver, so it sits on its own footing below the 48-inch frost depth the state code sets, never on the patio slab around it. Caps are pitched and drip-edged, and joints at the top are kept tight so water cannot sit in them over winter."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the island sit on our existing patio?",
+   "a": "A light seat wall sometimes can. A kitchen island with a stone top usually needs its own footing, so the patio is cut back around it and patched to the new edge."
+  },
+  {
+   "q": "Who handles the gas and electric hookups?",
+   "a": "A gas fitter and an electrician do those connections under their own permits. We build the masonry with the sleeves, conduit and access panels they need, and coordinate the order of work."
+  },
+  {
+   "q": "How do we get a design started?",
+   "a": "Call (617) 913-9845 for a free estimate on site. Bring photos of features you like. The [custom projects page](/services/custom-projects) shows the range of work, and [custom work in Dedham](/dedham/custom-projects) covers the town next door."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Electric and gas providers: MassGIS utility layers. Styles: MACRIS via MassGIS. Frost nights: NOAA RCC-ACIS 1991-2020. Frost depth: 780 CMR.",
+ "updated": "December 23, 2026"
+}

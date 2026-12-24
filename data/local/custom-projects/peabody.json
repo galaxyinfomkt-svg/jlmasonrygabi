@@ -1,0 +1,41 @@
+{
+ "meta": "Custom stonework in Peabody, MA: grill islands on the Boston Gas line, pillars that echo Greek Revival and Italianate homes, footings below the frost.",
+ "answer": "Half of the occupied homes in [Peabody](/peabody), 11,333 of them, heat with gas from National Grid (Boston Gas), so a built-in grill or fire table here can often run off the house line instead of a tank. The other fixed points for a [custom project](/services/custom-projects) in Peabody are the style of the house, since Greek Revival heads the city's historic inventory, and a footing that sits below the frost.",
+ "sections": [
+  {
+   "heading": "A grill island on the house gas line",
+   "paragraphs": [
+    "Running gas to an island means a trench from the house, a shutoff at the island and a pipe sized for the burners. The gas piping itself is done by a gas fitter; the masonry is built around the stub that fitter leaves. The island is a block core faced with stone or brick and topped with granite or bluestone. Inside it go vents near the bottom and the top so a small leak cannot collect, and an access door to the shutoff.",
+    "Homes heated by oil, 5,377 in Peabody, or by bottled gas, 732, can still have an island. The tank stands in a vented bay at one end, outside the closed part of the masonry."
+   ]
+  },
+  {
+   "heading": "Pillars that borrow from the house",
+   "paragraphs": [
+    "The state inventory lists 334 Peabody properties, with Greek Revival (67) and Italianate (50) recorded most, then Colonial Revival (27) and Federal (23). Gate and driveway pillars look right when they take a cue from the house: a plain square granite post with a flat cap beside a Greek Revival front, a brick pier with a corbelled cap beside an Italianate one. A lamp on top needs a conduit set in the core as the pillar rises; it cannot be added neatly later. Electric service in Peabody comes from the Peabody Municipal Light Plant, which matters only if the project needs a new service or meter."
+   ]
+  },
+  {
+   "heading": "Footings and metal near salt air",
+   "paragraphs": [
+    "Massachusetts sets a 48-inch frost depth for footings, and a pillar, or a seat wall carrying a fireplace, is exactly the kind of structure that lifts and cracks on a shallow pad. Peabody is 3 miles from the coast, so steel inside the masonry, from rebar to the anchor bolts for a gate, should be galvanized or stainless. Caps get a drip edge so water falls clear of the face instead of running down it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a seat wall double as the edge of our patio?",
+   "a": "Yes, and on a narrow lot it saves room. A seat wall about 18 to 20 inches high with a 12-inch cap seats a crowd without extra chairs. It needs its own footing; it cannot rest on the patio base."
+  },
+  {
+   "q": "We want a roof over the grill area. What should we know?",
+   "a": "A roof is a structure, so the Peabody building department sees the plans first. The framing has to carry the 50 psf ground snow load in the code tables, and the grill needs clearance from the roof as its maker specifies."
+  },
+  {
+   "q": "Do you build custom stonework in Danvers and Beverly?",
+   "a": "Yes. Danvers and Beverly are each 3 miles from Peabody; see [Danvers custom projects](/danvers/custom-projects). Peabody is 12 miles east of our Woburn shop. Free on-site estimate: (617) 913-9845."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Utilities: MassGIS provider layers. Styles: MACRIS. Snow load: 780 CMR Table 301.2(2). Coast distance: town fact sheet.",
+ "updated": "December 23, 2026"
+}

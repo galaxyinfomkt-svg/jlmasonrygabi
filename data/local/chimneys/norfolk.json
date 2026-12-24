@@ -1,0 +1,46 @@
+{
+ "meta": "Chimney repair in Norfolk, MA, where 63 percent of homes burn oil: flue liners, crowns on 1980s fireplace chimneys, propane venting and old center stacks.",
+ "answer": "In [Norfolk](/norfolk), 2,177 of 3,453 occupied homes heat with oil, against 648 on piped gas, so most chimney work here starts with the flue that serves the boiler. The other half of the job is the outside of the stack, where 134 frost nights a year work on the crown and the top courses of brick.",
+ "sections": [
+  {
+   "heading": "The oil flue",
+   "paragraphs": [
+    "An oil burner sends sulfur and moisture up the chimney all through the heating season. In an unlined flue, or one with cracked clay tile, that condensate soaks the mortar from inside, and the first sign is often white staining high on the outside brick or flakes of tile at the cleanout door. A newer, more efficient boiler can make this worse, because its exhaust is cooler and condenses sooner. When a Norfolk boiler is replaced, ask whether the flue needs a stainless liner sized to the new unit, and have the old tile looked at before anything is decided."
+   ]
+  },
+  {
+   "heading": "Propane and the flue left empty",
+   "paragraphs": [
+    "Bottled gas heats 368 homes in town. Many propane and gas units vent straight out a side wall in plastic pipe, which leaves the masonry flue with no warm air moving through it. An idle chimney still takes rain and freeze cycles. Cap it and keep the crown sound, or, if it serves nothing and never will, take it down below the roofline and close the roof deck over it."
+   ]
+  },
+  {
+   "heading": "Fireplace chimneys from the 1980s",
+   "paragraphs": [
+    "Twenty-three percent of Norfolk homes date from the 1980s alone, and many have one wide exterior chimney for a living room fireplace. The weak point is usually the crown: a thin mortar wash troweled over the top course, which cracks after a few hard winters and lets water straight into the brick. A poured crown with an overhang and a drip edge, plus a bond break around the flue tile, is the lasting fix. With about 4 nights a year at or below zero and 23 days that never rise above freezing, water that gets in does its damage quickly."
+   ]
+  },
+  {
+   "heading": "Older stacks on the inventory",
+   "paragraphs": [
+    "The state inventory holds 65 Norfolk records from before 1800, the oldest dated 1680. Houses of that age often have a large center chimney laid in soft lime mortar. Repointing one with hard cement mortar cracks the brick faces; a lime-rich mortar matched to the original is the safer choice, and the flashing should be redone while the roof is open."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our oil company flagged the chimney. What usually needs fixing?",
+   "a": "Most often a cracked or missing flue liner, a blocked cleanout, or a crown letting water in. All three get checked during a free estimate. The [chimney service page](/services/chimneys) explains liners and crowns."
+  },
+  {
+   "q": "Does a wood stove need its own liner?",
+   "a": "Yes. Only 22 Norfolk homes list wood as their main heat, but plenty burn it on cold weekends. An insert should vent through a liner running to the top of the chimney; NFPA 211 sets the rules for that connection."
+  },
+  {
+   "q": "What else on the house freezes the same nights?",
+   "a": "The front walk and steps. See [walkways in Norfolk](/norfolk/walkways), or [chimneys in Walpole](/walpole/chimneys) 4 miles east. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Year built: ACS (B25034). Records before 1800: MACRIS. Frost nights, zero nights, freezing days: NOAA RCC-ACIS 1991-2020.",
+ "updated": "December 23, 2026"
+}

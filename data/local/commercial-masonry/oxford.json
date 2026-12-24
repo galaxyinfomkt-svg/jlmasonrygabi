@@ -1,0 +1,48 @@
+{
+ "meta": "Commercial masonry in Oxford: small rental buildings, 585 homes in larger complexes, flat-roof parapets under a 35 psf snow load, and the Main Street district.",
+ "answer": "Oxford is mostly owner-occupied, at 83 percent, so commercial masonry here tends to be modest in scale: a landlord's two- or three-family, an apartment complex among the 585 homes in buildings of five or more units, or an older building in the Oxford Main Street Historic District. Each of those clients needs the work scoped differently from a homeowner's job.",
+ "sections": [
+  {
+   "heading": "Small landlords, one building at a time",
+   "paragraphs": [
+    "The Census counts 355 Oxford homes in two-unit buildings and 244 in three- and four-unit buildings, and 17 percent of the town's homes are rented. For an owner with one or two of those buildings, masonry is a line in the operating budget. The repairs that cannot wait are the ones a tenant walks on: a rear stair landing that has cracked off the foundation, a loose railing post in a concrete step, a walk that ponds at the door and freezes. Brick and chimney work can usually be staged into the next season once those are safe.",
+    "We write those estimates item by item, so the owner can see which line fixes a hazard and which one protects the building."
+   ]
+  },
+  {
+   "heading": "Flat roofs and parapet walls",
+   "paragraphs": [
+    "Older commercial and mixed-use buildings often have a flat roof behind a brick parapet. The state code sets Oxford's flat-roof snow load at 35 psf and its design wind at 119 mph, and both act on that parapet. Snow piles against the inside face, melts into the joints and freezes, while wind pushes rain into the outside face. The usual symptoms are a coping that has shifted, a parapet leaning out of line, and staining on the wall below. Repairs range from resetting the coping on new mortar with through-wall flashing, to rebuilding the top courses where the brick has let go."
+   ]
+  },
+  {
+   "heading": "Larger complexes",
+   "paragraphs": [
+    "At an apartment or condominium site, much of the masonry sits outside the buildings: retaining walls along the parking lot, block enclosures for dumpsters, concrete pads and entry steps. Plows hit the low ones every winter. Oxford averages 144 frost nights a year, so those pieces need footings below frost depth and edges designed to take a plow blade. A manager or board gets the work in phases, starting where people walk."
+   ]
+  },
+  {
+   "heading": "Inside the National Register district",
+   "paragraphs": [
+    "The Oxford Main Street Historic District is listed on the National Register, and the town's inventory of 258 properties is weighted toward Greek Revival and Federal buildings. A National Register listing does not by itself require town review for private work, but owners who use state or federal funding or tax credits face extra review. For any visible brick, match the unit size, joint width and mortar color."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can you work while tenants are still living in the building?",
+   "a": "Yes. Entries are worked one at a time so every unit keeps a way in and out, and tenants get notice before noisy cutting."
+  },
+  {
+   "q": "Do you repair masonry on mobile home pads or park entrances?",
+   "a": "Oxford has 33 mobile homes. Concrete pads, piers and entry steps are within our work; ask for an estimate."
+  },
+  {
+   "q": "How do we start?",
+   "a": "Call (617) 913-9845 for a free estimate on site. See the [commercial masonry page](/services/commercial-masonry), the [Oxford town page](/oxford), and [commercial work in Auburn](/auburn/commercial-masonry)."
+  }
+ ],
+ "sources": "Tenure and units per building: Census ACS 2020-2024 (B25003, B25024). Roof snow and wind: 780 CMR Table 301.2(2). Frost nights: NOAA 1991-2020. District and styles: MACRIS.",
+ "derived": {"17": "100-83"},
+ "updated": "December 23, 2026"
+}

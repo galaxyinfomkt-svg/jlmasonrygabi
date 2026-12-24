@@ -1,0 +1,43 @@
+{
+ "meta": "Hardscape design in Sherborn, MA: one plan for patio, walls, steps and paths on single-family lots, drained for 48 inches of yearly precipitation.",
+ "answer": "Eighty-nine percent of Sherborn homes are single-family and the same share are owner-occupied, so a hardscape plan here usually covers one family's whole yard: patio, steps, walls and the walk that ties them together. JL Masonry plans and builds [hardscape](/services/hardscape) in [Sherborn](/sherborn) in stone, brick and pavers, with the grading set first.",
+ "sections": [
+  {
+   "heading": "Grade and water come before stone",
+   "paragraphs": [
+    "Sherborn's town centre sits at 204 feet and gets 48 inches of precipitation in an average year. When a yard is rebuilt piece by piece, each new feature tends to dump its water onto the next one: a patio pitched toward the steps, steps that shed onto the walk, a walk that drains against the foundation. Planning the whole layout at once lets one set of levels move water off every surface and out to the edge of the lot.",
+    "Where the plan includes a wall to level the yard, that wall is part of the drainage too, with a stone backfill and a pipe that carries water around the patio instead of under it. If the low corner of the property is near a wetland, the Conservation Commission may need a filing under M.G.L. c.131 s.40 before any grading."
+   ]
+  },
+  {
+   "heading": "Matching the age of the house",
+   "paragraphs": [
+    "The town's housing spans a long range. Twenty percent was built before 1940, and the state records 59 buildings from before 1800; another 20 percent went up in the 1970s, and the 1980s and 1990s added 19 percent between them. An antique farmhouse looks right with fieldstone walls, granite steps and a bluestone terrace laid in irregular pieces. A 1970s or 1990s colonial can take cut bluestone, brick borders or a clean concrete paver in a muted color.",
+    "Postwar Traditional houses, 23 of them in the inventory, sit between the two. A brick-edged bluestone patio and a low fieldstone seat wall suit them without pretending they are older."
+   ]
+  },
+  {
+   "heading": "Built for long, deep cold",
+   "paragraphs": [
+    "With 134 frost nights in a typical year and as many as 155 in a cold one, plus about 4 nights at or below zero, every paved surface needs a deep compacted base and every step needs a footing below frost. Steps are where layouts fail first, because a stair that heaves even a little opens a gap at the patio edge. We set treads on a footing, tie the patio base under the bottom tread, and keep the joints between features flexible where they meet."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the work be phased over two seasons?",
+   "a": "Yes. We draw the full plan and set the grades first, then build in an order that never leaves water draining onto unfinished ground."
+  },
+  {
+   "q": "Is a fieldstone seat wall practical next to a patio?",
+   "a": "Yes. With a flat bluestone or granite cap it doubles as seating and holds the patio edge."
+  },
+  {
+   "q": "Do you build hardscapes near Sherborn?",
+   "a": "Yes; see [Natick hardscape](/natick/hardscape). The individual pieces are covered on [Sherborn patios](/sherborn/patios)."
+  }
+ ],
+ "sources": "Housing type, tenure and decade: ACS 2020-2024 (B25024, B25003, B25034). Dated buildings and styles: MACRIS via MassGIS. Climate: NOAA RCC-ACIS, PRISM 1991-2020. Wetlands: M.G.L. c.131 s.40.",
+ "derived": {"19": "9+10"},
+ "updated": "December 23, 2026"
+}

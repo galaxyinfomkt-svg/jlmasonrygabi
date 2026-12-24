@@ -1,0 +1,44 @@
+{
+ "meta": "Commercial masonry in Natick, MA: 4,455 homes in buildings of 5+ units, storefront brick in the center, and three local historic districts.",
+ "answer": "About 28 percent of the homes in [Natick](/natick), 4,455 of 15,777, are in buildings with five or more units, so commercial masonry in Natick is largely apartment and condominium work: brick veneer, sills, entry stairs and walls around parking. The rest is storefront and institutional brick, some of it inside one of the town's three local historic districts.",
+ "sections": [
+  {
+   "heading": "Large residential buildings",
+   "paragraphs": [
+    "On garden-style and mid-rise buildings the problems repeat from unit to unit: cracked brick at window corners where steel lintels rust, sealant joints that failed and let water behind the veneer, and concrete entry stairs whose nosings broke under shovels and salt. A survey of the whole building first, elevation by elevation, lets a board or a manager plan the repairs in phases and keep one mortar and one brick match throughout. The town's 135 frost nights a year are what turn a small open joint into a spalled face, so the water paths are fixed in the same visit as the brick.",
+    "Retaining walls along parking lots are the other repeat job. A block or stone wall holding a lot edge takes plow piles every winter, and the meltwater from those piles runs through it. Clearing the drainage behind the wall and adding weep outlets often matters more than resetting the face."
+   ]
+  },
+  {
+   "heading": "Storefronts in the center",
+   "paragraphs": [
+    "The Natick Center Historic District is on the National Register, and older commercial blocks there are often softer brick laid in lime mortar. Repointing them uses a lime-rich mix with the joint tooled to match, because a hard cement mortar would outlast the brick and move the damage into it. Sign brackets and awning anchors are a common cause of cracked faces; when they are reset, we move them into mortar joints where we can, so the next change does not mean another drilled brick."
+   ]
+  },
+  {
+   "heading": "Local districts and the energy code",
+   "paragraphs": [
+    "The state record lists three local historic districts in Natick: the Clark Houses, the John Eliot district and the Henry Wilson district. Exterior changes inside a local district go before the local commission, so a repair that alters brick, mortar color or the shape of an opening is discussed there before work begins. Natick also moved to the specialized energy code in 2025. When a renovation insulates an existing masonry wall, we check flashing and brick first, since an insulated old wall stays wetter. The [commercial masonry page](/services/commercial-masonry) lists the scope we take."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can repairs be phased across more than one season?",
+   "a": "Yes. The survey sorts the work by urgency, with anything letting water into the wall first and appearance items last, and each phase is priced on its own."
+  },
+  {
+   "q": "Do you work with property managers and condo boards?",
+   "a": "Yes. We send the scope, photos and the order of work to the manager so it can go to the board, and schedule around residents' parking and entrances."
+  },
+  {
+   "q": "Do you also work in Framingham?",
+   "a": "Yes, [Framingham](/framingham/commercial-masonry), 3 miles west of Natick, has its own page. Natick is about 17 miles southwest of Woburn."
+  }
+ ],
+ "sources": "Building sizes: Census ACS 2020-2024 (B25024). Local and National Register districts: MACRIS via MassGIS. Energy code: Mass. DOER adoption list. Frost nights: PRISM 1991-2020.",
+ "derived": {
+  "28": "4455/15777*100"
+ },
+ "updated": "December 23, 2026"
+}

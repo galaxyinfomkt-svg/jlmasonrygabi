@@ -1,0 +1,43 @@
+{
+ "meta": "Chimney work in Medford, MA: two flues in one stack on two-family houses, flues idled by electric heat, Queen Anne tops and 119 mph design wind.",
+ "answer": "In [Medford](/medford), 6,929 homes sit in two-family houses, and on many of them one brick stack carries a flue for each unit. [Chimney](/services/chimneys) repair in Medford often means two households, two heating systems and sometimes two owners sharing a single structure above the roof.",
+ "sections": [
+  {
+   "heading": "One stack, two flues",
+   "paragraphs": [
+    "Picture the first-floor unit running an oil boiler while the second floor has switched to a heat pump. One flue stays warm all winter and its neighbour sits cold and damp. The cold flue gathers condensation, and the thin brick divider between the two, the wythe, erodes from both sides.",
+    "A camera run down each flue shows whether that divider is still whole. If it has gaps, exhaust can cross from the working flue into the idle one and find its way into the other apartment. That is why both flues get inspected together under NFPA 211, even when only one tenant reported a problem."
+   ]
+  },
+  {
+   "heading": "Flues left behind by electric heat",
+   "paragraphs": [
+    "Electricity is the main heating fuel in 4,723 occupied Medford homes, 19 percent, and the city adopted the specialized energy code on July 1, 2024, which pushes new construction toward electric systems. Every conversion can leave a flue that vents nothing yet still takes rain, frost and wind.",
+    "Leaving it open invites water and animals. Fit a cap that closes the top but still lets the flue breathe, or take the stack down below the roofline and patch the roof. On a shared stack, removal needs both owners to agree, since the brick above the roof belongs to the whole building."
+   ]
+  },
+  {
+   "heading": "Decorative tops in the wind",
+   "paragraphs": [
+    "Queen Anne houses, 289 on Medford's inventory, often carry tall chimneys with corbelled bands and patterned brick near the top. Those projecting courses hold snow and water on their ledges, and the state code sets the design wind here at 119 mph. Rebuilding such a top starts with photographs and a course count, then matched brick relaid in the same pattern, never a plain box in its place."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our tenant smells exhaust upstairs. Could the chimney be the cause?",
+   "a": "It could be a cracked flue tile or a broken divider letting gases pass between flues. Have the heating equipment checked and a carbon monoxide alarm working in each unit, then get both flues inspected with a camera."
+  },
+  {
+   "q": "Is the chimney on our 1920s house worth relining, or should it come down?",
+   "a": "If it still vents a boiler or water heater, a liner sized to that appliance is usually the simpler path. If nothing will use it after a move to electric heat, taking it down below the roof can make more sense."
+  },
+  {
+   "q": "Do you work on chimneys in Malden and Somerville?",
+   "a": "Yes, both are about 2 miles from Medford; see [chimneys in Somerville](/somerville/chimneys). Medford is 5 miles southeast of the Woburn shop, and the estimate is free at (617) 913-9845."
+  }
+ ],
+ "sources": "ACS 2020-2024 B25024 and B25040 (structures, heating fuel). DOER energy code adoption list. MACRIS styles. 780 CMR Table 301.2(2) wind. NFPA 211.",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

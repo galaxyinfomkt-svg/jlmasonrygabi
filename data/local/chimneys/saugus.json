@@ -1,0 +1,42 @@
+{
+ "meta": "Saugus chimney repair: 1960s and 1980s stacks after the switch to gas, 2,427 oil flues, Craftsman and Victorian tops, and salt air 5 miles from the coast.",
+ "answer": "Gas heats 55 percent of Saugus homes, and many chimneys in [Saugus](/saugus) were built in the 1960s or the 1980s, the two decades that each added 14 percent of the town's houses. A chimney visit here starts with what each flue vents today and then turns to how the brick has held up 5 miles from the sea.",
+ "sections": [
+  {
+   "heading": "After the boiler went to gas",
+   "paragraphs": [
+    "A flue built for an oil burner was sized for hot exhaust. When the boiler is replaced by a gas unit, the exhaust runs cooler and carries more water vapour, which condenses on an oversized or unlined clay flue and breaks down its joints from the inside. The signs are white staining on the outside brick, flakes of tile collecting at the cleanout, and a damp patch on a wall that backs onto the stack.",
+    "The usual repair is a liner sized for the new appliance under NFPA 211, set before the old tile comes apart. Saugus still counts 2,427 homes heating with oil. Those flues carry soot and sulfur, so they need sweeping every year and an inspection of the tile whenever the burner is serviced or replaced."
+   ]
+  },
+  {
+   "heading": "Two building booms, two kinds of stack",
+   "paragraphs": [
+    "A 1960s house usually has a brick chimney rising through the roof with clay tile inside, often topped with nothing more than a skim of mortar sloped off the tile. That skim cracks, water gets into the core, and the top courses loosen. The fix is a formed crown that overhangs the brick and sheds water clear of the face.",
+    "A 1980s house more often has its chimney on an outside wall, so the long joint between brick and siding is where water gets in, along with the flashing at the roof. Sealing that joint properly and replacing tired flashing usually solves the stain inside. The code sets Saugus's ground snow load at 40 psf and its design wind at 119 mph, so flashing on the uphill side and a cap fastened to the crown both matter."
+   ]
+  },
+  {
+   "heading": "Wood stoves and older houses",
+   "paragraphs": [
+    "Wood is the main heat in 88 Saugus homes. Each stove needs a flue of its own, a sound thimble where the pipe enters the brick, and clearance to the framing. The state inventory's 317 Saugus records list 33 Craftsman and 33 Victorian Eclectic buildings, and the oldest dated entry is from 1630. Craftsman chimneys tend to be broad and set on the outside wall, sometimes in fieldstone; Victorian ones are tall and narrow, decorated near the top. Either way, brick older than 1900 is repointed with a lime-rich mortar. The [chimney service page](/services/chimneys) explains repair against rebuild."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The outside of our chimney has white stains. What causes that?",
+   "a": "Water moving through the brick and leaving salts behind as it dries. The water may come from the top, through a cracked crown or open joints, or from inside, as condensation from a gas or oil flue. Finding which one decides the repair."
+  },
+  {
+   "q": "Our fieldstone chimney leaks where it meets the roof. Does it need rebuilding?",
+   "a": "Usually not. Fieldstone is uneven, so the flashing has to be cut into the joints and sealed carefully. New flashing, and repointing of the joints just above the roof, often fixes it."
+  },
+  {
+   "q": "Do you work on chimneys around Saugus?",
+   "a": "Yes. Saugus is 7 miles east of Woburn, and [Lynn chimney work](/lynn/chimneys) is 3 miles east. The [Saugus page](/saugus) lists our other services there. Call (617) 913-9845."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Decade built: ACS (B25034). Styles and dates: MACRIS via MassGIS. Snow load and wind: 780 CMR 10th ed. Table 301.2(2). Coast distance: Saugus fact sheet.",
+ "updated": "December 23, 2026"
+}

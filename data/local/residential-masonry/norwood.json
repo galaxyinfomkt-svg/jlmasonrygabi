@@ -1,0 +1,48 @@
+{
+ "meta": "Brick and stone on Norwood houses: Italianate and Queen Anne foundations, 1950s block, wind-driven rain on the weather side, and the 2024 energy code.",
+ "answer": "Residential masonry in Norwood splits along one line: a quarter of the town's homes went up before 1940, on stone or soft brick laid in lime, and another fifth came in the 1950s on concrete block. A repair on the house itself, whether a foundation, a veneer wall or a front stoop, starts by working out which of those two kinds of masonry it is. See the [Norwood town page](/norwood) for the wider picture.",
+ "sections": [
+  {
+   "heading": "Before 1940: rubble, granite and soft brick",
+   "paragraphs": [
+    "The state inventory lists 45 Italianate, 30 Victorian Eclectic and 27 Queen Anne properties in Norwood, and nine of its 303 records are dated before 1800. Houses from that era stand on fieldstone or split granite and often carry brick above grade that was fired softer than anything made today. Repointing them with a stiff portland mix is a common mistake on houses this old: the hard joint stays put, and the brick face around it spalls off each winter.",
+    "On these walls the joint is cut out by hand to a depth of about twice its width, then refilled with a lime-rich mortar tinted to the old sand. Where a foundation stone has rotated out, it is reset with the same mortar after the soil against it is cleared and the downspout moved."
+   ]
+  },
+  {
+   "heading": "The 1950s block house",
+   "paragraphs": [
+    "Twenty percent of Norwood's housing was built in the 1950s. Those homes sit on hollow concrete block, and the trouble shows as a horizontal crack along a mortar course a few feet below grade, a white bloom on the inside face, or a wall that bows inward where the lot slopes toward it. A stair-step crack that stays thin is usually old settlement. A wall that is pushing in is a structural question and needs an engineer's look before any mason patches the face.",
+    "Front stoops of the same age were often poured against the foundation without a joint, so as the stoop settles it pulls at the block. Rebuilding the stoop on its own footing, below the 48-inch frost depth, stops that pull."
+   ]
+  },
+  {
+   "heading": "The weather side of the house",
+   "paragraphs": [
+    "The state code gives Norwood a design wind of 121 mph, and the town receives 49 inches of precipitation a year. Storm rain hits one elevation of the house far harder than the others. On brick veneer that side shows it first: open head joints, rusted wall ties visible at a crack, and staining under the windowsills. Weep holes along the base of the veneer have to stay open so water behind the brick can leave, and sills need a drip edge that throws water clear of the wall."
+   ]
+  },
+  {
+   "heading": "Insulation and old masonry",
+   "paragraphs": [
+    "Norwood adopted the state's stretch energy code on July 1, 2019 and the specialized code on July 1, 2024. Owners renovating under those rules often insulate a basement or the inside of an exterior wall. That keeps the masonry colder and wetter than it was, so open joints and a missing cap on a foundation wall matter more after the work than before. Fix the masonry first, then insulate."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our brick has a white powder on it. Is that damage?",
+   "a": "That bloom is salt carried out by water moving through the wall. It wipes off, but it tells you where the water is coming from: a gutter, an open joint or soil piled against the house."
+  },
+  {
+   "q": "Can you match the mortar on an old Norwood house?",
+   "a": "Yes, by sand color, joint profile and a softer lime mix. A small test patch on a hidden spot is worth doing before a whole wall is repointed."
+  },
+  {
+   "q": "How do we book an estimate?",
+   "a": "Call (617) 913-9845; the estimate on site is free. The [residential masonry page](/services/residential-masonry) lists the repairs we handle, and [residential masonry in Dedham](/dedham/residential-masonry) covers the neighboring town."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Styles and record dates: MACRIS via MassGIS. Design wind and frost depth: 780 CMR. Rainfall: PRISM 1991-2020. Energy code: Mass. DOER list.",
+ "updated": "December 23, 2026"
+}

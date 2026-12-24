@@ -1,0 +1,41 @@
+{
+ "meta": "Residential masonry in Natick, MA: lime-mortar foundations under older houses, stoops on 981 two-family homes, and porch piers on Victorian houses.",
+ "answer": "In [Natick](/natick), 22 percent of homes predate 1940 and Greek Revival is the most recorded style on the state inventory, with 61 entries. Residential masonry in Natick often means the foundations under those older houses and the front steps of its two- to four-family houses: 981 homes in two-unit buildings and 725 in three- and four-unit ones.",
+ "sections": [
+  {
+   "heading": "Old foundations and the wrong patch",
+   "paragraphs": [
+    "A nineteenth-century foundation was laid in lime mortar so the joints could flex and let moisture through. Many have since been patched with hard cement, which seals the outside and forces water out through the stone or brick instead, so the face spalls and the joints behind the patch keep eroding. The repair is to rake out the cement, repoint with a lime-rich mortar, and give the water a better exit: regrade at the wall, extend the downspouts, and keep planting beds below the sill.",
+    "Where a sill has rotted or a section of wall bulges, the masonry is rebuilt in short sections with the house shored as needed, never opened all at once."
+   ]
+  },
+  {
+   "heading": "Stoops on multi-family houses",
+   "paragraphs": [
+    "Two- and three-family houses tend to have the hardest-worked steps in town: several households, deliveries and winter salt. Brick stoops lose their treads first, then the side walls crack as water gets in at the top. A rebuild replaces the treads with granite or a single cast slab, flashes the top of the side walls, and sets a footing below the 48-inch frost line if the old one was shallow. With 135 frost nights a year, an unflashed brick stoop here comes apart quickly once its top course opens."
+   ]
+  },
+  {
+   "heading": "Porch piers on Victorian houses",
+   "paragraphs": [
+    "Victorian Eclectic (58 on the list) and Queen Anne (49) houses often carry their porches on brick piers. A pier that leans or has open joints at the base usually stands on a footing that never reached frost depth. The porch is shored, the pier taken down, and a new one built on a proper footing in matching brick, with the porch beam reset level on top of it. Work on the house itself is described on the [residential masonry page](/services/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our house is in the Henry Wilson district. Can you still repoint the foundation?",
+   "a": "Yes, but check with the local historic district commission first, since Natick's three local districts review visible exterior changes. We bring mortar samples and photos for that review."
+  },
+  {
+   "q": "Is a cracked block foundation the same problem as an old stone one?",
+   "a": "No. A 1950s block wall cracks from soil pressure and water, while a stone wall fails at its joints. The first needs the outside cause fixed and the crack sealed or the wall reinforced; the second needs repointing."
+  },
+  {
+   "q": "Do you work in Wellesley as well?",
+   "a": "Yes. [Wellesley](/wellesley/residential-masonry) is 3 miles east. Natick is about 17 miles southwest of Woburn; call (617) 913-9845 to book a visit."
+  }
+ ],
+ "sources": "Homes before 1940 and building sizes: ACS 2020-2024 (B25034, B25024). Styles and local districts: MACRIS via MassGIS. Frost nights: PRISM 1991-2020.",
+ "updated": "December 23, 2026"
+}

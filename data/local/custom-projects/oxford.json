@@ -1,0 +1,47 @@
+{
+ "meta": "Custom stone features in Oxford: propane-fed outdoor kitchens where gas mains are rare, wood-burning fireplaces, and granite posts for Greek Revival fronts.",
+ "answer": "In [Oxford](/oxford), an outdoor kitchen rarely connects to a gas main, because utility gas heats only 4 percent of occupied homes. Most custom stone features here are drawn up around a propane tank, a wood fire or no fuel at all, and that choice shapes the size and layout of the stonework before anything else.",
+ "sections": [
+  {
+   "heading": "Planning around propane",
+   "paragraphs": [
+    "Bottled gas already heats 439 Oxford homes, so many yards have a tank and a supplier. A grill island can draw from that tank through a buried line, or from its own small cylinder stored in the island. The first option means one less thing to refill; the second keeps the kitchen independent of the house. Either way the masonry leaves a ventilated bay low in the cabinet, since propane is heavier than air and must be able to drain out rather than collect.",
+    "Where there is no tank and no wish for one, a charcoal grill bay, a pizza oven fired with wood, or a simple prep counter with storage is often the better project."
+   ]
+  },
+  {
+   "heading": "Wood fires and fireplaces",
+   "paragraphs": [
+    "Wood is the main heating fuel in 137 Oxford homes, and a household that already keeps a woodpile has the fuel for an outdoor fireplace or a built fire pit. An outdoor fireplace is a small chimney: firebrick box, smoke shelf, a flue tall enough to draw, and a cap. It is heavy, so it needs a reinforced footing set below the 48-inch frost line. A fire pit is simpler, but its inner ring should be firebrick or a steel insert, because ordinary block and fieldstone can crack or spall when heated fast."
+   ]
+  },
+  {
+   "heading": "Posts, piers and seat walls for older fronts",
+   "paragraphs": [
+    "Greek Revival is the style the state inventory records most in Oxford, with 73 properties, followed by 32 Federal. Those houses suit granite posts with a plain cap and a slight chamfer, or a low dry-laid wall of split granite along the front. A Bungalow (6 recorded) reads better with fieldstone piers and a heavier cap. On homes from the 1980s, the town's biggest decade at 18 percent, a seat wall in tumbled block or cut bluestone usually fits."
+   ]
+  },
+  {
+   "heading": "Cold enough to lift a slab",
+   "paragraphs": [
+    "Oxford's town centre averages 6 nights a year at or below zero and 32 days that stay below freezing. A stone feature on a thin slab moves unevenly as the ground heaves, and the joints between heavy pieces crack first. Footings go below frost, caps are pitched to shed water, and countertops get a drip edge so meltwater does not run back into the joint beneath."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a fireplace go on our existing patio?",
+   "a": "Rarely. A masonry fireplace weighs far more than a patio is built to carry. It usually gets its own footing, and the patio is fitted around it."
+  },
+  {
+   "q": "Who connects the propane line?",
+   "a": "Your propane supplier or a gas fitter makes the connection. We build the island with the chase and vent openings the fitter asks for."
+  },
+  {
+   "q": "Do you build custom features around Oxford?",
+   "a": "Yes, including [custom projects in Charlton](/charlton/custom-projects). The [custom projects page](/services/custom-projects) shows the types of work. Call (617) 913-9845 for a free estimate on site."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Styles: MACRIS via MassGIS. Decade built: ACS (B25034). Cold nights and freezing days: NOAA RCC-ACIS, PRISM 1991-2020. Frost depth: 780 CMR.",
+ "updated": "December 23, 2026"
+}

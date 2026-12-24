@@ -1,0 +1,46 @@
+{
+ "meta": "Residential masonry in Malden, MA: solid brick and lime mortar on pre-1940 houses, brick veneer on homes built since 1990, and foundations on low ground.",
+ "answer": "[Malden](/malden) has two housing stocks side by side: 45 percent built before 1940, and 22 percent built since 1990. [Residential masonry](/services/residential-masonry) in Malden starts by knowing which one you are standing in front of, because the brick, the mortar and the way water moves through the wall are different in each.",
+ "sections": [
+  {
+   "heading": "Before 1940: solid brick and soft mortar",
+   "paragraphs": [
+    "The state inventory counts 333 Malden buildings from the 1800s and 157 from the first half of the twentieth century, with Victorian Eclectic (29) and Greek Revival (23) among the recorded styles. Brick walls of that age are solid, two or three bricks thick, and they dry out through the face. The repairs that come up most are cracked brick arches over windows, granite sills that have tipped and let water in under the frame, and spots where a hard cement patch has made the brick around it spall.",
+    "Each of those is fixed with material softer than the original brick, so that if anything gives way in a future freeze it is the mortar, which can be repointed, and not the brick face."
+   ]
+  },
+  {
+   "heading": "Since 1990: veneer over a frame",
+   "paragraphs": [
+    "Newer houses and condos in Malden are mostly wood frame with a single layer of brick veneer and an air space behind it. That wall works only if water that gets in can get out: weep holes at the bottom course, and flashing over windows and doors and at the base. When weeps are mortared shut or buried under mulch, the cavity fills, the sheathing behind it gets wet and the brick stains white.",
+    "The fix opens the weeps, adds flashing where it was left out, and repoints only the joints that are actually open. Tearing off sound veneer is rarely needed."
+   ]
+  },
+  {
+   "heading": "Foundations at 11 feet above sea level",
+   "paragraphs": [
+    "Malden's centre is 11 feet above sea level, and with 49 inches of precipitation a year, basements in the low parts of the city take on water every spring. On a block foundation the repair usually pairs repointing or parging the outside above grade with regrading the soil so it falls away from the wall. On a fieldstone foundation, water comes through the joints; those are repointed from inside with a lime mortar so the wall can still breathe.",
+    "Gutters and downspouts come into it too. A downspout that empties at the base of the wall puts more water there in one storm than a season of light rain."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "White powder keeps appearing on our brick. Is it serious?",
+   "a": "That powder is salt left behind as water evaporates from the brick. By itself it is cosmetic, but it shows where water is getting in, often a missing flashing, a failed sill or a gutter that overflows. Fix the source and the powder stops."
+  },
+  {
+   "q": "Can you match the brick on an old Queen Anne house?",
+   "a": "Close matches come from salvaged brick of the same size and color, or from new brick picked against a sample. The mortar is matched in color and in strength, kept softer than the brick."
+  },
+  {
+   "q": "How do we arrange a visit?",
+   "a": "Call (617) 913-9845 or use the form. We are 6 miles away in Woburn, and the estimate at the house is free. Owners next door can see [residential masonry in Medford](/medford/residential-masonry)."
+  }
+ ],
+ "sources": "Decade built: Census ACS 2020-2024 (B25034). Inventory counts and styles: MACRIS via MassGIS. Elevation and precipitation: town sheet, NOAA 1991-2020.",
+ "derived": {
+  "22": "7+6+8+1"
+ },
+ "updated": "December 23, 2026"
+}

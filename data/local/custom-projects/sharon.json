@@ -1,0 +1,43 @@
+{
+ "meta": "Custom stonework in Sharon, MA: tapered Bungalow-style piers, Colonial Revival gate pillars, and fire features built for 124 frost nights at 299 feet.",
+ "answer": "Sharon's state inventory records 47 Bungalows and 32 Craftsman houses next to 110 Colonial Revivals, and those styles call for very different pillars, seat walls and fire features. JL Masonry designs and builds [custom projects](/services/custom-projects) in [Sharon](/sharon), from a single mailbox pier to an outdoor kitchen, matched to the house it stands beside.",
+ "sections": [
+  {
+   "heading": "Start with the house, then draw the feature",
+   "paragraphs": [
+    "A Bungalow or Craftsman house already has a vocabulary: battered porch piers wider at the bottom, river-rounded fieldstone or rough brick, deep eaves. A garden pillar or a grill surround that repeats that taper and that stone sits naturally in the yard. A Colonial Revival house asks for symmetry instead, so two square brick piers flanking the walk, a cast or bluestone cap, and a seat wall that runs straight and level.",
+    "The Queen Anne houses (48 in the inventory) can carry more ornament, such as a corbelled brick top or a contrasting stone band. For the 1980s and 1990s houses, which together make up 29 percent of the town, clean cut stone usually suits better than any period imitation."
+   ]
+  },
+  {
+   "heading": "Building for the cold at 299 feet",
+   "paragraphs": [
+    "The town centre sits at 299 feet and averages 124 frost nights, with hard winters reaching 144 and about 3 nights a year at or below zero. A freestanding pillar has frost working on it from every side, so its footing goes below the frost line and its core is filled solid with mortar and rebar, never left hollow where water can collect and freeze. Caps overhang the faces and carry a drip groove.",
+    "A fire pit in this climate needs a drain hole at the base and a steel liner, so the stone around the fire is not cracked by heat on a cold evening followed by a freeze the same night."
+   ]
+  },
+  {
+   "heading": "Gas, propane and wiring",
+   "paragraphs": [
+    "Two in three Sharon homes are on Eversource gas, so a burner in a fire table or an outdoor kitchen can often tap the house supply; the gas fitter sizes and permits it. Where there is no gas service, a propane tank enclosure can be built into the design. Lighting on pillars needs conduit set through the footing before the core is filled, which the electrician places with us during the build. Inside the Sharon Historic District, a new pillar or wall facing the street should be checked with the commission first."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can new piers match our original porch piers?",
+   "a": "Often. We look at the stone or brick, the joint width and the taper, then source the closest material available today and build a sample before the full pier."
+  },
+  {
+   "q": "Do fire tables need a permit?",
+   "a": "Gas fire tables need a gas permit, pulled by the fitter. Wood-burning pits follow the town's open-burning and fire department rules."
+  },
+  {
+   "q": "Do you build patios around these features?",
+   "a": "Yes. See [Sharon patios](/sharon/patios), or [Canton custom projects](/canton/custom-projects) for the town three miles northeast."
+  }
+ ],
+ "sources": "Styles and districts: MACRIS via MassGIS. Decade built and fuel: ACS 2020-2024 (B25034, B25040). Elevation and frost: town centre, NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {"29": "15+14"},
+ "updated": "December 23, 2026"
+}

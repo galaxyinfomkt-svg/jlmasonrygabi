@@ -1,0 +1,40 @@
+{
+ "meta": "Custom stone and brick in Natick, MA: piers and seat walls beside Queen Anne and Second Empire houses, and grill islands fed by one of two gas utilities.",
+ "answer": "Victorian styles crowd the top of Natick's inventory: Queen Anne (49), Italianate (42) and Second Empire (31) all rank in the six most recorded, beside Greek Revival. Custom projects in [Natick](/natick), such as entry piers, a seat wall, a lamp post base or an outdoor kitchen, are often drawn to stand next to one of those houses, or next to one of the homes from the 2010s, a decade that added 10 percent of the town.",
+ "sections": [
+  {
+   "heading": "Designing next to a Victorian",
+   "paragraphs": [
+    "Victorian houses carry a lot of detail, so the masonry in front of them usually looks right when it is quieter than the house. A pair of brick piers with one corbelled course under a granite cap suits a Queen Anne porch. For an Italianate or Second Empire house, square piers with a heavy projecting cap echo the bracketed cornice above. Stone choice follows the foundation: if the house sits on granite block, a granite cap or a split-granite seat wall ties to it; if it sits on brick, the piers repeat that brick."
+   ]
+  },
+  {
+   "heading": "Which gas company serves the street",
+   "paragraphs": [
+    "The state utility layer lists two gas companies for Natick, Eversource (NSTAR Gas) and National Grid (Boston Gas). Of 15,287 occupied homes, 7,470 heat with utility gas and 613 with bottled gas. For a grill island or a fire table on gas, the first call goes to whichever company serves the address, about meter capacity and running a second line. The fitter then sizes and permits that line, while we build the island with a sleeve through the core, a low vent, and a capped stub where the final connection will be made."
+   ]
+  },
+  {
+   "heading": "Roofs, lights and frost",
+   "paragraphs": [
+    "A covered cooking area needs posts sized for the 40 psf ground snow load the code sets for Natick, and the masonry piers under them need footings below the 48-inch frost line. The town averages 135 frost nights and 25 days that never get above freezing, which is hard on caps, so each one is sloped, overhangs the pier with a drip groove, and sits on fully packed joints. Wiring for lights or an outlet runs in conduit placed while the core is built. The block core and stone veneer method is explained on the [custom projects service page](/services/custom-projects)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a piece be built inside the John Eliot or Henry Wilson district?",
+   "a": "Possibly, but both are local historic districts, so visible additions near the street usually need the commission's review first. We provide the drawing and stone samples for that meeting."
+  },
+  {
+   "q": "Brick or stone beside a newer house?",
+   "a": "Take the cue from the house's own masonry. If it has a stone veneer base or a brick chimney, repeat it; if it has none, a granite or bluestone cap on a simple stone pier stays neutral."
+  },
+  {
+   "q": "How far do you travel for custom work?",
+   "a": "Natick is about 17 miles southwest of Woburn, and [Wellesley](/wellesley/custom-projects), 3 miles east, is on our list too. The [Natick patio page](/natick/patios) covers the surface that often goes next to an island."
+  }
+ ],
+ "sources": "Styles and local districts: MACRIS via MassGIS. Heating fuel: ACS 2020-2024 (B25040). Gas utilities: MassGIS. Snow load: 780 CMR Table 301.2(2). Frost: PRISM 1991-2020.",
+ "updated": "December 23, 2026"
+}

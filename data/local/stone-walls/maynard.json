@@ -1,0 +1,46 @@
+{
+ "meta": "Stone walls in Maynard, MA: 28 winter days that stay frozen, only 5 pre-1800 houses on record, dry-laid versus mortared, and wet-ground review.",
+ "answer": "Maynard's state inventory holds 1,069 properties, yet only 5 are dated before 1800, the oldest to 1764. A [stone wall](/services/stone-walls) in [Maynard](/maynard) is therefore more often a twentieth-century garden or boundary wall than a colonial field wall, and it has to ride out about 28 winter days a year when the air never climbs above freezing.",
+ "sections": [
+  {
+   "heading": "How a wall survives deep cold",
+   "paragraphs": [
+    "Five nights in a normal Maynard winter drop to zero or below, and the ground under a lawn can stay locked for long stretches. A dry-laid wall handles that by flexing. Each stone bridges two below it, both faces lean back a little toward the middle, and long tie stones cross from one face to the other. When frost nudges one end upward, the wall shifts and settles back without breaking. Set the same wall on loam, though, and the bottom course sinks unevenly every spring until the face bellies out.",
+    "A mortared wall has no such give. It needs a concrete footing taken below the frozen layer, and without one the first hard winter draws a crack down through the joints, usually starting at a dip where meltwater collects."
+   ]
+  },
+  {
+   "heading": "Matching the stone already on the lot",
+   "paragraphs": [
+    "Where a Maynard yard has an old wall at all, it is usually fieldstone: rounded grey and brown stones picked from the ground and stacked with little shaping. Repairing a gap with square quarried stone will stand out for good. The better route is to reuse whatever fell, sort it by size, and make up only the missing pieces with weathered fieldstone of the same tone.",
+    "For a new wall in front of a Colonial Revival or a Four-square house, which together account for 339 of the inventoried properties, split granite with a flat cap gives a straighter, more formal line that suits those fronts."
+   ]
+  },
+  {
+   "heading": "Soft ground at the low edge",
+   "paragraphs": [
+    "Maynard takes about 49 inches of precipitation a year, and the low side of many lots stays spongy well into spring. A wall built across that ground gets a trench below the topsoil filled with compacted crushed stone, and where runoff crosses its line, a gap or a flat stone culvert at the base lets the water through instead of damming it.",
+    "If the wall runs toward a marsh or a brook, the Wetlands Protection Act brings any wetland within 100 feet, or a perennial stream within 200 feet, under the town Conservation Commission, so ask there before digging. The state list shows no local historic district in Maynard; a wall on a shared lot line is still worth a talk with the neighbour before it comes apart. Building methods are laid out on the stone wall service page."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "A stretch of our fieldstone wall toppled over the winter. Can it go back up with the same stones?",
+   "a": "Usually. The fallen run is taken down to sound stone on both sides, the trench under it is cleaned out and refilled with compacted crushed stone, and the original stones are relaid with the biggest at the bottom."
+  },
+  {
+   "q": "Should a garden wall in Maynard be dry-laid or mortared?",
+   "a": "Dry-laid suits a boundary or garden wall where a little movement does no harm. Mortared makes sense when the wall needs a crisp, level top, carries a gate post or sits right beside a patio, and it costs more because of the deep footing underneath."
+  },
+  {
+   "q": "Do you also work on stone walls in Stow and Acton?",
+   "a": "Yes. Stow is 3 miles west and Acton 4 miles north; see [stone walls in Acton](/acton/stone-walls). Maynard is 15 miles west of the Woburn shop, and the estimate on site is free at (617) 913-9845."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS (dates, styles, districts). NOAA RCC-ACIS PRISM 1991-2020 (freezing days, zero nights, precipitation). Wetlands Protection Act, M.G.L. c.131 s.40.",
+ "derived": {
+  "339": "267+72"
+ },
+ "updated": "December 23, 2026"
+}

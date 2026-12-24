@@ -1,0 +1,40 @@
+{
+ "meta": "Walkways in Princeton, MA: stone a snowblower can run over at 1,142 feet, eaves that shed a 50 psf snow load, and granite at Federal and Greek Revival homes.",
+ "answer": "A front walk in [Princeton](/princeton) spends much of the winter under snow: the thermometer stays below freezing all day on about 45 days a year. So a [walkway](/services/walkways) here is chosen first for how it takes a shovel and a snowblower, and only then for how it looks.",
+ "sections": [
+  {
+   "heading": "A surface the snowblower can run over",
+   "paragraphs": [
+    "A snowblower's scraper bar catches on any raised edge, and so does a shovel. Flagstone with uneven cleft, brick with lips at the joints and pavers with deep chamfers all hold ice in their low spots. For the main walk, pick sawn or thermal-finish stone set flush, or pavers with small bevels laid tight. Keep the walk one width so the machine clears it in one pass, and set the edge level with the lawn so the blade does not chip it."
+   ]
+  },
+  {
+   "heading": "Under the eaves",
+   "paragraphs": [
+    "The building code gives Princeton a ground snow load of 50 psf, and a roof carrying that much eventually lets it go. A walk along the drip line of a steep or metal roof gets buried by slides and pounded by falling ice. Route it a few feet out from the eaves where you can, or add snow guards on the roof above the door. Where the walk has to hug the house, its base should drain freely, because meltwater from the roof lands on it all winter."
+   ]
+  },
+  {
+   "heading": "Stone at the old village houses",
+   "paragraphs": [
+    "Greek Revival (43) and Federal (22) are the styles Princeton's historic inventory records most, and 128 of its properties date from the 1800s. Houses of that age in the Princeton Center Historic District and the West Village Historic District often have a granite step and a walk of granite slabs or brick. Slabs that have tipped can be reset on a new base, and brick can be lifted and relaid. New granite chosen to match the old in color and finish keeps the entry of a pre-1900 house consistent. Brick walks of that age were usually laid on sand, and relaying them on crushed stone keeps the old pattern while ending the spring heave."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How deep should the base be at this elevation?",
+   "a": "Deeper than on the coast. With 136 frost nights a year at 1,142 feet, the crushed-stone base under a Princeton walk is built thicker and wider than the walk itself, so frost cannot heave the edges. The exact depth depends on the soil, which is checked at the estimate."
+  },
+  {
+   "q": "Is brick a good choice for a walk up here?",
+   "a": "Only paving brick rated for severe freezing. Wall brick, or old soft brick, absorbs water and spalls. Princeton sees about 5 nights a year at or below zero, which is hard on any porous unit."
+  },
+  {
+   "q": "Do you build walkways in Holden and Leominster?",
+   "a": "Yes. Holden is 7 miles south of Princeton and Leominster 8 miles northeast; see [Leominster walkways](/leominster/walkways). The [Princeton stone wall page](/princeton/stone-walls) covers walls along a front path. Free on-site estimate: (617) 913-9845."
+  }
+ ],
+ "sources": "Freezing days, frost nights, zero nights: NOAA RCC-ACIS 1991-2020. Snow load: 780 CMR Table 301.2(2). Styles and districts: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,44 @@
+{
+ "meta": "Commercial masonry in Peabody, MA: 6,526 homes in buildings of five or more units, a 30 psf flat-roof snow load and two National Register districts.",
+ "answer": "In [Peabody](/peabody), 6,526 homes sit in buildings of five or more units, about 28 percent of the housing, and the state code tables give the city a 30 psf flat-roof snow load. [Commercial masonry](/services/commercial-masonry) here is mostly apartment blocks, storefront rows and civic buildings with parapets and flat roofs, where a manager has to keep the brick dry and the sidewalk below it safe.",
+ "sections": [
+  {
+   "heading": "Parapets that hold a roof's snow",
+   "paragraphs": [
+    "A flat roof designed for 30 psf of snow holds that load against its parapets, and wind drifts pile it deeper on the sheltered side. When it melts, water sits in the corner where the membrane turns up the back of the parapet. If the coping joints are open or the counterflashing has pulled loose, that water runs down inside the wall and shows up as stained brick and spalled faces one or two floors lower. Coping stones with flashed joints, a through-wall flashing under the coping and repointing of the top courses are where a parapet repair usually begins.",
+    "Peabody's design wind speed is 119 mph. A parapet with loose top courses, or a cornice whose anchors have rusted, is a falling-object concern over a public walk, so loose units are taken down and reset with new ties rather than pointed in place."
+   ]
+  },
+  {
+   "heading": "Washington Street and the Civic Center",
+   "paragraphs": [
+    "Two Peabody areas are on the National Register: the Washington Street Historic District and the Peabody Civic Center. The state inventory counts 238 Peabody properties from the 1800s, and Italianate (50) is the second most recorded style, the style of many bracketed commercial fronts of that century. Brick of that age is softer than modern brick. Repointing it with a hard Portland-rich mix makes the joint stronger than the brick, and then the brick face spalls instead of the mortar. A lime-rich mortar matched to the original in color and joint profile is the usual answer. The state list shows no local historic district in Peabody, so ask the city's building department what review a facade project needs."
+   ]
+  },
+  {
+   "heading": "Small buildings, shared ground",
+   "paragraphs": [
+    "Below the large buildings, 2,055 homes are in two-unit buildings and 1,135 in three- and four-unit buildings. At that scale commercial work is often modest: an entry stoop every tenant uses, a dumpster pad, a block wall at the edge of a parking lot, or concrete walks between buildings. The job is staged so one entry stays open while the other is rebuilt, with the route marked and lit for tenants. For the residential side of the same lots, see the [Peabody walkway page](/peabody/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Bricks just below the roofline of our building are flaking. Is the roof leaking?",
+   "a": "Sometimes, but the parapet is the usual suspect. Water that enters through open coping joints soaks down into the top courses and freezes there, and Peabody averages 110 frost nights a year. An inspection looks at the coping, flashing and joints before anyone opens the roof."
+  },
+  {
+   "q": "Can a storefront be repointed while the business stays open?",
+   "a": "In most cases, yes. The work moves one section at a time, with protection over the entrance and the sidewalk kept passable. Dusty cutting can be scheduled around opening hours when the owner asks."
+  },
+  {
+   "q": "Do you take commercial work in Salem and Lynn?",
+   "a": "Yes. Salem is 2 miles east of Peabody and Lynn 4 miles south; see [Lynn commercial masonry](/lynn/commercial-masonry). Peabody is 12 miles east of our Woburn shop. Free on-site estimate: (617) 913-9845."
+  }
+ ],
+ "sources": "Housing by building size: ACS 2020-2024 (B25024). Snow load and wind: 780 CMR Table 301.2(2). Historic records and districts: MACRIS via MassGIS. Frost nights: NOAA RCC-ACIS 1991-2020.",
+ "derived": {
+  "28": "6526/23081*100"
+ },
+ "updated": "December 23, 2026"
+}

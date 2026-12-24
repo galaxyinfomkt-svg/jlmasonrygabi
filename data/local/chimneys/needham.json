@@ -1,0 +1,41 @@
+{
+ "meta": "Chimney repair in Needham, MA: 3,195 homes still on oil, flues relined after a switch to gas, 1950s stacks and a 120 mph design wind.",
+ "answer": "Oil still heats 3,195 occupied homes in [Needham](/needham), 28 percent, and a chimney serving an oil burner wears differently from one venting gas or one left idle. Chimney work in Needham starts by asking what the flue serves today, because that decides whether the job is a crown and flashing repair, a new liner, or a rebuild above the roofline.",
+ "sections": [
+  {
+   "heading": "Oil, gas and an idle flue",
+   "paragraphs": [
+    "An oil burner sends soot and acidic condensate up the flue, and clay tile liners from the 1950s, the decade of 20 percent of Needham's homes, crack and shed pieces into the cleanout. When a house converts from oil to gas, the cooler, wetter exhaust condenses more, and a flue sized for oil is often too big for the new appliance. NFPA 211 and the chimney sections of the residential code call for a liner suited to the appliance, which in practice is usually stainless steel sized to it.",
+    "Homes that moved to electric heat, part of the 1,530 heating that way, may leave a flue with nothing in it. A sound crown and a cap keep rain out of a chimney that no longer dries from inside."
+   ]
+  },
+  {
+   "heading": "Crowns, flashing and wind",
+   "paragraphs": [
+    "Most leaks on a Needham chimney start at the top. A cracked mortar wash crown lets water into the core, and worn flashing lets it into the attic. A new crown is cast in place with a drip edge that overhangs the brick, and the flashing is cut into the mortar joints, step and counter, rather than glued to the face. The state code assigns Needham a 120 mph design wind and a 40 psf ground snow load, which matters for tall stacks: a chimney standing well above the roof with loose top courses is rebuilt from the roofline up, with the cap anchored."
+   ]
+  },
+  {
+   "heading": "The older houses",
+   "paragraphs": [
+    "Needham's inventory includes 25 Greek Revival and 9 Federal houses, and 16 properties dated before 1800. Chimneys on houses that old are often large, soft brick in lime mortar, sometimes with several flues. They are repointed in a lime-rich mix that matches the original, and any liner added for a new appliance is fitted without cutting more old brick than needed. Inspections and liner types are covered on the [chimney service page](/services/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched from oil to gas. Do we need a new liner?",
+   "a": "Usually yes. Ask the gas installer what the new appliance requires; most need a properly sized liner, and a camera inspection shows whether the old tile is cracked."
+  },
+  {
+   "q": "Is a chimney we no longer use worth keeping?",
+   "a": "If it is sound, a crown and cap keep it dry. If it leaks or leans, taking it down below the roofline and patching the roof can make more sense. We price both options."
+  },
+  {
+   "q": "Do you repair chimneys in Dedham too?",
+   "a": "Yes. [Dedham](/dedham/chimneys) is 4 miles southeast and has its own page. Needham is about 14 miles south of Woburn."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Decades: B25034. Wind and snow: 780 CMR Table 301.2(2). Styles and pre-1800 records: MACRIS via MassGIS. Liners: NFPA 211.",
+ "updated": "December 23, 2026"
+}

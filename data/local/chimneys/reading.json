@@ -1,0 +1,42 @@
+{
+ "meta": "Reading chimney repair: Greek Revival, Federal and Queen Anne stacks, flues left idle after a switch to electric heat, 50 psf snow and district review.",
+ "answer": "Reading runs its own electric utility, the Reading Municipal Light Department, and 931 occupied homes already heat with electricity. That puts a question on many [Reading](/reading) chimneys before any brick is touched: what is the stack for once the boiler under it is gone?",
+ "sections": [
+  {
+   "heading": "When the boiler leaves the basement",
+   "paragraphs": [
+    "A flue that stops carrying heat stays cold and damp all winter. Rain and snow that get in through an open top sit inside the stack, and the mortar between tile sections and the brick around them breaks down from the inside, where nobody looks. A chimney that no longer serves anything has two sound futures: capped and screened at the crown and kept in repair, or taken down below the roofline with the roof framed and shingled over the opening.",
+    "If a fireplace or stove in the house is still used, the stack stays and gets the full repair. If an oil boiler remains, and 4,088 Reading households still heat with oil, the flue needs tile in good shape or a liner sized to that appliance under NFPA 211. A newer high-efficiency boiler often vents out the side wall instead, which is one common way a flue ends up idle without anyone deciding it."
+   ]
+  },
+  {
+   "heading": "Greek Revival, Federal and Queen Anne tops",
+   "paragraphs": [
+    "The state inventory records 74 Greek Revival buildings in Reading, 55 Federal and 46 Queen Anne, with 41 entries dated before 1800. Each style finished its chimney differently. Federal and Greek Revival houses tend to have plain rectangular stacks, sometimes a matched pair, laid in soft brick and lime mortar. Queen Anne houses often carry taller stacks with corbelled courses and recessed panels near the top. Those projecting courses hold water on their upper faces, so they lose mortar and brick first.",
+    "Rebuilding a corbelled top means drawing or photographing every course before it comes down and laying it back in the same pattern, with brick matched for size and colour. On brick older than 1900 the new joints use a lime-rich mix that stays softer than the brick. A house in one of Reading's three local historic districts may need the commission's approval before a visible stack is rebuilt, lowered or removed."
+   ]
+  },
+  {
+   "heading": "Snow behind the stack",
+   "paragraphs": [
+    "The code assigns Reading a ground snow load of 50 psf. Snow sliding off the upper roof banks against the uphill face of a chimney and melts there slowly, so the flashing on that side fails first and the stain shows up on a ceiling some distance away. Step flashing let into the brick joints, a counter-flashing over it, and on a wide stack a cricket, a small peaked saddle that splits the snow and water around the chimney, keep that face dry. The design wind is 118 mph, so a new cap is fastened to the crown or the tile, and the town centre averages 3 nights a year at or below zero, cold enough to split a crown that already has a crack. The [chimney service page](/services/chimneys) explains repair against rebuild."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We moved to heat pumps. Can the chimney come down?",
+   "a": "Yes, to below the roofline or all the way to the basement, if nothing else vents into it. Check first that no water heater or fireplace still uses a flue. In a local historic district, ask the commission before removing a stack that shows from the street."
+  },
+  {
+   "q": "Bricks are loosening near the top of our Queen Anne chimney. Repair or rebuild?",
+   "a": "If the loose brick is limited to the decorated courses and the stack below is sound, the top is taken down to solid brick and relaid in its pattern. If the whole stack leans or the tile is broken throughout, a rebuild from the roofline makes more sense. Brick work on the rest of the house is covered under [residential masonry in Reading](/reading/residential-masonry)."
+  },
+  {
+   "q": "Do you repair chimneys around Reading?",
+   "a": "Yes. Reading is 4 miles northeast of Woburn, and [chimney work in Wakefield](/wakefield/chimneys) is 2 miles southeast. Call (617) 913-9845 for a free estimate at the house."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Utility: MassGIS provider layers. Styles and dates: MACRIS via MassGIS. Snow load and wind: 780 CMR Table 301.2(2). Zero nights: NOAA RCC-ACIS 1991-2020.",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,42 @@
+{
+ "meta": "Stone walls in Millbury, MA: records back to 1725, dry walls from the 1700s and 1800s, mortared street walls, up to 162 frost nights at 418 feet.",
+ "answer": "The oldest property in the state inventory for [Millbury](/millbury) is dated 1725, and 25 records come from before 1800, with 191 more from the 1800s. [Stone walls](/services/stone-walls) on properties of that age in Millbury are mostly dry-laid, and at 418 feet they sit through about 140 frost nights a year, as many as 162 in a severe winter.",
+ "sections": [
+  {
+   "heading": "Dry walls from the 1700s and 1800s",
+   "paragraphs": [
+    "Greek Revival, with 84 entries, and Federal, with 50, are the styles the inventory records most in Millbury, and houses of those periods were usually bounded by walls laid without mortar. A dry wall is held together by weight, friction and the way its stones are placed. When one falls, it is usually because the base settled or a stone at the bottom was pushed out, and the courses above slid after it.",
+    "Our repair keeps what makes the wall old. We dismantle the failed run to sound courses, keep the stones in rough order, reset the bottom course on a level bed of crushed stone and relay the faces with their weathered sides out. Small stones are wedged into the gaps from the inside, not hammered into the face, so the wall looks as it did."
+   ]
+  },
+  {
+   "heading": "Frost, water and the bottom course",
+   "paragraphs": [
+    "Millbury averages 48 inches of precipitation, 30 days a year that stay below freezing and about 5 nights at zero or colder. The bottom course takes most of that. Soil that holds water under the base freezes, lifts one stone more than its neighbour, and the wall starts to lean. A base trench wider than the wall, filled with crushed stone and kept clear of lawn clippings and mulch, lets that water drain away."
+   ]
+  },
+  {
+   "heading": "Mortared walls along the street",
+   "paragraphs": [
+    "Later houses, among them the 36 Victorian Eclectic and 31 Colonial Revival properties in the inventory, more often had mortared walls with cut caps along the front. Those walls cannot flex, so they need a concrete footing at 48 inches and weep openings at the base. Repointing uses mortar softer than the stone.",
+    "Millbury has no local historic district on the state list. Its one National Register district is a canal district, and a National Register listing on its own does not require review of a private wall repair."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the stones from a collapsed section be reused?",
+   "a": "Nearly always. Original stones give the closest match, and a dry wall rebuilt from its own stones looks settled within a season. We add stone only where pieces are missing."
+  },
+  {
+   "q": "Should we mortar our old dry wall so it stops shifting?",
+   "a": "No. Mortar turns a flexible wall into a rigid one that cracks in long lines when frost moves it. A good base and a careful relay hold better."
+  },
+  {
+   "q": "Do you work in Sutton and Oxford as well?",
+   "a": "Yes. Sutton is 3 miles south and Oxford 8 miles southwest. See [stone walls in Sutton](/sutton/stone-walls), or call (617) 913-9845."
+  }
+ ],
+ "sources": "Dated records, styles and districts: MACRIS via MassGIS. Frost nights, freezing days, zero nights and precipitation: NOAA RCC-ACIS, PRISM grid, 1991-2020 normals.",
+ "updated": "December 23, 2026"
+}

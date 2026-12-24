@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Millis, MA: condominium complexes from the 1970s and 1980s, the Millis Center Historic District, 35 psf roof snow and salted entries.",
+ "answer": "[Millis](/millis) has 354 homes in attached buildings, 402 in three- and four-family buildings and 273 in buildings of five or more units, and 83 percent of occupied homes are owner-occupied. [Commercial masonry](/services/commercial-masonry) in Millis is therefore as much about condominium associations as about the shops and offices in the center.",
+ "sections": [
+  {
+   "heading": "Condominium complexes from the 1970s and 1980s",
+   "paragraphs": [
+    "The 1970s built 16 percent of Millis housing and the 1980s 17 percent, together a third of the town. Townhouse and condo buildings of that era were often finished in brick veneer over wood framing, with block site walls, poured entry steps and brick enclosures for trash. Four decades or more later, the common failures are blocked weep holes at the base of the veneer, corroded wall ties, cracked lintels over garage doors and steps that have settled away from the building.",
+    "An association needs a scope it can vote on. We go building by building and list every item with its location, so the board can fund the worst entries and walls this year and carry the rest forward with the same specification."
+   ]
+  },
+  {
+   "heading": "The center and its National Register district",
+   "paragraphs": [
+    "The Millis Center Historic District is on the National Register, and the state list shows no local historic district in town. Storefront and office repairs there do not go before a district commission, but owners usually prefer repair in kind: matching brick size and color, mortar tinted to the original and the same joint profile. The inventory records 35 properties dated before 1800 and 20 in the Georgian style, so some center buildings are older than the brick around them."
+   ]
+  },
+  {
+   "heading": "Roof edges, entries and salt",
+   "paragraphs": [
+    "780 CMR sets a flat roof snow load of 35 pounds on each square foot of roof here and a design wind of 120 mph. On flat-roofed buildings, parapets and copings take both, and Millis averages 137 frost nights, from 120 to 158 depending on the year. We check copings and their joints, through-wall flashing and the back face of the parapet.",
+    "Shared entry steps and walks in a complex are salted all winter. Salt and frost together scale concrete and soften mortar in the bottom courses of brick beside the steps. Rebuilding those steps with air-entrained concrete, a proper pitch and a joint that keeps them separate from the veneer stops the damage at the source."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can our association replace one building's steps now and the rest later?",
+   "a": "Yes, and many do. A single written specification keeps the later phases matching the first, even if they are built in different years."
+  },
+  {
+   "q": "Do you work on newer commercial buildings too?",
+   "a": "Yes. Six percent of Millis homes date from the 2020s, and newer buildings need the same attention to flashing, weeps and sealant joints early on."
+  },
+  {
+   "q": "Do you serve Medway as well?",
+   "a": "Yes, Medway is 3 miles southwest. See [commercial masonry in Medway](/medway/commercial-masonry), or call (617) 913-9845 about a Millis property."
+  }
+ ],
+ "sources": "Building type, tenure and decades: Census ACS 2020-2024 (B25024, B25003, B25034). Snow and wind: 780 CMR Table 301.2(2). District and records: MACRIS via MassGIS. Frost: NOAA PRISM 1991-2020.",
+ "updated": "December 23, 2026",
+ "derived": {
+  "33": "16+17"
+ }
+}

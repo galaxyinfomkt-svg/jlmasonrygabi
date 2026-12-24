@@ -1,0 +1,50 @@
+{
+ "meta": "Walkways in Malden, MA: short walks from the sidewalk to the porch on low ground, a rented majority of homes, and 25 days a winter below freezing.",
+ "answer": "Most [walkways](/services/walkways) in [Malden](/malden) run a short distance from the public sidewalk to a porch, across ground that sits barely 11 feet above sea level. With 59 percent of homes rented, a Malden walk also carries tenants, guests and deliveries every day of the year.",
+ "sections": [
+  {
+   "heading": "Height against the sidewalk",
+   "paragraphs": [
+    "On a low lot the walk often meets the city sidewalk at the same height or lower. Water from the street then runs onto the walk and toward the house. Raising the street end of the walk slightly, or setting a granite edge along it, turns that water back. Where a walk has sunk below the lawn on both sides, it holds a puddle that freezes on cold nights, and that is where people fall."
+   ]
+  },
+  {
+   "heading": "Brick, concrete or bluestone",
+   "paragraphs": [
+    "Brick suits the older houses, and 45 percent of Malden homes predate 1940, but brick on sand over wet ground grows moss and heaves at the joints. Laid on a compacted stone base with a firm edge, it stays flat. Concrete is the easiest to sweep and shovel, which counts on a rental walk. Bluestone sits between them: hard and flat, and slippery only when honed smooth, so a thermal finish is the one to choose for a walk."
+   ]
+  },
+  {
+   "heading": "Ice on 25 days a winter",
+   "paragraphs": [
+    "In an average Malden winter there are 25 days when the temperature never rises above freezing, and about 103 frost nights in all. A walk that drains will dry between storms; one that holds water turns to ice and invites rock salt, which then eats into the concrete or the brick. Pitch the surface toward the lawn on one side so meltwater leaves it.",
+    "For the first winter on new concrete, sand is kinder than melt. On older brick and stone, use melt sparingly and sweep it off once the ice is gone."
+   ]
+  },
+  {
+   "heading": "Two households, two paths",
+   "paragraphs": [
+    "On a two-family there may be a front walk and a side path to the upper unit's stairs. Laying both at once in the same material keeps the levels matched where they join, which is exactly where trips happen. The [Malden page](/malden) has more on how the city's two- and three-family buildings shape masonry work."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can our walk be widened when it is rebuilt?",
+   "a": "Usually, if the lot allows and the edge stays on your side of the line. A wider walk makes room for barrels and strollers, which matters at a rental."
+  },
+  {
+   "q": "A tree root lifted our walk. Will a new one stay flat?",
+   "a": "If the root stays, it will lift again. The usual choices are a route that curves away from the tree or pavers that can be reset in one spot when the root grows."
+  },
+  {
+   "q": "Do you build walks in Melrose too?",
+   "a": "Yes, 2 miles north: [walkways in Melrose](/melrose/walkways). Malden is 6 miles from our Woburn base, and the estimate on site is free."
+  }
+ ],
+ "sources": "Owner-occupied share and age of homes: Census ACS 2020-2024 (B25003, B25034). Freezing days and frost nights: NOAA RCC-ACIS 1991-2020. Elevation: town sheet.",
+ "derived": {
+  "59": "100-41"
+ },
+ "updated": "December 23, 2026"
+}

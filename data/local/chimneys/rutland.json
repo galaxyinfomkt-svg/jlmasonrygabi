@@ -1,0 +1,43 @@
+{
+ "meta": "Rutland chimney repair: oil in 70 percent of homes, wood and propane, 1970s brick stacks, 7 nights below zero and 116 mph design wind at 1,122 feet.",
+ "answer": "No gas utility serves Rutland, and 70 percent of occupied homes burn oil, so the chimney on a typical [Rutland](/rutland) house carries exhaust every day from fall into spring. JL Masonry repairs those stacks from the cap down to the thimble, at a town centre 1,122 feet up where the crown takes the worst of the winter.",
+ "sections": [
+  {
+   "heading": "Running all season",
+   "paragraphs": [
+    "An oil boiler cycles on and off through the whole heating season, and every start sends warm, wet exhaust into a flue that has cooled since the last cycle. Water condenses on the tile along with sulfur from the fuel, and season after season that mix eats at the joints between tile sections. A flue in that service should be swept and checked each year, and a camera run down it every few years shows whether the tile is still whole or has cracked and shifted.",
+    "When an old boiler is swapped for a more efficient one, the exhaust runs cooler and condenses sooner, so the flue that suited the old unit may be too large for the new one. In that case the liner changes with the appliance, sized under NFPA 211, before the old tile starts flaking into the cleanout."
+   ]
+  },
+  {
+   "heading": "Wood stoves and propane",
+   "paragraphs": [
+    "The Census counts 140 Rutland homes heating mainly with wood and 408 with bottled gas. A wood stove needs a flue of its own, a sound thimble where the stove pipe passes into the brick, and clearance from that brick to any framing. Creosote builds fastest when a stove is turned down low overnight, so the sweeping schedule follows how the stove is actually run.",
+    "Propane appliances often vent straight through an outside wall. When one replaces an oil burner, the old flue can be left with nothing in it. An unused flue gets a cap and a screen so rain and animals stay out, or the stack is taken down below the roof if nothing will ever use it again."
+   ]
+  },
+  {
+   "heading": "The crown, the flashing and the cap up here",
+   "paragraphs": [
+    "The town centre averages 143 frost nights a year, 45 days that stay below freezing and 7 nights at or below zero. A crown with a hairline crack lets water in, and in that cold the water freezes in the brick beneath it and pushes courses apart. A replacement crown is formed in concrete with an overhang and a drip groove, and it is kept off the flue tile by a small gap filled with a flexible sealant, so the hot tile can grow without splitting the crown.",
+    "The code sets Rutland's ground snow load at 50 psf and its flat-roof load at 35 psf. Snow banked behind a chimney sits on the uphill flashing for weeks, so that flashing is stepped into the brick joints, and a wide stack gets a cricket to split the snow. Caps are fastened down for the 116 mph design wind. The [chimney service page](/services/chimneys) explains when a stack is repaired and when it is rebuilt."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our house is from the 1970s. Is the chimney due for work?",
+   "a": "The crown and flashing often are by now. The 1970s account for 18 percent of Rutland homes, and many of those stacks still have their first crown and their first flashing. A look from the roof and down the flue tells you which parts need attention."
+  },
+  {
+   "q": "Can the wood stove share the oil boiler's flue?",
+   "a": "As a rule, no. Each solid-fuel stove gets its own flue. Sharing one can upset the draft of both and lets creosote from the stove collect where the boiler exhaust runs."
+  },
+  {
+   "q": "Do you travel to Rutland for chimney work?",
+   "a": "Yes. Rutland is 41 miles west of Woburn, and [Holden chimney work](/holden/chimneys) is 4 miles east. Other Rutland services are on the [Rutland page](/rutland). Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Gas service: MassGIS utility layers. Climate: NOAA RCC-ACIS, PRISM 1991-2020. Snow and wind: 780 CMR 10th ed. Table 301.2(2). Decade: ACS (B25034).",
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,47 @@
+{
+ "meta": "Chimney repair in Norwood, MA: idle flues after electric conversions, liners for gas, shared stacks on two- to four-family houses, Italianate caps.",
+ "answer": "In [Norwood](/norwood), 2,292 occupied homes heat with electricity and 8,215 with gas, so a large number of chimneys in town either vent a gas appliance or no longer vent anything. Each case calls for a different repair, and on Norwood's 2,660 homes in two- to four-family buildings, one chimney often serves more than one household.",
+ "sections": [
+  {
+   "heading": "A flue that carries nothing",
+   "paragraphs": [
+    "When a house goes to electric heat, often a heat pump on power from the Norwood Municipal Light Department, the old flue goes cold. A chimney with no warm air moving through it dries out slowly after every storm, and Norwood averages 49 inches of precipitation. Moisture sits in the brick, freezes and loosens the top courses. A cold chimney needs a screened cap, a sound crown and a decision: keep it ready for a future stove, or take it down below the roofline and close the roof over it."
+   ]
+  },
+  {
+   "heading": "Gas appliances and old clay tile",
+   "paragraphs": [
+    "Gas exhaust is mostly water vapor. In a clay flue built for coal or oil, that vapor condenses on the cool tile, softens the mortar joints and leaves a white crust at the cleanout. A gas boiler or water heater venting into masonry should have a liner sized to it, usually aluminum or stainless. If the water heater shares the flue with the boiler, both have to be considered when either one is replaced, since the liner size depends on the pair."
+   ]
+  },
+  {
+   "heading": "Shared stacks on multi-family houses",
+   "paragraphs": [
+    "Norwood has 1,199 homes in two-family buildings and 1,461 in three- and four-family buildings. On those houses a single stack may hold a separate flue for each unit, and a repair affects every unit's heat. Agree on access and timing among owners before work starts, and have each flue inspected on its own, since one may be lined and the next not."
+   ]
+  },
+  {
+   "heading": "Italianate and Colonial Revival stacks",
+   "paragraphs": [
+    "The state inventory lists 45 Italianate and 51 Colonial Revival buildings in Norwood. Italianate chimneys often have corbelled tops that step out several courses; those projections hold water and are the first to lose brick. Rebuild them with matching brick and lime-rich mortar rather than simplifying the shape, and renew the step flashing and counterflashing while the roof is open."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will a chimney cap stop our leak?",
+   "a": "Only if the water is coming down the flue. Most leaks around a chimney come from the flashing or a cracked crown. The [chimney service page](/services/chimneys) explains each part."
+  },
+  {
+   "q": "We are removing the oil boiler. Should the chimney come down?",
+   "a": "Oil still heats 2,299 Norwood homes, and many owners face this choice. If no appliance will use it, taking the chimney down below the roof removes a leak source; if a stove may come later, cap it and keep it sound."
+  },
+  {
+   "q": "Do you work on chimneys in Dedham?",
+   "a": "Yes. [Chimneys in Dedham](/dedham/chimneys) covers the town 4 miles northeast. Call (617) 913-9845 for a free estimate in Norwood."
+  }
+ ],
+ "sources": "Heating fuel and units per building: Census ACS 2020-2024 (B25040, B25024). Electric utility: MassGIS. Styles: MACRIS. Precipitation: PRISM 1991-2020.",
+ "derived": {"2660": "1199+1461"},
+ "updated": "December 23, 2026"
+}

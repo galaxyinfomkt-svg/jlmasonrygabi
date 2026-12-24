@@ -1,0 +1,40 @@
+{
+ "meta": "Chimneys in Quincy, MA: Queen Anne and Colonial Revival stacks, shared flues in 3- and 4-unit buildings, a 121 mph design wind and salt air 4 miles out.",
+ "answer": "In [Quincy](/quincy), 826 of the 1,344 properties in the state inventory date from the first half of the 1900s, and Colonial Revival (501) and Queen Anne (98) are the styles recorded most. Their [chimneys](/services/chimneys) are brick stacks of that era, many unlined or lined with clay tile, standing in a 121 mph design wind about 4 miles from open water.",
+ "sections": [
+  {
+   "heading": "Queen Anne tops and corbelled bands",
+   "paragraphs": [
+    "Queen Anne houses often carry tall chimneys with corbelled bands and decorative tops. Those projecting courses shed water poorly: every ledge holds rain and slush, and the bricks just below them are the first to spall. A rebuild above the roofline keeps the corbelling but adds a proper crown that overhangs the brick with a drip, and the joints are repointed with a mortar no harder than the old brick. Colonial Revival and Four-square houses (79 records) tend to have plainer stacks, where the work is more often the crown, the flashing and the top few courses."
+   ]
+  },
+  {
+   "heading": "One stack, several units",
+   "paragraphs": [
+    "Quincy has 5,050 homes in three- and four-unit buildings and 5,170 in two-unit buildings. A stack on one of these may carry flues for more than one apartment, and a repair needs every owner on board. Each flue is inspected on its own, since a liner that is fine for one unit's boiler may be cracked in the next. When one unit changes its appliance, that flue is resized without disturbing its neighbors in the same stack."
+   ]
+  },
+  {
+   "heading": "Salt air and sideways rain",
+   "paragraphs": [
+    "At 36 feet above sea level and 4 miles from the coast, a Quincy chimney gets salt on the wind and about 51 inches of precipitation a year. Wind over the ridge drives rain sideways into any open joint. Copper or stainless flashing outlasts aluminum this close to salt water, and a stainless cap with a mesh screen keeps rain and animals out of a flue that is no longer used. A cap is the smallest repair on this list and saves the most brick."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our house is in the Quincy Center Local Historic District. Can the chimney be rebuilt in new brick?",
+   "a": "Exterior work in a local historic district goes to the district commission before a permit. Bring brick and mortar samples that match the old in color, size and joint, and wait for the commission's decision before any brick is ordered."
+  },
+  {
+   "q": "Does a chimney we no longer use still need care?",
+   "a": "Yes. A stack that carries no exhaust still takes the weather. Cap it, keep the crown and flashing sound and repoint when the joints open; a neglected chimney lets water into the attic and the walls beside it."
+  },
+  {
+   "q": "Do you repair chimneys in Milton and Braintree?",
+   "a": "Yes. Milton is 3 miles west of Quincy and Braintree 3 miles south; see [Milton chimneys](/milton/chimneys). Quincy is 17 miles southeast of our Woburn shop. Free on-site estimate: (617) 913-9845."
+  }
+ ],
+ "sources": "Styles and record dates: MACRIS via MassGIS. Housing by building size: ACS 2020-2024 (B25024). Wind: 780 CMR Table 301.2(2). Precipitation: NOAA RCC-ACIS 1991-2020.",
+ "updated": "December 23, 2026"
+}
