@@ -1,0 +1,42 @@
+{
+ "meta": "Stone walls in Spencer, MA: rebuilding fieldstone walls on land with records back to 1742, dry-laid for 141 frost nights and 48 inches of precipitation.",
+ "answer": "Stone walls in Spencer are often older than the houses beside them. The state inventory dates the oldest recorded Spencer property to 1742 and lists 20 from before 1800, and a fieldstone wall on land like that may belong to the same early period, which is worth knowing before anyone moves a stone.",
+ "sections": [
+  {
+   "heading": "Rebuild with the stones already there",
+   "paragraphs": [
+    "A tumbled fieldstone wall rarely needs new stone. The original pieces are already the right size for the wall and weathered to match it. Rebuilding means taking the fallen stretch down to its lowest course, resetting the base stones on firm ground, and relaying each face with stones set long into the wall rather than across it. Through-stones tie the two faces together at intervals, and a batter tips both faces slightly inward.",
+    "Small hearting stone packed into the core keeps everything tight, so nothing shifts when frost works at it. Capstones go on last, the flattest and heaviest pieces saved for the top. The [stone walls guide](/services/stone-walls) shows the difference between a single and a double wall."
+   ]
+  },
+  {
+   "heading": "Why dry-laid suits 864 feet",
+   "paragraphs": [
+    "The town centre stands at 864 feet and averages 141 frost nights, up to 160 in a cold year, with 48 inches of yearly precipitation. A dry-laid wall drains straight through and moves a little as the ground heaves, then settles back. A mortared wall needs a footing taken to 48 inches, or it cracks along its joints and lets water into the core, where each freeze opens the crack wider.",
+    "For a mortared garden wall, the footing is the costly part and the one most tempting to skip. Skipping it is how a mortared wall in Spencer ends up rebuilt twice. A wall that holds back soil on one side is a separate design problem, covered on the [retaining walls in Spencer](/spencer/retaining-walls) page."
+   ]
+  },
+  {
+   "heading": "Before you move or repair a wall",
+   "paragraphs": [
+    "Two checks save trouble. First, find out whether the wall marks the property line; many old walls do, and the neighbour may own half of it. Second, if the wall runs near a stream, pond or wet meadow, the Wetlands Protection Act (M.G.L. c.131 s.40) can require a filing with the Conservation Commission before work within 100 feet of the resource area. Both questions are easier to answer before the first stone comes down. The [Spencer town page](/spencer) covers other work on the same lots."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can new stone be mixed into an old wall?",
+   "a": "Yes, if it is fieldstone of similar color and weathering. Freshly quarried stone stands out for years. Stone from a fallen stretch elsewhere on the same property is the closest match."
+  },
+  {
+   "q": "Should we mortar an old dry wall to stop it falling?",
+   "a": "No. Mortar pushed into a dry wall that has no footing cracks in the first hard winter and then holds water inside. Rebuild the loose section dry instead."
+  },
+  {
+   "q": "Do you rebuild walls in Rutland as well?",
+   "a": "Yes. Rutland is 9 miles north of Spencer; see [stone walls in Rutland](/rutland/stone-walls). The estimate is free and done at the property: (617) 913-9845."
+  }
+ ],
+ "sources": "Oldest dated property and pre-1800 records: Massachusetts Historical Commission (MACRIS). Frost and precipitation: NOAA PRISM 1991-2020. Wetlands: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

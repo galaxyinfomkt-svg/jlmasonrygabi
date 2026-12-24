@@ -1,0 +1,43 @@
+{
+ "meta": "Hardscape in Weston, MA: whole-yard plans for postwar, Ranch and Contemporary houses, terraces on sloping lots, and conservation filings near wetlands.",
+ "answer": "The state inventory for [Weston](/weston) records 134 Contemporary houses, 79 Postwar Traditional and 56 Ranches beside its large Colonial Revival stock, and 28 percent of homes were built in the 1950s and 1960s. Those mid-century lots are where most [hardscape](/services/hardscape) plans here begin: a dated terrace, tired steps and paths that no longer suit how the house is used.",
+ "derived": {
+  "28": "16+12"
+ },
+ "sections": [
+  {
+   "heading": "Mid-century houses, current plans",
+   "paragraphs": [
+    "A Contemporary or Ranch house from those decades usually sits low and wide, with big glass facing the yard and a terrace or slab right outside it. Many were built with flagstone on concrete, a brick step or two, and a curving path to the drive. Sixty-odd years on, the concrete under the flagstone has cracked and the steps have settled. A plan for these houses keeps the low, horizontal lines of the architecture: broad shallow steps, long planters or seat walls, and large-format stone that reads as one surface."
+   ]
+  },
+  {
+   "heading": "Water, slopes and the Conservation Commission",
+   "paragraphs": [
+    "Weston sits low, about 182 feet at the town centre, and takes 48 inches of precipitation in an average year. On a sloping lot every new hard surface sends that water somewhere, so the drawing should show where it goes: into planting beds, a dry well, or a swale that carries it past the house. Many larger lots also hold brooks, ponds or wet ground. Under the Wetlands Protection Act, work within 100 feet of a wetland or 200 feet of a perennial stream goes to the local Conservation Commission, so a plan near water starts with that filing rather than with stone samples."
+   ]
+  },
+  {
+   "heading": "Building from the bottom up",
+   "paragraphs": [
+    "A full layout goes in from the bottom up: drainage first, then the walls and steps that fix the grades, then the patio and paths between them. Frost nights in Weston have ranged from 107 to 152 in a year, so footings for steps and walls go below frost while paving rides on compacted gravel, and where the two meet, a clean joint lets each move on its own. A long path from the drive to the door can be designed at the same time; see [walkways in Weston](/weston/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should new hardscape match the house or the old walls?",
+   "a": "Usually both. Fieldstone or granite walls already on the property set the palette for anything new near them, while terraces and steps beside the house can follow its architecture."
+  },
+  {
+   "q": "Do we need a designer as well?",
+   "a": "On a large layout with grading or wetlands, an engineer or landscape architect often draws the plan and the masonry follows it. For a terrace and steps on level ground, the layout can be worked out at the estimate."
+  },
+  {
+   "q": "How do we get started?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; Weston is 11 miles from the Woburn shop. The [Weston page](/weston) covers the town, and [hardscape in Wayland](/wayland/hardscape) covers the town just west."
+  }
+ ],
+ "sources": "Styles: MACRIS via MassGIS. Decade built: ACS 2020-2024 (B25034). Precipitation and frost-night range: NOAA RCC-ACIS 1991-2020. Wetlands: M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

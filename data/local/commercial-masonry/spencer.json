@@ -1,0 +1,46 @@
+{
+ "meta": "Commercial masonry in Spencer, MA: 798 homes in buildings of five or more units, 50 psf snow, 117 mph design wind and brick from the 1800s.",
+ "answer": "In Spencer most commercial masonry calls come from rental housing: 798 homes sit in buildings of five or more units and another 1,432 in two-, three- and four-unit buildings. For the owner or manager of one of those Spencer properties, a loose stoop or a heaved walk affects every tenant at once, so the work is planned around access as much as around brick.",
+ "sections": [
+  {
+   "heading": "Buildings with many doors",
+   "paragraphs": [
+    "Sixty-three percent of Spencer's occupied homes are owner-occupied, which leaves 37 percent rented, and much of that rental stock is in multi-unit buildings. Each of them has the same short list of masonry that everyone touches: the front stoop and its rail posts, the walk to the parking area, a dumpster pad, a wall along the lot line, and the block or brick of the foundation.",
+    "A sensible order of work follows exposure. Whatever people step on comes first, then anything holding back soil, then the building envelope. On a free on-site estimate each part can be scoped separately, so an owner can spread the work across budget years without leaving a hazard at the door. The [commercial masonry guide](/services/commercial-masonry) explains how a written scope by elevation keeps bids comparable."
+   ]
+  },
+  {
+   "heading": "Drifts against parapets, wind on the tall pieces",
+   "paragraphs": [
+    "780 CMR gives Spencer a ground snow load of 50 psf, 35 psf for flat roofs, and a design wind speed of 117 mph. Those figures size the roof framing, yet the masonry beside the roof feels them too. A brick parapet holds a drift against its back face; the drift melts on sunny afternoons, soaks the top courses and refreezes overnight. Coping stones whose joints have opened let that water straight down into the wall.",
+    "The usual repair on an older flat-roofed building is reset coping with a drip on both faces and sealed joints, repointing of the upper courses, and a look at the metal ties that hold veneer to its backing. Wind matters most on the slender items: parapets, stacks that rise above a flat roof and freestanding sign piers."
+   ]
+  },
+  {
+   "heading": "Soft brick from the 1800s, block from the 1970s",
+   "paragraphs": [
+    "Of the 386 Spencer properties in the state historic inventory, 291 date from the 1800s and 42 from the first half of the 1900s. Two National Register districts, East Main Street - Cherry Street and the Spencer Town Center district, cover much of that older fabric, and the sheet lists no local historic district, so no town commission reviews exterior repairs. Brick of that age was laid in lime mortar. A hard repointing mix makes the joint stiffer than the brick, and the faces of the brick then pop off in the freeze.",
+    "The 1970s added 17 percent of the town's housing, more than any decade since 1940. Buildings of that era commonly stand on concrete block. Block cracks in a stair-step line along its joints when a footing settles, and a crack that keeps widening is a structural question before it is a masonry one. In [Spencer](/spencer) the entry slabs at these buildings are often original too; the [Spencer sidewalks](/spencer/sidewalks) page covers how replacement concrete should be ordered."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can tenants keep using the entrance while the steps are rebuilt?",
+   "a": "Usually. Ask for one entrance or stair to stay open at all times, a marked path around the work, and a written note to tenants about when fresh concrete or mortar can carry foot traffic. Late in the season that wait is longer, because cold slows curing."
+  },
+  {
+   "q": "The walk along our parking area rocks at the joints. Repair or replace?",
+   "a": "A slab that frost has rocked once tends to keep rocking. If the gravel under it is wet or washed out, new slabs on a compacted base are the lasting answer; resetting the old ones on the same soft ground only buys a winter or two."
+  },
+  {
+   "q": "Do you also take commercial jobs in Worcester?",
+   "a": "Yes. Worcester is 10 miles east of Spencer; see [commercial masonry in Worcester](/worcester/commercial-masonry). The shop is in Woburn, 46 miles east. Call (617) 913-9845 to set up the free estimate at the building."
+  }
+ ],
+ "sources": "Units, tenure, decade built: ACS 2020-2024 5-year (B25024, B25003, B25034). Snow and wind: 780 CMR Table 301.2(2). Historic records: MACRIS via MassGIS.",
+ "derived": {
+  "1432": "792+640"
+ },
+ "updated": "December 23, 2026"
+}

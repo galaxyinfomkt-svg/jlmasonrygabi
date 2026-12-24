@@ -1,0 +1,44 @@
+{
+ "meta": "Chimneys in Worcester, MA: stacks left idle by 22,805 electric-heated homes, coal and wood flues, Second Empire roofs and a 117 mph design wind.",
+ "answer": "Electric heat now warms 29 percent of occupied Worcester homes, 22,805 of them, and in many of those houses the brick chimney still stands above the roof with nothing venting through it. An unused stack keeps taking rain and frost, and JL Masonry, 36 miles away in Woburn, repairs, caps and rebuilds [chimneys](/services/chimneys) in [Worcester](/worcester) whether they still carry smoke or not.",
+ "sections": [
+  {
+   "heading": "The idle chimney problem",
+   "paragraphs": [
+    "When a boiler is replaced by heat pumps or baseboard, the flue goes cold. A warm flue dries itself every time the burner runs; a cold one stays damp inside, and moisture soaks into the mortar from both faces. The first signs are usually a stained ceiling or wallpaper near the chimney breast, white powder on brick in the attic, and loose bricks near the top.",
+    "An owner has three honest choices for a stack that no longer works. It can be capped with a proper crown and a cover that sheds water while still letting the flue breathe. It can be taken down below the roofline and the roof patched over it. Or, if a wood stove or gas appliance may come back, it can be repaired and lined so it is ready. The decision depends on how sound the brick is above the roof."
+   ]
+  },
+  {
+   "heading": "Coal, wood and oil still in use",
+   "paragraphs": [
+    "The Census still counts 59 Worcester homes heated mainly with coal and 450 with wood, along with 11,115 on oil. Those three fuels are the hardest on masonry. Coal and oil leave acidic deposits that eat into mortar from the inside, and wood leaves creosote and runs hot. A flue serving any of them should be cleaned and inspected each heating season, and an unlined clay or brick flue serving such an appliance deserves a lining discussion against NFPA 211 and the chimney sections of the residential code.",
+    "Bottled gas heats another 2,884 homes. Its exhaust is cooler and full of water vapour, which condenses in an oversized old flue and drips back into the brick."
+   ]
+  },
+  {
+   "heading": "Mansard roofs and the wind",
+   "paragraphs": [
+    "The state inventory lists 133 Second Empire buildings in Worcester and 368 Queen Anne. Second Empire houses carry chimneys up through a steep mansard, so the stack rises above a short flat deck where snow sits; the code flat-roof snow load here is 35 psf. Queen Anne chimneys are often tall and corbelled. Both are exposed to the 117 mph design wind the code assigns the city, and a stack with open joints near the top can lose bricks in a storm.",
+    "For a foundation or interior brick wall under the same house, see [residential masonry in Worcester](/worcester/residential-masonry)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched our Worcester house to heat pumps. Should the chimney come down?",
+   "a": "Only if the brick above the roof is failing and you will never want a stove or fireplace again. Otherwise a new crown and a vented cap stop the water and keep the option open."
+  },
+  {
+   "q": "Why are bricks crumbling on the inside of our attic chimney?",
+   "a": "Usually moisture travelling through the brick from a cold or wet flue. Acidic condensate from oil or gas makes it worse. The fix starts with the top of the stack and the flue, not the attic surface."
+  },
+  {
+   "q": "Do you work on chimneys in towns near Worcester?",
+   "a": "Yes. [Shrewsbury chimneys](/shrewsbury/chimneys) are five miles northeast, and Holden and Auburn are served too. Call (617) 913-9845 for a free on-site estimate."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Styles: MHC MACRIS via MassGIS. Roof snow and wind: 780 CMR Table 301.2(2).",
+ "derived": {},
+ "updated": "December 23, 2026"
+}

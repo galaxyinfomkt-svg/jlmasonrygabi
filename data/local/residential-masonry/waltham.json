@@ -1,0 +1,44 @@
+{
+ "meta": "Residential masonry in Waltham: old stone and brick foundations, stoops on two- and three-family buildings, and rusted lintels in postwar brick fronts.",
+ "answer": "Waltham has 3217 homes in three- and four-unit buildings and 2921 in two-family houses, and 28 percent of all its housing predates 1940. Residential masonry in Waltham is therefore mostly the foundation, the front stoop and the brick face of a building that several households depend on, often with a landlord deciding the repair.",
+ "sections": [
+  {
+   "heading": "Read the basement wall first",
+   "paragraphs": [
+    "Houses from before 1940 commonly rest on fieldstone or brick laid in a lime mortar. The warning signs show from the basement side: sandy mortar trickling out of the joints, damp patches after a storm, white salt bloom on the face, a stone that has slipped. The usual fix is to rake out the open joints and repoint with a mix no harder than the original, then deal with the water outside, where it starts: a downspout dumping at the wall, a walk that slopes toward the house, soil heaped against the sill.",
+    "A thick cement parge troweled over an old stone wall looks like an upgrade, but it holds moisture inside the wall and pushes it out somewhere else, usually as a crumbling patch a few feet away."
+   ]
+  },
+  {
+   "heading": "Stoops and stairs that many people use",
+   "paragraphs": [
+    "Only half of Waltham's homes are owner-occupied, so many stoops serve tenants, visitors and delivery drivers every day. The common failures are a riser cracked where the stoop meets the house, treads that rock, and railing posts whose steel has rusted inside the concrete and split it open. Resetting loose treads and replacing a post base are small jobs. A stoop that has dropped away from the threshold needs a new footing below the 48-inch frost depth, or it will sink again.",
+    "Rear stairs and porch piers on three-family buildings deserve the same look, since they tend to be inspected last."
+   ]
+  },
+  {
+   "heading": "Brick fronts from the postwar decades",
+   "paragraphs": [
+    "The 1950s and 1960s account for 26 percent of the city's housing, and many houses of that era have a brick front on a wood frame. Above each window and the garage door, a steel angle carries the brick. When it rusts, the steel swells and lifts the courses above it, leaving a horizontal crack at the corner of the opening. The repair is to support the brick, clean and coat or replace the lintel, add flashing over it with weep openings, and relay the brick. Caulking the crack only hides it for a season.",
+    "On the older side of the record, the state inventory lists 147 Colonial Revival and 93 Queen Anne buildings in Waltham. Matching their brick color and joint profile on a repair matters as much as the mortar inside it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Water comes through our fieldstone basement wall every spring. Is that a masonry job?",
+   "a": "Partly. Open joints let it in, but the water nearly always arrives from outside: a downspout at the wall or ground that slopes toward the house. Fix both, or the new mortar will wash out again."
+  },
+  {
+   "q": "There is a crack running sideways above our garage door. What causes it?",
+   "a": "Most often the steel lintel behind the brick is rusting and expanding. The brick above is supported while the lintel is treated or replaced and flashed, and then the courses are relaid."
+  },
+  {
+   "q": "Do you take residential masonry work in Newton?",
+   "a": "Yes, 3 miles southeast; see [Newton residential masonry](/newton/residential-masonry). The general guide is [residential masonry](/services/residential-masonry), the [Waltham page](/waltham) lists everything we do in the city, and [stone walls in Waltham](/waltham/stone-walls) covers lot walls."
+  }
+ ],
+ "sources": "Census ACS 2020-2024: units in structure (B25024), year built (B25034), tenure (B25003). Styles: Massachusetts Historical Commission MACRIS via MassGIS.",
+ "derived": {"26": "15+11"},
+ "updated": "December 23, 2026"
+}

@@ -1,0 +1,45 @@
+{
+ "meta": "Stone walls in Westborough, MA: farm walls from a town with records back to 1699, Federal-era road walls, and when to reset instead of adding mortar.",
+ "answer": "Sixty properties in [Westborough](/westborough) are dated before 1800 in the state inventory, the earliest to 1699, and fieldstone walls from those early farms still run behind newer houses across town. Repairing a [stone wall](/services/stone-walls) here usually means resetting stone first stacked in that era, and deciding whether a fallen run should stay dry-laid.",
+ "derived": {
+  "43": "100-57"
+ },
+ "sections": [
+  {
+   "heading": "Federal-era road walls",
+   "paragraphs": [
+    "Federal houses account for 63 entries in the inventory. Properties of that period often have a better-built wall along the road than along the back pasture: larger stones, a straighter face, sometimes a granite cap. The front wall was part of how the house presented itself, and repairs should keep its line and height.",
+    "Along West Main Street and in Vintonville, both National Register districts, those walls form part of the recorded setting. No local historic district appears for Westborough on the state list, so a private repair does not go before a commission, though matching the existing stone is still the right standard."
+   ]
+  },
+  {
+   "heading": "Back-lot walls between subdivisions",
+   "paragraphs": [
+    "Most homes in town are far younger: 57 percent were built before 1980, which leaves 43 percent built after. Many of those houses stand on former farmland, and the old walls survive along lot lines, sometimes cut for a driveway or half buried by grading.",
+    "Typical repairs on these walls: rebuilding the open end at a driveway cut so it stops shedding stones, lifting a length out of fill that was piled against it, and taking down a stretch shoved over by a fallen tree. Each is done by dismantling to sound courses and rebuilding with the long axis of every stone running into the wall, not along it."
+   ]
+  },
+  {
+   "heading": "Water at the base",
+   "paragraphs": [
+    "With 48 inches of precipitation a year and about 136 frost nights, the bottom course of a wall in a low spot sits in wet soil much of the winter. A dry-laid wall tolerates that. Pointing it with mortar does not help; the mortar cracks in its first winter and then holds water against the stone. When a wall genuinely needs mortar, for a pillar or an entry, it needs a concrete footing below frost depth as well."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who owns a wall on the lot line?",
+   "a": "Often both neighbours, or whoever the deed names. Check the plot plan or the deed before rebuilding, and talk to the neighbour if the wall is shared."
+  },
+  {
+   "q": "Can an old wall be opened to widen a driveway?",
+   "a": "Yes. The stones are taken down, the gap widened, and the two new ends built as finished faces with long tie stones so they hold together."
+  },
+  {
+   "q": "How do I get someone to look at it?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; Westborough is 28 miles from the Woburn shop. The [Westborough page](/westborough) covers the town, and [stone walls in Grafton](/grafton/stone-walls) covers the town to the southwest."
+  }
+ ],
+ "sources": "Dated properties, styles and districts: MACRIS via MassGIS. Year built: ACS 2020-2024 (B25034). Precipitation and frost nights: NOAA RCC-ACIS 1991-2020.",
+ "updated": "December 23, 2026"
+}

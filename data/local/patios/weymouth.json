@@ -1,0 +1,45 @@
+{
+ "meta": "Patios in Weymouth, MA: bases and pitch for 52 inches of rain, frost nights that run from 77 to 122 a year, and paver or bluestone choices near salt air.",
+ "answer": "A [patio](/services/patios) in [Weymouth](/weymouth) gets an average of 103 frost nights a year but only about one night at or below zero, under 52 inches of precipitation. Here a patio fails from water before cold: a base that holds it, a pitch that sends it back toward the house, joints that wash out.",
+ "sections": [
+  {
+   "heading": "Freezing and thawing, over and over",
+   "paragraphs": [
+    "The count of frost nights swings from 77 in a mild year to 122 in a cold one, and the town averages 23 days that never get above freezing. Most of the winter is spent crossing the freezing point and coming back, and each crossing turns water trapped in the base into ice that lifts the pavers a fraction and drops them again. After enough cycles the surface rocks underfoot.",
+    "The fix is a base that drains instead of holding water: the topsoil and soft ground dug out, crushed processed gravel laid in thin layers and compacted each time, and a screeded bed of coarse sand or stone dust on top. Edges are held with a restraint so the field cannot creep outward."
+   ]
+  },
+  {
+   "heading": "Pitch, edges and the house",
+   "paragraphs": [
+    "Every patio here is built with a fall away from the foundation, roughly a quarter inch for each foot of width, and the low edge is chosen so the water lands on lawn or a drain, never against the steps. Where the yard is flat and low, a strip of stone along the downhill edge lets runoff soak away instead of pooling.",
+    "Behind the houses from the 1950s and 1960s, 28 percent of the town's stock, the original patio was often a poured slab that has since cracked and tipped toward the house. Breaking it out lets the base be rebuilt properly."
+   ]
+  },
+  {
+   "heading": "Choosing a surface two miles from the water",
+   "paragraphs": [
+    "Concrete pavers handle frost well and are easy to lift and reset if a section settles. Bluestone looks right with older houses and can be dry-laid on gravel or mortared over a slab; dry-laid moves with the ground, mortared needs a sound slab under it. Brick suits a Colonial Revival yard but soaks up salt-laden moisture, so a dense paving brick is used, not wall brick. For the walls and steps around a patio, see [hardscape in Weymouth](/weymouth/hardscape) or the work next door in [Quincy](/quincy/patios)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can pavers be laid over our old concrete patio?",
+   "a": "Only if the slab is sound, level and pitched the right way. If it is cracked or tilted toward the house, it comes out, because pavers on top copy every fault underneath."
+  },
+  {
+   "q": "Why does the sand keep washing out of our patio joints?",
+   "a": "Usually water is running across the patio, not off it. Correcting the pitch and refilling the joints with a polymeric sand stops the loss."
+  },
+  {
+   "q": "Is bluestone too slippery for a patio that gets wet a lot?",
+   "a": "A thermal or flamed finish gives more grip than the natural cleft face, and it keeps the stone's colour."
+  }
+ ],
+ "derived": {
+  "28": "16+12"
+ },
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre: frost nights, range, ice days, precipitation 1991-2020. Census ACS 2020-2024 decade built. Coast distance from the town centre.",
+ "updated": "December 23, 2026"
+}

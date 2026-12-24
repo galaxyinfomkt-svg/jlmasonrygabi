@@ -1,0 +1,45 @@
+{
+ "meta": "Walkways in Stow, MA: brick, bluestone and granite paths for pre-1940 houses, paver walks for the 2000s and 2010s lots, laid for 49 inches of yearly rain.",
+ "answer": "A Stow walkway has to suit two very different kinds of house: 22 percent of the town's homes were standing before 1940, and another 25 percent went up in the 2000s and 2010s. JL Masonry lays [walkways](/services/walkways) in [Stow](/stow) in brick, bluestone, granite and pavers, choosing the material from the age and style of the house it leads to.",
+ "sections": [
+  {
+   "heading": "Paths for the older houses",
+   "paragraphs": [
+    "The state inventory dates 165 Stow buildings to the first half of the twentieth century, on top of the farmhouses of the 1800s. Queen Anne (25), Colonial Revival (22) and Italianate (17) entries sit on that list next to the earlier styles. A walk to a house like that looks right in old-size brick, a run of bluestone slabs, or granite treads at the step where the grade changes.",
+    "Old paths are often worth saving. Brick can be lifted, cleaned of soil and relaid on a new base in the same pattern, with a few salvaged units filling the gaps. Bluestone that has rocked loose is reset level on stone dust. That kind of reset keeps the look the house already has while fixing the trip points.",
+    "Eighteen entries in the Stow inventory are recorded as altered beyond recognition. When a house has been reworked that much, the path does not need to copy anything; it just needs to suit the front door it serves today."
+   ]
+  },
+  {
+   "heading": "Paver walks on the newer lots",
+   "paragraphs": [
+    "Homes from 2000 onward usually came with a builder walk of pavers or poured concrete, laid quickly before closing. After fifteen or twenty winters, the common faults are a dip where the path crosses a soft trench line, pavers that have crept outward because the edge restraint was skipped, and sand washed out of the joints near the drip line of the roof.",
+    "The fix starts below the surface. The old pavers come up and are stacked, the bedding and base are dug out to firm ground, crushed stone goes back in compacted lifts, and a rigid edge is spiked along both sides before the pavers return. Polymeric sand in the joints slows weeds and ants."
+   ]
+  },
+  {
+   "heading": "Rain, frost and the slope of the lot",
+   "paragraphs": [
+    "Stow averages 49 inches of precipitation a year, so a walkway is also a small drainage channel whether you plan it that way or not. A path cut across a slope needs a slight cross pitch and somewhere for the water to go at the low side. A path running downhill may need a granite step or two so it does not become a sluice in a thunderstorm.",
+    "Where a walk joins a poured public-style slab or an apron at the street, the concrete side is handled as its own pour; see [Stow sidewalks](/stow/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is bluestone slippery in winter?",
+   "a": "A thermal or flamed bluestone face has enough texture for most icy mornings. Natural cleft stone is rougher still. A honed, polished face is the one to avoid on a walk that sees snow."
+  },
+  {
+   "q": "Can a brick walk go straight on sand?",
+   "a": "Only for light garden use. A front walk in a frost town wants a compacted stone base under the sand, or the bricks will ripple after a few thaws."
+  },
+  {
+   "q": "Do you work on walks in nearby towns too?",
+   "a": "Yes. A neighbouring example is [Acton walkways](/acton/walkways), with the same choice of materials."
+  }
+ ],
+ "sources": "Year-built shares: Census ACS five-year 2020-2024 (B25034). Dated buildings and styles: MACRIS inventory through MassGIS. Yearly precipitation: PRISM normals via NOAA RCC-ACIS.",
+ "derived": {"25": "13+12"},
+ "updated": "December 23, 2026"
+}

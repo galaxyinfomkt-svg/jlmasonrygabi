@@ -1,0 +1,49 @@
+{
+ "meta": "Stone walls in Wayland: resetting dry-laid fieldstone on lots back to 1645, wet ground and the Conservation Commission, and walls in the local districts.",
+ "answer": "The oldest dated building on Wayland's state inventory is from 1645, and 26 inventoried properties predate 1800, so a stone wall in Wayland can easily be older than the house behind it. JL Masonry repairs, resets and builds stone walls in Wayland, and on an old lot the first decision is how much of the original wall can stay.",
+ "sections": [
+  {
+   "heading": "Read the old wall before moving a stone",
+   "paragraphs": [
+    "Most early field walls here are dry-laid: two faces of fieldstone with smaller rubble between them, tied now and then by a long through-stone. They rarely fall all at once. A section bulges where frost has lifted the bottom course, a tree root has pushed in from one side, or a plow has nudged the top. Taking down only the failed stretch, to firm ground, and relaying it with the same stones keeps the wall's look and its age.",
+    "Before anything comes down, the face is photographed and the larger stones marked, so the rebuilt section matches the courses on either side. The [stone wall service page](/services/stone-walls) explains dry-laid and mortared construction in general."
+   ]
+  },
+  {
+   "heading": "Walls on wet ground",
+   "paragraphs": [
+    "Wayland's centre is 117 feet up, and the town gets 48 inches of precipitation a year. Old walls often run along the edge of a wet meadow or a brook, where the farm field once stopped. Under the state Wetlands Protection Act, M.G.L. c. 131 s. 40, work in or near a wetland, generally within 100 feet of one, is filed with the Conservation Commission before it starts. Resetting a wall in that zone is usually treated as work too, so call the commission early and bring photos."
+   ]
+  },
+  {
+   "heading": "In Wayland Center and on Bow Road",
+   "paragraphs": [
+    "The Wayland Center and Bow Road districts are local historic districts. A wall along the street inside them is part of what the commission reviews: a change of stone, a new mortared cap on a dry wall, or a gap cut for a driveway. Rebuilding with the original stone in the original way is the request most likely to go through smoothly.",
+    "Mortar added to an old dry wall to stop it moving tends to backfire. The wall can no longer flex with frost, water collects behind the joints, and the next heave cracks it through."
+   ]
+  },
+  {
+   "heading": "New walls on postwar lots",
+   "paragraphs": [
+    "The 1950s and 1960s built 35 percent of the town's homes, and many of those lots have no wall at all. A new freestanding wall along a lot line can be dry-laid on a compacted crushed stone base, or mortared on a concrete footing below frost. With 132 frost nights and 4 nights at or below zero in an average year, a mortared wall on a shallow footing is the one most likely to crack."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Part of our old fieldstone wall has fallen. Can just that stretch be rebuilt?",
+   "a": "Usually yes. The failed section is taken down to solid ground and relaid with its own stones, tied into the standing wall on both ends."
+  },
+  {
+   "q": "Should we mortar our dry wall so it stops falling?",
+   "a": "Generally no. Mortar locks the stones so frost cracks the wall instead of shifting it. A dry wall that is relaid on a good base holds well without it."
+  },
+  {
+   "q": "Do you work on stone walls in Lincoln as well?",
+   "a": "Yes, 5 miles northeast; see [Lincoln stone walls](/lincoln/stone-walls). For walls that hold back soil in Wayland, see [Wayland retaining walls](/wayland/retaining-walls), and the [Wayland page](/wayland)."
+  }
+ ],
+ "sources": "Oldest record, pre-1800 count and local districts: MACRIS via MassGIS. Elevation: USGS. Rain and frost: NOAA 1991-2020. Wetlands Protection Act.",
+ "derived": {"35": "20+15"},
+ "updated": "December 23, 2026"
+}

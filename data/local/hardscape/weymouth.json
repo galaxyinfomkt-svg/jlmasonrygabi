@@ -1,0 +1,43 @@
+{
+ "meta": "Hardscape plans in Weymouth, MA: one layout for patio, steps, walls and paths on yards built from the 1950s to the 1980s, graded to shed 52 inches of rain.",
+ "answer": "Just over half of [Weymouth](/weymouth)'s homes, 52 percent, were built across the four decades from the 1950s to the 1980s, and their yards often hold masonry from several different years: an original concrete stoop, a later patio, a block wall added when someone regraded. [Hardscape](/services/hardscape) work here means drawing those pieces into one plan that moves water off the property.",
+ "sections": [
+  {
+   "heading": "Water decides the layout",
+   "paragraphs": [
+    "The town centre sits 79 feet above sea level and gets 52 inches of precipitation a year. On a low lot, every hard surface added is one more place rain cannot soak in, so the plan starts with a drawing of where the water goes today: which corners puddle, where downspouts empty, where the lawn stays soft into May.",
+    "From that, each piece gets its slope. The patio pitches away from the foundation, the walk carries water to the lawn edge instead of to the steps, and a low wall can double as a check that holds back runoff from a higher neighbour. Where there is nowhere for the water to go on the surface, a dry well filled with clean stone takes it below ground."
+   ]
+  },
+  {
+   "heading": "Building in the right order",
+   "paragraphs": [
+    "Walls and steps go first, because they fix the finished grades everything else ties into. Next comes the base for the patio and walks, compacted in layers, and last the surface. Doing it the other way round means cutting finished paving to fix a step height.",
+    "Before the first shovel, Massachusetts law requires notifying Dig Safe by calling 811 at least 72 hours ahead, not counting weekends and holidays, so buried gas, electric and cable lines are marked."
+   ]
+  },
+  {
+   "heading": "One palette for a mixed yard",
+   "paragraphs": [
+    "Weymouth's frost comes in many small doses: 103 frost nights in an average year, ranging from 77 to 122, but only about 1 night at or below zero. That means water in joints freezes and thaws over and over, and materials are chosen to take it: granite for steps, bluestone or concrete pavers for the patio, and the same edging and joint colour carried through so a yard built in stages still reads as one design. Neighbouring work is shown under [hardscape in Braintree](/braintree/hardscape); the front path is covered under [walkways in Weymouth](/weymouth/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can we keep our old patio and extend it?",
+   "a": "If the old base is solid and level, yes, and the new part is pitched to match. If it has sunk, extending it only spreads the problem, and the old section is lifted and rebased with the new."
+  },
+  {
+   "q": "Does the whole plan have to be built at once?",
+   "a": "No. A full drawing lets the yard be built in phases, with each phase draining correctly on its own and fitting the next."
+  },
+  {
+   "q": "Where should our downspouts go once there is a patio?",
+   "a": "Away from it. They are piped under the paving to the lawn edge or to a dry well, so roof water never crosses the surface you walk on."
+  }
+ ],
+ "derived": {"52": "16+12+13+11"},
+ "sources": "Census ACS 2020-2024 homes by decade built. NOAA RCC-ACIS frost and precipitation normals 1991-2020. Elevation at the town centre. Dig Safe: M.G.L. c.82 s.40.",
+ "updated": "December 23, 2026"
+}

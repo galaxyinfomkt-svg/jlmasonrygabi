@@ -1,0 +1,45 @@
+{
+ "meta": "Residential masonry in Stoughton: fieldstone foundations on Federal and Colonial houses, brick veneer on later homes, and stoops on two-family houses.",
+ "answer": "Stoughton's housing runs from 18 buildings dated before 1800 to the 7,339 detached houses that make up most of town, and residential masonry in Stoughton has to suit both ends of that range. JL Masonry repairs foundations, brick veneer, stoops and chimneys on [Stoughton](/stoughton) homes, matching mortar and method to the age of each house.",
+ "sections": [
+  {
+   "heading": "Fieldstone under the oldest houses",
+   "paragraphs": [
+    "Houses from before 1800, the oldest in the state inventory dated 1732, usually stand on fieldstone or rough granite laid dry or with a soft lime mortar that has long since washed out. Those walls move with the seasons and pass moisture through their joints. Repointing them with a hard cement mix traps that water and pushes the stones apart.",
+    "The repair is lime-rich mortar packed into cleaned joints, loose stones reset, and, where needed, the inside face parged to keep the basement drier. Grading matters as much as mortar here: soil pulled back from the sill and downspouts carried well out from the wall take away most of the water the stones were never meant to stop."
+   ]
+  },
+  {
+   "heading": "Brick veneer on later houses",
+   "paragraphs": [
+    "Brick veneer, one layer of brick tied to a wood frame, was a common front for houses of the 1960s, 1970s and 1980s, the decades that produced 47 percent of Stoughton's present homes. Veneer fails in predictable spots: above windows where a steel lintel rusts and jacks the brick upward, along the bottom course where weep holes were mortared shut, and at corners where the ties have corroded. Repairs include new lintels, reopened weeps, and rebuilding bulged sections on fresh ties."
+   ]
+  },
+  {
+   "heading": "Two-family houses and their stoops",
+   "paragraphs": [
+    "Census tables count 559 two-family homes in Stoughton. There the front stoop or stair serves two households and sees double the traffic. Brick stoops on block or rubble bases lose mortar at the treads first; water gets under the caps, freezes on the 119 frost nights of a typical winter, and lifts them. Rebuilding with a sloped tread and solid joints, or switching to granite, ends the cycle. Handrails anchored into the masonry should be reset at the same time, since a loose post opens a path for water into the step.",
+    "For the chimney on these houses see [chimneys in Stoughton](/stoughton/chimneys); the [residential masonry page](/services/residential-masonry) explains the general approach."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why does my old stone foundation get damp?",
+   "a": "Fieldstone walls were never watertight. They depend on grading and gutters to keep water away. Fixing the grade and downspouts, then repointing with lime mortar, usually helps more than coating the inside."
+  },
+  {
+   "q": "Is a bulging brick wall dangerous?",
+   "a": "A bulge means ties or a lintel have failed and the brick is moving. Have it looked at soon, before a section comes loose. It is usually a repair to that area, not the whole wall."
+  },
+  {
+   "q": "Do you take residential work in Sharon?",
+   "a": "Yes, 4 miles west; see [residential masonry in Sharon](/sharon/residential-masonry). Stoughton estimates are free on site: (617) 913-9845."
+  }
+ ],
+ "sources": "Pre-1800 count and oldest date: MACRIS via MassGIS. Detached and two-family counts, decades: ACS 2020-2024 (B25024, B25034). Frost nights: NOAA PRISM.",
+ "derived": {
+  "47": "16+20+11"
+ },
+ "updated": "December 23, 2026"
+}

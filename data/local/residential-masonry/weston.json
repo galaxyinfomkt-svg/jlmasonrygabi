@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Weston, MA: brick fronts on 486 Colonial Revival houses, veneer on 1960s Contemporaries, and old foundations under 23% of homes.",
+ "answer": "In [Weston](/weston), 88 percent of homes are single-family houses and the same share are lived in by their owners, so [residential masonry](/services/residential-masonry) here usually means one family deciding what to do about the brick and stone on its own house. The state inventory names 486 Colonial Revival buildings in town, the style that puts the most masonry on a Weston facade: the chimney breast, the front stoop and often a brick or stone foundation course.",
+ "sections": [
+  {
+   "heading": "The older quarter and what sits under it",
+   "paragraphs": [
+    "Census counts put 23 percent of Weston homes before 1940 and 45 percent before 1960. Houses from the first group commonly stand on fieldstone or brick foundations laid in soft lime mortar, and the trouble we look for is joints that have eroded until sand trickles onto the basement floor, or a corner where the stone has shifted after decades of wet ground. Repairs on those walls are done with a mortar that stays weaker than the old brick or stone, because on pre-1900 brick a lime-rich joint is meant to give way before the masonry does.",
+    "Repointing an old foundation is slow, hand work. Each joint is raked out to sound mortar, washed, and packed back in layers, so the wall can keep breathing moisture out instead of trapping it behind a hard cement skin."
+   ]
+  },
+  {
+   "heading": "Contemporary and postwar houses",
+   "paragraphs": [
+    "The inventory also lists 134 Contemporary houses, 79 Postwar Traditional, 62 Capes and 56 Ranches, and the decade counts show 16 percent of homes from the 1950s and 12 percent from the 1960s. Masonry on these houses is thinner and more exposed: a brick or stone veneer tied to a wood frame, one wide exterior chimney, and a concrete or brick stoop poured against the foundation.",
+    "Typical faults are a stoop that has settled and pulled away from the sill, veneer ties rusted where water got behind the brick, and mortar cracked along the lowest course where snow piles up. A veneer wall is opened only as far as the damage goes, the ties are replaced, and the brick is relaid to match the bond and joint width around it. For the stack itself, see [chimney work in Weston](/weston/chimneys)."
+   ]
+  },
+  {
+   "heading": "Where the weather reaches a house wall",
+   "paragraphs": [
+    "Weston averages 132 frost nights a year, 27 days that never climb above freezing and 4 nights at or below zero, with 48 inches of precipitation. The brick that suffers is the brick that stays wet: steps, sills, the course at grade and anything under a roof edge that drops snow. The town's building code figure of 40 psf of ground snow is a reminder of how much can slide off a roof and sit against a foundation wall into March."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Sand keeps showing up at the base of our 1930s stone foundation. Is the wall failing?",
+   "a": "Usually the joints are failing first, not the stones. If the wall is still plumb, raking and repointing the open joints with a soft mortar stops the sand loss; a bulge or a cracked corner calls for rebuilding that section."
+  },
+  {
+   "q": "We live in the Crescent Street Historic District. Does a brick repair change?",
+   "a": "It is the town's local historic district, so work that changes what is visible from the street can need review first. Matching repairs use brick of the same size and colour and the same joint profile, and we bring a sample panel to the house before work begins."
+  },
+  {
+   "q": "Can new brick steps be made to match the rest of a Colonial Revival front?",
+   "a": "Yes, if the brick is chosen against the house in daylight and the mortar colour is tested on a few joints first. On a house like that the steps should read as original; in nearby [Wayland](/wayland/residential-masonry) the same rule applies."
+  }
+ ],
+ "sources": "Housing age, tenure and building type: Census ACS 2020-2024 5-year. Styles and the local district: MACRIS via MassGIS. Frost and precipitation: NOAA RCC-ACIS 1991-2020. Snow load: 780 CMR.",
+ "updated": "December 23, 2026"
+}

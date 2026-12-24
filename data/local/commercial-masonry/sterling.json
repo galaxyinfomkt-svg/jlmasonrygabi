@@ -1,0 +1,43 @@
+{
+ "meta": "Commercial masonry in Sterling, MA: small business and multi-unit buildings, older brick at Sterling Center, sign piers and walks for 34 freezing days.",
+ "answer": "Commercial masonry in Sterling is small-scale work. With 82 percent of the town's homes single-family and only 123 in buildings of five or more units, the jobs here are an apartment building's entry, a business's front steps and walk, a dumpster enclosure or sign pier, and brick on older buildings in the Sterling Center Historic District.",
+ "sections": [
+  {
+   "heading": "Older brick at the centre",
+   "paragraphs": [
+    "The state inventory lists 154 Sterling properties dated to the first half of the 1900s, beside 240 from the 1800s, out of 564 records. Brick from those decades is softer than today's and was laid in mortar rich in lime. Repointing it with a hard mix makes the joint stronger than the brick, and the faces of the brick then spall in the freeze.",
+    "On a commercial building in the National Register district, ask for a test panel matched in color, texture and hardness before the whole facade is repointed, and for joints to be cut out by hand or with care so the brick edges are not chewed. The [commercial masonry guide](/services/commercial-masonry) shows how a scope is written elevation by elevation."
+   ]
+  },
+  {
+   "heading": "Entries that work in every season",
+   "paragraphs": [
+    "A business entrance gets foot traffic all year, and Sterling sees 34 days that stay below freezing and 136 frost nights. Entry slabs should be air-entrained concrete on a compacted base, pitched away from the door, with joints laid out so meltwater never ponds at the threshold. Where a ramp is needed, its slope and landings follow accessibility rules, so have the design confirmed before the forms go in.",
+    "Granite curbing along a walk edge stands up to plow blades better than a bare concrete edge. For the walks themselves, the [Sterling sidewalks](/sterling/sidewalks) page explains mix and jointing."
+   ]
+  },
+  {
+   "heading": "Enclosures, sign piers and buried lines",
+   "paragraphs": [
+    "Block dumpster enclosures and masonry sign piers are tall, narrow and hit by trucks and plows, so they need footings at 48 inches and a filled, reinforced core, not a seat on the parking slab. 780 CMR sets a 116 mph design wind for Sterling, which matters most on the tallest of those pieces.",
+    "Before digging for any new footing or walk, call 811 (Dig Safe). Electric lines in town belong to the Sterling Municipal Light Department and gas lines to Eversource, and both get marked before excavation."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our building is in the Sterling Center Historic District. Do we need approval to repoint?",
+   "a": "The sheet lists no local historic district in Sterling, so no town commission reviews the work. The mortar should still match the original in strength and color, for the sake of the brick."
+  },
+  {
+   "q": "Can the front walk be replaced while the business stays open?",
+   "a": "Yes, in sections. Keep one route to the door open, mark the closed area clearly, and schedule each pour for a dry stretch above freezing so the concrete is not rushed."
+  },
+  {
+   "q": "Do you take commercial jobs in Clinton or Leominster?",
+   "a": "Yes. Clinton is 4 miles east and Leominster 6 miles north of Sterling; see [commercial masonry in Clinton](/clinton/commercial-masonry). The [Sterling town page](/sterling) lists other services. Call (617) 913-9845."
+  }
+ ],
+ "sources": "Structure types: ACS 2020-2024 (B25024). Historic records: MACRIS via MassGIS. Wind: 780 CMR Table 301.2(2). Utilities: MassGIS. Freezing days: NOAA PRISM.",
+ "updated": "December 23, 2026"
+}

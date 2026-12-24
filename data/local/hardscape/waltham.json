@@ -1,0 +1,49 @@
+{
+ "meta": "Waltham hardscape for low, flat lots: a planned low point for meltwater, snow storage, parking edges on multi-unit lots and 1950s yards.",
+ "answer": "Hardscape in Waltham starts from the fact that the city centre sits only 63 feet up and many lots are close to flat, so meltwater has no natural downhill to follow. JL Masonry lays out the patio, paths, steps and any wall in Waltham as one drainage plan first, then chooses the stone for each piece.",
+ "sections": [
+  {
+   "heading": "Flat ground needs a low point on purpose",
+   "paragraphs": [
+    "On a sloping lot, water finds its own way off the paving. On a flat Waltham yard it stays wherever the surface happens to dip, and if that dip is against the foundation it ends up in the basement or frozen into the joints. A good drawing marks one or two intended low spots well away from the house: a planting bed, a dry well, or a shallow swale along the lot line. Every hard surface then pitches toward them a little at a time.",
+    "The city averages 48 inches of precipitation a year, so the plan has real water to move. The [hardscape service page](/services/hardscape) explains the order in which the pieces are built; this page sticks to what changes in Waltham."
+   ]
+  },
+  {
+   "heading": "Ice that stays put",
+   "paragraphs": [
+    "NOAA normals give the town centre 129 frost nights and 27 days a year that never climb above freezing. On those days a snowbank beside a path softens in the afternoon sun and refreezes across it by evening. That makes snow storage part of the design. Decide where the shovel and the plow will put snow, and check that the spot drains away from steps and doorways instead of across them. A paver or bluestone path set slightly above the lawn beside it sheds melt sideways; one laid flush or low collects it and turns into a sheet of ice."
+   ]
+  },
+  {
+   "heading": "Lots shared by several households",
+   "paragraphs": [
+    "Only 9898 of the city's 26728 homes are detached houses. On a two-family or a small apartment lot, hardscape is mostly about traffic: the walk from parking to each entry, a pad for trash and recycling, a rear egress path, and an edge that keeps cars off the planting. Concrete pavers or broom-finished concrete stand up to that wear, and a granite curb or a low block wall at the parking edge stops tires from creeping onto the lawn.",
+    "Where the back of the lot steps up or down, draw the wall and the stairs together so the water collected behind the wall has a pipe to daylight instead of a path onto the paving. [Retaining walls in Waltham](/waltham/retaining-walls) covers the wall on its own."
+   ]
+  },
+  {
+   "heading": "Redoing a 1950s or 1960s yard",
+   "paragraphs": [
+    "Those two decades built 26 percent of Waltham's present housing. The lots usually came with a poured front walk, a short run of concrete steps and a small slab behind the house. Before replacing everything, probe the old slab in a few places and check whether the steps have pulled away from the door sill. A slab on solid ground may only need resurfacing or a paver overlay; one on settled fill that tips toward the house should come out with its base."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our Waltham yard is flat and puddles after rain. Will a patio fix that?",
+   "a": "A patio alone can make it worse. It helps when the plan gives the water somewhere to go: the patio set slightly high, pitched away from the house, and draining to a dry well or swale at a planned low point. A simple percolation check at the estimate shows how fast the ground takes water."
+  },
+  {
+   "q": "We share the backyard with the other unit. Who should approve the layout?",
+   "a": "Everyone who owns the parcel, or the condo association if there is one. A hardscape layout changes drainage for the whole lot, so one signed drawing avoids arguments later."
+  },
+  {
+   "q": "Do you also do hardscape in Belmont?",
+   "a": "Yes, 3 miles northeast. See [Belmont hardscape](/belmont/hardscape), or the [Waltham page](/waltham) for the rest of our work in the city. Free on-site estimates: (617) 913-9845."
+  }
+ ],
+ "sources": "Elevation and NOAA RCC-ACIS normals (PRISM, 1991-2020). Structure types and year built: Census ACS 2020-2024, tables B25024 and B25034.",
+ "derived": {"26": "15+11"},
+ "updated": "December 23, 2026"
+}

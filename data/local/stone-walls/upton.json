@@ -1,0 +1,49 @@
+{
+ "meta": "Stone walls in Upton, MA: fieldstone lines older than the houses beside them, a record back to 1723, walls breached by newer lots, and wet low ends.",
+ "answer": "Upton's state inventory reaches back to 1723, and 38 of its recorded properties predate 1800, so on many older lots the fieldstone boundary is older than the house it surrounds. JL Masonry resets, closes and extends [stone walls](/services/stone-walls) in [Upton](/upton), and on most of them the first job is reading which stones moved and why.",
+ "sections": [
+  {
+   "heading": "Walls older than the houses beside them",
+   "paragraphs": [
+    "Of 401 Upton properties in the Massachusetts Historical Commission inventory, 255 are dated to the 1800s and 38 to the century before. Around those houses the boundary wall often outlasts every porch, ell and garage on the lot. A wall of that age was nearly always laid dry: two faces of field stone leaning slightly toward each other, rubble packed into the middle, and no footing other than the bottom stones pressed into the topsoil. It has survived because it can shift a little each winter and settle back in spring.",
+    "Trouble begins when that freedom is taken away or the load changes. A run that someone later pointed with cement can no longer flex, so it cracks along the new joints. A maple that grew through the line lifts one face and drops the other. A stretch used for years as a pile for yard stone gets top-heavy and rolls. We take each of those apart only as far down as the stone is loose, then rebuild with the same stone, setting each piece with its long side running into the wall."
+   ]
+  },
+  {
+   "heading": "Near the state forest",
+   "paragraphs": [
+    "The National Register lists the Upton State Forest - Civilian Conservation Corps district next to the Upton Center Historic District. Owners near the forest sometimes want an entry wall or a lamp post base that echoes the old stonework they walk past. We can match stone size, color and coursing by eye from what is already on your property, but the new work stays on your side of the line, and the plot plan or survey decides where that line runs."
+   ]
+  },
+  {
+   "heading": "Hilltop cold and soggy low ends",
+   "paragraphs": [
+    "The town centre sits at 299 feet. NOAA's 1991-2020 normals give it 136 frost nights a year, swinging between 118 and 155, plus 5 nights at zero or colder, and 49 inches of precipitation. On a dry wall that weather shows up at the dips and the far ends, where water pools at the base and the bottom course heaves first. Fixing a low stretch usually means a shallow trench of crushed stone beneath it, so melt drains away instead of freezing under the wall.",
+    "A mortared wall, such as a formal pair of returns at a driveway, cannot ride the frost that way and needs a concrete footing dug below it. Where a line runs beside a swamp or a brook, the state Wetlands Protection Act sends any work within 100 feet of the wetland to the Conservation Commission, so we read the town's wetland map before a machine arrives."
+   ]
+  },
+  {
+   "heading": "Gaps left by newer driveways",
+   "paragraphs": [
+    "Thirty-seven percent of Upton homes were built in 1990 or later. When those lots were laid out, old walls were often broken open for a driveway or buried at one end during grading. Closing a gap, or squaring a ragged cut end, means building that end like a small pillar, with long tie stones crossing the full width every course. Next door, see [stone walls in Grafton](/grafton/stone-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Some joints in our old wall have cement in them. Should the rest be mortared to match?",
+   "a": "Usually the reverse. We chip out the cement where it has already cracked loose and let that length go back to dry-laid, which suits a wall with no footing. Mortaring the whole run would first need a footing under it."
+  },
+  {
+   "q": "Can part of a wall be moved to widen a driveway?",
+   "a": "Yes. We dismantle the length, keep every stone, and rebuild both new ends tied in. If soil ends up sitting behind any part of it, that portion becomes [retaining wall work in Upton](/upton/retaining-walls)."
+  },
+  {
+   "q": "Will you bring in new stone?",
+   "a": "Only to cover what is missing. Fieldstone from the same yard blends in most naturally. When stone has to be bought, we choose it by color and roundness held up against the wall itself, not from a supplier's photo."
+  }
+ ],
+ "derived": {"37": "17+16+3+1"},
+ "sources": "MACRIS via MassGIS (inventory counts, oldest date, National Register districts); Census ACS 2020-2024 year built; NOAA RCC-ACIS 1991-2020; M.G.L. c.131 s.40.",
+ "updated": "December 23, 2026"
+}

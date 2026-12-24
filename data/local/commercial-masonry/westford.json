@@ -1,0 +1,44 @@
+{
+ "meta": "Commercial masonry in Westford, MA: condominium complexes, townhouse rows, village buildings in five Register districts, parapets built for 116 mph wind.",
+ "answer": "[Westford](/westford) is mostly owner-occupied single-family housing, so the clients for [commercial masonry](/services/commercial-masonry) are a smaller, specific group: 956 homes in buildings of five or more units, 728 attached townhouses, and the older shops, halls and offices in its village centres.",
+ "derived": {
+  "18": "956/9241*100+728/9241*100"
+ },
+ "sections": [
+  {
+   "heading": "Condominium boards and townhouse rows",
+   "paragraphs": [
+    "Attached homes and larger complexes add up to about 18 percent of the town's housing. On these properties a board or a manager hires the work, and the scope covers common ground: brick or stone veneer at entries, segmental walls along drives, curb and step repairs near parking, and enclosures for trash and equipment. Boards plan from reserve funds, so a useful estimate gives each item its location, its condition and its urgency, and sets apart what has to happen before the coming winter from what can sit another season.",
+    "On a townhouse row, one veneer front often runs across several units. A repair on one unit has to match its neighbours in brick color and joint finish, so it pays to keep a few spare bricks from the original job if any remain."
+   ]
+  },
+  {
+   "heading": "Village buildings in the Register districts",
+   "paragraphs": [
+    "Five National Register districts are listed for Westford: Westford Center, Graniteville, Forge Village, Parker Village and Brookside. The inventory counts 302 properties from the 1800s and 278 from the first half of the 1900s, and the civic and commercial buildings in those districts belong largely to that span. Buildings of that age typically stand on granite foundations, with brick or stone walls laid in soft mortar and stone steps worn by long use. Repointing them calls for a mortar matched to the original in strength and color, and a test area approved before the whole elevation is done."
+   ]
+  },
+  {
+   "heading": "Flat roofs and parking edges",
+   "paragraphs": [
+    "The state code sets Westford's design wind at 116 mph and its ground snow load at 50 psf. Flat-roofed commercial and multi-unit buildings collect drifted snow against the parapet while wind drives rain into its outer face, and open coping joints let both into the wall below. At grade the trouble is plows and de-icer. Block walls and stair stringers at the edge of a lot are struck and salted every winter; the repair holds when damaged block is cut out and replaced with units rated for salt exposure, and the top is closed with a one-piece cap that sheds water."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you take on small two- to four-unit rentals?",
+   "a": "Yes, though there are few in Westford: 161 homes sit in two-unit buildings and 74 in three- and four-unit ones. Shared steps, rear landings and foundation repointing are the common requests."
+  },
+  {
+   "q": "Can the work go on around tenants and customers?",
+   "a": "Yes. It is staged elevation by elevation, with entrances kept open or clearly rerouted and the loudest cutting held to agreed hours."
+  },
+  {
+   "q": "How do we get a scope and price?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; Westford is 16 miles northwest of the Woburn shop. The [Westford page](/westford) covers the town, and [commercial masonry in Littleton](/littleton/commercial-masonry) covers the town to the southwest."
+  }
+ ],
+ "sources": "Units per building: ACS 2020-2024 (B25024). Dated properties and districts: MACRIS via MassGIS. Wind and snow: 780 CMR 10th ed., Table 301.2(2).",
+ "updated": "December 23, 2026"
+}

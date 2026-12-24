@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Wayland: block foundations on postwar houses, stone veneer on 1990s-2010s homes, and granite and fieldstone under older ones.",
+ "answer": "Wayland's houses from the 1950s and 1960s make up 35 percent of its 5245 homes, and another 23 percent went up in the 1990s, 2000s and 2010s. Residential masonry in Wayland is mostly those two groups: concrete block foundations on postwar ranches and capes, and stone veneer on newer houses, with a smaller set of much older homes on granite and fieldstone.",
+ "sections": [
+  {
+   "heading": "Block foundations on postwar houses",
+   "paragraphs": [
+    "Concrete block was a common foundation in the 1950s and 1960s. The faults show up in recognisable ways: white salt bloom on the inside face after rain, a damp line at the bottom course, peeling parge outside, and sometimes a horizontal crack partway up the wall. Salt bloom and damp usually trace back to grading, gutters and window wells, and are fixed outside first. A horizontal crack with the wall pushed inward is soil pressure, and it calls for an engineer before any masonry repair.",
+    "With 4131 detached houses in town, most of these foundations belong to a single owner, so the repair can be planned around the yard: regrade, extend downspouts, then repoint or reparge."
+   ]
+  },
+  {
+   "heading": "Stone veneer on newer homes",
+   "paragraphs": [
+    "Many houses from the 1990s on carry adhered stone veneer on the front or the foundation band. Where it fails, it fails low: staining and loose pieces near the ground, or rot in the sheathing behind it. The usual causes are veneer run down too close to soil or paving, no weep screed at the bottom, and missing flashing where the veneer meets a window, a deck ledger or a roof. Repair means opening the bottom courses, checking the wood behind, installing the missing flashing and weep detail, and resetting the stone with a clear gap to grade."
+   ]
+  },
+  {
+   "heading": "Granite and fieldstone under the oldest houses",
+   "paragraphs": [
+    "The state inventory dates 26 Wayland properties before 1800 and records 35 Federal and 26 Greek Revival buildings. Houses of that age often sit on dry-laid fieldstone cellar walls with a cut granite course on top. Repointing there uses a soft lime mortar, because a hard cement joint traps water in the stone and moves the damage elsewhere. In the three local historic districts, visible changes to the foundation or front steps go before the commission."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The stone veneer on our 1990s house is stained and loose near the ground. What is going on?",
+   "a": "Usually water trapped behind the stone, because the bottom detail has no weep screed or the veneer runs into the soil. The bottom courses come off so the sheathing can be checked, then the flashing and weep detail are added and the stone is reset above grade."
+  },
+  {
+   "q": "We own a townhouse condo. Can we hire a mason directly?",
+   "a": "Wayland has 506 attached homes, and in most of them the foundation and exterior masonry are common property. Check with the association first; they usually hire the contractor and approve the scope."
+  },
+  {
+   "q": "Do you do residential masonry in Natick?",
+   "a": "Yes, 6 miles south; see [Natick residential masonry](/natick/residential-masonry). The service in general is on [residential masonry](/services/residential-masonry); in Wayland, see also [Wayland chimneys](/wayland/chimneys) and the [Wayland page](/wayland)."
+  }
+ ],
+ "sources": "Decade built and structures: Census ACS 2020-2024 (B25034, B25024). Pre-1800 count, styles, districts: MACRIS, MassGIS.",
+ "derived": {"35": "20+15", "23": "8+6+9"},
+ "updated": "December 23, 2026"
+}

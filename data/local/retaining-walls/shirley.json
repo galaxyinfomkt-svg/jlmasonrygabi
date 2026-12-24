@@ -1,0 +1,43 @@
+{
+ "meta": "Retaining walls in Shirley, MA: rebuilding 1980s and 1990s block terraces, old fieldstone banks near Shirley Center, drainage for 47 inches of rain.",
+ "answer": "A [retaining wall](/services/retaining-walls) in [Shirley](/shirley) is usually one of two things: a segmental block terrace cut into a lot during the 1980s and 1990s, when 30 percent of the town's homes went up, or a fieldstone bank on a far older property. They fail for different reasons, and the repair starts by knowing which one you have.",
+ "sections": [
+  {
+   "heading": "Block terraces from the building boom",
+   "paragraphs": [
+    "Concrete block walls became the default on new subdivisions in those decades because they stack without mortar and look tidy on day one. The weak point is behind the face. Many were backfilled with the soil that came out of the cut instead of clean stone, and some have no drain pipe at the base at all. Over a few decades fines wash into whatever gravel there was, water stays trapped behind the courses, and the wall starts to lean out at the top or bulge in the middle.",
+    "A lean of an inch or two along a short run can sometimes be stopped by excavating behind it, adding a perforated drain with an outlet, and backfilling with crushed stone. A wall that has rotated badly, or whose bottom course has slid, comes down and is rebuilt on a compacted base below frost, with geogrid tied back into the slope where the height calls for it."
+   ]
+  },
+  {
+   "heading": "Fieldstone walls on old ground",
+   "paragraphs": [
+    "Shirley's oldest recorded building dates from 1720, and the state inventory lists 39 entries from before 1800. On properties of that age the bank above a driveway or a barn foundation was often held by dry-laid fieldstone. Those walls lean on their own weight and on the batter, the backward tilt of the face. When stones fall out it is usually because a tree root, a downspout or a filled-in drain changed how water moves through them.",
+    "We rebuild those by hand with the stone that is already there, keeping the batter and the look. Near the Shirley Center Local Historic District, a wall visible from the road may need a word with the commission before it changes."
+   ]
+  },
+  {
+   "heading": "Height, rain and the permit line",
+   "paragraphs": [
+    "With 47 inches of precipitation a year, water is the load that matters most, and every wall we build gets a drain and a place for that drain to empty. Under 780 CMR, a wall 4 feet tall or less, measured from the bottom of the footing, needs no building permit unless it holds a surcharge such as a driveway; above that, plan on a permit and an engineered design. Two shorter walls with a planted step between them often solve a slope without crossing that line. For freestanding boundary walls, see [stone walls in Shirley](/shirley/stone-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our block wall bulges in the middle but the top is straight. What causes that?",
+   "a": "Usually water pressure behind the lower courses, where the drain is clogged or missing. Opening up behind it tells you whether drainage alone will fix it or the section needs rebuilding."
+  },
+  {
+   "q": "Can new stone be mixed with the old fieldstone?",
+   "a": "Yes, if it is matched for color and shape and set where it does not draw the eye. Reusing the fallen stones first keeps the wall honest."
+  },
+  {
+   "q": "Do you work on retaining walls in Lancaster?",
+   "a": "Yes, 6 miles south of Shirley: [retaining walls in Lancaster](/lancaster/retaining-walls)."
+  }
+ ],
+ "sources": "Homes by decade: Census ACS 2020-2024. Oldest dated building, pre-1800 records, local district: MACRIS via MassGIS. Precipitation: NOAA 1991-2020. Permit height: 780 CMR.",
+ "derived": {"30": "17+13"},
+ "updated": "December 23, 2026"
+}

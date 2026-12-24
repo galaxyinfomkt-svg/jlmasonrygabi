@@ -1,0 +1,44 @@
+{
+ "meta": "Retaining walls in Sudbury, MA: lots with 1647-era stone, 68 pre-1800 buildings, 48 inches of rain and the wetlands buffer to check before digging.",
+ "answer": "Sudbury's oldest dated building on the state inventory goes back to 1647, and 68 more were standing before 1800, so many lots here already hold stone that was stacked by hand long ago. JL Masonry builds and rebuilds [retaining walls](/services/retaining-walls) in [Sudbury](/sudbury), from resetting an old fieldstone bank to a new block wall that terraces a sloped yard.",
+ "sections": [
+  {
+   "heading": "Before the first shovel: the wetlands question",
+   "paragraphs": [
+    "Sudbury sits low, at 185 feet in the town centre, and any yard near a brook, marsh or pond should check one rule first. Under the state Wetlands Protection Act, M.G.L. c. 131 s. 40, work within 100 feet of a wetland resource area generally has to be filed with the local conservation commission before it starts, and a retaining wall with its excavation and backfill counts as work.",
+    "So the first step on a Sudbury wall is to find out whether the yard falls inside that buffer. If it does, the commission may ask for erosion controls during the dig, a set location for the stockpile, and a plan showing where the drain pipe empties. Building that into the schedule from the start is far easier than stopping halfway."
+   ]
+  },
+  {
+   "heading": "Old banks of stone",
+   "paragraphs": [
+    "With 197 inventoried buildings from the 1800s and 144 from the first half of the twentieth century, Sudbury has plenty of house lots where a stone bank was laid long before anyone spoke of geogrid. Those walls were stacked dry, wide at the bottom and leaning back into the slope. When one bellies out, the usual cause is water: a downspout or a new driveway sending runoff behind stone that was never meant to carry it.",
+    "Resetting means taking the bulged stretch down to a sound base, saving every stone, placing the largest ones lowest with their length running into the bank, and rebuilding with the original lean. A layer of clean crushed stone behind the face gives the water a way out that the old wall never had.",
+    "Where a property sits in one of the town's five local historic districts and the wall faces the street, ask the district commission before changing its stone or its height."
+   ]
+  },
+  {
+   "heading": "New walls for postwar slopes",
+   "paragraphs": [
+    "The 1950s and 1960s added 17 and 18 percent of today's houses, many on rolling lots graded with a short bank behind the house. Turning that bank into a usable terrace is a common reason for a new wall. Segmental block suits a long, straight run; boulders or fieldstone sit better at the edge of woods.",
+    "Whatever the face, the parts that hold the wall up are below grade: a compacted stone base set into the ground, drainage stone in the zone right behind the block, a perforated pipe at the heel with a real outlet, and geogrid on taller walls. With 48 inches of precipitation a year and 26 days that stay below freezing, wet backfill freezing against a wall is the load to design for."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "My wall is near a stream. Can I just repair it in place?",
+   "a": "Small repairs may still need a filing if the wall is inside the 100-foot buffer. Call the conservation commission with a photo and a rough measurement before any work."
+  },
+  {
+   "q": "Can a wall and a patio be built together?",
+   "a": "Yes, and it usually saves digging. The full layout is on [Sudbury hardscape](/sudbury/hardscape)."
+  },
+  {
+   "q": "Is a dry-laid stone wall weaker than a block wall?",
+   "a": "Not when it is built wide enough and leans into the slope. A dry wall flexes with frost and drains through its own joints, which is why so many old ones are still standing."
+  }
+ ],
+ "sources": "Dated buildings, oldest year, districts: MACRIS via MassGIS. Decade shares: Census ACS 2020-2024, B25034. Precipitation, cold days, elevation: NOAA RCC-ACIS PRISM 1991-2020. Wetlands: M.G.L. c. 131 s. 40.",
+ "updated": "December 23, 2026"
+}

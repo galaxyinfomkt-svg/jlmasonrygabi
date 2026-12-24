@@ -1,0 +1,43 @@
+{
+ "meta": "Walkways in Wakefield, MA: brick and bluestone paths for Colonial Revival and Craftsman fronts, walks that meet raised porch steps, and 2000s paver paths.",
+ "answer": "In [Wakefield](/wakefield), 32 percent of homes predate 1940, and houses of that age commonly have the front door several steps above the yard. A good [walkway](/services/walkways) here is planned backward from that bottom step, so the path lands level with it, drains, and lines up with the stair.",
+ "sections": [
+  {
+   "heading": "Matching the front of the house",
+   "paragraphs": [
+    "Colonial Revival (47 records) and Craftsman (30) are among the styles the state inventory records most for Wakefield. A Colonial Revival front with a centered door looks right with a straight, symmetrical walk in brick or bluestone. A Craftsman house with a broad porch takes a wider path, sometimes bordered in fieldstone or granite, that meets the porch steps square. On either one, any original granite step stays, and the walk is built to its height."
+   ]
+  },
+  {
+   "heading": "Where the walk meets the steps",
+   "paragraphs": [
+    "The joint between the walk and the bottom step is where most front walks here go wrong. Roof water off the porch lands right at that spot, the soil softens, and the walk sinks an inch or so below the step, leaving a trip edge for every guest. The fix is to give that water somewhere to go: a gutter that does not dump onto the walk, a crushed-stone base that drains beneath the brick or stone, and a gentle crown or side pitch so melt leaves the surface.",
+    "With 117 frost nights in an average year and 27 days that stay below freezing, a puddle at the step freezes again and again. Brick laid in sand on a drained base copes with that better than brick mortared onto an old concrete walk, which tends to pop loose in sheets."
+   ]
+  },
+  {
+   "heading": "Newer houses, thinner bases",
+   "paragraphs": [
+    "About 16 percent of Wakefield homes were built in the 2000s and 2010s, 8 percent in each decade. Many of those houses came with a paver walk from the driveway set on a base thinner than it should have been. The pavers themselves are usually fine; we take them up, rebuild the base deeper, and relay them inside a firm edge so the walk keeps its shape through the winter.",
+    "Rain is the other half of it. The town averages 49 inches of precipitation, and a walk that sits level with the lawn holds puddles after every storm. Raising it slightly on new base and regrading the soil along both edges lets water run off instead of across. For the back of the house, see [patios in Wakefield](/wakefield/patios); nearby, [walkways in Melrose](/melrose/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can old brick from our property be used for the walk?",
+   "a": "Hard, well-fired paving brick, yes. Soft wall brick from an old chimney or foundation soaks up water and flakes when it is laid flat in a walk, so we test a few pieces before committing to it."
+  },
+  {
+   "q": "Should new porch steps and the walk be done together?",
+   "a": "It is the better order. The steps go first, then the walk is built to meet the bottom tread exactly, so there is no lip to catch a toe."
+  },
+  {
+   "q": "Is bluestone slippery in winter?",
+   "a": "Thermal-finished bluestone has a slightly rough face and holds grip well. Natural cleft stone is smoother in spots; on a walk to the front door we usually suggest the thermal finish."
+  }
+ ],
+ "derived": {"16": "8+8"},
+ "sources": "Census ACS 2020-2024 (year built); MACRIS via MassGIS (styles); NOAA RCC-ACIS 1991-2020 normals at the town centre.",
+ "updated": "December 23, 2026"
+}

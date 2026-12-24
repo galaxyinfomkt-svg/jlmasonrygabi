@@ -1,0 +1,47 @@
+{
+ "meta": "Chimneys in Stoneham, MA: liners for 4,320 gas-heated homes, crowns on oil flues, idle stacks in 2,057 electric homes, 119 mph design wind.",
+ "answer": "Chimney work in Stoneham is shaped by fuel. Gas heats 4,320 occupied homes, oil 2,810 and electricity 2,057, so a Stoneham chimney may be venting a gas furnace, carrying oil exhaust every winter day, or standing unused above a house that no longer needs it. Each case wears the masonry differently.",
+ "sections": [
+  {
+   "heading": "Gas appliances in old flues",
+   "paragraphs": [
+    "Gas exhaust is cooler and wetter than oil or wood smoke. When a gas furnace or water heater vents into a large old masonry flue, the gases cool before they reach the top and water condenses inside, carrying acid into the mortar joints. Signs are white staining on the outside brick, loose mortar near the top and crumbs of tile or mortar at the cleanout.",
+    "The fix is a liner sized to the appliance. High-efficiency furnaces often vent out through a side wall instead, which can leave a water heater alone in a flue far too big for it. The [chimneys guide](/services/chimneys) explains liner choices."
+   ]
+  },
+  {
+   "heading": "Oil flues and the crown",
+   "paragraphs": [
+    "Oil heats 29 percent of homes in town. A working oil flue sees soot and heat all season, and the crown on top takes rain, snow and freezing at once. Stoneham averages 117 frost nights and 27 days that stay below freezing, enough to split a crown made from a thin wash of mortar. A proper crown is cast with an overhang and a drip groove, kept separate from the flue tile so the two can move on their own."
+   ]
+  },
+  {
+   "heading": "Stacks nobody uses",
+   "paragraphs": [
+    "The 2,057 electric-heated homes include houses that switched away from a fuel-burning boiler. Their chimneys no longer warm up, so they stay damp through the winter. A capped, idle chimney still needs a sound crown and flashing; one crumbling above the roof can be taken down below the roofline and roofed over, or rebuilt and capped."
+   ]
+  },
+  {
+   "heading": "Victorian tops and the wind",
+   "paragraphs": [
+    "Stoneham's inventory leans to Italianate (42), Queen Anne (36) and Second Empire (17) houses, styles that often carried tall, corbelled chimney tops. Those decorative courses lose mortar first. The state code sets a 119 mph design wind and a 40 psf ground snow load here, so a tall stack with loose top courses should be rebuilt from sound brick up, matched in brick and bond, instead of patched in place. For other work on the house, see the [Stoneham town page](/stoneham)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched to a high-efficiency gas furnace. What happens to the chimney?",
+   "a": "If the furnace vents through a side wall, the old flue may now serve only the water heater, or nothing. Ask the installer what still uses it; a water heater left alone in an oversized flue usually needs a liner."
+  },
+  {
+   "q": "Do condo buildings need chimney work too?",
+   "a": "Some do. Stoneham has 3,055 homes in buildings of five or more units, and older buildings among them may have masonry stacks for central boilers. That work is planned with the association; see [commercial masonry in Stoneham](/stoneham/commercial-masonry)."
+  },
+  {
+   "q": "Do you service chimneys in Melrose?",
+   "a": "Yes. Melrose is 2 miles southeast of Stoneham; see [chimneys in Melrose](/melrose/chimneys). Stoneham is 3 miles from the Woburn shop; call (617) 913-9845."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Styles: Mass. Historical Commission inventory. Wind and snow: 780 CMR Table 301.2(2). Frost: NOAA PRISM.",
+ "updated": "December 23, 2026"
+}

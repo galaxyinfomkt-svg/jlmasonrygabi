@@ -1,0 +1,42 @@
+{
+ "meta": "Chimneys in Waltham, MA: corbelled Queen Anne stacks, chimneys through Second Empire mansards, and shared multi-flue stacks on two- and three-family homes.",
+ "answer": "[Waltham](/waltham) has a lot of decorative chimneys to look after: Queen Anne ranks second among the styles in its state inventory with 93 properties, and Second Empire adds 46 more. Those stacks are taller and more ornamented than a plain colonial chimney, so [chimney](/services/chimneys) repair here relies on matching corbels, caps and hand-laid brick from the 1800s, a period that accounts for 548 of the city's recorded properties.",
+ "sections": [
+  {
+   "heading": "Corbelled tops and what wears them out",
+   "paragraphs": [
+    "A Queen Anne chimney often steps outward in projecting courses near the top, sometimes with recessed panels or a cap built up in several layers. Every projecting course is a ledge that holds rain and snow. Once those joints open, freeze and thaw push the top brick loose, and the corbels are the first thing to fall into the gutter.",
+    "The repair is to take the top down to sound brick, photograph and sketch the pattern course by course, and relay it in a mortar soft enough for the old brick. A new crown is formed with a slope and a drip edge so water is thrown clear of the face instead of running down it."
+   ]
+  },
+  {
+   "heading": "Through a mansard roof",
+   "paragraphs": [
+    "On a Second Empire house the chimney rises through a steep mansard of slate or shingle and then past a low, nearly flat deck. The flashing has two jobs there, one on the steep face and one on the deck, and leaks often show up indoors on a top-floor ceiling well away from the stack. Waltham's flat-roof snow load in the code is 30 psf, and snow banks up against the uphill side of a chimney on that deck. We step-flash the steep face, set counterflashing into a cut joint, and leave a clean reglet so the roofer's membrane on the deck tucks under it."
+   ]
+  },
+  {
+   "heading": "One stack, several flues",
+   "paragraphs": [
+    "Waltham has 2,921 two-family homes and 3,217 in three- and four-unit buildings. A house of that kind often runs a single brick chimney with a separate flue for each unit's boiler or water heater, divided by a thin brick partition. When one unit changes equipment, its flue can be left open and cold beside a working one, and moisture from the warm flue soaks through the partition into the idle one.",
+    "We inspect each flue separately with a camera, cap or seal the unused ones, and reline the working ones to suit their appliances under NFPA 211. Oil still heats 4,830 Waltham homes, and an oil flue that has run on bare clay tile since the house was young usually shows crumbling tile at the top. For larger apartment buildings, see [commercial masonry in Waltham](/waltham/commercial-masonry); nearby, [chimneys in Newton](/newton/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "A few bricks are missing from our decorative chimney top. Can they be matched?",
+   "a": "Usually. We look for salvaged brick of the same size and color first, then blend the mortar by trial patches until it matches the joints around it once dry."
+  },
+  {
+   "q": "Should an unused flue be capped or the chimney taken down?",
+   "a": "If the stack is sound, cap the idle flue and keep the chimney, which preserves the roofline the house was built with. Taking it below the roof makes sense only when the stack is failing and no flue is in use."
+  },
+  {
+   "q": "Does wind matter for a tall stack?",
+   "a": "The code sets Waltham's design wind speed at 119 mph. A tall, slender stack with loose top courses is the part of the house most exposed to it, one more reason to rebuild the top before bricks come down."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (styles, dated records); Census ACS 2020-2024 (units in structure, heating fuel); 780 CMR 10th ed. Table 301.2(2); NFPA 211.",
+ "updated": "December 23, 2026"
+}

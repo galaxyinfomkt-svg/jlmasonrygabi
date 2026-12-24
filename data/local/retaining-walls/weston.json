@@ -1,0 +1,43 @@
+{
+ "meta": "Retaining walls in Weston, MA: 48 inches of yearly rain, 107 to 152 frost nights, and drains behind walls on lots graded in the 1950s and 1960s.",
+ "answer": "A [retaining wall](/services/retaining-walls) in [Weston](/weston) has to handle 48 inches of precipitation a year and an average of 132 frost nights, a count that swings from 107 in a mild winter to 152 in a hard one. Water and ice both press on the soil behind the wall, so the drain hidden behind it decides whether it stays upright.",
+ "sections": [
+  {
+   "heading": "Banks cut for mid-century houses",
+   "paragraphs": [
+    "Census decade counts show 16 percent of Weston homes built in the 1950s and 12 percent in the 1960s, 28 percent together. Building a flat yard on a sloped lot in those years often meant cutting into the hill and holding the cut with a short stone or concrete block wall, frequently with no pipe and no clean stone behind it. Sixty years of wet springs later, those walls show the same signs: the top leaning out past the base, soil bleeding through the joints, and a dark wet band along the bottom course.",
+    "Where the face is still sound, it is sometimes enough to open the ground behind it and add drainage. A wall that has rotated forward has to come down and be rebuilt on a new base."
+   ]
+  },
+  {
+   "heading": "The 4-foot line",
+   "paragraphs": [
+    "Under 780 CMR, a retaining wall 4 feet tall or less, measured from the bottom of its footing, needs no building permit unless it holds up a surcharge such as a driveway; taller walls need a permit and usually an engineer's design. On a Weston lot that drops toward a driveway or a lower lawn, one tall wall can often be replaced by two terraced walls, each under that height, with a planted shelf between them, if the slope leaves room for both."
+   ]
+  },
+  {
+   "heading": "How a Weston wall is built to drain",
+   "paragraphs": [
+    "The footing trench is dug to firm ground and filled with compacted crushed stone. A perforated pipe runs along the back of the first course and leaves the wall at a low point where it can empty onto open ground. Behind the wall goes a column of clean, washed stone wrapped in filter fabric so soil cannot clog it, and native soil only goes back on top.",
+    "The face follows the house. Around the older and Colonial Revival homes, fieldstone or split granite looks right; on the houses from the 1990s and 2000s, 20 percent of the stock between them, a segmental block wall often matches what is already there. At 182 feet and 18 miles from the coast, the salt that matters is the road salt thrown against walls along a driveway. Related: [stone walls in Weston](/weston/stone-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our driveway runs along the top of an old wall. Does that matter?",
+   "a": "Yes. The weight of cars is a surcharge, and the permit exemption for low walls does not cover a wall that carries one. That wall is designed for the load, whatever its height."
+  },
+  {
+   "q": "Water runs out of the bottom of our wall after a storm. Is that a problem?",
+   "a": "Clear water leaving through pipe outlets means the drain is working. Muddy water coming through the joints means soil is washing out from behind, and the wall will start to lean."
+  },
+  {
+   "q": "Can a rotting timber wall from the 1980s be replaced with stone?",
+   "a": "It can, but a stone or block wall is thicker than timber, so the bank behind it is cut back further to make room. Next door, see [retaining walls in Lincoln](/lincoln/retaining-walls)."
+  }
+ ],
+ "derived": {"28": "16+12", "20": "9+11"},
+ "sources": "Decade built: Census ACS 2020-2024. Frost nights and rain: NOAA RCC-ACIS, PRISM 1991-2020. Elevation and coast distance at the town centre. Permit threshold: 780 CMR.",
+ "updated": "December 23, 2026"
+}

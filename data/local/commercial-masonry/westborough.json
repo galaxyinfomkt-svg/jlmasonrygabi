@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Westborough, MA: two- to four-unit rentals, brick in the Lyman School and State Hospital districts, parapets under 118 mph design wind.",
+ "answer": "A large part of [Westborough](/westborough) is rented or shared property: 38 percent of homes are not owner-occupied, and 856 sit in two-, three- and four-unit buildings. [Commercial masonry](/services/commercial-masonry) here therefore serves landlords and small owners with older brick and block, along with the institutional campuses the state lists on the National Register.",
+ "derived": {
+  "38": "100-62",
+  "856": "423+433"
+ },
+ "sections": [
+  {
+   "heading": "The small landlord's building",
+   "paragraphs": [
+    "Two-family and three- or four-family buildings fall between a house and a commercial property. The owner may live in one unit and rent the others, and needs masonry work that keeps every entrance usable while it goes on. The usual list on these buildings: a shared front stair that has spalled, a rear egress landing on piers, foundation walls with open joints, and a chimney serving more than one heating unit. Price each entrance separately, so tenants can be told which door is closed on which day and the owner can split costs between units if the books require it.",
+    "Rental units are also where a safety repair cannot wait for spring. A loose tread or a wobbling rail post on a common stair is a liability from the day someone reports it."
+   ]
+  },
+  {
+   "heading": "Campus brick on the state list",
+   "paragraphs": [
+    "Two of the four National Register districts in Westborough are institutional: the Lyman School for Boys and the Westborough State Hospital. Large buildings of that kind have long runs of brick, stone sills and lintels, and roofline details the inventory treats as part of the district. An owner or developer working on one should plan a mortar analysis before repointing, so the new joint stays softer than the old brick, and a sample panel the parties sign off on before the full wall is done."
+   ]
+  },
+  {
+   "heading": "Wind, snow and the top of the wall",
+   "paragraphs": [
+    "The state building code gives Westborough a design wind speed of 118 mph and a ground snow load of 50 psf. On a flat-roofed building, the parapet and its coping take both: wind-driven rain on the outer face, drifted snow against the inner one, and meltwater lying on the cap. When coping joints open, water travels down inside the wall and appears as stained brick or loose mortar a floor or two below. Resetting the coping over new flashing fixes the source; cleaning the stain does nothing for it. With 48 inches of precipitation in an average year, the roofline belongs on every spring walk-around."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the building stay occupied during the work?",
+   "a": "In most cases, yes. The job is staged by entrance or elevation, with a marked route for tenants and visitors each day and the noisiest cutting kept to agreed hours."
+  },
+  {
+   "q": "Does a building in a National Register district need town approval?",
+   "a": "Westborough has no local historic district in the state inventory, so a Register listing alone does not create local review of private work. Projects that use state or federal money or permits can carry their own historic review, so raise it with the architect early."
+  },
+  {
+   "q": "How do we start?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; the drive from Woburn is 28 miles southwest. The [Westborough page](/westborough) covers the town, and [commercial masonry in Marlborough](/marlborough/commercial-masonry) covers the neighbour to the northeast."
+  }
+ ],
+ "sources": "Tenure and units per building: ACS 2020-2024 (B25003, B25024). Wind and snow: 780 CMR Table 301.2(2). Districts: MACRIS via MassGIS. Precipitation: NOAA 1991-2020 normals.",
+ "updated": "December 23, 2026"
+}

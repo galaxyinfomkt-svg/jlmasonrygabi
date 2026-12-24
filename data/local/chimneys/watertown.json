@@ -1,0 +1,43 @@
+{
+ "meta": "Watertown chimney work: flues that once burned coal, oil-to-heat-pump conversions, tall stacks in 119 mph design wind, and flashing on flat roofs.",
+ "answer": "The census still finds 67 occupied homes in Watertown heating with coal and 53 with wood, alongside 2068 on oil. A chimney in Watertown can be venting almost anything, or nothing at all, and the right repair depends on what goes up that flue today, which is the first thing JL Masonry asks.",
+ "sections": [
+  {
+   "heading": "Coal leaves acid behind",
+   "paragraphs": [
+    "Coal smoke carries sulfur. Mixed with the moisture in the flue, it leaves acidic deposits that soften mortar from the inside and crack clay tile liners. A stack that has served coal for a long stretch often looks fine from the street while its inner joints are sand. Before any work on the top, it should be swept and checked with a camera, because rebuilding a crown on a flue that needs relining spends the money in the wrong order.",
+    "A household still burning coal or wood needs a liner sized to the appliance and the clearances that NFPA 211 sets out. The [chimney service page](/services/chimneys) explains the liner choices."
+   ]
+  },
+  {
+   "heading": "When the boiler changes",
+   "paragraphs": [
+    "Gas now heats 10984 Watertown homes, and electricity another 2403. Each conversion leaves a flue behind. If an oil burner is swapped for a gas unit, the flue is usually relined to suit the new appliance. If the house moves to a heat pump, nothing vents into the chimney at all, and an unheated stack soaks up rain and freezes. The owner then chooses: cap it and keep it dry, or take it down below the roofline and close the roof.",
+    "Watertown adopted the state's specialized energy code on 2023-07-10, according to the DOER list. It applies to new homes and major renovations, so owners planning a big remodel should settle the chimney's future in the same drawings."
+   ]
+  },
+  {
+   "heading": "Tall stacks, wind and flat roofs",
+   "paragraphs": [
+    "The building code gives Watertown a design wind speed of 119 mph and a ground snow load of 40 psf. On a two-and-a-half-storey house the chimney often rises well above the ridge, and a tall, slender stack with soft joints is the first thing wind and frost loosen. Look for a slight lean, open joints in the top courses or a crown that has shifted.",
+    "The city also has 5147 homes in buildings of five or more units, many with flat or low-slope roofs where snow drifts against the masonry. On those roofs the base flashing must run higher up the brick, and the counterflashing has to be cut into a mortar joint above the deepest drift."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our boiler was replaced with a heat pump. What happens to the chimney now?",
+   "a": "With nothing venting into it, the stack can be capped, crowned and kept dry, or taken down below the roof. Leaving it open and cold is the one choice that invites water into the brick year after year."
+  },
+  {
+   "q": "We burn wood in a stove. What should a Watertown chimney check cover?",
+   "a": "The liner size against the stove, clearances to wood framing, the crown and the flashing. NFPA 211 calls for a Level 2 inspection, with a camera, whenever an appliance is added or changed."
+  },
+  {
+   "q": "Do you repair chimneys in Belmont as well?",
+   "a": "Yes, 2 miles north; see [Belmont chimneys](/belmont/chimneys). In Watertown, brick work on the house itself is under [residential masonry](/watertown/residential-masonry), and the [Watertown page](/watertown) lists the rest."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-2024 (B25040). Wind and snow: 780 CMR, Table 301.2(2). Energy code: Mass. DOER list. NFPA 211.",
+ "updated": "December 23, 2026"
+}

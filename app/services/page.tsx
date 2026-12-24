@@ -6,7 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageBreadcrumb from "@/components/PageBreadcrumb";
 import QuoteModal from "@/components/QuoteModal";
-import { serviceMeta } from "@/lib/service-meta";
+import { servicePage } from "@/lib/local-pages";
 import { services as servicesData } from "@/lib/site";
 import { site } from "@/lib/site";
 
@@ -57,7 +57,7 @@ export default function ServicesIndexPage() {
         <div className="container-edge">
           <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {servicesData.map((svc) => {
-              const meta = serviceMeta.find((s) => s.slug === svc.slug);
+              const summary = servicePage(svc.slug)?.meta ?? svc.description;
               return (
                 <li key={svc.slug}>
                   <Link
@@ -79,20 +79,8 @@ export default function ServicesIndexPage() {
                         {svc.title}
                       </h2>
                       <p className="mt-3 text-sm text-brand-light/65 leading-relaxed">
-                        {svc.description}
+                        {summary}
                       </p>
-                      {meta && (
-                        <div className="mt-4 pt-4 border-t border-white/10 text-xs text-brand-light/55 space-y-1">
-                          <div>
-                            <span className="text-brand-light/85 font-medium">Cost:</span>{" "}
-                            {meta.costRange}
-                          </div>
-                          <div>
-                            <span className="text-brand-light/85 font-medium">Duration:</span>{" "}
-                            {meta.durationTypical}
-                          </div>
-                        </div>
-                      )}
                       <div className="mt-5 inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] text-brand-gold font-bold">
                         Learn more
                         <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />

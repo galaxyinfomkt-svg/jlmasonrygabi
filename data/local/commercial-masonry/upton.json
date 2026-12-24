@@ -1,0 +1,45 @@
+{
+ "meta": "Commercial masonry in Upton, MA: apartment buildings, two-family rentals and village-centre brick, with parapets and veneer built for 119 mph design wind.",
+ "answer": "Upton has 154 homes in buildings of five or more units and 256 in two- to four-unit buildings, and about 13 percent of occupied homes are rented, so most commercial masonry in Upton is work for landlords, associations and small building owners. JL Masonry does [commercial masonry](/services/commercial-masonry) in [Upton](/upton): brick and block repair, entry steps, site walks and the masonry on older buildings in the town centre.",
+ "sections": [
+  {
+   "heading": "Small rentals carry most of the load",
+   "paragraphs": [
+    "The Census counts 142 Upton homes in two-family buildings and 114 in three- and four-unit buildings. For a landlord, masonry on those houses is mostly about safe access and keeping water out: front and rear stairs, the walk to each door, a foundation wall that lets the basement stay dry, and a chimney that may still vent a furnace for more than one unit.",
+    "Shared stairs deserve the first look. A concrete stair with a loose tread or a rail rocking in its socket is a fall waiting to happen, and on a rental it is the owner's problem. Rebuilding the treads, setting the rail into fresh concrete and pitching each landing to drain is often the most useful money a small landlord spends on masonry."
+   ]
+  },
+  {
+   "heading": "Apartment and condo buildings",
+   "paragraphs": [
+    "On a building of five or more units, the masonry list gets longer and the stakes higher. Brick veneer has to be tied back to the structure, weep holes at the base of each wall must stay open so water inside the cavity can drain, and lintels over windows and doors need to stay painted or replaced before rust jacks the brick apart.",
+    "Wind and snow loads shape the work above the roofline. Upton's design wind speed in the state code is 119 mph, and its flat-roof snow load is 35 psf. A brick parapet or a tall chimney on a flat roof catches that wind and holds drifts against its base, so cracked parapet caps and loose top courses go to the top of a repair list.",
+    "An association funding repairs in stages can sort items into safety fixes, water problems to stop before winter, and appearance work that can wait."
+   ]
+  },
+  {
+   "heading": "Older buildings in the centre",
+   "paragraphs": [
+    "The Upton Center Historic District is on the National Register, and the town's inventoried buildings include 255 dated to the 1800s. Any commercial or mixed-use building from that period was most likely laid in soft lime mortar, and repointing it with a hard modern mix traps moisture and spalls the brick faces. A mortar matched in strength and colour to the original is the right choice.",
+    "Sidewalk-side concrete at a business or apartment entrance is often handled with the masonry repair; see [Upton sidewalks](/upton/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can repairs on a rental be done with tenants living there?",
+   "a": "Usually, yes. Plan stairs and walks in sections so there is always a safe way in, and give tenants notice of which door to use each day."
+  },
+  {
+   "q": "Is the National Register listing a restriction on my building?",
+   "a": "On its own it does not block private repairs. The state inventory shows no local historic district in Upton, and a local district is the kind of listing that brings design review."
+  },
+  {
+   "q": "Do you do commercial masonry in nearby towns?",
+   "a": "Yes. [Milford commercial masonry](/milford/commercial-masonry) covers that town, 5 miles to the southeast."
+  }
+ ],
+ "sources": "Units in structure and tenure: ACS 2020-2024 (B25024, B25003). Dated buildings and district: MACRIS via MassGIS. Wind speed and flat-roof snow: 780 CMR tenth edition Table 301.2(2).",
+ "derived": {"256": "142+114", "13": "100-87"},
+ "updated": "December 23, 2026"
+}

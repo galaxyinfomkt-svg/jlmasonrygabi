@@ -1,0 +1,42 @@
+{
+ "meta": "Stone walls in Winchester, MA: only 5 pre-1800 records but 691 from the 1800s, granite front walls by Colonial Revival and Queen Anne houses, and repointing.",
+ "answer": "[Winchester](/winchester) has just 5 properties in the state inventory dated before 1800 but 691 from the 1800s, so a wall along a front yard here is more likely part of a house lot laid out in the 1800s or early 1900s than an old field boundary. [Stone wall](/services/stone-walls) work in Winchester tends to mean cut granite and mortared fieldstone, built to look finished from the sidewalk.",
+ "sections": [
+  {
+   "heading": "Front walls that go with the house",
+   "paragraphs": [
+    "The inventory's most common styles are Colonial Revival with 488 records, Queen Anne with 193 and Craftsman with 147. Each brought its own wall. Colonial Revival lots often have a low wall of squared granite topped by a long flat cap; Queen Anne properties lean toward rough-faced stone with deep joints; Craftsman houses pair with rounded fieldstone or cobble, sometimes with a matching porch pier.",
+    "In the Wedgemere, Firth - Glengarry and Everett Avenue - Sheffield Road districts on the National Register, those walls are part of the street's look. A repair keeps the stone, the coursing and the joint colour, and a missing cap is replaced with one cut to the same thickness."
+   ]
+  },
+  {
+   "heading": "Repointing a mortared wall",
+   "paragraphs": [
+    "Most walls built in the 1800s were set in lime mortar, which is softer than the stone and is meant to wear first. Lime-rich mortar is still the right repair on that work, so the joint, not the stone, gives way when the wall moves. Patching an old wall with hard cement traps water behind it and pops the face of the stone.",
+    "The work is done joint by joint: old mortar raked out to a depth of about twice the joint width, the joint dampened, and new mortar packed in layers and tooled to match the profile around it."
+   ]
+  },
+  {
+   "heading": "Footings, frost and low ground",
+   "paragraphs": [
+    "With 118 frost nights in an average year and 27 days that stay below freezing, a mortared wall on a shallow footing cracks along a stepped line as one end heaves. Rebuilding that length means a new footing below the frost line, laid on drained gravel. At 22 feet above sea level, a yard can drain slowly, so the trench gets a gravel bed even under a freestanding wall. For walls that hold back soil, see [retaining walls in Winchester](/winchester/retaining-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "The cap stones on our granite wall are loose. Can they just be reset?",
+   "a": "Yes, if the wall below is sound. The caps are lifted, the bed is cleaned and they are set back on fresh mortar, with the joints between them filled."
+  },
+  {
+   "q": "Our wall has a crack that climbs like a staircase. What does that mean?",
+   "a": "One end of the wall has moved, usually from frost under a shallow footing. Repointing will crack again; that length needs a new footing."
+  },
+  {
+   "q": "Can a new wall match an old one on the same street?",
+   "a": "Yes, with stone chosen for size, colour and face, and the same joint width. Over the line, see [stone walls in Woburn](/woburn/stone-walls)."
+  }
+ ],
+ "sources": "MACRIS via MassGIS: pre-1800 and 1800s counts, styles, National Register districts. NOAA RCC-ACIS 1991-2020 frost normals. Town-centre elevation. Lime-rich mortar for pre-1900 masonry.",
+ "updated": "December 23, 2026"
+}

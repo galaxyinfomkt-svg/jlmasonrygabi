@@ -1,0 +1,50 @@
+{
+ "meta": "Chimneys in West Boylston, MA: lime-mortar stacks on pre-1800 houses, fireplace flues from the 1950s and 1970s, and idle flues left by electric heat.",
+ "answer": "West Boylston's chimneys come in three generations: brick stacks on the 41 inventoried properties built before 1800, original stacks on the 1950s and 1970s houses that make up 38 percent of the town's homes, and flues left idle when a house moved to electric heat. Chimney work in West Boylston starts by asking which of those a stack is and what, if anything, it still vents.",
+ "derived": {
+  "38": "23+15"
+ },
+ "sections": [
+  {
+   "heading": "Early stacks on the oldest houses",
+   "paragraphs": [
+    "The inventory dates the oldest property in town to 1730 and lists Greek Revival (44) and Federal (14) among the most recorded styles. Houses of those periods often have large chimneys of soft, handmade brick in lime mortar, sometimes serving several fireplaces through unlined flues. Repointing such a stack with hard modern mortar makes the brick crack and flake, so joints are cut out by hand and refilled with lime mortar. The shape of an old multi-flue chimney limits the lining options, and a stainless liner for a single appliance is often the practical route."
+   ]
+  },
+  {
+   "heading": "Fireplace chimneys from the 1950s and 1970s",
+   "paragraphs": [
+    "Census decade counts give the 1950s 23 percent of homes and the 1970s 15 percent. Many of those houses were built with a masonry fireplace, and by now the damper is rusted, the smoke chamber is rough and the firebox joints are open. Wood is the main fuel in 60 homes, and many more burn it on cold evenings. A fireplace that gets used needs a sound firebox, a clean flue and a cap with mesh; one that is never lit can be closed with a top-sealing damper or capped so rain stops coming in."
+   ]
+  },
+  {
+   "heading": "Snow, wind and the crown",
+   "paragraphs": [
+    "The state code gives West Boylston a ground snow load of 50 psf and a design wind speed of 117 mph, and 33 days a year stay below freezing at the town centre. A chimney standing tall above the roof takes all three. Its crown, the cap of concrete or mortar at the top, cracks first; a new one is cast with an overhang and drip edge, and roof flashing is stepped into the brick joints rather than glued to the face."
+   ]
+  },
+  {
+   "heading": "Flues that no longer vent anything",
+   "paragraphs": [
+    "Electric heat serves 13 percent of occupied homes, 401 houses, and bottled gas another 192. When a boiler gives way to electric heat or a sidewall-vented unit, the old flue is left open, drawing cold air and taking rain. That chimney can be capped and kept, or taken down below the roofline and roofed over. Any flue that stays in service should be lined and sized for its appliance under NFPA 211.",
+    "The [chimney service page](/services/chimneys) explains inspections and liners, the [West Boylston page](/west-boylston) covers the town, and [Holden chimneys](/holden/chimneys) is 4 miles west."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched to electric heat. What should happen to the old chimney?",
+   "a": "Cap it with a solid top that still lets moisture escape, or remove it below the roof if it is failing. Leaving it open lets rain and cold air in."
+  },
+  {
+   "q": "Can an antique chimney with several flues be lined?",
+   "a": "Often one or two of the flues can, depending on their size and bends. We inspect each flue before recommending a liner."
+  },
+  {
+   "q": "Should our crown be patched or replaced?",
+   "a": "Hairline cracks can be sealed; a crown that is broken through or has no overhang is better replaced. Call (617) 913-9845 for a free estimate."
+  }
+ ],
+ "sources": "Pre-1800 records, oldest year, styles: MACRIS. Decades and fuel counts: ACS 2020-2024 (B25034, B25040). Snow and wind: 780 CMR 10th ed. Freezing days: NOAA PRISM normals.",
+ "updated": "December 23, 2026"
+}

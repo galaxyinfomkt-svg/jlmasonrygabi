@@ -1,0 +1,46 @@
+{
+ "meta": "Residential masonry in Spencer, MA: foundations and stoops on 1,432 homes in two- to four-unit houses, 1800s stone cellars and 1970s block.",
+ "answer": "Residential masonry in Spencer covers the brick, block and stone of the house itself, and the town's stock is unusually mixed for it: 792 homes are in two-family buildings and 640 in three- and four-unit buildings, next to 3,345 detached houses. Each type wears its foundation, stoop and chimney in its own way.",
+ "sections": [
+  {
+   "heading": "Multi-unit houses and their stoops",
+   "paragraphs": [
+    "A two- or three-unit house puts more weight on its foundation than a cottage does, and it often has stoops on two or three sides. In Spencer, where frost reaches as many as 160 nights in a cold year, those stoops tend to move first. A concrete or brick stoop poured against the house with no footing of its own drops away from the door, and water then runs down the gap into the cellar wall.",
+    "The repair is to remove the stoop, place a footing under it at 48 inches, and rebuild the steps so the landing sheds water away from the house. For an owner who rents the other units, it is also the item tenants notice first."
+   ]
+  },
+  {
+   "heading": "Fieldstone and brick cellars from the 1800s",
+   "paragraphs": [
+    "With 29 percent of homes built before 1940 and 291 inventoried properties from the 1800s, a good number of Spencer cellars are fieldstone or brick laid in lime mortar. Those walls were built to let moisture pass. Coating them with hard cement parging, or sealing the inside face, keeps the moisture in the stone, and the mortar behind the coating washes out faster.",
+    "The better approach is to rake out the loose joints, repoint with a soft lime mix and correct the outside grade so less water reaches the wall at all. The [residential masonry guide](/services/residential-masonry) explains how a mortar is matched to old brick."
+   ]
+  },
+  {
+   "heading": "Block and veneer after 1960",
+   "paragraphs": [
+    "Later houses change the job. The 1970s alone produced 17 percent of Spencer's housing and the 1980s 11 percent, and those houses stand on poured concrete or block, often with a brick veneer across the front. Veneer is a single outer layer held to the frame with metal ties. When the weep holes at its bottom course are packed with mortar or soil, water stays behind it and rusts the ties. Clearing weeps, replacing cracked lintels over windows and repointing the veneer are the usual calls on houses of that age.",
+    "Oil heats 41 percent of homes in town, so on many of these houses the chimney still runs every winter day; the [Spencer chimneys](/spencer/chimneys) page covers crowns and liners. For everything else at the house, start at the [Spencer town page](/spencer)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our cellar wall is damp after rain. Is the foundation failing?",
+   "a": "Not necessarily. Look outside first: a downspout emptying at the wall or soil sloping toward the house explains most damp stone cellars. Repointing helps, but gutters and grading come before it."
+  },
+  {
+   "q": "Can a brick stoop be repaired, or does it need replacing?",
+   "a": "If the stoop has dropped or tilted, the ground under it has given way and patching the brick will not hold. If it is level and only joints and a few bricks are loose, repointing and swapping those bricks is enough."
+  },
+  {
+   "q": "Do you work on houses in Charlton too?",
+   "a": "Yes. Charlton is 8 miles south of Spencer and appears on the [locations page](/locations). Call (617) 913-9845 to book the free estimate."
+  }
+ ],
+ "sources": "Structure type, age and heating fuel: US Census ACS 2020-2024 5-year (B25024, B25034, B25040). Historic records: MACRIS. Frost: NOAA PRISM.",
+ "derived": {
+  "1432": "792+640"
+ },
+ "updated": "December 23, 2026"
+}

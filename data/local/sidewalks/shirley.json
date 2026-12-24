@@ -1,0 +1,43 @@
+{
+ "meta": "Concrete sidewalks in Shirley, MA: walks for apartment and townhouse lots, slabs that survive 32 frozen days a year, and patching versus a new pour.",
+ "answer": "Concrete [sidewalks](/services/sidewalks) in [Shirley](/shirley) serve two kinds of property: detached houses, 1,651 of them, and a sizable share of shared buildings, with 356 homes in complexes of five or more units and 266 attached townhouses. On a shared lot the walk is used by everyone, shoveled by someone, and salted often, so how it is jointed and cured matters more than how it looks on pour day.",
+ "sections": [
+  {
+   "heading": "Walks that many people share",
+   "paragraphs": [
+    "About 23 percent of Shirley homes are rented. For an owner or an association with several units, a heaved slab by the entry is a trip complaint waiting to happen. The usual culprits are a slab poured thin over topsoil, control joints spaced too far apart, and a downspout dumping water at the edge. When we replace a run, the old slab and its soft base come out, crushed stone goes down and is compacted, and the new concrete is jointed at regular panels so it cracks where we chose and nowhere else.",
+    "Where a walk meets a building entrance, its top stays below the threshold and pitches away. On a walk that leads to a door with a step, the step and the slab are separated by an expansion strip so they can move on their own."
+   ]
+  },
+  {
+   "heading": "Thirty-two days that never thaw",
+   "paragraphs": [
+    "In an average winter the Shirley town centre sees 32 days when the air never rises above freezing, and 136 frost nights overall. Concrete fails in this climate at the surface first: water soaks into a weak top layer, freezes, and pops off flakes. Air-entrained mix, no water sprinkled on during finishing, and a damp cure under cover give the surface the strength to shed that.",
+    "A new pour should go without rock salt for its first winter. Sand gives traction, and after that a calcium chloride melt is gentler than plain rock salt. On older walks, scaling that is shallow can be cleaned and sealed; scaling that has exposed the stone means the panel is near the end."
+   ]
+  },
+  {
+   "heading": "Concrete near the old village",
+   "paragraphs": [
+    "Shirley Village Historic District is on the National Register, and some walks there were brick or granite slab long before anyone poured concrete. In front of those houses we talk through whether concrete is the right choice at all. If a brick or stone path fits better, that becomes [walkway work in Shirley](/shirley/walkways)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "One panel of our walk sank and the rest is fine. Can only that panel be replaced?",
+   "a": "Yes. It is cut at the joints on each side, the base under it is rebuilt and compacted, and a new panel is poured to meet its neighbors flush."
+  },
+  {
+   "q": "Is a broom finish or a smooth finish better here?",
+   "a": "A light broom finish across the walk, for grip on ice. A steel-troweled surface is slick in winter and tends to scale sooner."
+  },
+  {
+   "q": "Do you pour concrete walks in Groton as well?",
+   "a": "Yes, Groton is 6 miles northeast of Shirley: [sidewalks in Groton](/groton/sidewalks)."
+  }
+ ],
+ "sources": "Building types, owner-occupied share: Census ACS 2020-2024. Days below freezing, frost nights: NOAA RCC-ACIS 1991-2020. National Register district: MACRIS via MassGIS.",
+ "derived": {"23": "100-77"},
+ "updated": "December 23, 2026"
+}

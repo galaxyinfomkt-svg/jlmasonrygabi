@@ -1,0 +1,42 @@
+{
+ "meta": "Wayland chimney repair: oil-fired flues on 1192 homes, big center chimneys on Federal and Colonial houses, and flashing under heavy roof snow.",
+ "answer": "Oil still heats 1192 occupied homes in Wayland, about a quarter of the town, and the code assigns Wayland a flat-roof snow load of 35 psf. Chimney work in Wayland follows from both: oil flues need liners and cleanouts suited to the burner, and the stack has to shed deep snow where it meets the roof.",
+ "sections": [
+  {
+   "heading": "What an oil burner does to a flue",
+   "paragraphs": [
+    "Oil leaves soot, and a modern high-efficiency oil boiler sends cooler exhaust up the flue than the old one did, so moisture condenses inside the masonry and turns acidic. Unlined brick or cracked clay tile soaks that up, and the damage shows as loose brick near the top or a pile of grit at the cleanout door. When an oil boiler is replaced, a stainless liner sized to the new unit is the usual fix, together with a working cleanout at the base.",
+    "If the house leaves oil for gas, which already heats 3168 Wayland homes, the flue is relined for the gas appliance. If it goes to a heat pump, the chimney has no job left, and it should be capped and kept dry or taken down below the roofline. The [chimney service page](/services/chimneys) compares the liner types."
+   ]
+  },
+  {
+   "heading": "Center chimneys on early houses",
+   "paragraphs": [
+    "The state inventory lists 35 Federal and 24 Colonial buildings in Wayland, and 26 properties dated before 1800. Houses of that age often have one large chimney through the middle, with several flues, soft brick and lime mortar, and sometimes no liner at all. Above the roof, these stacks are rebuilt with brick matched in size and color and a lime-rich mortar that stays weaker than the brick.",
+    "Wayland has three local historic districts, including Wayland Center and Bow Road. Inside them, a rebuilt chimney top visible from the street is an exterior change, so bring the brick and the crown design to the commission first."
+   ]
+  },
+  {
+   "heading": "Snow and ice at the roofline",
+   "paragraphs": [
+    "Ground snow in Wayland is set at 40 psf, and the town averages 132 frost nights, with 4 nights at or below zero. Snow piles against the uphill face of a wide chimney and melts against warm brick, then ice forms at the eaves and backs water up under the flashing. A cricket on the uphill side splits that snow and water around the stack. Step flashing woven into the shingles, with counterflashing cut into a mortar joint above, keeps the joint closed once the ice arrives."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We are replacing our oil boiler. Does the chimney need work too?",
+   "a": "Very likely the flue does. A new boiler usually needs a liner sized to it, and NFPA 211 calls for a Level 2 inspection whenever an appliance is changed. Plan the chimney work alongside the boiler swap."
+  },
+  {
+   "q": "Our center chimney has no liner. Can we keep using the fireplace?",
+   "a": "Have the flue inspected first. Many unlined flues need a liner, and gaps in the old brick between flues have to be repaired, before regular fires are safe."
+  },
+  {
+   "q": "Do you work on chimneys in Sudbury?",
+   "a": "Yes, 3 miles northwest; see [Sudbury chimneys](/sudbury/chimneys). In Wayland, brick and stone on the house itself is under [residential masonry](/wayland/residential-masonry), and the [Wayland page](/wayland) has the rest."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Snow loads: 780 CMR Table 301.2(2). Styles and districts: MACRIS. Frost: NOAA PRISM. NFPA 211.",
+ "updated": "December 23, 2026"
+}

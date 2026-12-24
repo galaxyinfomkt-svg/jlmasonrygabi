@@ -1,0 +1,43 @@
+{
+ "meta": "Commercial masonry in Weston, MA: the few multi-unit and town buildings, work inside the Crescent Street local district, and parapets under 119 mph design wind.",
+ "answer": "[Weston](/weston) is overwhelmingly single-family: 88 percent of homes, with only 289 in buildings of five or more units and 100 in two- to four-unit buildings. [Commercial masonry](/services/commercial-masonry) work here is therefore narrow and specific, covering apartment and condominium buildings, town and institutional property, and older mixed-use buildings.",
+ "derived": {
+  "100": "69+31"
+ },
+ "sections": [
+  {
+   "heading": "Few buildings, each one different",
+   "paragraphs": [
+    "With so few multi-unit properties, each tends to be its own case: a large older house divided into apartments, a small condominium group, a building with an office below and units above. The state inventory records 697 Weston properties dated to the first half of the 1900s, and buildings of that era usually carry brick laid in lime mortar, stone sills and steel lintels over the openings. The steel is often the first thing to fail: it rusts, swells and cracks the brick above a window. Treating or replacing a lintel means removing the brick over it, so the estimate should show how the opening is supported in the meantime and where matching brick will come from."
+   ]
+  },
+  {
+   "heading": "Crescent Street",
+   "paragraphs": [
+    "The Crescent Street Historic District is Weston's local historic district on the state list, and it also appears on the National Register. Inside a local district the commission approves exterior changes seen from a public way before work begins, so a commercial or multi-unit owner there should build that step into the schedule: bring a brick sample, the mortar color and joint profile, and drawings of any rebuilt section. The town's other National Register districts, Kendal Green and Silver Hill among them, do not on their own add local review."
+   ]
+  },
+  {
+   "heading": "Wind, snow and salt at the edges",
+   "paragraphs": [
+    "The state building code gives Weston a design wind speed of 119 mph and a ground snow load of 40 psf. On flat roofs the parapet coping is where wind-driven rain and drifting snow get into a wall, and with 48 inches of precipitation a year, an open coping joint is soon a wet wall. Lots and walks around commercial buildings are salted heavily, and the block or concrete at their edges scales first. Replacing damaged units with salt-resistant ones and closing wall tops with one-piece caps keeps the same repair from coming back."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you work on town or institutional buildings?",
+   "a": "Commercial masonry covers town-owned and institutional property as well as private buildings. Public projects follow their own bidding and paperwork rules, and a written scope with pricing can be prepared for whatever documents the owner requires."
+  },
+  {
+   "q": "Is a house divided into apartments treated like a home?",
+   "a": "For the masonry itself, mostly yes: foundations, chimneys and steps are the same work. The differences are access, notice for tenants, and putting shared steps and exit routes first."
+  },
+  {
+   "q": "How do we begin?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; Weston is 11 miles southwest of the Woburn shop. The [Weston page](/weston) covers the town, and [commercial masonry in Newton](/newton/commercial-masonry) covers the city to the southeast."
+  }
+ ],
+ "sources": "Units per building: ACS 2020-2024 (B25024). Dated properties and districts: MACRIS via MassGIS. Wind and snow: 780 CMR Table 301.2(2). Precipitation: NOAA 1991-2020.",
+ "updated": "December 23, 2026"
+}

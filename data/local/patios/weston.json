@@ -1,0 +1,44 @@
+{
+ "meta": "Patios in Weston, MA: brick and bluestone terraces beside pre-1940 houses, larger patios on 2000s homes, and a base built for 27 days a year below freezing.",
+ "answer": "Nearly a quarter of [Weston](/weston) homes, 23 percent, were built before 1940, and many still have an old brick or bluestone terrace beside the house. A [patio](/services/patios) project here is often a restoration of that terrace or a new one designed to sit next to it, built for about 27 days a year when the ground stays frozen.",
+ "derived": {
+  "18": "11+7"
+ },
+ "sections": [
+  {
+   "heading": "The old terrace",
+   "paragraphs": [
+    "Terraces on prewar houses were usually part of the original design: brick in a herringbone or basket weave, or large bluestone slabs, set on cinders or sand with a low wall or a step down to the lawn. Many survive because they were laid generously, but tree roots, settling and patchwork repairs have broken up the pattern. Before restoring one, lift a few units at the worst spot and see what lies underneath. A sand or cinder bed can be replaced with a proper gravel base and the original brick or stone relaid, which keeps a character new material lacks.",
+    "Old brick that has spalled or split cannot go back. Salvaged brick of matching size and color is worth sourcing, because modern paving brick is often a slightly different size."
+   ]
+  },
+  {
+   "heading": "Newer houses, larger patios",
+   "paragraphs": [
+    "Homes from the 2000s and 2010s make up 18 percent of the town's stock, and their patios tend to be larger and more formal: cut bluestone in a pattern, granite steps, a seat wall around a fire area. On those projects the base matters even more than the stone, since a big flat surface shows every sag. Ask how deep the base will be, how it will be compacted, and how the surface pitches; a large patio with no pitch collects water in the middle."
+   ]
+  },
+  {
+   "heading": "Winter at 182 feet",
+   "paragraphs": [
+    "Weston averages four nights a year at or below zero and about 27 days that never get above freezing, enough cold to lift a patio whose base holds water. Where a patio sits in the shade of a stone wall or a hedge, snow lingers and the melt soaks in slowly, so that corner needs the most careful drainage. For walls around the terrace, see [stone walls in Weston](/weston/stone-walls)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a new patio be made to look old?",
+   "a": "Tumbled or reclaimed brick, thermal-finished bluestone with natural edges, and slightly wider joints all help. Matching the old terrace's pattern does the most."
+  },
+  {
+   "q": "Dry-laid or mortared?",
+   "a": "Dry-laid on gravel is easier to repair and handles frost by moving slightly. Mortared stone gives a crisp, formal look but cracks if the slab under it moves, so it needs a slab with its own base below frost."
+  },
+  {
+   "q": "How do I book an estimate?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; Weston is 11 miles from the Woburn shop. The [Weston page](/weston) covers the town, and [patios in Lincoln](/lincoln/patios) covers the town to the north."
+  }
+ ],
+ "sources": "Year built and decade mix: US Census ACS 2020-2024 (B25034). Zero-degree nights and days below freezing: NOAA RCC-ACIS, PRISM grid, 1991-2020 normals.",
+ "updated": "December 23, 2026"
+}

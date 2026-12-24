@@ -1,0 +1,48 @@
+{
+ "meta": "Stoughton chimneys: gas furnaces venting into old flues, the last coal and wood stoves, 122 mph design wind at the crown, and stacks from the 1700s.",
+ "answer": "Gas heats 58 percent of occupied homes in Stoughton, 6,517 households, and many of those furnaces and water heaters vent into a masonry chimney first built for oil or wood. JL Masonry checks Stoughton chimneys for what each flue actually carries today, since that decides whether the liner, the crown or the whole stack above the roof needs work.",
+ "sections": [
+  {
+   "heading": "A gas appliance in an old flue",
+   "paragraphs": [
+    "Gas exhaust runs cooler and wetter than oil or wood smoke. In an oversized, unlined brick or clay flue it condenses on the way up, and that moisture soaks the mortar from inside. The signs show on the outside first: white salt staining near the top, spalled brick faces, and joints that powder when scraped with a key.",
+    "The usual repair is a liner sized for the gas appliance, installed to NFPA 211, plus repointing of the damaged courses. Liner types are compared on the [chimney service page](/services/chimneys)."
+   ]
+  },
+  {
+   "heading": "Coal and wood are still on the list",
+   "paragraphs": [
+    "The census still counts 39 Stoughton homes heated mainly by coal and 30 by wood, next to 2,763 on oil. Those flues work hardest. Coal and wood both leave deposits that need regular sweeping, and a stove tied into a chimney built for a furnace may need a liner of its own. Oil, 24 percent of the town, leaves acidic soot that eats at old clay tile. Any of these flues should be checked from the top and from the cleanout as well as from the roofline."
+   ]
+  },
+  {
+   "heading": "Wind and snow at the roofline",
+   "paragraphs": [
+    "The state building code gives Stoughton a design wind speed of 122 mph and a ground snow load of 35 psf. A chimney is the tallest masonry on the house and takes both. Loose top courses, a cracked crown and a cap held by rusted screws are what give way in a windstorm. A cast crown that overhangs the brick and sheds water, with a bond break where it meets the flue tile, outlasts a thin mortar wash troweled across the top."
+   ]
+  },
+  {
+   "heading": "The oldest stacks in town",
+   "paragraphs": [
+    "Massachusetts Historical Commission records list 18 Stoughton properties built before 1800, the oldest dated 1732, with Federal (14) and Colonial (12) the styles recorded most. A big central chimney from that era was laid in soft lime mortar, usually with no liner at all. Repointing it calls for a lime-rich mix, never a hard modern one, and a rebuild above the roof should reuse or match the old brick.",
+    "The [Stoughton town page](/stoughton) covers the rest of the work in town, and [residential masonry in Stoughton](/stoughton/residential-masonry) deals with the foundation under that same chimney."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We switched from oil to gas. Does the chimney need anything?",
+   "a": "Usually a new liner sized for the gas appliance, because the old flue was sized for oil. Have the crown and flashing looked at during the same visit."
+  },
+  {
+   "q": "What is the white staining on my chimney?",
+   "a": "Efflorescence: salts carried out by water moving through the brick. Moisture from inside the flue or from a failed crown is the usual source, and finding which one comes before any repair."
+  },
+  {
+   "q": "Do you work on chimneys in Canton?",
+   "a": "Yes, 3 miles northwest; see [chimneys in Canton](/canton/chimneys). Stoughton estimates are free on site at (617) 913-9845."
+  }
+ ],
+ "sources": "Heating fuel counts: ACS 2020-2024 B25040. Wind and snow: 780 CMR Table 301.2(2). Pre-1800 count, oldest year, styles: MACRIS via MassGIS.",
+ "updated": "December 23, 2026"
+}

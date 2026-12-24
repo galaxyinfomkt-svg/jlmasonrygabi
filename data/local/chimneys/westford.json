@@ -1,0 +1,44 @@
+{
+ "meta": "Chimneys in Westford, MA: fireplace stacks on 1980s and 1990s houses, Cape and Victorian chimneys in the older villages, and crowns that sit cold all winter.",
+ "answer": "A large share of [Westford](/westford) chimneys belong to houses from the 1980s and 1990s, which together hold 34 percent of homes. Gas heats 70 percent of occupied homes, and where the furnace vents through the wall the masonry stack serves only a fireplace, so [chimney](/services/chimneys) problems here come from weather on a stack that is rarely warm.",
+ "derived": {
+  "34": "15+19"
+ },
+ "sections": [
+  {
+   "heading": "The cold stack",
+   "paragraphs": [
+    "A chimney that sees only the occasional fire spends the winter cold and damp. The frost-night count in Westford has run anywhere from 123 to 165 in a year, and an unheated stack lives through nearly every one. Water that soaks into brick from rain or snow freezes inside it. The first signs show on the crown: hairline cracks in a mortar wash, then a gap where the crown meets the flue tile. Next come flaking brick faces just above the roofline and loose mortar in the top courses.",
+    "On a stack from those decades, a cracked mortar wash can usually be replaced with a poured crown that overhangs the brick and has a drip edge, before the brick itself is lost."
+   ]
+  },
+  {
+   "heading": "Capes, Bungalows and Victorian stacks",
+   "paragraphs": [
+    "The older side of town is a different case. The state inventory lists Victorian Eclectic as the most recorded style, with 166 entries, along with 34 Capes and 19 Bungalows. A Cape often has one broad central chimney rising through the ridge; a Victorian house may have two or three slimmer stacks with corbelled tops. Those chimneys were laid in soft mortar, and repointing them with a hard modern mix makes the brick crack instead of the joint. Corbels and decorative tops should be rebuilt to the same profile, brick for brick."
+   ]
+  },
+  {
+   "heading": "Wood, propane and the loads on a tall stack",
+   "paragraphs": [
+    "Wood is the main heat in 75 Westford homes and bottled gas in 349. A wood stove or insert puts the hardest duty on a flue, so its liner, connector and clearances follow NFPA 211 and deserve a yearly inspection. Many propane appliances vent directly, but where one was tied into an existing chimney, the liner has to be sized for it. Wind and snow add their own loads: the state code sets Westford's design wind at 116 mph and ground snow at 50 psf, so a tall stack that has lost mortar near the top is worth checking before it starts to lean."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should I cap a fireplace chimney I hardly use?",
+   "a": "A stainless cap with a screen keeps out rain, birds and leaves for a small outlay. If the fireplace will never be used again, the flue can be closed at the top with a vented cover, but tell the next buyer."
+  },
+  {
+   "q": "Is chimney flashing a masonry job or a roofing job?",
+   "a": "Both trades touch it. The counter flashing should be cut into the brick joints, which is masonry work, and lapped over the step flashing at the shingles. Leaks at the base of a chimney usually trace to flashing or the crown, rarely to the roof field."
+  },
+  {
+   "q": "How do I book an inspection?",
+   "a": "Call (617) 913-9845 for a free on-site estimate; Westford is 16 miles from the Woburn shop. The [Westford page](/westford) covers the town, and [chimneys in Chelmsford](/chelmsford/chimneys) covers the town to the east."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Decade built: ACS (B25034). Styles: MACRIS. Wind and snow: 780 CMR Table 301.2(2). Frost-night range: NOAA 1991-2020.",
+ "updated": "December 23, 2026"
+}

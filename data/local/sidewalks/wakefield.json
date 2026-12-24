@@ -1,0 +1,42 @@
+{
+ "meta": "Concrete sidewalks in Wakefield, MA: marking a municipal light town's buried lines, air-entrained mixes for salt, postwar walks and apartment entries.",
+ "answer": "[Wakefield](/wakefield) runs its own electric utility, the Wakefield Municipal Light Department, so a [concrete sidewalk](/services/sidewalks) dig here starts with buried lines marked by the town's own utility as well as the gas mains. After that, the new walk has to stand up to road salt 9 miles from the coast and a winter with 27 days that stay below freezing.",
+ "sections": [
+  {
+   "heading": "Marks on the ground before the saw",
+   "paragraphs": [
+    "Massachusetts law requires notice to Dig Safe at 811 at least 72 hours before digging, weekends and holidays not counted. On a sidewalk job, the old slab stays put until the paint and flags are down, because the electric and gas services feeding a house often run right under the front walk or the driveway apron. In a town where 5,462 homes heat with gas, finding a service line under the walk is what we expect, so the old concrete is broken out with care near the marks and the last of it lifted by hand."
+   ]
+  },
+  {
+   "heading": "Mix, joints and curing for a salted walk",
+   "paragraphs": [
+    "Concrete that will meet rock salt needs entrained air, tiny bubbles that give freezing water room to expand, and a finish that is not overworked, so the surface paste stays strong. Control joints are cut at regular spacing, about as far apart as the walk is wide, so the cracks that shrinkage will make fall inside the joints. Edges get a rounded tool line so a plow blade or shovel does not chip them.",
+    "Curing counts as much as the mix. A walk poured in a cold spell is covered with insulated blankets so it does not freeze before it gains strength; one poured in summer is kept damp. Salt should stay off brand-new concrete through its first winter, with sand used for grip."
+   ]
+  },
+  {
+   "heading": "Postwar walks and apartment entries",
+   "paragraphs": [
+    "With a typical build year of 1956, many Wakefield houses still have the narrow front walk poured when they were new, often in panels that have sunk unevenly. Replacing one, we remove every panel, rebuild the base with compacted crushed stone, and form the new walk wider if the owner wants room for a stroller or the trash bins.",
+    "On the 2,388 homes in buildings of five or more units, the walk from parking to the entrance carries more traffic and more salt. We pour it thicker where cars cross it and pitch it to drain off the side rather than toward the door. For stone or brick at the front of a house, see [a walkway in Wakefield](/wakefield/walkways); nearby, [sidewalks in Stoneham](/stoneham/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a sunken panel be raised instead of replaced?",
+   "a": "A whole, uncracked panel can sometimes be lifted and reset. Most sunken panels have cracked as well, and if the base washed out under one it has usually gone under its neighbors too, so we replace the run."
+  },
+  {
+   "q": "Should the driveway apron be poured with the new walk?",
+   "a": "If the apron is cracked, yes. Poured together, the joints line up and the grade flows from driveway to walk without a lip that catches a shovel."
+  },
+  {
+   "q": "Broom finish or smooth?",
+   "a": "Broom. A light broomed texture gives grip on ice, while a smooth trowel finish turns slick and tempts everyone to throw more salt on it."
+  }
+ ],
+ "sources": "MassGIS utility provider layers; M.G.L. c.82 s.40; Census ACS 2020-2024 (heating fuel, year built, units); NOAA RCC-ACIS 1991-2020; town fact sheet coast distance.",
+ "updated": "December 23, 2026"
+}

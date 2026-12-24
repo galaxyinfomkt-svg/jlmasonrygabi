@@ -1,0 +1,44 @@
+{
+ "meta": "Residential masonry in Watertown: brick porch piers on Craftsman houses, 1940s block foundations, and repairs inside the local historic district.",
+ "answer": "The typical Watertown home was built in 1947, and the state survey lists 65 Craftsman and 55 Victorian Eclectic buildings in the city. Residential masonry in Watertown is largely the brick porch piers, block foundations and front steps of that first half of the last century, many of them now due for a careful repair.",
+ "sections": [
+  {
+   "heading": "Porch piers under Craftsman porches",
+   "paragraphs": [
+    "Craftsman houses commonly carry their front porch on brick or stone piers, sometimes with a tapered column above. Piers fail at both ends. At the top, water runs down the porch post and sits on the masonry, so the upper courses lose mortar and the cap cracks. At the bottom, a pier set on a shallow pad gets lifted by frost and tips out of line.",
+    "A pier can usually be rebuilt without removing the porch. The deck is shored on temporary posts, the old pier is taken down, a footing goes in below the 48-inch frost depth, and the pier is relaid with a cap that sheds water away from the post."
+   ]
+  },
+  {
+   "heading": "Foundations from the 1940s and 1950s",
+   "paragraphs": [
+    "Those decades built 19 percent of Watertown's housing, and concrete block was a common foundation then. Block tells you what is wrong by the shape of its cracks. A crack that steps up diagonally through the joints points to settlement at one corner. A long horizontal crack partway up, with the wall bowing in, means soil pressure, often wet soil that freezes against it, and that case needs an engineer before any mason touches it.",
+    "Parging on a block foundation is normal and needs renewing when it peels. Before recoating, fix what is wetting it: a gutter overflowing at the corner or a walk pitched toward the wall."
+   ]
+  },
+  {
+   "heading": "Inside the Watertown Historic District",
+   "paragraphs": [
+    "Watertown has one local historic district, and inside it exterior changes visible from a public way go before the commission. Replacing brick steps with poured concrete, or changing the finish of a foundation that faces the street, can need approval. The Watertown Arsenal Historic District is listed separately on the National Register.",
+    "Wherever the house sits, matching the existing brick matters. Salvaged brick from a hidden part of the same building, such as a basement partition or a demolished rear chimney, is often the closest match for a visible repair."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "There is a long horizontal crack in our block foundation. Can it be repointed?",
+   "a": "Not as the first step. A horizontal crack with the wall bowing in means the soil is pushing on it, and an engineer should say how far it has moved and how it will be braced. Repointing comes after the cause is handled."
+  },
+  {
+   "q": "Can a porch pier be rebuilt while the porch stays up?",
+   "a": "Yes. The porch is carried on temporary posts while the pier is taken down and rebuilt on a new footing, then the load is set back on the finished pier."
+  },
+  {
+   "q": "Do you do residential masonry in Arlington?",
+   "a": "Yes, 3 miles northeast; see [Arlington residential masonry](/arlington/residential-masonry). The full service is described on [residential masonry](/services/residential-masonry); see also [Watertown walkways](/watertown/walkways) and the [Watertown page](/watertown)."
+  }
+ ],
+ "sources": "Year built: ACS 2020-2024 (B25034, B25035). Styles and districts: Massachusetts Historical Commission, MACRIS via MassGIS.",
+ "derived": {"19": "9+10"},
+ "updated": "December 23, 2026"
+}

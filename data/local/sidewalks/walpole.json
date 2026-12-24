@@ -1,0 +1,44 @@
+{
+ "meta": "Concrete sidewalks in Walpole, MA: walks and aprons at 1950s and 1960s ranches and 1980s colonials, 50 inches of rain, and pours timed around frost.",
+ "answer": "In [Walpole](/walpole), 27 percent of homes went up in the 1950s and 1960s, and those houses are where the oldest poured front walks and garage aprons in town are found. JL Masonry replaces [concrete sidewalks](/services/sidewalks) here once the panels have sunk, scaled or tipped, and pours new walks for owners who want a firmer path to the door.",
+ "sections": [
+  {
+   "heading": "Ranch-era walks",
+   "paragraphs": [
+    "A walk poured with a mid-century ranch or cape was usually thin and set on native soil with little stone under it. By now the common faults are easy to spot: a scaled surface where years of salt lifted the top paste, a panel sunk at the downspout, an apron cracked straight across where the car tire lands, and edges nudged up by a maple root.",
+    "Replacement means taking out every panel of the run, digging to firm ground, and rebuilding with compacted crushed stone. The new walk is formed with a slight cross slope, and the apron, which carries a car, gets a thicker section with reinforcement where the tires cross."
+   ]
+  },
+  {
+   "heading": "Rain, ice and the downspout",
+   "paragraphs": [
+    "Walpole's centre averages 50 inches of precipitation a year, and plenty of front walks sit downhill of a downspout or a roof valley. Water sheeting across concrete in a cold snap leaves a skin of ice, and water soaking the soil at the edge undermines the slab from the side. Before forming a new walk we move or extend that downspout, then pitch the concrete across its width so it sheds toward the lawn.",
+    "With 129 frost nights in a typical year, anywhere from 109 to 147, and 24 days that stay below freezing, a pour is scheduled for nights forecast above freezing or goes under insulated blankets until it has gained strength."
+   ]
+  },
+  {
+   "heading": "1980s colonials and their aprons",
+   "paragraphs": [
+    "The 1980s are Walpole's biggest building decade, at 17 percent of homes. Those colonials typically have a wide driveway ending in a concrete apron at the garage, and many now show a crack across the middle where the slab bridged soft fill. A new apron gets an isolation joint at the garage slab so the two can move on their own, and the old fill under it is replaced with stone.",
+    "Eversource gas services often run beneath the walk or apron, so Dig Safe (811) is notified at least 72 hours ahead of any excavation. For brick or bluestone instead of concrete, see [walkways in Walpole](/walpole/walkways); nearby, [sidewalks in Norwood](/norwood/sidewalks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the strip of sidewalk along the street ours to replace?",
+   "a": "That depends on whether the town owns it. Ask the public works department first; if the work is allowed, we pour to whatever line, width and grade they specify."
+  },
+  {
+   "q": "Can the new concrete be stamped or colored?",
+   "a": "It can, though stamped concrete gets slick and color wears where shovels and salt hit it. A broom finish with a tooled border is the easier surface to live with."
+  },
+  {
+   "q": "Why not simply patch the scaled spots?",
+   "a": "A thin patch over scaled concrete has little to bond to and tends to pop off after a few freezes. If the scaling is widespread, the panel is past patching."
+  }
+ ],
+ "derived": {"27": "13+14"},
+ "sources": "Census ACS 2020-2024 (year built by decade); NOAA RCC-ACIS 1991-2020 normals; MassGIS utility layers; M.G.L. c.82 s.40.",
+ "updated": "December 23, 2026"
+}

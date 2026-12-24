@@ -1,0 +1,42 @@
+{
+ "meta": "Residential masonry in Southborough, MA: foundations, stoops and brick on Capes, Craftsman and Victorian houses, with the right mortar for each era.",
+ "answer": "Residential masonry in [Southborough](/southborough) spans more house types than the town's size suggests. The state inventory records Victorian Eclectic homes 44 times, Capes 38 times and Craftsman houses 31 times, and [residential masonry](/services/residential-masonry) on each of them starts with the foundation and the mortar the original builder used.",
+ "sections": [
+  {
+   "heading": "Victorian and Craftsman houses: soft brick, lime mortar",
+   "paragraphs": [
+    "Homes built before 1940 make up 11 percent of the town. Their foundations are often granite block or fieldstone, sometimes with a brick course above grade, and any brick in them was laid with lime mortar. That mortar is meant to be the weak link: it gives way so the brick does not. Repointing those walls with a modern cement-heavy mix traps moisture and makes the brick face spall within a few winters.",
+    "We rake out the failed joints by hand, mix a lime-rich mortar close to the original in color and texture, and tool it to the old profile. A Craftsman porch on brick piers gets the same care, since the piers carry the porch roof and usually lean because water has been feeding one corner."
+   ]
+  },
+  {
+   "heading": "Capes and postwar houses: block, stoops and veneer",
+   "paragraphs": [
+    "The 1950s and 1960s each built 13 percent of Southborough's homes, typically on poured concrete or block foundations. Common repairs on those houses are front stoops whose concrete or brick treads have heaved away from the house, block foundations with stair-step cracks at a corner, and brick veneer below a picture window where the flashing failed. A stoop that has pulled away needs a footing below frost, not a new layer on the old slab.",
+    "For mortar on that era of work, Type N is usually right above grade on veneer, and Type S below grade or on a stoop. The harder mix belongs where the wall is wet or loaded; on soft brick above grade it does more harm than good."
+   ]
+  },
+  {
+   "heading": "Freezes, wind and where to look",
+   "paragraphs": [
+    "Southborough's town centre averages about 5 nights a year at or below zero, and the state code gives it a 119 mph design wind. Water driven into a wall in a storm and then frozen is what opens joints, so walk the house after a heavy rain and look for damp patches on the foundation, white staining on brick, and gaps under window sills. For the chimney above the roofline, see [chimneys in Southborough](/southborough/chimneys)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our foundation has a stair-step crack at one corner. Is that serious?",
+   "a": "It shows movement, often from water or frost under that corner. A tight crack that is not growing can be repointed and watched. A wide or widening one needs a closer look at drainage and the footing."
+  },
+  {
+   "q": "Can you match the color of our old mortar?",
+   "a": "Close, with sand and lime chosen to match and a test panel first. New mortar always looks a little brighter until it weathers."
+  },
+  {
+   "q": "Do you do residential masonry in Northborough?",
+   "a": "Yes, Northborough is 6 miles west of Southborough: [residential masonry in Northborough](/northborough/residential-masonry)."
+  }
+ ],
+ "sources": "Styles: MACRIS via MassGIS. Pre-1940 share and homes by decade: Census ACS 2020-2024. Nights at zero: NOAA RCC-ACIS 1991-2020. Wind: 780 CMR Table 301.2(2).",
+ "updated": "December 23, 2026"
+}
